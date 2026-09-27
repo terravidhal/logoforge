@@ -1,0 +1,1068 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/* Technical background patterns — theme-aware via foreground mixes */
+@utility bg-grid-lg {
+  background-image: linear-gradient(
+      to right,
+      color-mix(in oklab, var(--foreground) 9%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in oklab, var(--foreground) 9%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 96px 96px;
+}
+
+@utility bg-grid-sm {
+  background-image: linear-gradient(
+      to right,
+      color-mix(in oklab, var(--foreground) 4%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in oklab, var(--foreground) 4%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 24px 24px;
+}
+
+@utility bg-dots {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in oklab, var(--foreground) 16%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 14px 14px;
+}
+
+/* Signature motion utilities — every one collapses under reduced motion */
+@utility animate-marquee {
+  animation: marquee 32s linear infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@utility animate-marquee-reverse {
+  animation: marquee 32s linear infinite reverse;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@utility animate-caret {
+  animation: caret-blink 1.1s steps(1) infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@utility animate-status {
+  animation: status-pulse 2.4s ease-out infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+/* Sonar — concentric rings emitting from a point (radar/beacon). Stack two
+   with staggered delays for continuous emission. Off under reduced motion. */
+@utility animate-sonar {
+  animation: sonar 2.4s ease-out infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes sonar {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.9;
+  }
+  55% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(4.5);
+    opacity: 0;
+  }
+}
+
+/* Rise-in — scroll reveal for templates. Default state (no animation) is the
+   final visible state, so content is never gated behind JS/reduced-motion. */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Ledger template overlays — drawers, popovers, command palette, toasts.
+   Enter/exit driven by the components; reduced motion collapses to instant. */
+@keyframes lg-overlay-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lg-overlay-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes lg-drawer-in { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes lg-drawer-out { from { transform: translateX(0); } to { transform: translateX(100%); } }
+@keyframes lg-pop-in { from { opacity: 0; transform: translateY(-6px) scale(0.98); } to { opacity: 1; transform: none; } }
+@keyframes lg-pop-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-6px) scale(0.98); } }
+@keyframes lg-toast-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
+
+/* Brand loader — the mark draws itself, the detached block drops onto its -8°
+   angle. Short cycle, used only where a real wait exists. */
+@keyframes bf-trace {
+  0% { stroke-dashoffset: 100; }
+  55% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 0; }
+}
+@keyframes bf-drop {
+  0%, 45% { opacity: 0; transform: translateY(-4px) rotate(16deg); }
+  70% { opacity: 1; transform: translateY(0.5px) rotate(-11deg); }
+  82% { transform: translateY(0) rotate(-6deg); }
+  90%, 100% { opacity: 1; transform: translateY(0) rotate(-8deg); }
+}
+.bf-trace { animation: bf-trace var(--bf-cycle, 1.3s) cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+.bf-drop { transform-box: fill-box; transform-origin: center; animation: bf-drop var(--bf-cycle, 1.3s) infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .bf-trace, .bf-drop { animation: none; stroke-dashoffset: 0; opacity: 1; transform: rotate(-8deg); }
+}
+
+/* First-visit brand intro — inverse FLIP on the single header lockup: it starts
+   enlarged & centered, draws itself (trace → shake → block drops → name types
+   in), then the transform is cleared so it eases back to its natural spot.
+   Same element throughout — no swap, no seam. Scoped to .ip-run so it never
+   plays on the header outside the intro. */
+[data-brand-lockup] { visibility: visible; }
+html.intro-playing [data-brand-lockup] { visibility: hidden; }
+html.intro-playing [data-brand-lockup].ip-run { visibility: visible; }
+/* The header creates its own stacking context (backdrop-blur); lift it above
+   the veil while the intro plays so the enlarged, centered lockup isn't
+   trapped behind it. */
+html.intro-playing header:has([data-brand-lockup]) { position: relative; z-index: 130; }
+/* Lifting the header above the veil also lifts its shell — the bottom border
+   plus the two vertical rails (border-x on the inner container). Make the whole
+   header invisual during the intro (transparent borders, no bg/blur) so only
+   the traveling logo shows over the veil; it fades back at the landing.
+   Targeted via plain data-attributes (no :has / child combinator) so the rule
+   survives compilation and applies reliably. */
+[data-brand-shell],
+[data-brand-rails] {
+  transition: border-color 0.4s ease, background-color 0.4s ease;
+}
+html.intro-playing:not(.hero-on) [data-brand-shell] {
+  border-color: transparent;
+  background-color: transparent;
+  backdrop-filter: none;
+}
+html.intro-playing:not(.hero-on) [data-brand-rails] {
+  border-color: transparent;
+}
+/* The full-screen veil is opaque ONLY while the intro plays. It defaults to
+   opacity 0 (invisible) so it can never cover the page on a reload where the
+   intro doesn't run — the veil element still renders, but stays transparent. */
+html.intro-playing [data-brand-veil] { opacity: 1; }
+/* Keep the rest of the header chrome (nav, actions) hidden until the hero
+   reveals, so only the traveling lockup is visible during the intro. */
+html.intro-playing:not(.hero-on) [data-brand-chrome] { opacity: 0; }
+[data-brand-chrome] { transition: opacity 0.4s ease; }
+
+/* Pre-intro state, applied the moment html.intro-playing is set (before first
+   paint, via the head script) and held until React adds .ip-run a few frames
+   later. Without this, the raw <path> and <rect> render in their default
+   VISIBLE state for ~4 frames — a stray segment + square flash at the origin
+   before the animation takes over. Hiding them up front kills that flash. */
+html.intro-playing [data-brand-lockup]:not(.ip-run) .ip-trace { opacity: 0; }
+html.intro-playing [data-brand-lockup]:not(.ip-run) .ip-drop { opacity: 0; }
+html.intro-playing [data-brand-lockup]:not(.ip-run) .ip-lt { opacity: 0; }
+
+/* Trace the outline from empty to full. A stroked path renders a visible cap
+   dot at its very origin the instant the stroke exists, even at dashoffset =
+   full — no dasharray tweak removes it. So we keep the path at opacity 0 until
+   ~3% of the line is drawn, then snap it visible: by then the drawing front has
+   moved off the origin and there's a real segment, not a lone dot. */
+.ip-run .ip-trace {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: ip-trace 1s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+}
+@keyframes ip-trace {
+  0% { stroke-dashoffset: 100; opacity: 0; }
+  6% { opacity: 0; }
+  10% { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+.ip-run .ip-shake { transform-box: fill-box; transform-origin: center; animation: ip-shake 0.5s linear 1.02s; }
+@keyframes ip-shake {
+  0%, 100% { transform: none; }
+  25% { transform: translate(0.45px, 0.7px) rotate(0.7deg); }
+  55% { transform: translate(-0.3px, 0.4px) rotate(-0.5deg); }
+  80% { transform: translate(0.15px, 0.15px); }
+}
+.ip-run .ip-drop { opacity: 0; transform: translateY(-15px) rotate(18deg); transform-box: fill-box; transform-origin: center; animation: ip-drop 0.7s cubic-bezier(0.34, 1.3, 0.5, 1) 0.75s forwards; }
+/* Angles are RELATIVE to the -8deg the <g> already applies (the mark's resting
+   tilt), so this must land on 0 — otherwise the two stack to -16deg. */
+@keyframes ip-drop {
+  0% { opacity: 0; transform: translateY(-15px) rotate(26deg); }
+  55% { opacity: 1; transform: translateY(1.4px) rotate(-3deg); }
+  75% { transform: translateY(-0.8px) rotate(3deg); }
+  100% { opacity: 1; transform: translateY(0) rotate(0deg); }
+}
+.ip-lt { display: inline-block; }
+.ip-run .ip-lt { opacity: 0; transform: translateY(8px); animation: ip-lt 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; animation-delay: calc(1.25s + var(--i) * 42ms); }
+@keyframes ip-lt { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .ip-trace, .ip-drop, .ip-shake, .ip-lt { animation: none; stroke-dashoffset: 0; opacity: 1; transform: none; }
+  html.intro-playing [data-brand-lockup] { visibility: visible; }
+}
+
+/* Hero entrance — title words clear from a blur one after another; badge, sub,
+   CTA and footer line rise in after. Gated on html.intro-run so the WHOLE hero
+   block only animates when the full intro actually plays (once per session).
+   On a reload / re-visit neither intro-playing nor intro-run is set, so the
+   hero is in its default state: fully visible, in place, no animation. */
+.hero-word { display: inline-block; }
+/* While the intro is flying the logo but hasn't handed off to the hero yet,
+   keep the hero hidden so it never shows under the traveling logo. */
+html.intro-playing:not(.intro-run) .hero-word {
+  opacity: 0;
+  filter: blur(12px);
+  transform: translateY(12px);
+}
+html.intro-run .hero-word {
+  animation: hero-word 0.8s cubic-bezier(0.2, 0.6, 0.2, 1) both;
+  animation-delay: calc(var(--w, 0) * 95ms);
+}
+@keyframes hero-word {
+  from { opacity: 0; filter: blur(12px); transform: translateY(12px); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+
+html.intro-playing:not(.intro-run) .hero-rise { opacity: 0; transform: translateY(10px); }
+html.intro-run .hero-rise {
+  animation: hero-rise 0.7s cubic-bezier(0.2, 0.6, 0.2, 1) both;
+  animation-delay: var(--d, 0s);
+}
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-word, .hero-rise { opacity: 1 !important; filter: none !important; transform: none !important; animation: none !important; }
+}
+
+/* Theme toggle — the new view reveals as a circle growing from the button.
+   Coords/radius are set on <html> as --theme-x/--theme-y/--theme-r at click. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 9999; }
+@keyframes theme-reveal {
+  from { clip-path: circle(0 at var(--theme-x, 50%) var(--theme-y, 0)); }
+  to { clip-path: circle(var(--theme-r, 150vmax) at var(--theme-x, 50%) var(--theme-y, 0)); }
+}
+html.theme-anim::view-transition-new(root) {
+  animation: theme-reveal 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Sun/Moon crossfade + rotate inside the toggle button */
+@keyframes theme-icon-in {
+  from { opacity: 0; transform: rotate(-90deg) scale(0.5); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes theme-icon-out {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: rotate(90deg) scale(0.5); }
+}
+
+/* Grid flux — energy pulses traveling along the blueprint grid lines
+   (homepage hero). Position each pulse exactly on a 96px grid line. */
+/* Décision produit (2026-07-06) : les flux s'affichent sans garde
+   prefers-reduced-motion — décoratifs, subtils, aucun contenu porté.
+   Toutes les autres animations du site et des blocks gardent leur garde. */
+@utility flux-x {
+  position: absolute;
+  height: 1px;
+  width: 9rem;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in oklab, var(--foreground) 65%, transparent),
+    transparent
+  );
+  animation: flux-x var(--flux-duration, 8s) linear infinite;
+  animation-delay: var(--flux-delay, 0s);
+}
+
+@utility flux-y {
+  position: absolute;
+  width: 1px;
+  height: 9rem;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    color-mix(in oklab, var(--foreground) 65%, transparent),
+    transparent
+  );
+  animation: flux-y var(--flux-duration, 9s) linear infinite;
+  animation-delay: var(--flux-delay, 0s);
+}
+
+@keyframes flux-x {
+  from {
+    transform: translateX(-10rem);
+  }
+  to {
+    transform: translateX(82rem);
+  }
+}
+
+@keyframes flux-y {
+  from {
+    transform: translateY(-10rem);
+  }
+  to {
+    transform: translateY(56rem);
+  }
+}
+
+/* Word cycle — stacked words taking turns (hero-rotating block).
+   Under reduced motion, only the first word stays visible. */
+@utility animate-word-cycle {
+  animation: word-cycle var(--cycle-duration, 8s) infinite;
+  animation-delay: var(--cycle-delay, 0s);
+  animation-fill-mode: both;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+    opacity: 0;
+
+    &:first-child {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@keyframes word-cycle {
+  0%,
+  3% {
+    transform: translateY(110%);
+    opacity: 0;
+  }
+  7%,
+  24% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  29%,
+  100% {
+    transform: translateY(-110%);
+    opacity: 0;
+  }
+}
+
+/* Border beam — a light pulse traveling along an element's hairline border.
+   Signature accent: use on hover feedback or one element per page, never all. */
+@property --beam-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@utility border-beam {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: conic-gradient(
+      from var(--beam-angle),
+      transparent 0deg 300deg,
+      color-mix(in oklab, var(--foreground) 90%, transparent) 350deg,
+      transparent 360deg
+    );
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    animation: beam-rotate 3.2s linear infinite;
+    pointer-events: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &::after {
+      display: none;
+    }
+  }
+}
+
+/* Variant: beam only runs while hovered (motion as feedback, not decor). */
+@utility beam-hover {
+  &::after {
+    opacity: 0;
+    transition: opacity 0.25s ease-out;
+    animation-play-state: paused;
+  }
+
+  &:hover::after,
+  &:focus-within::after {
+    opacity: 1;
+    animation-play-state: running;
+  }
+}
+
+@keyframes beam-rotate {
+  to {
+    --beam-angle: 360deg;
+  }
+}
+
+@utility animate-orbit {
+  animation: orbit 40s linear infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@utility animate-orbit-reverse {
+  animation: orbit 40s linear infinite reverse;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes status-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, currentColor 45%, transparent);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+}
+
+/* Shiki code viewer: transparent bg (the card provides it), dark theme swap */
+.code-viewer pre {
+  max-height: 600px;
+  overflow: auto;
+  padding: 1rem 1.25rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  background-color: transparent !important;
+}
+
+.dark .code-viewer .shiki,
+.dark .code-viewer .shiki span {
+  color: var(--shiki-dark) !important;
+  font-style: var(--shiki-dark-font-style) !important;
+  font-weight: var(--shiki-dark-font-weight) !important;
+  text-decoration: var(--shiki-dark-text-decoration) !important;
+}
+
+@utility bg-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    color-mix(in oklab, var(--foreground) 5%, transparent) 0 1px,
+    transparent 1px 7px
+  );
+}
+
+/* ── Shimmer border ──────────────────────────────────────────────────────────
+   A luminous line travels the perimeter of a card/button, with a star that pops
+   at the top-right corner once per lap. The line is a rotating conic-gradient
+   ring masked down to a thin border; the star is timed to the same cycle so it
+   fires as the line sweeps past the corner. Animated for everyone (by request).
+*/
+@property --sheen-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.sheen {
+  position: relative;
+  isolation: isolate;
+  /* On-brand black & white only (the palette has no accent hue). The line is a
+     brilliant WHITE core in dark mode; in light mode white would vanish on the
+     white card, so it flips to a deep near-black core with a soft white halo —
+     a dark brilliant edge that reads clearly on white. --foreground already
+     inverts per theme, so we derive both ends from it. */
+  --sheen-core: white;                                   /* dark mode default */
+  --sheen-color: color-mix(in oklab, white 70%, transparent);
+  --sheen-glow: color-mix(in oklab, white 85%, transparent);
+}
+:root:not(.dark) .sheen {
+  --sheen-core: var(--foreground);                       /* near-black on white */
+  --sheen-color: color-mix(in oklab, var(--foreground) 70%, transparent);
+  --sheen-glow: color-mix(in oklab, var(--foreground) 85%, transparent);
+}
+
+/* The rotating ring — a conic-gradient masked down to a thin edge. The mask's
+   compositing corrupts text rendering of DESCENDANT content, so the ring must
+   be a SIBLING of the content, never wrap it: the .sheen element holds the
+   ring plus a separate .sheen-content that carries the real markup. */
+.sheen-ring {
+  position: absolute;
+  inset: -2px;
+  border-radius: calc(var(--sheen-radius, 0px) + 2px);
+  padding: 2px;
+  pointer-events: none;
+  background: conic-gradient(
+    from var(--sheen-angle),
+    transparent 0deg,
+    transparent 40deg,
+    color-mix(in oklab, var(--sheen-color) 40%, transparent) 58deg,
+    var(--sheen-glow) 78deg,
+    var(--sheen-core) 84deg,
+    var(--sheen-glow) 90deg,
+    color-mix(in oklab, var(--sheen-color) 40%, transparent) 110deg,
+    transparent 128deg,
+    transparent 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  animation: sheen-spin var(--sheen-dur, 6s) linear infinite;
+  filter: drop-shadow(0 0 4px var(--sheen-glow))
+          drop-shadow(0 0 9px color-mix(in oklab, var(--sheen-color) 55%, transparent));
+}
+
+/* Real content sits in its own stacking context above the ring, so the ring's
+   mask compositing never touches the text rendering here. Fills the frame so a
+   w-full button or a flex-column card lays out exactly as before. */
+.sheen-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes sheen-spin {
+  to { --sheen-angle: 360deg; }
+}
+
+/* The star pop at the top-right corner. The conic-gradient's bright arc is
+   centered ~84deg from "top" (12 o'clock) rotating clockwise, so it reaches the
+   top-right corner very early in the lap — the star's delay is negative to land
+   its pop on that moment, then it repeats each lap. */
+.sheen-star {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0) rotate(0deg);
+  background:
+    radial-gradient(closest-side, var(--sheen-core) 0, var(--sheen-core) 22%, var(--sheen-glow) 55%, var(--sheen-color) 100%);
+  -webkit-mask: var(--sheen-star-mask) center/contain no-repeat;
+  mask: var(--sheen-star-mask) center/contain no-repeat;
+  filter: drop-shadow(0 0 5px var(--sheen-glow))
+          drop-shadow(0 0 10px color-mix(in oklab, var(--sheen-color) 60%, transparent));
+  animation: sheen-star var(--sheen-dur, 6s) ease-out infinite;
+}
+
+/* A 4-point star shape via an inline SVG mask (kept as a variable for reuse). */
+:root {
+  --sheen-star-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 0c.6 5.4 3 9 12 12-9 3-11.4 6.6-12 12-.6-5.4-3-9-12-12 9-3 11.4-6.6 12-12Z'/%3E%3C/svg%3E");
+}
+
+@keyframes sheen-star {
+  /* Pop right as the line clears the top-right corner (~8% into the lap), then
+     rest hidden for the remainder. */
+  0%   { opacity: 0; transform: scale(0) rotate(-40deg); }
+  4%   { opacity: 1; transform: scale(1.15) rotate(0deg); }
+  10%  { opacity: 1; transform: scale(0.9) rotate(15deg); }
+  16%  { opacity: 0; transform: scale(0.4) rotate(35deg); }
+  100% { opacity: 0; transform: scale(0) rotate(35deg); }
+}
+/* ── Silver premium surface ──────────────────────────────────────────────────
+   For the account dashboard's license tiles: a brushed-metal border and a slow
+   diagonal sheen that sweeps across on hover. On-brand (greys only, no gold),
+   subtle by design — premium is restraint. Works in light and dark. */
+.silver {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--card), var(--card)) padding-box,
+    linear-gradient(
+      145deg,
+      color-mix(in oklab, var(--foreground) 24%, transparent),
+      color-mix(in oklab, var(--foreground) 6%, transparent) 40%,
+      color-mix(in oklab, var(--foreground) 3%, transparent) 60%,
+      color-mix(in oklab, var(--foreground) 20%, transparent)
+    ) border-box;
+}
+/* The travelling sheen — a soft light band that sweeps across on its own, on a
+   slow loop (no hover needed). Long pause between passes so it feels like a
+   reflection catching the light, not a busy animation. */
+.silver::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    color-mix(in oklab, var(--foreground) 8%, transparent) 45%,
+    color-mix(in oklab, var(--foreground) 14%, transparent) 50%,
+    color-mix(in oklab, var(--foreground) 8%, transparent) 55%,
+    transparent 70%
+  );
+  transform: translateX(-130%);
+  animation: silver-sheen 6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes silver-sheen {
+  0% { transform: translateX(-130%); }
+  /* the sweep itself happens in the first ~18%, then a long rest */
+  18%, 100% { transform: translateX(130%); }
+}
+/* A faint top edge-light, the tell of a metal surface catching light. */
+.silver::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    color-mix(in oklab, var(--foreground) 30%, transparent) 20%,
+    color-mix(in oklab, var(--foreground) 45%, transparent) 50%,
+    color-mix(in oklab, var(--foreground) 30%, transparent) 80%,
+    transparent
+  );
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .silver::before { animation: none; transform: translateX(-130%); }
+  .silver-ring { animation: none; }
+  .silver-star { animation: none; opacity: 0; }
+}
+
+/* ── Silver ring + star (account License card only) ──────────────────────────
+   A softer, silver take on the pricing sheen: a thin line travels the card's
+   perimeter with a star that pops at the top-right, once per lap. Reuses the
+   pricing star mask. Kept to ONE card (the license "trophy") so the dashboard
+   stays calm — greys only, slow. Ring is a sibling of the content (mask
+   compositing corrupts descendant text), so wrap content in .silver-ring-body. */
+@property --silver-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+/* Outer frame that carries the ring + star. It must NOT clip (no overflow), so
+   the travelling line and the corner star can spill past the edge and read fully
+   — the .silver surface inside keeps its own overflow:hidden for the sheen. */
+.silver-ring-host {
+  position: relative;
+  isolation: isolate;
+}
+.silver-ring {
+  position: absolute;
+  inset: -1.5px;
+  border-radius: 13.5px;
+  padding: 1.5px;
+  pointer-events: none;
+  z-index: 2;
+  /* Bright core so the line actually reads (the earlier greys were too faint):
+     a brilliant white edge in dark mode, near-black on white in light mode —
+     same trick as the pricing sheen, just silver-toned in the falloff. */
+  background: conic-gradient(
+    from var(--silver-angle),
+    transparent 0deg,
+    transparent 50deg,
+    color-mix(in oklab, var(--foreground) 45%, transparent) 66deg,
+    var(--foreground) 82deg,
+    color-mix(in oklab, var(--foreground) 45%, transparent) 98deg,
+    transparent 114deg,
+    transparent 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  filter: drop-shadow(
+    0 0 3px color-mix(in oklab, var(--foreground) 35%, transparent)
+  );
+  animation: silver-spin 5s linear infinite;
+}
+@keyframes silver-spin { to { --silver-angle: 360deg; } }
+
+.silver-star {
+  position: absolute;
+  top: -9px;
+  right: -9px;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0;
+  transform: scale(0) rotate(0deg);
+  background: radial-gradient(
+    closest-side,
+    var(--foreground) 0,
+    var(--foreground) 18%,
+    color-mix(in oklab, var(--foreground) 60%, transparent) 55%,
+    transparent 100%
+  );
+  -webkit-mask: var(--sheen-star-mask) center/contain no-repeat;
+  mask: var(--sheen-star-mask) center/contain no-repeat;
+  filter: drop-shadow(
+    0 0 4px color-mix(in oklab, var(--foreground) 55%, transparent)
+  );
+  /* Synced to the ring (5s): the star pops as the line clears the top-right. */
+  animation: silver-star 5s ease-out infinite;
+}
+@keyframes silver-star {
+  0%   { opacity: 0; transform: scale(0) rotate(-40deg); }
+  4%   { opacity: 1; transform: scale(1.15) rotate(0deg); }
+  10%  { opacity: 1; transform: scale(0.95) rotate(15deg); }
+  18%  { opacity: 0; transform: scale(0.4) rotate(35deg); }
+  100% { opacity: 0; transform: scale(0) rotate(35deg); }
+}
+.silver-ring-body { position: relative; z-index: 1; }
+
+/* ── Logoforge entrances ────────────────────────────────────────────────────
+   Standalone (no brand intro): headline words clear from a blur, the rest rises,
+   wall tiles settle in staggered. Reduced motion = everything static. */
+.lf-word {
+  display: inline-block;
+  animation: hero-word 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(0.05s + var(--w, 0) * 70ms);
+}
+.lf-rise {
+  animation: hero-rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: var(--d, 0s);
+}
+.lf-tile {
+  animation: lf-tile 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: var(--d, 0s);
+}
+@keyframes lf-tile {
+  from { opacity: 0; transform: scale(0.85); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf-word, .lf-rise, .lf-tile { animation: none !important; }
+}
+
+/* ── Preview theme scopes ───────────────────────────────────────────────────
+   Force light or dark tokens on one subtree (the logo cloud preview), whatever
+   the page theme is. Same values as :root / .dark. */
+.lf-scope-light {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --border: oklch(0.922 0 0);
+  background: var(--background);
+  color: var(--foreground);
+  color-scheme: light;
+}
+.lf-scope-dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --border: oklch(1 0 0 / 10%);
+  background: var(--background);
+  color: var(--foreground);
+  color-scheme: dark;
+}
+/* The generated marquee's keyframes, for the preview. */
+@keyframes logo-cloud-marquee {
+  to { transform: translateX(-50%); }
+}
+
+/* Small gold pill for sponsor / OSS cards. */
+.lf-gold-badge {
+  background: linear-gradient(180deg, #fff3c4, #f5d36b 45%, #c8921a);
+  color: #2a1a03;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* ── Space card (the sponsors offer) ────────────────────────────────────────
+   A neon edge that travels around the card (animated conic gradient + blurred
+   glow) and a spiral galaxy turning slowly in the top-right corner, tilted for
+   perspective and faded out before it reaches the text. Always a dark sky,
+   whatever the page theme. Two palettes: .lf-space-neon, .lf-space-mono. */
+@property --space-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.lf-space-card {
+  position: relative;
+  isolation: isolate;
+  border-radius: 16px;
+  padding: 1.5px;
+  background: conic-gradient(from var(--space-angle), var(--c1), var(--c2), var(--c3), var(--c2), var(--c1));
+  animation: lf-space-edge 8s linear infinite;
+}
+.lf-space-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  border-radius: inherit;
+  background: inherit;
+  filter: blur(18px);
+  opacity: 0.55;
+}
+@keyframes lf-space-edge {
+  to { --space-angle: 360deg; }
+}
+.lf-space-inner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14.5px;
+  background:
+    radial-gradient(60% 45% at 92% 6%, var(--nebula), transparent 70%),
+    #07070b;
+}
+.lf-galaxy {
+  position: absolute;
+  top: -120px;
+  right: -95px;
+  width: 400px;
+  height: 400px;
+  transform: rotate(-24deg) scaleY(0.6);
+  opacity: 1;
+  mask-image: radial-gradient(circle at 50% 50%, black 42%, transparent 72%);
+  pointer-events: none;
+}
+.lf-galaxy-spin {
+  transform-origin: 50% 50%;
+  animation: lf-galaxy-spin 90s linear infinite;
+}
+@keyframes lf-galaxy-spin {
+  to { transform: rotate(360deg); }
+}
+.lf-twinkle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 6px 1px rgba(255, 255, 255, 0.7);
+  animation: lf-twinkle 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes lf-twinkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.7); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+.lf-space-accent { color: var(--accent); }
+.lf-space-price { color: var(--price); text-shadow: 0 0 22px var(--glow); }
+.lf-space-button {
+  background: var(--button-bg);
+  color: var(--button-fg);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 8px 26px -8px var(--glow);
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+.lf-space-button:hover { filter: brightness(1.1); transform: translateY(-1px); }
+
+/* (a) blue / violet neon */
+.lf-space-neon {
+  --c1: #6366f1;
+  --c2: #a855f7;
+  --c3: #22d3ee;
+  --glow: rgba(139, 92, 246, 0.7);
+  --nebula: rgba(124, 58, 237, 0.22);
+  --accent: #a5b4fc;
+  --price: #eef2ff;
+  --button-bg: linear-gradient(90deg, #6366f1, #a855f7);
+  --button-fg: #ffffff;
+}
+/* (b) the site's black and white, as neon */
+.lf-space-mono {
+  --c1: #ffffff;
+  --c2: #3f3f46;
+  --c3: #d4d4d8;
+  --glow: rgba(255, 255, 255, 0.35);
+  --nebula: rgba(255, 255, 255, 0.07);
+  --accent: #e4e4e7;
+  --price: #ffffff;
+  --button-bg: #fafafa;
+  --button-fg: #09090b;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf-space-card, .lf-galaxy-spin, .lf-twinkle { animation: none; }
+  .lf-space-button:hover { transform: none; }
+}

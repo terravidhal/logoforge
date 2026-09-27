@@ -1,0 +1,3 @@
+[submodule "logos-data"]
+	path = logos-data
+	url = https://github.com/terravidhal/logoforge.git
