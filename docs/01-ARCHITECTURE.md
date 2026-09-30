@@ -68,7 +68,8 @@ logos-data/components/*.tsx   ──(lib/registry.ts)─────────
 | `app/mcp/route.ts` | Serveur MCP (dynamique) |
 | `app/sitemap.ts`, `app/robots.ts` | SEO |
 | `components/landing/` | Sections de la landing (**blocs Blockforge premium**) |
-| `components/gallery/`, `components/logo/` | Galerie, aperçu, actions copier/télécharger |
+| `components/gallery/`, `components/logo/` | Galerie paginée (96 cases par page, `?page=N`), aperçu, actions copier/télécharger |
+| `components/docs/` | Menu de la doc (`docs-sidebar`), boutons Précédent / Suivant (`docs-pager`), mise en forme (`prose`) |
 | `components/cloud/` | Builder, aperçu, drag and drop |
 | `components/sponsors/` | Carte sponsor, badges or, carte galaxie |
 | `components/ui/` | Primitives shadcn (base-nova) — à garder, indispensables au build |

@@ -22,7 +22,8 @@ liens utilisent `http://localhost:3000`. Modèle : `.env.example`.
 | L'ordre des logos en tête de galerie | `lib/featured.ts` |
 | Les liens du menu / pied de page, réseaux, email | `lib/site.ts` |
 | Le logo Logoforge (partout : header, favicon, OG) | `lib/brand.ts` (+ `app/icon.svg`) |
-| La doc publique du site | `app/docs/*` et `lib/docs-nav.ts` |
+| La doc publique du site | `app/docs/*` et `lib/docs-nav.ts` (l'ordre de `docsNav` fixe aussi les boutons Précédent / Suivant en bas de chaque page) |
+| La pagination de la galerie | `components/gallery/gallery.tsx` → `PAGE_TILES`, `Pagination`, `pageList()` |
 | Le builder de logo cloud | `components/cloud/*`, logique partagée dans `lib/cloud.ts` |
 | Les sponsors | `lib/sponsors.ts` → voir [06-SPONSORS.md](06-SPONSORS.md) |
 | Les couleurs / animations globales | `app/globals.css` (tokens + classes `lf-*`) |
@@ -31,6 +32,31 @@ liens utilisent `http://localhost:3000`. Modèle : `.env.example`.
 
 ⚠️ Next.js 16 a des changements importants : lire le guide concerné dans
 `node_modules/next/dist/docs/` avant d'écrire du code (voir `AGENTS.md`).
+
+## La galerie de la home : pagination
+
+La galerie n'est plus en défilement infini : elle est découpée en **pages de 96 cases**, pour
+qu'elle reste rapide quel que soit le nombre de logos.
+
+| Règle | Détail |
+|---|---|
+| Taille d'une page | `PAGE_TILES = 96` : se divise par 3, 4, 6 et 8 → rangées toujours pleines, du mobile (3 colonnes) au grand écran (8) |
+| Sponsors | Sur la galerie complète (sans recherche ni catégorie), les 3 cartes sponsor occupent le début de **chaque** page → 93 logos par page. Avec une recherche ou une catégorie : pas de sponsors, 96 logos par page |
+| Aujourd'hui | 909 logos → **10 pages** (la dernière : 72 logos) |
+| Boutons | `← Previous`, numéros, `Next →` (sur mobile, les flèches seules). Numéros compacts : page 1 → `1 2 3 4 … 10` ; page 5 → `1 … 4 5 6 … 10` ; page 10 → `1 … 7 8 9 10` (`pageList()`) |
+| Adresse | La page est dans l'URL (`/?page=3`, absente pour la page 1) : lien partageable. Changer de page remonte en haut de la grille |
+| Filtres | Une nouvelle recherche ou catégorie repart à la page 1 ; une page trop grande est ramenée à la dernière |
+| Retour depuis une fiche logo | On retrouve la même page (dans l'URL) et la même position de défilement |
+
+Pour changer le nombre de logos par page : modifier `PAGE_TILES` en gardant un multiple de 24
+(divisible par 3, 4, 6 et 8), par exemple 48, 72, 96 ou 120.
+
+## La doc publique : Précédent / Suivant
+
+En bas de chaque page de `/docs`, deux cartes mènent à la page précédente et à la suivante, dans
+l'ordre de `lib/docs-nav.ts` (Introduction → shadcn registry → React component → MCP server →
+JSON API). Ajouter une page de doc = créer `app/docs/<page>/page.tsx` **et** l'ajouter à `docsNav`
+à la bonne place : le menu et les boutons suivent automatiquement (`components/docs/docs-pager.tsx`).
 
 ## Vérifier avant de committer
 

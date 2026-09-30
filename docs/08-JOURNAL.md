@@ -15,6 +15,9 @@
 | 2026-09-30 | Documentation interne `docs/` |
 | 2026-09-30 | Sponsors Blockforge et CVMalin ; cartes « premium » (pièce d'or, flèche, liseré, reflet) ; 3 emplacements ; mode sombre strict ; mis en production |
 | 2026-09-30 | Couronne dorée sur « Sponsors » dans le menu |
+| 2026-09-30 | Composants compatibles Tailwind v3 et v4 (dark mode) ; doc React enrichie |
+| 2026-09-30 | Coloration syntaxique de tous les blocs de code (`lib/highlight.ts`) |
+| 2026-09-30 | Galerie paginée (96 cases par page, 10 pages) ; boutons Précédent / Suivant dans la doc |
 
 ## Décisions à retenir
 

@@ -28,7 +28,7 @@ Pour libérer un emplacement : supprimer l'entrée dans `lib/sponsors.ts` (ou av
 
 | Endroit | Détail |
 |---|---|
-| **Galerie** (home, `#logos`) | **3 emplacements** épinglés en tête (`SPONSOR_SLOTS` dans `components/gallery/gallery.tsx`), seulement sans recherche ni filtre. Aujourd'hui : Blockforge, CVMalin, puis « Your brand here ». |
+| **Galerie** (home, `#logos`) | **3 emplacements** épinglés en tête **de chaque page** de la galerie (`SPONSOR_SLOTS` dans `components/gallery/gallery.tsx`), seulement sans recherche ni filtre — voir la pagination dans [03-MODIFIER-LE-SITE.md](03-MODIFIER-LE-SITE.md). Aujourd'hui : Blockforge, CVMalin, puis « Your brand here ». |
 | **Pages logo** | Une grande carte par page. Le sponsor est choisi par un calcul sur le slug (`sponsorFor()` dans `app/logos/[slug]/page.tsx`) : stable pour une page, réparti sur l'ensemble (467 pages Blockforge / 442 CVMalin). |
 | **Menu** | L'entrée « Sponsors » porte une **couronne dorée** qui brille toutes les 5 s (`lf-gold-crown`). |
 
