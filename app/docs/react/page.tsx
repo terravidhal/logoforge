@@ -87,10 +87,10 @@ export default function ReactDocs() {
             JavaScript.
           </li>
           <li>
-            Automatic dark mode (<code>mode=&quot;auto&quot;</code>) uses Tailwind CSS v4 variants (
-            <code>dark:</code> and <code>not-dark:</code>). With Tailwind v3 or without Tailwind, pass{" "}
-            <code>mode=&quot;light&quot;</code> or <code>mode=&quot;dark&quot;</code> — or use{" "}
-            <code>variant=&quot;mono&quot;</code>, which works everywhere.
+            Automatic dark mode (<code>mode=&quot;auto&quot;</code>) works with Tailwind CSS v3 and v4, using the{" "}
+            <code>.dark</code> class strategy (the shadcn default). Without Tailwind, pass{" "}
+            <code>mode=&quot;light&quot;</code> or <code>mode=&quot;dark&quot;</code> from your own theme state — or
+            use <code>variant=&quot;mono&quot;</code>, which works everywhere.
           </li>
         </ul>
 
