@@ -1,4 +1,5 @@
 import { BackButton } from "@/components/back-button";
+import { DocsPager } from "@/components/docs/docs-pager";
 import { DocsSidebar } from "@/components/docs/docs-sidebar";
 import { PageShell } from "@/components/page-shell";
 
@@ -11,7 +12,10 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
           <p className="mb-3 hidden px-3 font-mono text-xs text-muted-foreground lg:block">Docs</p>
           <DocsSidebar />
         </aside>
-        <article className="min-w-0">{children}</article>
+        <article className="min-w-0">
+          {children}
+          <DocsPager />
+        </article>
       </div>
     </PageShell>
   );

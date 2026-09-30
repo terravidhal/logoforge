@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { Search, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Search, X } from "lucide-react";
 
 import { CopySvgButton, DownloadSvgButton } from "@/components/logo/svg-actions";
 import { LogoImage } from "@/components/logo/logo-image";
@@ -15,7 +15,8 @@ import { siteConfig } from "@/lib/site";
 import { useUrlState } from "@/lib/use-url-state";
 import { cn } from "@/lib/utils";
 
-const PAGE = 96;
+/** Tiles per page: 96 fills whole rows at 3, 4, 6 and 8 columns (sponsor cards included). */
+const PAGE_TILES = 96;
 
 type Props = {
   items: CatalogItem[];
@@ -75,26 +76,26 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
     return searchCatalog(inCategory, q);
   }, [items, q, cat]);
 
-  // Progressive rendering: 96 tiles, more as the sentinel scrolls into view.
-  const filterKey = `${q}|${cat}`;
-  const [page, setPage] = useState({ key: filterKey, count: PAGE });
-  const count = page.key === filterKey ? page.count : PAGE;
-  const sentinel = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const node = sentinel.current;
-    if (!node) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) setPage({ key: filterKey, count: count + PAGE });
-      },
-      { rootMargin: "600px" },
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, [filterKey, count]);
+  // Pagination (?page=N): sponsor cards take the first slots of every page of
+  // the plain gallery, so a page always holds PAGE_TILES tiles.
+  const withSponsors = !q && !cat;
+  const perPage = withSponsors ? PAGE_TILES - SPONSOR_SLOTS : PAGE_TILES;
+  const pages = Math.max(1, Math.ceil(results.length / perPage));
+  const page = Math.min(pages, Math.max(1, Number.parseInt(params.get("page") ?? "1", 10) || 1));
 
-  // Back from a logo page: restore how many tiles were shown and where the
-  // visitor was, so they land on the tile they opened — not tile #96.
+  const section = useRef<HTMLElement>(null);
+  function goTo(next: number) {
+    set("page", next > 1 ? String(next) : null);
+    section.current?.scrollIntoView({ block: "start" });
+  }
+  // A new search or category starts again at page 1.
+  function filter(key: "q" | "cat", value: string | null) {
+    set(key, value);
+    set("page", null);
+  }
+
+  // Back from a logo page: restore where the visitor was (the page number is
+  // in the URL), so they land on the tile they opened.
   const memoryKey = () => `lf:gallery${window.location.search}`;
   const saved = useSyncExternalStore(
     () => () => {},
@@ -102,7 +103,7 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
     () => "",
   );
   function remember() {
-    sessionStorage.setItem(memoryKey(), JSON.stringify({ count, y: window.scrollY, t: Date.now() }));
+    sessionStorage.setItem(memoryKey(), JSON.stringify({ y: window.scrollY, t: Date.now() }));
   }
   useEffect(() => {
     if (!saved) return;
@@ -110,25 +111,19 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
     // button) replays it — a fresh visit to the home page starts at the top.
     sessionStorage.removeItem(memoryKey());
     if (!consumeHistoryNavigation()) return;
-    const { count: shown, y, t } = JSON.parse(saved) as { count: number; y: number; t: number };
+    const { y, t } = JSON.parse(saved) as { y: number; t: number };
     if (Date.now() - t > 10 * 60_000) return;
-    requestAnimationFrame(() => {
-      setPage({ key: filterKey, count: shown });
-      requestAnimationFrame(() => window.scrollTo(0, y));
-    });
-    // Restore once per arrival; filterKey is stable at that moment.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, y)));
   }, [saved]);
 
   // Arriving from the hero search (/?q=…): bring the results into view once.
-  const section = useRef<HTMLElement>(null);
   useEffect(() => {
     if (new URLSearchParams(window.location.search).get("q")) {
       section.current?.scrollIntoView({ block: "start" });
     }
   }, []);
 
-  const shown = results.slice(0, count);
+  const shown = results.slice((page - 1) * perPage, page * perPage);
   const total = cat ? items.filter((i) => i.categories.includes(cat)).length : items.length;
 
   return (
@@ -141,13 +136,13 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
             <input
               type="search"
               value={q}
-              onChange={(e) => set("q", e.target.value || null)}
+              onChange={(e) => filter("q", e.target.value || null)}
               placeholder={`Search ${items.length} logos…`}
               aria-label="Search logos"
               className="h-full min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-muted-foreground [&::-webkit-search-cancel-button]:hidden"
             />
             {q && (
-              <button type="button" onClick={() => set("q", null)} aria-label="Clear search" className="text-muted-foreground hover:text-foreground">
+              <button type="button" onClick={() => filter("q", null)} aria-label="Clear search" className="text-muted-foreground hover:text-foreground">
                 <X className="size-4" />
               </button>
             )}
@@ -181,7 +176,7 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
             <button
               key={c.slug || "all"}
               type="button"
-              onClick={() => set("cat", c.slug || null)}
+              onClick={() => filter("cat", c.slug || null)}
               aria-pressed={cat === c.slug}
               className={cn(
                 "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-xs transition-colors",
@@ -201,8 +196,7 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
         <div className="overflow-hidden">
           <ul className="-mr-px -mb-px grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8">
             {/* Sponsor slots: only on the plain gallery, never inside a search or filter. */}
-            {!q &&
-              !cat &&
+            {withSponsors &&
               Array.from({ length: SPONSOR_SLOTS }, (_, i) => (
                 <li key={`sponsor-${i}`} className="aspect-square border-r border-b border-border/60">
                   <SponsorCard sponsor={sponsors[i]} />
@@ -231,7 +225,62 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
           </a>
         </div>
       )}
-      {results.length > count && <div ref={sentinel} aria-hidden className="h-px" />}
+      {pages > 1 && <Pagination page={page} pages={pages} onChange={goTo} />}
     </section>
+  );
+}
+
+/** Page numbers to show: always the first and last, the current one and its neighbours. */
+function pageList(page: number, pages: number): (number | "gap")[] {
+  const keep = new Set([1, pages, page - 1, page, page + 1].filter((p) => p >= 1 && p <= pages));
+  if (page <= 3) [2, 3, 4].forEach((p) => p < pages && keep.add(p));
+  if (page >= pages - 2) [pages - 3, pages - 2, pages - 1].forEach((p) => p > 1 && keep.add(p));
+  const sorted = [...keep].sort((a, b) => a - b);
+  const out: (number | "gap")[] = [];
+  sorted.forEach((p, i) => {
+    if (i > 0 && p - sorted[i - 1] > 1) out.push(p - sorted[i - 1] === 2 ? p - 1 : "gap");
+    out.push(p);
+  });
+  return out;
+}
+
+function Pagination({ page, pages, onChange }: { page: number; pages: number; onChange: (page: number) => void }) {
+  const step =
+    "inline-flex h-9 items-center gap-1 rounded-lg border border-border/60 px-3 text-sm transition-colors hover:bg-accent disabled:pointer-events-none disabled:opacity-40";
+  return (
+    <nav aria-label="Logo pages" className="flex items-center justify-center gap-1.5 border-t border-border/60 px-5 py-6 sm:px-8">
+      <button type="button" onClick={() => onChange(page - 1)} disabled={page === 1} className={step}>
+        <ChevronLeft className="size-4" />
+        <span className="max-sm:sr-only">Previous</span>
+      </button>
+      <ol className="flex items-center gap-1">
+        {pageList(page, pages).map((p, i) =>
+          p === "gap" ? (
+            <li key={`gap-${i}`} aria-hidden className="px-1 text-sm text-muted-foreground">
+              …
+            </li>
+          ) : (
+            <li key={p}>
+              <button
+                type="button"
+                onClick={() => onChange(p)}
+                aria-current={p === page ? "page" : undefined}
+                aria-label={`Page ${p}`}
+                className={cn(
+                  "inline-flex size-9 items-center justify-center rounded-lg font-mono text-sm tabular-nums transition-colors",
+                  p === page ? "bg-foreground text-background" : "text-muted-foreground hover:bg-accent hover:text-foreground",
+                )}
+              >
+                {p}
+              </button>
+            </li>
+          ),
+        )}
+      </ol>
+      <button type="button" onClick={() => onChange(page + 1)} disabled={page === pages} className={step}>
+        <span className="max-sm:sr-only">Next</span>
+        <ChevronRight className="size-4" />
+      </button>
+    </nav>
   );
 }
