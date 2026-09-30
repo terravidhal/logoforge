@@ -957,6 +957,142 @@ html.theme-anim::view-transition-new(root) {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
+/* ── Premium tile (sponsor cards in the gallery and on logo pages) ─────────
+   Reads as "paid" at a glance without hiding the logo: a thin gold ring, a
+   warm glow from the top, and the light sweep of a payment card passing over
+   every few seconds (and at once on hover). The badge is a gold coin that
+   unrolls into its label on hover. */
+.lf-premium {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 70% at 50% -10%, rgb(245 211 107 / 0.16), transparent 60%),
+    var(--card);
+}
+/* gold hairline ring */
+.lf-premium::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, #f7dd8a, rgb(200 146 26 / 0.25) 35%, rgb(200 146 26 / 0.1) 65%, #f5d36b);
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  pointer-events: none;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+/* the sheen */
+.lf-premium::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    115deg,
+    transparent 38%,
+    rgb(255 244 214 / 0.07) 44%,
+    rgb(255 248 225 / 0.3) 50%,
+    rgb(255 244 214 / 0.07) 56%,
+    transparent 62%
+  );
+  background-size: 300% 100%;
+  background-position: 120% 0;
+  mix-blend-mode: plus-lighter;
+  pointer-events: none;
+  animation: lf-premium-sheen 7s ease-in-out infinite;
+}
+:root:not(.dark) .lf-premium::before {
+  mix-blend-mode: normal;
+  opacity: 0.8;
+}
+.lf-premium:hover::before {
+  animation: lf-premium-sheen-once 0.9s ease-out;
+}
+.lf-premium:hover::after {
+  opacity: 1;
+}
+.lf-premium:hover {
+  background:
+    radial-gradient(120% 75% at 50% -10%, rgb(245 211 107 / 0.26), transparent 62%),
+    var(--card);
+}
+.lf-premium-logo {
+  position: relative;
+  z-index: 3;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.lf-premium:hover .lf-premium-logo {
+  transform: scale(1.06);
+}
+@keyframes lf-premium-sheen {
+  0%, 72% { background-position: 120% 0; }
+  88%, 100% { background-position: -20% 0; }
+}
+@keyframes lf-premium-sheen-once {
+  from { background-position: 120% 0; }
+  to { background-position: -20% 0; }
+}
+
+/* the coin: a gold disc with a crown; unrolls to show its label on hover */
+.lf-gold-coin {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  border-radius: 999px;
+  padding: 0 4px;
+  gap: 0;
+  background: radial-gradient(circle at 30% 25%, #fffbe6, #f7dd8a 30%, #e2b33c 62%, #b07d12);
+  color: #3a2504;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.8),
+    inset 0 -1px 1px rgb(120 80 0 / 0.35),
+    0 0 0 1px rgb(176 125 18 / 0.35),
+    0 2px 8px -2px rgb(226 179 60 / 0.6);
+  transition: gap 0.3s, padding 0.3s;
+}
+.lf-gold-coin-label {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0;
+  transition: max-width 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.2s;
+}
+.lf-premium:hover .lf-gold-coin,
+.lf-premium:focus-visible .lf-gold-coin {
+  gap: 4px;
+  padding: 0 7px 0 5px;
+}
+.lf-premium:hover .lf-gold-coin-label,
+.lf-premium:focus-visible .lf-gold-coin-label {
+  max-width: 64px;
+  opacity: 1;
+}
+
+/* the "go" arrow: points up-right, turns to point right and turns gold on hover */
+.lf-premium-arrow {
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.2s;
+}
+.lf-premium:hover .lf-premium-arrow {
+  transform: rotate(45deg) translate(1px, -1px);
+  color: #e2b33c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lf-premium::before,
+  .lf-premium:hover::before {
+    animation: none;
+  }
+  .lf-premium-logo,
+  .lf-premium-arrow,
+  .lf-gold-coin,
+  .lf-gold-coin-label {
+    transition: none;
+  }
+}
+
 /* ── Space card (the sponsors offer) ────────────────────────────────────────
    A neon edge that travels around the card (animated conic gradient + blurred
    glow) and a spiral galaxy turning slowly in the top-right corner, tilted for

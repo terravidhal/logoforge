@@ -1,8 +1,19 @@
 import Link from "next/link";
-import { Crown, Heart, Megaphone } from "lucide-react";
+import { ArrowUpRight, Crown, Heart, Megaphone } from "lucide-react";
 
 import { BADGE_LABEL, SPONSOR_DAYS, SPONSOR_PRICE, type Sponsor } from "@/lib/sponsors";
 import { cn } from "@/lib/utils";
+
+/** Gold coin on a premium tile: icon only, unrolls to its label when the tile is hovered. */
+export function SponsorCoin({ badge }: { badge: Sponsor["badge"] }) {
+  const Icon = badge === "oss" ? Heart : Crown;
+  return (
+    <span className="lf-gold-coin font-mono text-[9px] font-semibold tracking-wider uppercase">
+      <Icon className="size-3 shrink-0" aria-hidden />
+      <span className="lf-gold-coin-label">{BADGE_LABEL[badge]}</span>
+    </span>
+  );
+}
 
 /** Gold badge: a crown for paid sponsors, a heart for open-source supporters. */
 export function SponsorBadge({ badge }: { badge: Sponsor["badge"] }) {
@@ -36,7 +47,7 @@ export function SponsorCard({ sponsor, className }: { sponsor?: Sponsor; classNa
   }
   const img = (src: string, cls: string) => (
     // eslint-disable-next-line @next/next/no-img-element -- sponsor artwork
-    <img src={src} alt={sponsor.name} className={cn("max-h-10 max-w-[80%] object-contain", cls)} />
+    <img src={src} alt={sponsor.name} className={cn("max-h-8 max-w-[70%] object-contain", cls)} />
   );
   return (
     <a
@@ -45,23 +56,25 @@ export function SponsorCard({ sponsor, className }: { sponsor?: Sponsor; classNa
       // In-kind support is still compensation: Google asks for rel="sponsored" either way.
       rel="sponsored noopener"
       title={`${sponsor.name} — ${sponsor.tagline}`}
-      className={cn(
-        "relative flex h-full flex-col items-center justify-center gap-2 bg-card p-4 text-center transition-colors hover:bg-accent",
-        className,
-      )}
+      aria-label={`${sponsor.name} (${BADGE_LABEL[sponsor.badge]}) — ${sponsor.tagline}. Opens in a new tab.`}
+      className={cn("lf-premium flex h-full flex-col items-center justify-center gap-1.5 px-4 pt-8 pb-3 text-center", className)}
     >
-      <span className="absolute top-1.5 left-1.5">
-        <SponsorBadge badge={sponsor.badge} />
+      <span className="absolute top-2 left-2 z-[4]">
+        <SponsorCoin badge={sponsor.badge} />
       </span>
-      {sponsor.logoDark ? (
-        <>
-          {img(sponsor.logo, "dark:hidden")}
-          {img(sponsor.logoDark, "hidden dark:block")}
-        </>
-      ) : (
-        img(sponsor.logo, "")
-      )}
-      <span className="line-clamp-2 text-xs text-muted-foreground">{sponsor.tagline}</span>
+      <ArrowUpRight className="lf-premium-arrow absolute top-2 right-2 z-[4] size-3.5 text-muted-foreground" aria-hidden />
+      <span className="lf-premium-logo flex w-full flex-col items-center gap-1.5">
+        {sponsor.logoDark ? (
+          <>
+            {img(sponsor.logo, "dark:hidden")}
+            {img(sponsor.logoDark, "hidden dark:block")}
+          </>
+        ) : (
+          img(sponsor.logo, "")
+        )}
+        <span className="text-xs font-medium">{sponsor.name}</span>
+        <span className="line-clamp-2 text-[10px] leading-snug text-muted-foreground">{sponsor.tagline}</span>
+      </span>
     </a>
   );
 }

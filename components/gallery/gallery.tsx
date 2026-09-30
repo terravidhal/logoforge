@@ -24,7 +24,7 @@ type Props = {
   sponsors?: Sponsor[];
 };
 
-const SPONSOR_SLOTS = 2;
+const SPONSOR_SLOTS = 3;
 
 function Tile({
   item,

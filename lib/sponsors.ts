@@ -25,6 +25,24 @@ export const SPONSOR_PRICE = "$40";
 export const SPONSOR_DAYS = 30;
 
 export const sponsors: Sponsor[] = [
+  // In-house products: pinned until further notice.
+  {
+    name: "Blockforge",
+    url: "https://blockforge.terravidhal.me/?ref=logoforge",
+    tagline: "shadcn/ui blocks, forged to ship",
+    logo: "/sponsors/blockforge-light.svg",
+    logoDark: "/sponsors/blockforge-dark.svg",
+    until: "2099-12-31",
+    badge: "sponsored",
+  },
+  {
+    name: "CVMalin",
+    url: "https://cvmalin.terravidhal.me/?ref=logoforge",
+    tagline: "The clever CV, built to land interviews",
+    logo: "/sponsors/cvmalin.svg",
+    until: "2099-12-31",
+    badge: "sponsored",
+  },
   // Paid:  { name: "Acme", url: "https://acme.dev", tagline: "Ship faster.", logo: "/sponsors/acme.svg", until: "2026-11-01", badge: "sponsored" },
   // OSS:   { name: "Claude", url: "https://claude.com/?ref=logoforge", tagline: "Supports Logoforge through Claude for Open Source", logo: "/logos/claude/icon.svg", until: "2027-03-31", badge: "oss" },
 ];

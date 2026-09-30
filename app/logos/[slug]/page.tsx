@@ -33,6 +33,15 @@ export function generateStaticParams() {
 
 type Props = { params: Promise<{ slug: string }> };
 
+/** One sponsor per logo page, spread evenly across pages (stable per slug). */
+function sponsorFor(slug: string) {
+  const list = activeSponsors();
+  if (list.length === 0) return undefined;
+  let h = 0;
+  for (const ch of slug) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return list[h % list.length];
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const logo = getLogo(slug);
@@ -187,7 +196,7 @@ export default async function LogoPage({ params }: Props) {
               </dd>
             </div>
           </dl>
-          <SponsorCard sponsor={activeSponsors()[0]} className="h-28 rounded-xl" />
+          <SponsorCard sponsor={sponsorFor(slug)} className="h-28 rounded-xl" />
           </div>
         </div>
       </div>
