@@ -47,3 +47,4 @@ npm run logos:check     # validate the set
 | `lib/registry.ts` · `lib/mcp.ts` · `lib/api.ts` | the three machine interfaces |
 | `lib/sponsors.ts` | sponsor slots — add a booking here |
 | `starter-kit/` | the method shared across products (read `00-LIRE-EN-PREMIER.md`) |
+| `docs/` | internal handbook (FR): architecture, logos & contributions, deploy, registry, sponsors, accounts — start at [`docs/README.md`](docs/README.md) |
