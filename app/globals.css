@@ -1202,3 +1202,27 @@ html.theme-anim::view-transition-new(root) {
   .lf-space-card, .lf-galaxy-spin, .lf-twinkle { animation: none; }
   .lf-space-button:hover { transform: none; }
 }
+
+/* Gold crown on the "Sponsors" nav item: a gold gradient icon with a soft glow
+   and a small glint every few seconds; lifts on hover. */
+.lf-gold-crown {
+  color: #e9b949;
+  filter: drop-shadow(0 0 3px rgb(245 197 66 / 0.55));
+  transform-origin: 50% 90%;
+  animation: lf-crown-glint 5s ease-in-out infinite;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.lf-gold-crown path {
+  fill: rgb(245 197 66 / 0.35);
+}
+.group:hover .lf-gold-crown {
+  transform: translateY(-1px) rotate(-8deg) scale(1.1);
+  animation-play-state: paused;
+}
+@keyframes lf-crown-glint {
+  0%, 82%, 100% { filter: drop-shadow(0 0 3px rgb(245 197 66 / 0.55)); color: #e9b949; }
+  90% { filter: drop-shadow(0 0 7px rgb(255 224 130 / 0.95)); color: #ffe08a; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf-gold-crown { animation: none; transition: none; }
+}

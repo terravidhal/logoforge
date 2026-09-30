@@ -66,6 +66,34 @@ export default function ReactDocs() {
           />
         </div>
 
+        <h2>What installing changes in your project</h2>
+        <p>
+          <code>npx shadcn add @logoforge/stripe</code> writes <strong>one file</strong>,{" "}
+          <code>components/logos/stripe.tsx</code>. No npm dependency is installed, no CSS is added, no other file is
+          touched: the component imports nothing but <code>react</code>. Removing a logo is deleting that file.
+        </p>
+        <p>
+          The shadcn CLI expects a <code>components.json</code>. If your project has none, the CLI offers to run{" "}
+          <code>shadcn init</code> first — and <em>that</em> step does edit your global CSS (theme variables) and adds
+          a <code>lib/utils</code> helper. Not using shadcn? Skip the CLI: open the logo page, click{" "}
+          <strong>Copy React</strong> and paste the component into your project. Same file, zero setup.
+        </p>
+
+        <h2>Requirements</h2>
+        <ul>
+          <li>React 18 or 19, any framework: Next.js, Vite, Remix, React Router, Astro islands…</li>
+          <li>
+            TypeScript is optional — rename the file to <code>.jsx</code> and drop the type lines if you use plain
+            JavaScript.
+          </li>
+          <li>
+            Automatic dark mode (<code>mode=&quot;auto&quot;</code>) uses Tailwind CSS v4 variants (
+            <code>dark:</code> and <code>not-dark:</code>). With Tailwind v3 or without Tailwind, pass{" "}
+            <code>mode=&quot;light&quot;</code> or <code>mode=&quot;dark&quot;</code> — or use{" "}
+            <code>variant=&quot;mono&quot;</code>, which works everywhere.
+          </li>
+        </ul>
+
         <h2>Sizing</h2>
         <p>
           The SVG defaults to <code>height=&quot;1em&quot;</code> with its width following the aspect ratio, so it
@@ -95,11 +123,23 @@ export default function ReactDocs() {
           <code>title=&quot;&quot;</code> so screen readers don&apos;t read the name twice.
         </p>
 
-        <h2>Without React</h2>
+        <h2>Vue, Svelte, Angular, plain HTML</h2>
         <p>
-          Use the SVG files directly (<Link href="/docs">getting started</Link>) or fetch them through the{" "}
-          <Link href="/docs/api">JSON API</Link>.
+          The components are React-only, but every logo is also a plain SVG file that works in any stack:
         </p>
+        <ul>
+          <li>
+            As an image: <code>&lt;img src=&quot;https://logoforge.terravidhal.me/logos/stripe/icon.svg&quot; alt=&quot;Stripe&quot; /&gt;</code>
+          </li>
+          <li>
+            Inline: <strong>Copy SVG</strong> on the logo page and paste it into a <code>.vue</code>,{" "}
+            <code>.svelte</code> or HTML template — the mono file uses <code>currentColor</code>, so it takes your text
+            color.
+          </li>
+          <li>
+            In bulk: download the files, or fetch them through the <Link href="/docs/api">JSON API</Link>.
+          </li>
+        </ul>
       </Prose>
     </>
   );

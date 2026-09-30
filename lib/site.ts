@@ -30,7 +30,7 @@ export const navLinks = [
   { label: "Logos", href: "/#logos" },
   { label: "Logo cloud", href: "/cloud" },
   { label: "Docs", href: "/docs" },
-  { label: "Sponsors", href: "/sponsors" },
+  { label: "Sponsors", href: "/sponsors", crown: true },
 ];
 
 export const footerLinks = [

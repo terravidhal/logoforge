@@ -14,6 +14,39 @@ tout se fait par email, puis on ajoute la réservation à la main.
 
 Emplacement libre → une carte « Your brand here · $40 / 30 days » qui mène à `/sponsors`.
 
+## Sponsors actuels
+
+| Sponsor | Lien (nouvel onglet) | Logo | Jusqu'au |
+|---|---|---|---|
+| **Blockforge** (produit maison) | https://blockforge.terravidhal.me/?ref=logoforge | `public/sponsors/blockforge-light.svg` + `blockforge-dark.svg` | 2099-12-31 (jusqu'à nouvel ordre) |
+| **CVMalin** (produit maison) | https://cvmalin.terravidhal.me/?ref=logoforge | `public/sponsors/cvmalin.svg` (Goupil, copié de `D:\TERRA_F\TECH\cv_genius\src\app\icon.svg`) | 2099-12-31 |
+
+Le `?ref=logoforge` permet de voir dans les statistiques de ces sites les visites venues de Logoforge.
+Pour libérer un emplacement : supprimer l'entrée dans `lib/sponsors.ts` (ou avancer `until`).
+
+## Où les sponsors apparaissent
+
+| Endroit | Détail |
+|---|---|
+| **Galerie** (home, `#logos`) | **3 emplacements** épinglés en tête (`SPONSOR_SLOTS` dans `components/gallery/gallery.tsx`), seulement sans recherche ni filtre. Aujourd'hui : Blockforge, CVMalin, puis « Your brand here ». |
+| **Pages logo** | Une grande carte par page. Le sponsor est choisi par un calcul sur le slug (`sponsorFor()` dans `app/logos/[slug]/page.tsx`) : stable pour une page, réparti sur l'ensemble (467 pages Blockforge / 442 CVMalin). |
+| **Menu** | L'entrée « Sponsors » porte une **couronne dorée** qui brille toutes les 5 s (`lf-gold-crown`). |
+
+## Le style « premium » des cartes
+
+Une carte sponsor doit se distinguer d'une case normale sans cacher le logo :
+
+- **Pièce d'or** en haut à gauche : un disque doré avec une couronne (ou un cœur pour OSS) ; **au
+  survol elle se déroule** et affiche « SPONSOR » / « OSS » (`SponsorCoin`, classes `lf-gold-coin*`).
+- **Flèche ↗** en haut à droite : au survol elle **pivote vers →** et devient dorée (`lf-premium-arrow`).
+- **Liseré doré** fin autour de la case + **lueur dorée** venant du haut (`lf-premium`).
+- **Reflet** type carte bancaire qui traverse la case toutes les 7 s, et immédiatement au survol.
+- Au survol, le logo grossit légèrement (`lf-premium-logo`).
+- Le nom du sponsor est affiché sous le logo, puis sa phrase d'accroche.
+- Tout est coupé si l'utilisateur a demandé « réduire les animations ».
+
+Captures de référence : `captures/33-*` à `36-*`.
+
 ## Deux types de cartes (badges dorés)
 
 | Badge | `badge` | Signification |
@@ -58,7 +91,9 @@ publique, et n'afficher **jamais** un programme qui ne nous a pas accepté.
 ## Fichiers
 
 - `lib/sponsors.ts` — données, prix, `activeSponsors()`
-- `components/sponsors/sponsor-card.tsx` — carte + badges or
+- `components/sponsors/sponsor-card.tsx` — carte premium, pièce d'or (`SponsorCoin`), badge or en pilule (`SponsorBadge`, utilisé sur `/sponsors`)
+- `public/sponsors/` — logos des sponsors
+- `components/site-header.tsx`, `components/mobile-nav.tsx`, `lib/site.ts` (`crown: true`) — couronne du menu
 - `components/sponsors/galaxy-card.tsx` — carte de prix (galaxie qui tourne ; `tone` : `"neon"` ou `"mono"`)
 - `app/sponsors/page.tsx` — la page (`CARD_TONE = "neon"`)
-- `app/globals.css` — classes `lf-gold-badge`, `lf-space-*`, `lf-galaxy*`
+- `app/globals.css` — classes `lf-gold-badge`, `lf-premium*`, `lf-gold-coin*`, `lf-gold-crown`, `lf-space-*`, `lf-galaxy*`

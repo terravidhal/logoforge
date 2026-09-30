@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Crown } from "lucide-react";
 
 import { BrandLogo } from "@/components/brand-mark";
 import { GithubIcon } from "@/components/social-icons";
@@ -20,8 +21,9 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
-              className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+              className="group inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
             >
+              {"crown" in link && <Crown className="lf-gold-crown size-3.5" aria-hidden />}
               {link.label}
             </Link>
           ))}

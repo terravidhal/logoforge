@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
-import { Menu, X } from "lucide-react";
+import { Crown, Menu, X } from "lucide-react";
 
 import { BrandLogo } from "@/components/brand-mark";
 import { GithubIcon } from "@/components/social-icons";
@@ -71,8 +71,9 @@ export function MobileNav() {
                     key={link.href}
                     href={link.href}
                     onClick={() => setOpen(false)}
-                    className="rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-accent"
+                    className="group inline-flex items-center gap-2 rounded-md px-3 py-2 text-sm font-medium transition-colors hover:bg-accent"
                   >
+                    {"crown" in link && <Crown className="lf-gold-crown size-4" aria-hidden />}
                     {link.label}
                   </Link>
                 ))}
