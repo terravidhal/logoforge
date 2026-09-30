@@ -1,0 +1,8 @@
+/captures
+/.cache
+/public/logos
+/logos-data/.cache
+/logos-data/node_modules
+/logos-data/reports
+/starter-kit
+/docs
