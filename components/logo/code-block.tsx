@@ -1,15 +1,33 @@
 import { CopyButton } from "@/components/copy-button";
+import { langFromLabel, tokenize, type Lang } from "@/lib/highlight";
 import { cn } from "@/lib/utils";
 
-/** A labelled, copyable code block (plain, mono — no highlighter needed). */
+/** Highlighted code: one span per token, colored by `.tok-*` in globals.css. */
+export function Highlighted({ code, lang }: { code: string; lang: Lang }) {
+  return (
+    <>
+      {tokenize(code, lang).map((t, i) =>
+        t.type === "plain" ? t.value : (
+          <span key={i} className={`tok-${t.type}`}>
+            {t.value}
+          </span>
+        ),
+      )}
+    </>
+  );
+}
+
+/** A labelled, copyable code block. The language is guessed from the label unless given. */
 export function CodeBlock({
   label,
   code,
+  lang,
   className,
   wrap = false,
 }: {
   label: string;
   code: string;
+  lang?: Lang;
   className?: string;
   wrap?: boolean;
 }) {
@@ -25,7 +43,9 @@ export function CodeBlock({
           wrap ? "break-all whitespace-pre-wrap" : "whitespace-pre",
         )}
       >
-        <code>{code}</code>
+        <code>
+          <Highlighted code={code} lang={lang ?? langFromLabel(label)} />
+        </code>
       </pre>
     </div>
   );

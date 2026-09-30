@@ -1226,3 +1226,43 @@ html.theme-anim::view-transition-new(root) {
 @media (prefers-reduced-motion: reduce) {
   .lf-gold-crown { animation: none; transition: none; }
 }
+
+/* ── Syntax colors (lib/highlight.ts) ──────────────────────────────────────
+   One Light / One Dark inspired, tuned to the site's neutral background. */
+:root {
+  --tok-keyword: #a626a4;
+  --tok-string: #3f8f3a;
+  --tok-number: #b76b01;
+  --tok-comment: #9ca0a8;
+  --tok-tag: #d1383d;
+  --tok-attr: #b76b01;
+  --tok-prop: #b07d12;
+  --tok-fn: #2f6fe0;
+  --tok-type: #c18401;
+  --tok-flag: #0b8fb8;
+  --tok-punct: #8b8f98;
+}
+.dark {
+  --tok-keyword: #c792ea;
+  --tok-string: #a5d6a7;
+  --tok-number: #f5a97f;
+  --tok-comment: #6b7280;
+  --tok-tag: #f07178;
+  --tok-attr: #ffcb8b;
+  --tok-prop: #f5d36b;
+  --tok-fn: #82aaff;
+  --tok-type: #ffcb6b;
+  --tok-flag: #89ddff;
+  --tok-punct: #8b919a;
+}
+.tok-keyword { color: var(--tok-keyword); }
+.tok-string { color: var(--tok-string); }
+.tok-number { color: var(--tok-number); }
+.tok-comment { color: var(--tok-comment); font-style: italic; }
+.tok-tag { color: var(--tok-tag); }
+.tok-attr { color: var(--tok-attr); }
+.tok-prop { color: var(--tok-prop); }
+.tok-fn { color: var(--tok-fn); }
+.tok-type { color: var(--tok-type); }
+.tok-flag { color: var(--tok-flag); }
+.tok-punct { color: var(--tok-punct); }

@@ -27,6 +27,7 @@ liens utilisent `http://localhost:3000`. Modèle : `.env.example`.
 | Les sponsors | `lib/sponsors.ts` → voir [06-SPONSORS.md](06-SPONSORS.md) |
 | Les couleurs / animations globales | `app/globals.css` (tokens + classes `lf-*`) |
 | Le serveur MCP (outils) | `lib/mcp.ts` |
+| Les couleurs du code (coloration syntaxique) | `lib/highlight.ts` (langages : bash, json, tsx, xml ; langage deviné depuis le libellé du bloc) + variables `--tok-*` dans `app/globals.css` |
 
 ⚠️ Next.js 16 a des changements importants : lire le guide concerné dans
 `node_modules/next/dist/docs/` avant d'écrire du code (voir `AGENTS.md`).

@@ -7,6 +7,7 @@ import { LogoGlyph } from "@/components/logo-glyph";
 import { Section } from "@/components/section";
 import { displayColor, mcpClients } from "@/lib/landing-logos";
 import { siteUrl } from "@/lib/site";
+import { Highlighted } from "@/components/logo/code-block";
 
 const positions = [
   "top-0 left-1/2 -translate-x-1/2 -translate-y-1/2",
@@ -33,7 +34,9 @@ export function McpOrbit() {
 
           <div className="mt-8 flex max-w-lg items-center gap-1 rounded-lg border border-border/60 bg-background py-1 pr-1 pl-3 font-mono text-xs">
             <span className="shrink-0 text-muted-foreground select-none">$</span>
-            <span className="truncate">{command}</span>
+            <span className="truncate">
+              <Highlighted code={command} lang="bash" />
+            </span>
             <CopyButton value={command} label="Copy MCP command" toastMessage="MCP command copied" />
           </div>
           <p className="mt-3 max-w-lg font-mono text-xs text-muted-foreground">

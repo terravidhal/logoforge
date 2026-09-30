@@ -5,6 +5,7 @@ import { LogoGlyph } from "@/components/logo-glyph";
 import { Section } from "@/components/section";
 import { displayColor, getLandingLogo } from "@/lib/landing-logos";
 import { cn } from "@/lib/utils";
+import { Highlighted } from "@/components/logo/code-block";
 
 function Cell({
   title,
@@ -40,13 +41,14 @@ function InstallDemo() {
       </div>
       <div className="space-y-1 p-3.5">
         <p>
-          <span className="text-muted-foreground">$ </span>npx shadcn add @logoforge/vercel
+          <span className="text-muted-foreground">$ </span>
+          <Highlighted code="npx shadcn add @logoforge/vercel" lang="bash" />
         </p>
-        <p className="text-muted-foreground">✓ Created components/logos/vercel.tsx</p>
+        <p className="text-muted-foreground">
+          <span className="tok-string">✓</span> Created components/logos/vercel.tsx
+        </p>
         <p className="pt-2">
-          <span className="text-muted-foreground">{"<"}</span>VercelLogo{" "}
-          <span className="text-muted-foreground">variant=</span>&quot;mono&quot;{" "}
-          <span className="text-muted-foreground">/{">"}</span>
+          <Highlighted code={'<VercelLogo variant="mono" />'} lang="tsx" />
           <span className="animate-caret ml-0.5 inline-block h-3.5 w-1.5 translate-y-0.5 bg-foreground/60" />
         </p>
       </div>

@@ -7,6 +7,7 @@ import { Cross } from "@/components/section";
 import { Button } from "@/components/ui/button";
 import { displayColor, heroLogos, type LandingLogo } from "@/lib/landing-logos";
 import { cn } from "@/lib/utils";
+import { Highlighted } from "@/components/logo/code-block";
 
 const INSTALL = "npx shadcn@latest add @logoforge/stripe";
 const HEADLINE = "Every logo your stack ships with";
@@ -165,7 +166,9 @@ export function Hero() {
             style={{ "--d": "0.65s" } as React.CSSProperties}
           >
             <span className="text-foreground/40 select-none">$</span>
-            <span className="truncate">{INSTALL}</span>
+            <span className="truncate">
+              <Highlighted code={INSTALL} lang="bash" />
+            </span>
             <CopyButton value={INSTALL} label="Copy install command" toastMessage="Install command copied" />
           </div>
 
