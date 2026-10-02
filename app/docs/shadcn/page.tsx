@@ -9,7 +9,7 @@ import { siteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "shadcn registry — install logos with the CLI",
   description:
-    "Add the @logoforge registry to components.json once, then install any logo as a typed React component with npx shadcn add @logoforge/<logo>.",
+    "@logoforge is in the official shadcn registry directory: install any logo as a typed React component with npx shadcn add @logoforge/<logo> — no setup.",
   alternates: { canonical: "/docs/shadcn" },
 };
 
@@ -21,15 +21,14 @@ export default function ShadcnDocs() {
         lead="Every logo is a shadcn registry item. The CLI writes one self-contained component per logo into your project — no package, no runtime dependency."
       />
       <Prose>
-        <h2>1. Add the registry (once)</h2>
+        <h2>1. Install logos</h2>
         <p>
-          In your project&apos;s <code>components.json</code>, declare the <code>@logoforge</code> namespace:
+          <code>@logoforge</code> is listed in the{" "}
+          <a href="https://ui.shadcn.com/docs/directory" target="_blank" rel="noreferrer">
+            official shadcn registry directory
+          </a>
+          , so the CLI knows it out of the box — nothing to configure in a project already set up with shadcn.
         </p>
-        <div className="code">
-          <CodeBlock label="components.json" code={registriesSnippet()} />
-        </div>
-
-        <h2>2. Install logos</h2>
         <div className="code">
           <CodeBlock
             label="Terminal"
@@ -42,14 +41,21 @@ export default function ShadcnDocs() {
           />
         </div>
         <p>
-          Each logo lands in <code>components/logos/&lt;logo&gt;.tsx</code>. Without the registry entry you can
-          install from the full URL instead:
+          Each logo lands in <code>components/logos/&lt;logo&gt;.tsx</code>. You can also install from the full URL,
+          which works with any shadcn version:
         </p>
         <div className="code">
           <CodeBlock label="Terminal" code={`npx shadcn@latest add ${siteUrl}/r/stripe.json`} />
         </div>
+        <p>
+          On an older CLI that doesn&apos;t know the directory yet, declare the namespace once in{" "}
+          <code>components.json</code>:
+        </p>
+        <div className="code">
+          <CodeBlock label="components.json" code={registriesSnippet()} />
+        </div>
 
-        <h2>3. Use it</h2>
+        <h2>2. Use it</h2>
         <div className="code">
           <CodeBlock
             label="app/page.tsx"

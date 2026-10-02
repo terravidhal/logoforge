@@ -36,7 +36,7 @@ export default function DocsPage() {
           <CodeBlock label="Terminal" code="npx shadcn@latest add @logoforge/stripe" />
         </div>
         <p>
-          Registry setup, multiple logos at once and updates: <Link href="/docs/shadcn">shadcn registry</Link>. Props,
+          Multiple logos at once, older CLIs and updates: <Link href="/docs/shadcn">shadcn registry</Link>. Props,
           dark mode and accessibility: <Link href="/docs/react">React component</Link>.
         </p>
 

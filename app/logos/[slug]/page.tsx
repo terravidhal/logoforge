@@ -208,11 +208,11 @@ export default async function LogoPage({ params }: Props) {
             <div>
               <CodeBlock label="shadcn CLI" code={installCommand(slug)} />
               <p className="mt-2 text-xs text-muted-foreground">
-                First time?{" "}
+                Works out of the box — @logoforge is in the{" "}
                 <Link href="/docs/shadcn" className="font-medium text-foreground underline-offset-4 hover:underline">
-                  Add the @logoforge registry
-                </Link>{" "}
-                to components.json, or use the{" "}
+                  official shadcn directory
+                </Link>
+                . Prefer your AI editor? Use the{" "}
                 <Link href="/docs/mcp" className="font-medium text-foreground underline-offset-4 hover:underline">
                   MCP server
                 </Link>

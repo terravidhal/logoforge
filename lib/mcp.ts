@@ -92,7 +92,7 @@ export const mcpHandler = createMcpHandler(
             ...(logo.variants.includes("icon-mono") ? [`<${name} variant="mono" />`] : []),
             ...(logo.variants.includes("wordmark") ? [`<${name} type="wordmark" className="h-6 w-auto" />`] : []),
           ].join("\n"),
-          setup: `Add to components.json once: { "registries": { "@logoforge": "${siteUrl}/r/{name}.json" } }`,
+          setup: `@logoforge is in the official shadcn registry directory: no setup needed. On an older shadcn CLI, add to components.json once: { "registries": { "@logoforge": "${siteUrl}/r/{name}.json" } }`,
           trademark: `${logo.name} is a trademark of its respective owner; use it to refer to the product.`,
         });
       },
