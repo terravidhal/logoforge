@@ -41,6 +41,23 @@
 - Liens : [page officielle](https://developers.openai.com/community/codex-for-oss) ·
   [formulaire](https://openai.com/form/codex-for-oss/)
 
+### Codex — réponses envoyées
+
+**Envoyé le 2026-10-02** par Vidhal (compte ChatGPT, rôle « mainteneur principal », toutes les options cochées).
+Le formulaire bloque les robots : coller ses questions dans le chat pour adapter les réponses.
+
+**Why is this repository eligible?** (444/500)
+> Logoforge is a new open-source set of 909 brand logos (SVG + typed React components) for developers. It is listed in the official shadcn/ui registry directory, so any shadcn project can install a logo with one command, and it ships an MCP server and a free JSON API. It fills a real gap: African brands (MTN, M-Pesa, Flutterwave, Paystack...) missing from other sets. Every file is CC0 or official, with its source recorded. Launched Sept 2026.
+
+**How will you use the API credits?** (368/500)
+> To review contributed logos at scale: a Codex PR reviewer in GitHub Actions that checks each new SVG (source and licence, unsafe markup, dark/mono variants, naming), triages logo requests from issues, and drafts release notes. Also to extend the generator to Vue and Svelte components, and to keep the MCP server's tool descriptions and docs accurate as the set grows.
+
+**Why does your project need Codex Security?** (470/500)
+> Logoforge ships code straight into other people's apps: the shadcn CLI writes our components into their codebases, and our MCP server hands SVG and React code to AI editors. A malicious SVG slipping in through a contributed logo (script, event handler, external reference) would be a supply-chain risk for every user. Our pipeline already rejects these, but Codex Security would let us audit the generator, the registry and the MCP server in depth as contributions grow.
+
+**Anything else?** (386/500)
+> I'm the sole maintainer: I built the import pipeline (pinned CC0 sources, SVGO, security checks, automatic dark and mono variants, CI validation on every PR). The project is young (launched this week), so stars are still low, but it is growing through the shadcn directory. A focus is African tech brands, which developers in Africa cannot find elsewhere. Site: logoforge.terravidhal.me
+
 ## 3. Claude for Open Source (Anthropic)
 
 - **Offre** : 6 mois de Claude Max 20x (≈ 1 200 $). **Pas** de crédits API.

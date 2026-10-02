@@ -17,7 +17,7 @@
 | Mesure d'audience | ✅ Vercel Web Analytics actif (Hobby : 50 000 événements/mois, jamais facturé) |
 | Vidéo promo | ✅ `videos/logoforge-promo-16x9.mp4` (49 s, 21 Mo) + `logoforge-promo-x.mp4` (9,9 Mo) |
 | Campagne | 🟡 Démarrée : backlinks en cours, posts à publier |
-| Candidatures OSS | ⏳ Pas encore envoyées |
+| Candidatures OSS | 🟡 **Codex for Open Source envoyée** (2026-10-02) · Vercel OSS fermé (attendre la cohorte) · Claude for OSS plus tard |
 
 Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cours · ⬜ à faire
 
@@ -29,6 +29,7 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 |---|---|---|---|
 | PR **awesome-shadcn-ui** (20,6 k ★), section Registries | https://github.com/birobirobiro/awesome-shadcn-ui/pull/643 | Revue du mainteneur. Le check « Vercel : Authorization required » en échec est **normal** (même chose sur les PR déjà fusionnées #634, #635) | Si demande de modif : fork `D:\TERRA_F\TECH\oss-prs\awesome-shadcn-ui`, branche `add-logoforge`, commit signé, push |
 | Fiche **Glama** (connecteur MCP public) | Soumise via glama.ai/mcp/connectors — email « pending review » reçu | Validation par Glama (email) | **Donner l'adresse de la fiche** → PR `punkpeye/awesome-remote-mcp-servers` (format 3 lignes + badge Glama + 🔓). Optionnel : revendiquer la fiche (GitHub, fichier HTTP ou DNS) |
+| **Codex for Open Source** (OpenAI) | Formulaire https://openai.com/form/codex-for-oss/ — envoyé le 2026-10-02 (réponses gardées dans [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md#codex--réponses-envoyées)) | Email d'OpenAI **seulement si retenu** (examen au fil de l'eau) | Si accepté : lire leurs conditions → si la mention publique est autorisée, ajouter la carte ♡ OSS dans `lib/sponsors.ts` (`badge: "oss"`) |
 | **Search Console** — sitemap | Propriété `terravidhal.me` ou `https://logoforge.terravidhal.me/` → Sitemaps | Passage à « Opération effectuée » (quelques heures à 2 jours) | Si toujours en erreur après 48 h : « Tester l'URL en direct » sur le sitemap, puis supprimer / renvoyer |
 
 ## 🟡 Campagne de lancement
@@ -57,7 +58,7 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 
 | Sujet | Détail | Qui |
 |---|---|---|
-| **Candidatures OSS** | Codex for Open Source (maintenant) · Vercel OSS (prochaine cohorte) · Claude for OSS (plus tard) — voir [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md) | moi (dossier) / toi (envoi) |
+| **Candidatures OSS restantes** | Vercel OSS : surveiller la réouverture (cohortes trimestrielles) · Claude for OSS : quand le projet aura des contributeurs externes — voir [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md). Les réponses Codex sont réutilisables | moi (dossier) / toi (envoi) |
 | **Jeton Hostinger** | Passé par le chat → à révoquer et renouveler dans hPanel, puis mettre à jour `~/.hostinger.yaml` | toi |
 | **Wave, Jumia, Safaricom** | En attente d'un SVG officiel (jamais de PNG vectorisé) | — |
 | **Search Console J+7 / J+14** | Pages indexées, pages exclues et pourquoi, premières requêtes | ensemble |

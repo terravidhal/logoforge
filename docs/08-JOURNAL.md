@@ -24,6 +24,7 @@
 | 2026-10-02 | Sitemap envoyé à Search Console ; fiche Glama soumise (en revue) |
 | 2026-10-02 | PR awesome-shadcn-ui ouverte : https://github.com/birobirobiro/awesome-shadcn-ui/pull/643 |
 | 2026-10-02 | Backlinks Blockforge → Logoforge (pied de page + `/blocks/logos`), en production |
+| 2026-10-02 | Candidature **Codex for Open Source** envoyée (réponses dans `PROGRAMMES-OPEN-SOURCE.md`) |
 
 ## Décisions à retenir
 
