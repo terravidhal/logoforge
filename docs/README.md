@@ -18,11 +18,16 @@ avec générateur de logo cloud, section marques africaines, API JSON et serveur
 | Dépôt **public** (logos + pipeline) | https://github.com/terravidhal/logoforge |
 | Dépôt **privé** (site) | https://github.com/terravidhal/logoforge-site |
 | Projet Vercel | https://vercel.com/terravidhals-projects/logoforge-site |
-| PR annuaire shadcn | https://github.com/shadcn-ui/ui/pull/12065 |
+| Annuaire shadcn | ✅ accepté — https://github.com/shadcn-ui/ui/pull/12105 (PR initiale #12065) |
 | Registry shadcn | https://logoforge.terravidhal.me/r/registry.json |
 | Serveur MCP | https://logoforge.terravidhal.me/mcp |
 | API JSON | https://logoforge.terravidhal.me/api/logos.json |
 | Projet frère | https://blockforge.terravidhal.me |
+
+## 👉 Où en est-on ?
+
+**[ETAT-DES-LIEUX.md](ETAT-DES-LIEUX.md)** — le tableau de bord : ce qui est fait, ce qui attend une réponse,
+les prochaines étapes de la campagne. À lire en premier.
 
 ## Les documents
 
@@ -35,7 +40,8 @@ avec générateur de logo cloud, section marques africaines, API JSON et serveur
 | [05-REGISTRY-MCP-API.md](05-REGISTRY-MCP-API.md) | Les 3 interfaces machine + l'annuaire shadcn |
 | [06-SPONSORS.md](06-SPONSORS.md) | Comment vendre et ajouter un emplacement sponsor / une carte OSS |
 | [07-COMPTES-ET-OUTILS.md](07-COMPTES-ET-OUTILS.md) | Quels comptes, quels CLI, où sont les jetons, quoi renouveler |
-| [08-JOURNAL.md](08-JOURNAL.md) | Historique des étapes et décisions, choses en attente |
+| [08-JOURNAL.md](08-JOURNAL.md) | Historique des étapes et décisions |
+| [ETAT-DES-LIEUX.md](ETAT-DES-LIEUX.md) | **Tableau de bord** : avancement, attentes, prochaines étapes |
 | [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md) | Où candidater (Vercel OSS, Codex, Claude for OSS…) |
 
 Voir aussi `starter-kit/` (la méthode commune à tous les produits) et le `README.md` à la racine.

@@ -20,7 +20,10 @@
 | 2026-09-30 | Galerie paginée (96 cases par page, 10 pages) ; boutons Précédent / Suivant dans la doc |
 | 2026-09-30 | Vidéo promo motion design 49 s (`videos/`, rig `motion/`) ; post LinkedIn rédigé |
 | 2026-10-02 | **`@logoforge` accepté dans l'annuaire officiel shadcn** (PR #12105) ; site, README et MCP mis à jour (plus de configuration) |
-| 2026-10-02 | Vercel Web Analytics ajouté (`@vercel/analytics`, composant `<Analytics />` dans `app/layout.tsx`) |
+| 2026-10-02 | Vercel Web Analytics ajouté (`@vercel/analytics`, composant `<Analytics />` dans `app/layout.tsx`) et activé |
+| 2026-10-02 | Sitemap envoyé à Search Console ; fiche Glama soumise (en revue) |
+| 2026-10-02 | PR awesome-shadcn-ui ouverte : https://github.com/birobirobiro/awesome-shadcn-ui/pull/643 |
+| 2026-10-02 | Backlinks Blockforge → Logoforge (pied de page + `/blocks/logos`), en production |
 
 ## Décisions à retenir
 
@@ -36,10 +39,12 @@
 
 ## En attente
 
+> La liste à jour est dans **[ETAT-DES-LIEUX.md](ETAT-DES-LIEUX.md)**.
+
 - [x] ~~Réponse de shadcn sur la PR #12065~~ → accepté via #12105 (2026-10-02).
-- [ ] Activer Web Analytics dans le tableau de bord Vercel (projet → Analytics → Enable).
+- [x] ~~Activer Web Analytics dans le tableau de bord Vercel~~ (fait le 2026-10-02).
 - [ ] Renouveler le jeton API Hostinger.
-- [ ] Google Search Console : ajouter le site et soumettre le sitemap.
+- [x] ~~Google Search Console : soumettre le sitemap~~ (envoyé le 2026-10-02, lecture en attente).
 - [ ] Wave, Jumia, Safaricom : attendre un SVG officiel.
 - [ ] Candidatures OSS : Codex for Open Source (maintenant), Vercel OSS (prochaine cohorte), Claude for OSS (plus tard).
 - [ ] Promotion : compte X, annonce (voir `starter-kit/08-PROMOTION-PLAYBOOK.md`).
