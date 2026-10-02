@@ -18,6 +18,9 @@
 | 2026-09-30 | Composants compatibles Tailwind v3 et v4 (dark mode) ; doc React enrichie |
 | 2026-09-30 | Coloration syntaxique de tous les blocs de code (`lib/highlight.ts`) |
 | 2026-09-30 | Galerie paginée (96 cases par page, 10 pages) ; boutons Précédent / Suivant dans la doc |
+| 2026-09-30 | Vidéo promo motion design 49 s (`videos/`, rig `motion/`) ; post LinkedIn rédigé |
+| 2026-10-02 | **`@logoforge` accepté dans l'annuaire officiel shadcn** (PR #12105) ; site, README et MCP mis à jour (plus de configuration) |
+| 2026-10-02 | Vercel Web Analytics ajouté (`@vercel/analytics`, composant `<Analytics />` dans `app/layout.tsx`) |
 
 ## Décisions à retenir
 
@@ -33,7 +36,8 @@
 
 ## En attente
 
-- [ ] Réponse de shadcn sur la PR #12065.
+- [x] ~~Réponse de shadcn sur la PR #12065~~ → accepté via #12105 (2026-10-02).
+- [ ] Activer Web Analytics dans le tableau de bord Vercel (projet → Analytics → Enable).
 - [ ] Renouveler le jeton API Hostinger.
 - [ ] Google Search Console : ajouter le site et soumettre le sitemap.
 - [ ] Wave, Jumia, Safaricom : attendre un SVG officiel.

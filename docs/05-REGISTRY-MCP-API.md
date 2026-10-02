@@ -35,10 +35,13 @@ il faut figurer dans l'annuaire `apps/v4/registry/directory.json` du dépôt `sh
 | **PR** | **https://github.com/shadcn-ui/ui/pull/12065** — « feat(registry): add @logoforge to the registry directory » |
 | Ouverte le | 2026-09-30, avec un commentaire mentionnant @shadcn |
 | Statut à l'ouverture | ouverte, fusionnable ; commits signés ✅, Socket ✅, Vercel Security ✅ ; « Vercel – ui : Authorization required » = normal pour un fork |
+| **Résultat** | ✅ **Accepté le 2026-10-02** : shadcn a regroupé 10 registries dans **https://github.com/shadcn-ui/ui/pull/12105** (fusionnée) et fermé #12065 avec « Thanks, added this to #12105 ». `@logoforge` figure dans https://ui.shadcn.com/r/registries.json |
 | Fork utilisé | `D:\TERRA_F\TECH\ssass_avc_fable\ui` → `github.com/terravidhal/ui`, branche `add-logoforge-registry` |
 | Précédents acceptés | Saaskit (#10494, avril 2026), Blockforge (#11449, août 2026) |
 
-Suivre : `gh pr view 12065 -R shadcn-ui/ui --comments` ou `gh pr checks 12065 -R shadcn-ui/ui`.
+Conséquence : `npx shadcn add @logoforge/<logo>` fonctionne **sans aucune configuration** (testé dans un projet vierge). Le site, le README public et le serveur MCP le disent ; la déclaration manuelle dans `components.json` reste documentée pour les anciennes versions du CLI.
+
+À savoir : shadcn traite souvent les ajouts à l'annuaire **par lots** — une PR fermée sans fusion n'est pas un refus, lire son dernier commentaire.
 
 **Si un mainteneur demande une modification** : dans le fork, rester sur la branche
 `add-logoforge-registry`, modifier `apps/v4/registry/directory.json`, commit **signé** et **sans
