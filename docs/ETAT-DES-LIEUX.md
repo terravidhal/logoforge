@@ -67,10 +67,38 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 | **Search Console J+7 / J+14** | Pages indexées, pages exclues et pourquoi, premières requêtes | ensemble |
 | **Vue / Svelte** (v2) | Générer des composants `.vue` / `.svelte` + registries shadcn-vue / shadcn-svelte | à décider |
 | **Microsoft Clarity** | Cartes de chaleur / sessions (prévu par le starter-kit) — optionnel, Vercel Analytics suffit au début | à décider |
-| **Logos — lot 2** (grand public, ~40 en CC0) | Stores & plateformes (App Store, Google Play, Steam…), médias (Netflix, Apple Music, SoundCloud…), Google (Maps, Sheets…), services (Airbnb, Uber, eBay…), crypto (Binance, Tether…) — inventaire complet fait le 2026-10-03 | à décider |
-| **Logos — ajouts manuels** (pas de source CC0) | Cohere, Groq, Mastra, LlamaIndex, Canva, Cal.com, Inngest, Trigger.dev, Motion, Remotion, Recharts… — via logo officiel + `source.json`. ⚠️ Éviter Microsoft (retirés de Simple Icons à leur demande) et les logos non CC0 (Kafka, Keycloak, GIMP…) | au fil de l'eau |
+| **Logos — lot 2** (grand public, ~40 en CC0, Simple Icons) | Voir la section « Logos restant à ajouter » plus bas | à décider |
+| **Logos — ajouts manuels** (pas de source CC0) | Voir la section « Logos restant à ajouter » plus bas | au fil de l'eau |
 | **Serveur de dev local** | Bloqué par l'erreur Windows `0xc0000142` tant que le PC n'a pas redémarré | toi (redémarrage) |
 
+
+---
+
+## Logos restant à ajouter (inventaire du 2026-10-03)
+
+Déjà fait : lot 1 (+61, catégorie **Learning**) et **Coding Dojo** → **971 logos**. Méthode d'ajout :
+[02-LOGOS-ET-CONTRIBUTIONS.md](02-LOGOS-ET-CONTRIBUTIONS.md). Vérifier chaque slug Simple Icons et sa licence (CC0) au moment de l'import.
+
+### Lot 2 — grand public, disponibles en CC0 (Simple Icons) · ~40 logos
+| Catégorie (à créer ou existante) | Logos |
+|---|---|
+| Stores & plateformes | App Store (`appstore`), Google Play (`googleplay`), Steam (`steam`), Epic Games (`epicgames`), PlayStation (`playstation`), Roblox (`roblox`), CurseForge (`curseforge`) |
+| Médias & musique | Netflix (`netflix`), Apple Music (`applemusic`), YouTube Music (`youtubemusic`), SoundCloud (`soundcloud`), TIDAL (`tidal`), Kick (`kick`), Sky (`sky`) |
+| Google | Google Maps (`googlemaps`), Google Sheets (`googlesheets`), Google Slides (`googleslides`), Google Chat (`googlechat`) |
+| Services & commerce | Airbnb (`airbnb`), Uber (`uber`), eBay (`ebay`), AliExpress (`aliexpress`), GoDaddy (`godaddy`), DuckDuckGo (`duckduckgo`), Proton Mail (`protonmail`), Proton VPN (`protonvpn`), VK (`vk`), OBS Studio (`obsstudio`), Milanote (`milanote`), Bento (`bento`), Photopea (`photopea`), Glide (`glide`) |
+| Crypto (catégorie `web3`) | Binance (`binance`), Tether (`tether`), XRP (`xrp`), TON (`ton`), Dogecoin (`dogecoin`), Litecoin (`litecoin`), Algorand (`algorand`), Nano (`nano`), OpenSea (`opensea`) |
+
+### Ajouts manuels — pas de source CC0 (logo officiel de la marque + `source.json`)
+Une marque à la fois, uniquement si la marque publie un **SVG officiel** (jamais de PNG vectorisé).
+| Domaine | Marques |
+|---|---|
+| IA | Cohere, Groq, Mastra, LlamaIndex, Weaviate, Runway, Together AI, Cerebras, Firecrawl |
+| Dev | Canva, Cal.com, Inngest, Trigger.dev, Kinde, Auth.js, Motion, Remotion, Recharts, ECharts, Polar, Dub, Crisp, Postmark, beehiiv, Hacker News, Frontend Masters |
+
+### À éviter
+- **Microsoft** (Word, Excel, Teams, Office, Outlook…) : retirés de Simple Icons **à la demande de Microsoft** → risque de demande de retrait.
+- **Logos non CC0** dans Simple Icons : Apache Kafka (Apache-2.0), Keycloak (licence propre), GIMP (CC BY-SA), Alacritty (Apache-2.0), Monkeytype (GPL), freeCodeCamp, Exercism — notre modèle « CC0 uniquement » ne gère pas leurs conditions.
+- **Wave, Jumia, Safaricom** : en attente d'un SVG officiel.
 ---
 
 ## Repères rapides
