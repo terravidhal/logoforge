@@ -140,3 +140,15 @@
 | Mots techniques mal prononcés par la voix | Tester des graphies (`Shad-C-N`), regarder la durée du jeton |
 | Police de repli avec empattements dans le rendu | Charger Geist explicitement (`@remotion/google-fonts`) |
 | Tête noire au début d'un screencast | Préchauffer les routes avant d'enregistrer, rogner au frame près |
+
+## Loader d'images : ne jamais cacher par défaut, et mesurer la taille (Logoforge, 2026-10-03)
+
+- **Ne jamais rendre une image cachée côté serveur en comptant sur le JS pour la révéler** : si un
+  bundle JS échoue (réseau coupé puis rétabli, bloqueur), la page reste vide. Le HTML serveur affiche
+  l'image ; le JS ne cache *que* ce qui est encore en téléchargement (`!img.complete` au montage).
+- **Un SVG avec `viewBox` mais sans `width`/`height` n'a pas de taille propre** : enveloppé dans un
+  `span inline-flex` sans taille, il s'affiche en **0 × 0**. Envelopper avec `display: contents`, ou
+  dimensionner le conteneur.
+- **Tester une image = mesurer `getBoundingClientRect()`**, pas seulement `complete` et l'opacité :
+  « chargée » ne veut pas dire « visible ».
+
