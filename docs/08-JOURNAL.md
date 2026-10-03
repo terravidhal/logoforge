@@ -27,6 +27,7 @@
 | 2026-10-02 | Candidature **Codex for Open Source** envoyée (réponses dans `PROGRAMMES-OPEN-SOURCE.md`) |
 | 2026-10-03 | Connecteur **Glama** approuvé (`me.terravidhal.logoforge/logoforge`, note A) ; PR awesome-remote-mcp-servers ouverte : https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1034 |
 | 2026-10-03 | Fiche Glama **revendiquée** (« Ownership verified ») via `/.well-known/glama.json` |
+| 2026-10-03 | **Lot 1 : +61 logos (909 → 970)**, nouvelle catégorie **Learning** (Coursera, Udemy, Khan Academy, LeetCode…), IA (OpenRouter, Kimi, Suno, LM Studio), dev, CMS, business ; option `darkContrast` par logo (Elastic, Codecademy) |
 | 2026-10-03 | Loader de logos (marque Logoforge, apparaît après 250 ms, logos visibles même sans JS) ; cases du hero qui s'illuminent seules ; description MCP `get_logo_svg` enrichie |
 
 ## Décisions à retenir

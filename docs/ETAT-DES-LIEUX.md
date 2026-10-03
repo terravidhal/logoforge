@@ -9,10 +9,10 @@
 
 | Domaine | État |
 |---|---|
-| Produit (site, 909 logos, builder, docs, registry, MCP, API) | ✅ **En production** — https://logoforge.terravidhal.me |
+| Produit (site, **970 logos**, builder, docs, registry, MCP, API) | ✅ **En production** — https://logoforge.terravidhal.me |
 | Dépôts GitHub | ✅ Public `terravidhal/logoforge` (★ 1) · privé `terravidhal/logoforge-site` |
 | Annuaire officiel shadcn | ✅ **Accepté** (PR #12105, 2026-10-02) — `npx shadcn add @logoforge/<logo>` sans configuration |
-| SEO technique | ✅ Fait (metadata, canonical, sitemap 945 URL, robots, JSON-LD, images OG) |
+| SEO technique | ✅ Fait (metadata, canonical, sitemap 1 007 URL, robots, JSON-LD, images OG) |
 | Search Console | ⏳ Sitemap envoyé, affiché « Impossible de récupérer » (normal au début, le sitemap est valide) |
 | Mesure d'audience | ✅ Vercel Web Analytics actif (Hobby : 50 000 événements/mois, jamais facturé) |
 | Vidéo promo | ✅ `videos/logoforge-promo-16x9.mp4` (49 s, 21 Mo) + `logoforge-promo-x.mp4` (9,9 Mo) |
@@ -64,6 +64,8 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 | **Search Console J+7 / J+14** | Pages indexées, pages exclues et pourquoi, premières requêtes | ensemble |
 | **Vue / Svelte** (v2) | Générer des composants `.vue` / `.svelte` + registries shadcn-vue / shadcn-svelte | à décider |
 | **Microsoft Clarity** | Cartes de chaleur / sessions (prévu par le starter-kit) — optionnel, Vercel Analytics suffit au début | à décider |
+| **Logos — lot 2** (grand public, ~40 en CC0) | Stores & plateformes (App Store, Google Play, Steam…), médias (Netflix, Apple Music, SoundCloud…), Google (Maps, Sheets…), services (Airbnb, Uber, eBay…), crypto (Binance, Tether…) — inventaire complet fait le 2026-10-03 | à décider |
+| **Logos — ajouts manuels** (pas de source CC0) | Coding Dojo, Cohere, Groq, Mastra, LlamaIndex, Canva, Cal.com, Inngest, Trigger.dev, Motion, Remotion, Recharts… — via logo officiel + `source.json`. ⚠️ Éviter Microsoft (retirés de Simple Icons à leur demande) et les logos non CC0 (Kafka, Keycloak, GIMP…) | au fil de l'eau |
 | **Serveur de dev local** | Bloqué par l'erreur Windows `0xc0000142` tant que le PC n'a pas redémarré | toi (redémarrage) |
 
 ---
