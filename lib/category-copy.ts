@@ -13,6 +13,7 @@ export const categoryCopy: Record<string, string> = {
   cloud: "Cloud providers, hosting platforms, edge networks and CDNs — AWS, Vercel, Cloudflare, Google Cloud and the rest.",
   devops: "Containers, orchestration, infrastructure as code, CI/CD, web servers and message brokers.",
   devtools: "Git hosting, API clients, code quality, terminals and the everyday tools of a developer's workflow.",
+  learning: "Course platforms, coding practice and documentation: where developers learn, train and look things up.",
   editors: "Code editors and IDEs — VS Code, Cursor, the JetBrains family, Neovim, Zed and more.",
   testing: "Unit, end-to-end and visual testing tools — Jest, Vitest, Playwright, Cypress, Storybook and friends.",
   build: "Bundlers, compilers, linters, formatters and package managers — Vite, webpack, esbuild, ESLint, pnpm.",
