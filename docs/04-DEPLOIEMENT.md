@@ -91,6 +91,12 @@ Bonne pratique : `list --format json` **avant et après** et comparer (c'est ce 
 3. `vercel domains verify <sous-domaine>.terravidhal.me` → donne la cible CNAME exacte.
 4. Créer le CNAME chez Hostinger (ci-dessus). Le HTTPS est actif en ~1 minute.
 
+## Fichiers de vérification à ne jamais supprimer
+
+| Fichier | Sert à | Note |
+|---|---|---|
+| `public/.well-known/glama.json` | Prouver à **Glama** que le connecteur MCP `me.terravidhal.logoforge/logoforge` est à Vidhal (statistiques, contrôles de santé) | Glama revérifie régulièrement : le supprimer fait perdre la revendication. Le jeton `glama_claim_…` n'est pas un secret (lié au compte Glama, sans donnée personnelle) |
+
 ## Variables d'environnement
 
 ```bash
