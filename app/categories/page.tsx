@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { BackButton } from "@/components/back-button";
-import { LogoImage } from "@/components/logo/logo-image";
+import { CategoryBrowser, type CategoryCard } from "@/components/categories/category-browser";
 import { Breadcrumbs, PageShell } from "@/components/page-shell";
 import { Section } from "@/components/section";
 import { categoryCopy } from "@/lib/category-copy";
@@ -15,6 +14,17 @@ export const metadata: Metadata = {
 };
 
 export default function CategoriesPage() {
+  const cards: CategoryCard[] = categories.map((c) => {
+    const inCategory = logosInCategory(c.slug);
+    return {
+      slug: c.slug,
+      name: c.name,
+      count: c.count,
+      copy: categoryCopy[c.slug] ?? "",
+      preview: inCategory.slice(0, 5).map((l) => ({ slug: l.slug, name: l.name, variants: l.variants })),
+      logoNames: inCategory.map((l) => l.name),
+    };
+  });
   return (
     <PageShell>
       <div className="px-5 pt-10 pb-12 sm:px-8 sm:pt-14">
@@ -28,28 +38,7 @@ export default function CategoriesPage() {
         </p>
       </div>
       <Section crosses={false}>
-        <ul className="grid gap-px bg-border/60 sm:grid-cols-2 lg:grid-cols-3">
-          {categories.map((c) => {
-            const preview = logosInCategory(c.slug).slice(0, 5);
-            return (
-              <li key={c.slug}>
-                <Link href={`/categories/${c.slug}`} className="flex h-full flex-col gap-4 bg-background p-6 transition-colors hover:bg-card">
-                  <div className="flex h-8 items-center gap-3">
-                    {preview.map((l) => (
-                      <LogoImage key={l.slug} slug={l.slug} name={l.name} variants={l.variants} className="max-h-7 max-w-7 object-contain" loaderClassName="size-5" />
-                    ))}
-                  </div>
-                  <div>
-                    <h2 className="font-medium">
-                      {c.name} <span className="font-mono text-xs text-muted-foreground">{c.count || "soon"}</span>
-                    </h2>
-                    <p className="mt-1 line-clamp-2 text-sm text-muted-foreground">{categoryCopy[c.slug]}</p>
-                  </div>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
+        <CategoryBrowser cards={cards} />
       </Section>
     </PageShell>
   );

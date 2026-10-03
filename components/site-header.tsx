@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Crown } from "lucide-react";
+import { Crown, Star } from "lucide-react";
 
 import { BrandLogo } from "@/components/brand-mark";
 import { GithubIcon } from "@/components/social-icons";
@@ -34,11 +34,19 @@ export function SiteHeader() {
           <Button
             size="sm"
             variant="outline"
-            className="hidden sm:inline-flex"
+            className="group/star relative hidden overflow-visible sm:inline-flex"
             render={<a href={siteConfig.links.github} target="_blank" rel="noreferrer" />}
           >
             <GithubIcon data-icon="inline-start" />
             Star on GitHub
+            {/* Floating gold star: bobs, and pops with sparkles every few seconds */}
+            <span aria-hidden className="lf-float-star pointer-events-none absolute -top-2 -right-2">
+              <Star className="lf-float-star-icon size-3.5" />
+              <span className="lf-spark lf-spark-1" />
+              <span className="lf-spark lf-spark-2" />
+              <span className="lf-spark lf-spark-3" />
+              <span className="lf-spark lf-spark-4" />
+            </span>
           </Button>
           <MobileNav />
         </div>

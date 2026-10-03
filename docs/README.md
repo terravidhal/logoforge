@@ -42,6 +42,7 @@ les prochaines étapes de la campagne. À lire en premier.
 | [07-COMPTES-ET-OUTILS.md](07-COMPTES-ET-OUTILS.md) | Quels comptes, quels CLI, où sont les jetons, quoi renouveler |
 | [08-JOURNAL.md](08-JOURNAL.md) | Historique des étapes et décisions |
 | [ETAT-DES-LIEUX.md](ETAT-DES-LIEUX.md) | **Tableau de bord** : avancement, attentes, prochaines étapes |
+| [CROISSANCE-ETOILES.md](CROISSANCE-ETOILES.md) | Plan pour les étoiles GitHub (objectif 5 000), lancement Hacker News, Reddit, newsletters — et ce qu'il ne faut jamais faire |
 | [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md) | Où candidater (Vercel OSS, Codex, Claude for OSS…) |
 
 Voir aussi `starter-kit/` (la méthode commune à tous les produits) et le `README.md` à la racine.

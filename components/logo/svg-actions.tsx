@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Check, Copy, Download } from "lucide-react";
 
 import { useToast } from "@/components/toast";
+import { starNudge } from "@/lib/star-nudge";
 import { cn } from "@/lib/utils";
 
 const iconButton =
@@ -31,7 +32,7 @@ export function CopySvgButton({
       const svg = await (await fetch(src)).text();
       await navigator.clipboard.writeText(svg.trim());
       setCopied(true);
-      toast("SVG copied", { tone: "success" });
+      toast("SVG copied", { tone: "success", ...starNudge() });
       setTimeout(() => setCopied(false), 1500);
     } catch {
       toast("Couldn't copy the SVG", { tone: "error" });

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Check, Copy } from "lucide-react";
 
 import { useToast } from "@/components/toast";
+import { starNudge } from "@/lib/star-nudge";
 import { cn } from "@/lib/utils";
 
 /** Copies `value` to the clipboard, with a check-mark beat and a toast. */
@@ -25,7 +26,7 @@ export function CopyButton({
     try {
       await navigator.clipboard.writeText(value);
       setCopied(true);
-      toast(toastMessage, { tone: "success" });
+      toast(toastMessage, { tone: "success", ...starNudge() });
       setTimeout(() => setCopied(false), 1600);
     } catch {
       toast("Couldn't copy — select the text instead", { tone: "error" });

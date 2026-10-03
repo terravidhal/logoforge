@@ -11,11 +11,12 @@ import { AlertTriangle, CheckCircle2, Info, X } from "lucide-react";
 import { useMounted } from "@/lib/use-mounted";
 
 type ToastTone = "success" | "error" | "info";
-type Toast = { id: number; message: string; hint?: string; tone: ToastTone };
+type ToastAction = { label: string; href: string };
+type Toast = { id: number; message: string; hint?: string; tone: ToastTone; action?: ToastAction };
 
 type ToastFn = (
   message: string,
-  opts?: { hint?: string; tone?: ToastTone },
+  opts?: { hint?: string; tone?: ToastTone; action?: ToastAction },
 ) => void;
 
 const ToastCtx = createContext<ToastFn>(() => {});
@@ -38,7 +39,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
     const id = Date.now() + Math.random();
     setToasts((current) => [
       ...current,
-      { id, message, hint: opts?.hint, tone: opts?.tone ?? "info" },
+      { id, message, hint: opts?.hint, tone: opts?.tone ?? "info", action: opts?.action },
     ]);
     setTimeout(
       () => setToasts((current) => current.filter((t) => t.id !== id)),
@@ -66,6 +67,16 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
                     <p className="text-sm font-medium">{t.message}</p>
                     {t.hint && (
                       <p className="mt-0.5 text-xs text-muted-foreground">{t.hint}</p>
+                    )}
+                    {t.action && (
+                      <a
+                        href={t.action.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mt-1.5 inline-flex text-xs font-medium text-foreground underline-offset-4 hover:underline"
+                      >
+                        {t.action.label}
+                      </a>
                     )}
                   </div>
                   <button

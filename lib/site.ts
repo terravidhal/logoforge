@@ -28,6 +28,7 @@ export const contactParts = { user: "vidhalelame", domain: "gmail.com" } as cons
 
 export const navLinks = [
   { label: "Logos", href: "/#logos" },
+  { label: "Categories", href: "/categories" },
   { label: "Logo cloud", href: "/cloud" },
   { label: "Docs", href: "/docs" },
   { label: "Sponsors", href: "/sponsors", crown: true },
@@ -38,6 +39,7 @@ export const footerLinks = [
     title: "Product",
     links: [
       { label: "All logos", href: "/#logos" },
+      { label: "Categories", href: "/categories" },
       { label: "Logo cloud", href: "/cloud" },
       { label: "African brands", href: "/categories/african-brands" },
       { label: "Sponsors", href: "/sponsors" },

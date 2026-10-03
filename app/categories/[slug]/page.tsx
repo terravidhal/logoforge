@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 
 import { BackButton } from "@/components/back-button";
 import { JsonLd, breadcrumbLd } from "@/components/json-ld";
-import { LogoGrid } from "@/components/logo/logo-grid";
+import { SearchableLogoGrid } from "@/components/logo/searchable-logo-grid";
 import { Breadcrumbs, PageShell } from "@/components/page-shell";
 import { Section } from "@/components/section";
 import { categoryCopy } from "@/lib/category-copy";
@@ -80,7 +80,10 @@ export default async function CategoryPage({ params }: Props) {
 
       <Section crosses={false}>
         {items.length > 0 ? (
-          <LogoGrid items={items} />
+          <SearchableLogoGrid
+            label={category.name}
+            items={items.map((l) => ({ slug: l.slug, name: l.name, variants: l.variants, aliases: l.aliases }))}
+          />
         ) : (
           <p className="px-5 py-16 text-center text-muted-foreground sm:px-8">
             Official artwork is being sourced from each brand&apos;s press kit.{" "}

@@ -2,9 +2,10 @@
 
 import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, Search, X } from "lucide-react";
+import { Search, X } from "lucide-react";
 
 import { CopySvgButton, DownloadSvgButton } from "@/components/logo/svg-actions";
+import { Pagination } from "@/components/pagination";
 import { LogoImage } from "@/components/logo/logo-image";
 import { SponsorCard } from "@/components/sponsors/sponsor-card";
 import type { Sponsor } from "@/lib/sponsors";
@@ -128,7 +129,7 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
 
   return (
     <section ref={section} id="logos" className="scroll-mt-14">
-      {/* Controls: sticky under the header */}
+      {/* Search + style: sticky under the header */}
       <div className="sticky top-14 z-20 border-b border-border/60 bg-background/90 backdrop-blur-md">
         <div className="flex flex-col gap-3 px-5 py-3 sm:flex-row sm:items-center sm:px-8">
           <label className="flex h-9 flex-1 items-center gap-2 rounded-lg border border-border bg-card px-3 focus-within:border-foreground/40">
@@ -171,25 +172,27 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
           </div>
         </div>
 
-        <div className="flex gap-1.5 overflow-x-auto px-5 pb-3 [scrollbar-width:none] sm:px-8">
-          {[{ slug: "", name: "All", count: items.length }, ...categories.filter((c) => c.count > 0)].map((c) => (
-            <button
-              key={c.slug || "all"}
-              type="button"
-              onClick={() => filter("cat", c.slug || null)}
-              aria-pressed={cat === c.slug}
-              className={cn(
-                "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-xs transition-colors",
-                cat === c.slug
-                  ? "border-foreground bg-foreground text-background"
-                  : "border-border/60 text-muted-foreground hover:border-foreground/30 hover:text-foreground",
-              )}
-            >
-              {c.name}
-              <span className="tabular-nums opacity-60">{c.count}</span>
-            </button>
-          ))}
-        </div>
+      </div>
+
+      {/* Category filters: all visible at once, wrapping onto new lines */}
+      <div className="flex flex-wrap gap-1.5 border-b border-border/60 px-5 py-3 sm:px-8">
+        {[{ slug: "", name: "All", count: items.length }, ...categories.filter((c) => c.count > 0)].map((c) => (
+          <button
+            key={c.slug || "all"}
+            type="button"
+            onClick={() => filter("cat", c.slug || null)}
+            aria-pressed={cat === c.slug}
+            className={cn(
+              "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-xs transition-colors",
+              cat === c.slug
+                ? "border-foreground bg-foreground text-background"
+                : "border-border/60 text-muted-foreground hover:border-foreground/30 hover:text-foreground",
+            )}
+          >
+            {c.name}
+            <span className="tabular-nums opacity-60">{c.count}</span>
+          </button>
+        ))}
       </div>
 
       {shown.length > 0 ? (
@@ -225,62 +228,8 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
           </a>
         </div>
       )}
-      {pages > 1 && <Pagination page={page} pages={pages} onChange={goTo} />}
+      {pages > 1 && <Pagination page={page} pages={pages} onChange={goTo} label="Logo pages" />}
     </section>
   );
 }
 
-/** Page numbers to show: always the first and last, the current one and its neighbours. */
-function pageList(page: number, pages: number): (number | "gap")[] {
-  const keep = new Set([1, pages, page - 1, page, page + 1].filter((p) => p >= 1 && p <= pages));
-  if (page <= 3) [2, 3, 4].forEach((p) => p < pages && keep.add(p));
-  if (page >= pages - 2) [pages - 3, pages - 2, pages - 1].forEach((p) => p > 1 && keep.add(p));
-  const sorted = [...keep].sort((a, b) => a - b);
-  const out: (number | "gap")[] = [];
-  sorted.forEach((p, i) => {
-    if (i > 0 && p - sorted[i - 1] > 1) out.push(p - sorted[i - 1] === 2 ? p - 1 : "gap");
-    out.push(p);
-  });
-  return out;
-}
-
-function Pagination({ page, pages, onChange }: { page: number; pages: number; onChange: (page: number) => void }) {
-  const step =
-    "inline-flex h-9 items-center gap-1 rounded-lg border border-border/60 px-3 text-sm transition-colors hover:bg-accent disabled:pointer-events-none disabled:opacity-40";
-  return (
-    <nav aria-label="Logo pages" className="flex items-center justify-center gap-1.5 border-t border-border/60 px-5 py-6 sm:px-8">
-      <button type="button" onClick={() => onChange(page - 1)} disabled={page === 1} className={step}>
-        <ChevronLeft className="size-4" />
-        <span className="max-sm:sr-only">Previous</span>
-      </button>
-      <ol className="flex items-center gap-1">
-        {pageList(page, pages).map((p, i) =>
-          p === "gap" ? (
-            <li key={`gap-${i}`} aria-hidden className="px-1 text-sm text-muted-foreground">
-              …
-            </li>
-          ) : (
-            <li key={p}>
-              <button
-                type="button"
-                onClick={() => onChange(p)}
-                aria-current={p === page ? "page" : undefined}
-                aria-label={`Page ${p}`}
-                className={cn(
-                  "inline-flex size-9 items-center justify-center rounded-lg font-mono text-sm tabular-nums transition-colors",
-                  p === page ? "bg-foreground text-background" : "text-muted-foreground hover:bg-accent hover:text-foreground",
-                )}
-              >
-                {p}
-              </button>
-            </li>
-          ),
-        )}
-      </ol>
-      <button type="button" onClick={() => onChange(page + 1)} disabled={page === pages} className={step}>
-        <span className="max-sm:sr-only">Next</span>
-        <ChevronRight className="size-4" />
-      </button>
-    </nav>
-  );
-}

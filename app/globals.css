@@ -1298,3 +1298,55 @@ html.theme-anim::view-transition-new(root) {
 @media (prefers-reduced-motion: reduce) {
   .lf-loader, .lf-loader-fill, .lf-loader-tile { animation: none; opacity: 1; clip-path: none; }
 }
+
+/* ── Floating star on "Star on GitHub" (header) ─────────────────────────────
+   A gold star bobs on the button corner; every 6s it pops (scale + spin +
+   glow) and throws four sparkles — a Duolingo-style "you did it" beat. */
+.lf-float-star {
+  display: grid;
+  place-items: center;
+  animation: lf-star-bob 2.4s ease-in-out infinite;
+}
+.lf-float-star-icon {
+  color: #f5c542;
+  fill: #f5c542;
+  filter: drop-shadow(0 0 4px rgb(245 197 66 / 0.6));
+  animation: lf-star-pop 6s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+}
+.group\/star:hover .lf-float-star-icon {
+  animation: lf-star-spin 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes lf-star-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2.5px); }
+}
+@keyframes lf-star-pop {
+  0%, 82%, 100% { transform: scale(1) rotate(0deg); filter: drop-shadow(0 0 4px rgb(245 197 66 / 0.6)); }
+  88% { transform: scale(1.45) rotate(72deg); filter: drop-shadow(0 0 10px rgb(255 224 130 / 1)); }
+  94% { transform: scale(0.95) rotate(72deg); }
+}
+@keyframes lf-star-spin {
+  from { transform: scale(1.2) rotate(0deg); }
+  to { transform: scale(1) rotate(360deg); }
+}
+.lf-spark {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 999px;
+  background: #ffe08a;
+  opacity: 0;
+  animation: lf-spark 6s ease-out infinite;
+}
+.lf-spark-1 { --sx: -9px; --sy: -7px; }
+.lf-spark-2 { --sx: 9px; --sy: -7px; }
+.lf-spark-3 { --sx: -8px; --sy: 8px; }
+.lf-spark-4 { --sx: 9px; --sy: 7px; }
+@keyframes lf-spark {
+  0%, 85% { opacity: 0; transform: translate(0, 0) scale(1); }
+  88% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.4); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf-float-star, .lf-float-star-icon, .lf-spark { animation: none; }
+}
