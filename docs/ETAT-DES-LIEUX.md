@@ -29,6 +29,7 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 |---|---|---|---|
 | PR **awesome-shadcn-ui** (20,6 k ★), section Registries | https://github.com/birobirobiro/awesome-shadcn-ui/pull/643 | Revue du mainteneur. Le check « Vercel : Authorization required » en échec est **normal** (même chose sur les PR déjà fusionnées #634, #635) | Si demande de modif : fork `D:\TERRA_F\TECH\oss-prs\awesome-shadcn-ui`, branche `add-logoforge`, commit signé, push |
 | PR **awesome-remote-mcp-servers** (Art & Design) | https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1034 — dépôt étoilé (obligatoire), CI ✅ (`endpoint-ok`, `has-connector`) | Revue du mainteneur | Fork `D:\TERRA_F\TECH\oss-prs\awesome-remote-mcp-servers`, branche `add-logoforge` |
+| **Lancement Hacker News (« Show HN »)** | Compte HN `terravidhal` créé le **2026-10-03** (karma 1, nom « vert » de nouveau compte) | Laisser vieillir le compte **2–3 semaines** en participant sincèrement (lire, voter, commenter) ; aucun lien vers nos projets avant le jour J | **Lancement visé : mardi 20 ou mercredi 21 octobre 2026, vers 14 h 30 (Paris)**, coordonné avec Reddit / X / LinkedIn / Product Hunt — voir [CROISSANCE-ETOILES.md](CROISSANCE-ETOILES.md). Textes de lancement : **à préparer plus tard** (pas encore) |
 | **Codex for Open Source** (OpenAI) | Formulaire https://openai.com/form/codex-for-oss/ — envoyé le 2026-10-02 (réponses gardées dans [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md#codex--réponses-envoyées)) | Email d'OpenAI **seulement si retenu** (examen au fil de l'eau) | Si accepté : lire leurs conditions → si la mention publique est autorisée, ajouter la carte ♡ OSS dans `lib/sponsors.ts` (`badge: "oss"`) |
 | **Search Console** — sitemap | Propriété `terravidhal.me` ou `https://logoforge.terravidhal.me/` → Sitemaps | Passage à « Opération effectuée » (quelques heures à 2 jours) | Si toujours en erreur après 48 h : « Tester l'URL en direct » sur le sitemap, puis supprimer / renvoyer |
 
@@ -39,6 +40,8 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 - [x] Post LinkedIn « Introducing Logoforge » rédigé (texte dans la conversation du 2026-09-30 ; vidéo à joindre)
 - [x] Backlink **Blockforge** → Logoforge : pied de page de toutes les pages + page `/blocks/logos` (commit `74216bd`, en production)
 - [x] Backlink **ui.shadcn.com** (annuaire officiel)
+- [x] **README du dépôt public refait** (2026-10-03) : logo, commande, badges, capture, GIF du builder, appels ⭐ ; **15 topics GitHub** ajoutés ; description « 971 brand logos… »
+- [ ] **Image de partage du dépôt** à déposer par Vidhal : `captures/github-social-preview.png` (1280×640) → github.com/terravidhal/logoforge/settings → *Social preview*
 - [x] PR awesome-shadcn-ui ouverte (#643)
 - [x] Fiche **Glama** approuvée (note A) et **revendiquée** (« Ownership verified », fichier `public/.well-known/glama.json` à garder) + PR **awesome-remote-mcp-servers** ouverte (#1034)
 
