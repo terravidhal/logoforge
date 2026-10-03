@@ -25,6 +25,7 @@
 | 2026-10-02 | PR awesome-shadcn-ui ouverte : https://github.com/birobirobiro/awesome-shadcn-ui/pull/643 |
 | 2026-10-02 | Backlinks Blockforge → Logoforge (pied de page + `/blocks/logos`), en production |
 | 2026-10-02 | Candidature **Codex for Open Source** envoyée (réponses dans `PROGRAMMES-OPEN-SOURCE.md`) |
+| 2026-10-03 | Connecteur **Glama** approuvé (`me.terravidhal.logoforge/logoforge`, note A) ; PR awesome-remote-mcp-servers ouverte : https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1034 |
 
 ## Décisions à retenir
 

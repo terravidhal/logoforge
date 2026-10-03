@@ -2,7 +2,7 @@
 
 > **Le tableau de bord du projet** : où on en est, ce qui attend, ce qui reste à faire.
 > À mettre à jour à chaque étape (date en haut, cocher, déplacer).
-> Dernière mise à jour : **2026-10-02**.
+> Dernière mise à jour : **2026-10-03**.
 > Détails techniques : [README.md](README.md) (carte de la doc) · historique : [08-JOURNAL.md](08-JOURNAL.md).
 
 ## En un coup d'œil
@@ -28,7 +28,8 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 | Quoi | Lien / où | Ce qu'on attend | Ensuite |
 |---|---|---|---|
 | PR **awesome-shadcn-ui** (20,6 k ★), section Registries | https://github.com/birobirobiro/awesome-shadcn-ui/pull/643 | Revue du mainteneur. Le check « Vercel : Authorization required » en échec est **normal** (même chose sur les PR déjà fusionnées #634, #635) | Si demande de modif : fork `D:\TERRA_F\TECH\oss-prs\awesome-shadcn-ui`, branche `add-logoforge`, commit signé, push |
-| Fiche **Glama** (connecteur MCP public) | Soumise via glama.ai/mcp/connectors — email « pending review » reçu | Validation par Glama (email) | **Donner l'adresse de la fiche** → PR `punkpeye/awesome-remote-mcp-servers` (format 3 lignes + badge Glama + 🔓). Optionnel : revendiquer la fiche (GitHub, fichier HTTP ou DNS) |
+| PR **awesome-remote-mcp-servers** (Art & Design) | https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1034 — dépôt étoilé (obligatoire), CI ✅ (`endpoint-ok`, `has-connector`) | Revue du mainteneur | Fork `D:\TERRA_F\TECH\oss-prswesome-remote-mcp-servers`, branche `add-logoforge` |
+| **Revendication de la fiche Glama** | https://glama.ai/mcp/connectors/me.terravidhal.logoforge/logoforge (✅ approuvée le 2026-10-03, statut *Healthy*, note TDQS **A** 3,7/5) | Vidhal lance « Claim » (connexion Glama) et transmet la méthode : fichier HTTP (ajouté au site) ou TXT DNS (Hostinger CLI) — à **laisser en place** | Statistiques, vignettes, contrôles de santé |
 | **Codex for Open Source** (OpenAI) | Formulaire https://openai.com/form/codex-for-oss/ — envoyé le 2026-10-02 (réponses gardées dans [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md#codex--réponses-envoyées)) | Email d'OpenAI **seulement si retenu** (examen au fil de l'eau) | Si accepté : lire leurs conditions → si la mention publique est autorisée, ajouter la carte ♡ OSS dans `lib/sponsors.ts` (`badge: "oss"`) |
 | **Search Console** — sitemap | Propriété `terravidhal.me` ou `https://logoforge.terravidhal.me/` → Sitemaps | Passage à « Opération effectuée » (quelques heures à 2 jours) | Si toujours en erreur après 48 h : « Tester l'URL en direct » sur le sitemap, puis supprimer / renvoyer |
 
@@ -40,6 +41,7 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 - [x] Backlink **Blockforge** → Logoforge : pied de page de toutes les pages + page `/blocks/logos` (commit `74216bd`, en production)
 - [x] Backlink **ui.shadcn.com** (annuaire officiel)
 - [x] PR awesome-shadcn-ui ouverte (#643)
+- [x] Fiche **Glama** approuvée (connecteur MCP public, note A) + PR **awesome-remote-mcp-servers** ouverte (#1034)
 
 ### À faire — prochaines étapes proposées
 | # | Action | Qui | Notes |
@@ -51,7 +53,6 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 | 5 | **Article dev.to / Hashnode** : « How I built a 909-logo shadcn registry with African brands » | moi (rédaction) / toi (publication) | |
 | 6 | **Reddit** : r/reactjs, r/nextjs, r/webdev, r/shadcn — un sub à la fois, en demandant des retours | moi (textes) / toi | Respecter les règles d'autopromotion de chaque sub |
 | 7 | PR **awesome-svg** (willianjusten, 4,7 k ★) | moi, avec ton accord | Ensuite, plus tard : awesome-react, awesome-nextjs (plus sélectives) |
-| 8 | PR **awesome-remote-mcp-servers** | moi, avec ton accord | Bloquée par la validation Glama |
 | 9 | **Bing Webmaster Tools** : importer depuis Search Console | toi | 1 clic ; alimente aussi DuckDuckGo et ChatGPT Search |
 
 ## ⬜ Autres sujets ouverts
