@@ -26,6 +26,7 @@
 | 2026-10-02 | Backlinks Blockforge → Logoforge (pied de page + `/blocks/logos`), en production |
 | 2026-10-02 | Candidature **Codex for Open Source** envoyée (réponses dans `PROGRAMMES-OPEN-SOURCE.md`) |
 | 2026-10-03 | Connecteur **Glama** approuvé (`me.terravidhal.logoforge/logoforge`, note A) ; PR awesome-remote-mcp-servers ouverte : https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1034 |
+| 2026-10-03 | Fiche Glama **revendiquée** (« Ownership verified ») via `/.well-known/glama.json` |
 
 ## Décisions à retenir
 
