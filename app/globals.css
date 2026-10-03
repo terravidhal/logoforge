@@ -1266,3 +1266,35 @@ html.theme-anim::view-transition-new(root) {
 .tok-type { color: var(--tok-type); }
 .tok-flag { color: var(--tok-flag); }
 .tok-punct { color: var(--tok-punct); }
+
+/* ── Logo loader (components/logo/logo-loader.tsx) ───────────────────────────
+   The solid mark: the L fills from the bottom, the tile drops onto −8°.
+   Fades in after 250ms so fast connections never see it flash. */
+.lf-loader {
+  opacity: 0;
+  animation: lf-loader-in 0.3s ease-out 0.25s forwards;
+}
+@keyframes lf-loader-in {
+  to { opacity: 1; }
+}
+.lf-loader-fill {
+  clip-path: inset(100% 0 0 0);
+  animation: lf-loader-fill 1.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+@keyframes lf-loader-fill {
+  0% { clip-path: inset(100% 0 0 0); }
+  50%, 100% { clip-path: inset(0 0 0 0); }
+}
+.lf-loader-tile {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: lf-loader-tile 1.4s ease-out infinite;
+}
+@keyframes lf-loader-tile {
+  0%, 45% { opacity: 0; transform: translateY(-3px) rotate(18deg); }
+  70% { opacity: 1; transform: translateY(0.4px) rotate(-6deg); }
+  85%, 100% { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf-loader, .lf-loader-fill, .lf-loader-tile { animation: none; opacity: 1; clip-path: none; }
+}

@@ -100,10 +100,15 @@ export const mcpHandler = createMcpHandler(
 
     server.tool(
       "get_logo_svg",
-      "Get the raw SVG markup of a logo variant (icon, icon-dark, icon-mono, wordmark, wordmark-dark).",
+      "Get the raw, optimized SVG markup of one logo variant, ready to paste inline in HTML, JSX, Vue or Svelte, or to save as a .svg file. Use it for non-React stacks or a single file; for React prefer get_logo_component. Call get_logo first to see which variants a logo has: unavailable variants return an error listing the available ones.",
       {
-        slug: z.string(),
-        variant: z.enum(VARIANTS).optional().describe("Defaults to icon"),
+        slug: z.string().describe("Logo slug from search_logos, e.g. stripe"),
+        variant: z
+          .enum(VARIANTS)
+          .optional()
+          .describe(
+            "icon (brand colors, default) · icon-dark (for dark backgrounds) · icon-mono (single color, currentColor) · wordmark / wordmark-dark (full lockup with the name)",
+          ),
       },
       async ({ slug, variant }) => {
         const logo = getLogo(slug);

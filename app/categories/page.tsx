@@ -36,7 +36,7 @@ export default function CategoriesPage() {
                 <Link href={`/categories/${c.slug}`} className="flex h-full flex-col gap-4 bg-background p-6 transition-colors hover:bg-card">
                   <div className="flex h-8 items-center gap-3">
                     {preview.map((l) => (
-                      <LogoImage key={l.slug} slug={l.slug} name={l.name} variants={l.variants} className="max-h-7 max-w-7 object-contain" />
+                      <LogoImage key={l.slug} slug={l.slug} name={l.name} variants={l.variants} className="max-h-7 max-w-7 object-contain" loaderClassName="size-5" />
                     ))}
                   </div>
                   <div>

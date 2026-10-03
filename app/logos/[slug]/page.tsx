@@ -251,7 +251,7 @@ export default async function LogoPage({ params }: Props) {
                   className="flex aspect-[4/3] flex-col items-center justify-center gap-2.5 bg-background p-3 text-xs text-muted-foreground transition-colors hover:bg-card hover:text-foreground"
                 >
                   <span className="flex size-10 items-center justify-center">
-                    <LogoImage slug={r.slug} name={r.name} variants={r.variants} className="max-h-10 max-w-10 object-contain" />
+                    <LogoImage slug={r.slug} name={r.name} variants={r.variants} className="max-h-10 max-w-10 object-contain" loaderClassName="size-6" />
                   </span>
                   <span className="line-clamp-1">{r.name}</span>
                 </Link>

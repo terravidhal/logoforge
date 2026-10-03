@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Search } from "lucide-react";
 
 import { CopyButton } from "@/components/copy-button";
+import { AmbientGlow } from "@/components/landing/ambient-glow";
 import { LogoGlyph } from "@/components/logo-glyph";
 import { Cross } from "@/components/section";
 import { Button } from "@/components/ui/button";
@@ -51,6 +52,7 @@ function WallCell({ cell, logo, index }: { cell: string; logo: LandingLogo; inde
           "--d": `${0.25 + (index % 12) * 0.045}s`,
         } as React.CSSProperties
       }
+      data-glowable={lit || detached ? undefined : ""}
       className={cn(
         "lf-tile group/cell relative flex items-center justify-center",
         detached && "z-10",
@@ -64,7 +66,7 @@ function WallCell({ cell, logo, index }: { cell: string; logo: LandingLogo; inde
             ? "size-[84px] -translate-y-3 translate-x-2 -rotate-8 rounded-xl border border-foreground/20 bg-background text-(--brand) shadow-[0_24px_48px_-20px_color-mix(in_oklab,var(--foreground)_45%,transparent)]"
             : lit
               ? "text-(--brand)"
-              : "text-muted-foreground/45 hover:bg-foreground/[0.03] hover:text-(--brand)",
+              : "text-muted-foreground/45 duration-700 hover:bg-foreground/[0.03] hover:text-(--brand) hover:duration-300 group-data-glow/cell:bg-foreground/[0.03] group-data-glow/cell:text-(--brand)",
         )}
       >
         <LogoGlyph logo={logo} className={detached ? "size-9" : "size-7"} />
@@ -83,6 +85,7 @@ function LogoWall() {
       {cells.map((cell, index) => (
         <WallCell key={cell} cell={cell} index={index} logo={heroLogos[index % heroLogos.length]} />
       ))}
+      <AmbientGlow />
     </div>
   );
 }
@@ -188,16 +191,18 @@ export function Hero() {
         {heroLogos.slice(0, 16).map((logo, i) => (
           <div
             key={logo.slug}
+            data-glowable={i % 5 === 1 ? undefined : ""}
             style={{ "--brand": displayColor(logo.hex) } as React.CSSProperties}
             className={cn(
-              "flex aspect-square items-center justify-center border-border/60 not-last:border-r",
+              "flex aspect-square items-center justify-center border-border/60 transition-colors duration-700 not-last:border-r",
               i >= 12 && "hidden sm:flex",
-              i % 5 === 1 ? "text-(--brand)" : "text-muted-foreground/50",
+              i % 5 === 1 ? "text-(--brand)" : "text-muted-foreground/50 data-glow:text-(--brand)",
             )}
           >
             <LogoGlyph logo={logo} className="size-6" />
           </div>
         ))}
+        <AmbientGlow every={1500} max={2} />
       </div>
     </section>
   );

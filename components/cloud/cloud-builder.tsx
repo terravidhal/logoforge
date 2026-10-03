@@ -204,7 +204,7 @@ export function CloudBuilder({
                 )}
                 <GripVertical aria-hidden className="size-3.5 shrink-0 text-muted-foreground" />
                 <span className="flex size-5 items-center justify-center">
-                  <LogoImage slug={logo.slug} name={logo.name} variants={logo.variants} className="pointer-events-none max-h-5 max-w-5 object-contain" />
+                  <LogoImage slug={logo.slug} name={logo.name} variants={logo.variants} className="pointer-events-none max-h-5 max-w-5 object-contain" loaderClassName="size-4" />
                 </span>
                 <span className="min-w-0 flex-1 truncate text-sm">{logo.name}</span>
                 <button type="button" onClick={() => move(i, -1)} disabled={i === 0} aria-label={`Move ${logo.name} up`} className="rounded p-1 text-muted-foreground hover:text-foreground disabled:opacity-30">
@@ -253,7 +253,7 @@ export function CloudBuilder({
                       on ? "border-foreground bg-accent" : "border-transparent hover:bg-accent",
                     )}
                   >
-                    <LogoImage slug={logo.slug} name={logo.name} variants={logo.variants} className="pointer-events-none max-h-6 max-w-6 object-contain" />
+                    <LogoImage slug={logo.slug} name={logo.name} variants={logo.variants} className="pointer-events-none max-h-6 max-w-6 object-contain" loaderClassName="size-4" />
                     {!on && !full && <Plus className="absolute right-0.5 bottom-0.5 size-2.5 text-muted-foreground" />}
                   </button>
                 </li>
