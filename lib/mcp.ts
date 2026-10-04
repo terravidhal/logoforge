@@ -47,6 +47,13 @@ function summary(slug: string) {
 
 const VARIANTS = ["icon", "icon-dark", "icon-mono", "wordmark", "wordmark-dark"] as const;
 
+/**
+ * Every tool only reads the bundled catalog: nothing is written, the same call
+ * returns the same result, and no outside service is reached. Declaring it lets
+ * MCP clients (Claude, ChatGPT) and trust indexes treat the tools as safe reads.
+ */
+const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
+
 /** Logoforge MCP server — reachable at /mcp (streamable HTTP). Read-only, no auth. */
 export const mcpHandler = createMcpHandler(
   (server) => {
@@ -58,6 +65,7 @@ export const mcpHandler = createMcpHandler(
         category: z.string().optional().describe("Category slug from list_categories, e.g. ai"),
         limit: z.number().int().min(1).max(50).optional(),
       },
+      READ_ONLY,
       async ({ query, category, limit }) => {
         const items = category ? catalog().filter((i) => i.categories.includes(category)) : catalog();
         const hits = searchCatalog(items, query).slice(0, limit ?? 10);
@@ -72,6 +80,7 @@ export const mcpHandler = createMcpHandler(
       "list_categories",
       "List logo categories with how many logos each holds.",
       {},
+      READ_ONLY,
       async () => text(categories.filter((c) => c.count > 0).map(({ slug, name, count }) => ({ slug, name, count }))),
     );
 
@@ -79,6 +88,7 @@ export const mcpHandler = createMcpHandler(
       "get_logo",
       "Get one logo's details: variants, brand color, SVG URLs, React component name, usage and the shadcn install command.",
       { slug: z.string().describe("Logo slug, e.g. stripe") },
+      READ_ONLY,
       async ({ slug }) => {
         const logo = getLogo(slug);
         if (!logo) return text(`Unknown logo "${slug}". Use search_logos first.`);
@@ -110,6 +120,7 @@ export const mcpHandler = createMcpHandler(
             "icon (brand colors, default) · icon-dark (for dark backgrounds) · icon-mono (single color, currentColor) · wordmark / wordmark-dark (full lockup with the name)",
           ),
       },
+      READ_ONLY,
       async ({ slug, variant }) => {
         const logo = getLogo(slug);
         if (!logo) return text(`Unknown logo "${slug}". Use search_logos first.`);
@@ -133,6 +144,7 @@ export const mcpHandler = createMcpHandler(
         names: z.boolean().optional().describe("Show brand names next to logos"),
         heading: z.string().max(80).optional().describe(`Defaults to "${DEFAULT_HEADING}"; "" for none`),
       },
+      READ_ONLY,
       async ({ logos: slugs, layout, style, names, heading }) => {
         const unknown = slugs.filter((s) => !getLogo(s));
         if (unknown.length) return text(`Unknown logos: ${unknown.join(", ")}. Use search_logos to find slugs.`);
@@ -161,6 +173,7 @@ export const mcpHandler = createMcpHandler(
       "get_logo_component",
       "Get the full TypeScript source of a logo's React component (what `shadcn add @logoforge/<slug>` installs into components/logos/<slug>.tsx).",
       { slug: z.string() },
+      READ_ONLY,
       async ({ slug }) => {
         if (!getLogo(slug)) return text(`Unknown logo "${slug}". Use search_logos first.`);
         return text(await readComponentSource(slug));
