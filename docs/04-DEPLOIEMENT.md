@@ -3,7 +3,7 @@
 ## Vue d'ensemble
 
 ```
-ton PC ──vercel deploy --prod──► Vercel (projet logoforge-site, équipe terravidhals-projects, Hobby)
+ton PC ──git push (main)──► GitHub ──► Vercel (projet logoforge-site, équipe terravidhals-projects, Hobby)
                                      │
                      logoforge.terravidhal.me  ◄── CNAME chez Hostinger (zone terravidhal.me)
 ```
@@ -19,21 +19,23 @@ ton PC ──vercel deploy --prod──► Vercel (projet logoforge-site, équip
 
 ## Mettre en production
 
-Le déploiement automatique depuis `main` est **désactivé** (`vercel.json` →
-`git.deploymentEnabled.main = false`). On déploie à la main, depuis la racine du projet :
+**Chaque push sur `main` met le site en production automatiquement** (depuis le 6 octobre 2026 :
+`vercel.json`, qui désactivait ce déploiement, a été supprimé à la demande de Vidhal — règle valable
+pour tous ses projets). Les autres branches créent des aperçus automatiques.
 
 ```bash
 npm run build            # d'abord vérifier en local
-vercel deploy            # optionnel : un APERÇU protégé (visible seulement connecté à Vercel)
-vercel deploy --prod     # PRODUCTION
+git push                 # main → production (build Vercel ~2-3 min)
+vercel ls                # suivre l'état du déploiement
 ```
 
-Le CLI envoie les fichiers locaux (y compris `logos-data/` tel qu'il est sur ton disque), sauf ce
-que liste `.vercelignore` (`captures`, `.cache`, `public/logos`, `logos-data/.cache`,
-`logos-data/node_modules`, `logos-data/reports`, `starter-kit`, `docs`).
+Le build Vercel clone le dépôt et son sous-module public `logos-data`
+(`terravidhal/logoforge`) : un nouveau logo doit donc être **poussé dans le sous-module** avant le
+push du dépôt principal.
 
-**Passer en déploiement automatique** (chaque push sur `main` = production) : supprimer
-`vercel.json`, committer, pousser. Les autres branches créent déjà des aperçus automatiques.
+`vercel deploy --prod` reste possible en secours : il envoie alors les fichiers locaux, sauf ce que
+liste `.vercelignore` (`captures`, `.cache`, `public/logos`, `logos-data/.cache`,
+`logos-data/node_modules`, `logos-data/reports`, `starter-kit`, `docs`).
 
 ## Vérifier après un déploiement
 

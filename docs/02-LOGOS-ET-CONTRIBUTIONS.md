@@ -103,9 +103,8 @@ git add logos-data
 git commit -m "Update logos"
 git push
 
-# 3. vérifier puis déployer
+# 3. vérifier : le push sur main (étape 2) met en production automatiquement
 npm run build
-vercel deploy --prod
 ```
 
 Les pages logo étant générées au build, **un nouveau logo n'apparaît qu'après un redéploiement**.
