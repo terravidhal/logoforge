@@ -8,6 +8,7 @@ import { Hero } from "@/components/landing/hero";
 import { LogoMarquee } from "@/components/landing/logo-marquee";
 import { McpOrbit } from "@/components/landing/mcp-orbit";
 import { ShipWays } from "@/components/landing/ship-ways";
+import { Shoutouts } from "@/components/landing/shoutouts";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { faqs } from "@/lib/faqs";
@@ -29,6 +30,7 @@ export default function Home() {
           <Hero />
           <LogoMarquee />
           <Gallery items={catalog()} categories={categories} sponsors={activeSponsors()} />
+          <Shoutouts />
           <ShipWays />
           <CloudTeaser />
           <McpOrbit />
