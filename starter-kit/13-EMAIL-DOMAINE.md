@@ -10,12 +10,15 @@ quelqu'un écrit à vidhal@terravidhal.me ──► ImprovMX (MX du domaine) ─
 tu réponds dans Gmail « en tant que » vidhal@terravidhal.me ──► SMTP Resend ──► le destinataire   (étape 2, plus tard)
 ```
 
-## Étape 1 — Recevoir (ImprovMX, gratuit) ✅ DNS fait le 2026-10-07
+## Étape 1 — Recevoir (ImprovMX, gratuit) ✅ active le 2026-10-07
 
 **Offre gratuite ImprovMX** : 1 domaine, 25 adresses, 500 e-mails transférés / jour, sans carte bancaire.
 Elle ne fait que **recevoir** (l'envoi SMTP d'ImprovMX est payant — on ne l'utilise pas, on passe par Resend).
 
-### Ce que Terra fait (une fois)
+### Fait le 2026-10-07 — compte ImprovMX de `vidhalelame@gmail.com`, domaine **Active** (MX + SPF validés)
+Alias : `vidhal@terravidhal.me` et `*@terravidhal.me` (attrape-tout) → `vidhalelame@gmail.com`.
+
+Pour refaire sur un autre domaine :
 1. Créer un compte sur https://improvmx.com avec son Gmail.
 2. Ajouter le domaine **`terravidhal.me`**.
 3. Créer l'adresse (alias) **`vidhal`** → transférée vers le Gmail. (Option : un alias `*` attrape-tout.)
