@@ -26,6 +26,12 @@ Pour refaire sur un autre domaine :
 5. Test : depuis une autre adresse, écrire à `vidhal@terravidhal.me` → le message arrive dans Gmail
    (regarder aussi les spams la 1re fois).
 
+### Gmail : éviter le dossier Spam (à faire une fois)
+Les 1ers e-mails transférés arrivent souvent en **spam** (Gmail se méfie des transferts) — constaté au test du 2026-10-07.
+1. Sur le message : **Signaler comme non-spam**.
+2. Filtre : recherche avancée → **À** : `@terravidhal.me` → *Créer un filtre* → cocher **Ne jamais envoyer dans le
+   dossier Spam** (option : *Appliquer le libellé* `terravidhal.me`) → *Créer un filtre*.
+
 ### Ce qui a été fait dans le DNS (Hostinger, CLI, avant/après comparés)
 | Nom | Type | Valeur | Rôle |
 |---|---|---|---|
