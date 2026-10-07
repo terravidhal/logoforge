@@ -6,3 +6,8 @@
 /logos-data/reports
 /starter-kit
 /docs
+
+.next-e2e
+test-results
+playwright-report
+e2e

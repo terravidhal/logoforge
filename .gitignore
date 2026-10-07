@@ -56,3 +56,8 @@ next-env.d.ts
 
 # logo SVGs copied from logos-data at dev/build time
 /public/logos/
+
+# tests
+/.next-e2e/
+/test-results/
+/playwright-report/

@@ -11,7 +11,10 @@
     "lint": "eslint",
     "logos:import": "tsx logos-data/scripts/import.ts",
     "logos:check": "tsx logos-data/scripts/check.ts",
-    "logos:analyze": "tsx logos-data/scripts/analyze.ts"
+    "logos:analyze": "tsx logos-data/scripts/analyze.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
@@ -33,10 +36,11 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
+    "@playwright/test": "^1.63.0",
     "@svgr/core": "^8.1.0",
     "@svgr/plugin-jsx": "^8.1.0",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^22.20.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
@@ -45,6 +49,7 @@
     "svgo": "^4.1.0",
     "tailwindcss": "^4",
     "tsx": "^4.23.15",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^5.0.3"
   }
 }

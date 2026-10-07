@@ -41,6 +41,7 @@ les prochaines étapes de la campagne. À lire en premier.
 | [06-SPONSORS.md](06-SPONSORS.md) | Comment vendre et ajouter un emplacement sponsor / une carte OSS |
 | [07-COMPTES-ET-OUTILS.md](07-COMPTES-ET-OUTILS.md) | Quels comptes, quels CLI, où sont les jetons, quoi renouveler |
 | [08-JOURNAL.md](08-JOURNAL.md) | Historique des étapes et décisions |
+| [09-TESTS.md](09-TESTS.md) | Les tests unitaires et de bout en bout : quoi, comment les lancer, que faire s'ils échouent |
 | [ETAT-DES-LIEUX.md](ETAT-DES-LIEUX.md) | **Tableau de bord** : avancement, attentes, prochaines étapes |
 | [CROISSANCE-ETOILES.md](CROISSANCE-ETOILES.md) | Plan pour les étoiles GitHub (objectif 5 000), lancement Hacker News, Reddit, newsletters — et ce qu'il ne faut jamais faire |
 | [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md) | Où candidater (Vercel OSS, Codex, Claude for OSS…) |
@@ -52,12 +53,12 @@ Voir aussi `starter-kit/` (la méthode commune à tous les produits) et le `READ
 ```bash
 npm run dev                      # site en local → http://localhost:3000
 npx tsc --noEmit && npm run lint # vérifier le code
+npm test && npm run e2e          # tests unitaires puis de bout en bout (avant chaque push)
 npm run build                    # build complet (3 682 pages)
 
 cd logos-data && npm run import && npm run check   # régénérer / valider les logos
 
-vercel deploy                    # aperçu protégé
-vercel deploy --prod             # PRODUCTION (seulement quand c'est décidé)
+git push                         # main → PRODUCTION automatiquement (depuis le 2026-10-06)
 ```
 
 ## Les règles qui ne bougent pas

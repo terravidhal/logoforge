@@ -2,7 +2,7 @@
 
 > **Le tableau de bord du projet** : où on en est, ce qui attend, ce qui reste à faire.
 > À mettre à jour à chaque étape (date en haut, cocher, déplacer).
-> Dernière mise à jour : **2026-10-03**.
+> Dernière mise à jour : **2026-10-07**.
 > Détails techniques : [README.md](README.md) (carte de la doc) · historique : [08-JOURNAL.md](08-JOURNAL.md).
 
 ## En un coup d'œil
@@ -17,6 +17,8 @@
 | Mesure d'audience | ✅ Vercel Web Analytics actif (Hobby : 50 000 événements/mois, jamais facturé) |
 | Vidéo promo | ✅ `videos/logoforge-promo-16x9.mp4` (49 s, 21 Mo) + `logoforge-promo-x.mp4` (9,9 Mo) |
 | Campagne | 🟡 Démarrée : backlinks en cours, posts à publier — plan complet dans [CROISSANCE-ETOILES.md](CROISSANCE-ETOILES.md) (objectif 5 000 ⭐, lancement Hacker News) |
+| Tests | ✅ **42 unitaires + 20 de bout en bout** (2026-10-07) — [09-TESTS.md](09-TESTS.md) |
+| Quota Vercel | 🟡 75 % des 1 M requêtes CDN atteints le 2026-10-07 (pic Logoforge) → logos servis par **jsDelivr** + cache 7 jours ; surveiller la page Usage. Hobby = usage **non commercial** : passer en Pro quand Certifstudio / les sponsors rapportent |
 | Candidatures OSS | 🟡 **Codex for Open Source envoyée** (2026-10-02) · Vercel OSS fermé (attendre la cohorte) · Claude for OSS plus tard |
 
 Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cours · ⬜ à faire
@@ -111,5 +113,6 @@ Une marque à la fois, uniquement si la marque publie un **SVG officiel** (jamai
 | Forks pour les PR externes | `D:\TERRA_F\TECH\oss-prs\` (awesome-shadcn-ui) · `D:\TERRA_F\TECH\ssass_avc_fable\ui` (shadcn) |
 | Vidéos | `D:\TERRA_F\TECH\sass_logo\videos\` (jamais commitées) |
 | Rig vidéo | `D:\TERRA_F\TECH\sass_logo\motion\` (`python gen_vo.py`, puis rendu Remotion) |
-| Mise en production | `vercel deploy --prod` (pas d'auto-déploiement depuis `main`) — [04-DEPLOIEMENT.md](04-DEPLOIEMENT.md) |
+| Mise en production | `git push` sur `main` = production automatique (depuis le 2026-10-06) — [04-DEPLOIEMENT.md](04-DEPLOIEMENT.md) |
+| Tests | `npm test` (42 unitaires) · `npm run e2e` (20 de bout en bout) — [09-TESTS.md](09-TESTS.md) |
 | Comptes, CLI, jetons | [07-COMPTES-ET-OUTILS.md](07-COMPTES-ET-OUTILS.md) |

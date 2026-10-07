@@ -49,6 +49,8 @@ async function logosCdn(): Promise<string> {
 
 export default async function config(): Promise<NextConfig> {
   return {
+    // e2e tests build into their own folder, so they never clobber a dev or production build
+    distDir: process.env.E2E_DIST_DIR || ".next",
     env: { NEXT_PUBLIC_LOGOS_CDN: await logosCdn() },
     // The MCP server reads any logo's SVG or component source at request time
     // (everything else is prerendered): ship those files with its function.
