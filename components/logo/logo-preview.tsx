@@ -5,6 +5,7 @@ import { useState } from "react";
 import { CopySvgButton, DownloadSvgButton } from "@/components/logo/svg-actions";
 import type { Variant } from "@/lib/logos";
 import { cn } from "@/lib/utils";
+import { logoSrc } from "@/lib/logo-src";
 
 type Bg = "light" | "dark" | "grid";
 
@@ -35,7 +36,9 @@ export function LogoPreview({
 
   const darkFile = `${variant}-dark` as Variant;
   const file = bg === "dark" && variants.includes(darkFile) ? darkFile : variant;
-  const src = `/logos/${slug}/${file}.svg`;
+  const src = logoSrc(slug, file);
+  // Buttons keep the same-origin file: a cross-origin link ignores `download`.
+  const localSrc = `/logos/${slug}/${file}.svg`;
   const invertMono = variant === "icon-mono" && bg === "dark";
 
   return (
@@ -60,8 +63,8 @@ export function LogoPreview({
           )}
         />
         <div className="absolute top-3 right-3 flex gap-1 rounded-lg border border-border/60 bg-background/90 p-0.5 backdrop-blur">
-          <CopySvgButton src={src} label={`Copy ${file}.svg`} />
-          <DownloadSvgButton src={src} filename={`${slug}-${file}.svg`} />
+          <CopySvgButton src={localSrc} label={`Copy ${file}.svg`} />
+          <DownloadSvgButton src={localSrc} filename={`${slug}-${file}.svg`} />
         </div>
       </div>
 

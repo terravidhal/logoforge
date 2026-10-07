@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 import { Section } from "@/components/section";
 import { logosInCategory } from "@/lib/logos";
+import { logoSrc } from "@/lib/logo-src";
 
 /** Still waiting for an official vector (their sites only ship PNGs). */
 const PENDING = ["Wave", "Jumia", "Safaricom"];
@@ -15,10 +16,10 @@ function BandLogo({ slug, name, dark }: { slug: string; name: string; dark: bool
   return (
     <>
       {/* eslint-disable-next-line @next/next/no-img-element -- SVG */}
-      <img src={`/logos/${slug}/icon.svg`} alt={name} loading="lazy" className="hidden max-h-9 max-w-[75%] object-contain dark:block" />
+      <img src={logoSrc(slug, "icon")} alt={name} loading="lazy" className="hidden max-h-9 max-w-[75%] object-contain dark:block" />
       {/* eslint-disable-next-line @next/next/no-img-element -- SVG */}
       <img
-        src={`/logos/${slug}/${dark ? "icon-dark" : "icon"}.svg`}
+        src={logoSrc(slug, dark ? "icon-dark" : "icon")}
         alt=""
         aria-hidden
         loading="lazy"

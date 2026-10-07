@@ -1,3 +1,6 @@
+import { execSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+
 import type { NextConfig } from "next";
 
 /**
@@ -8,19 +11,56 @@ import type { NextConfig } from "next";
  */
 const cachedForAWeek = [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }];
 
-const nextConfig: NextConfig = {
-  // The MCP server reads any logo's SVG or component source at request time
-  // (everything else is prerendered): ship those files with its function.
-  outputFileTracingIncludes: {
-    "/mcp": ["./logos-data/logos/**/*.svg", "./logos-data/components/**/*.tsx"],
-  },
-  async headers() {
-    return [
-      { source: "/logos/:slug/:file.svg", headers: cachedForAWeek },
-      { source: "/sponsors/:path*", headers: cachedForAWeek },
-      { source: "/shoutouts/:path*", headers: cachedForAWeek },
-    ];
-  },
-};
+/** The commit of the logos-data submodule, however the checkout exposes it. */
+function logosCommit(): string | undefined {
+  const attempts = [
+    () => execSync("git -C logos-data rev-parse HEAD", { stdio: ["ignore", "pipe", "ignore"] }).toString(),
+    () => execSync("git ls-tree HEAD logos-data", { stdio: ["ignore", "pipe", "ignore"] }).toString().split(/\s+/)[2],
+    () => readFileSync(".git/modules/logos-data/HEAD", "utf8"),
+  ];
+  for (const attempt of attempts) {
+    try {
+      const sha = attempt()?.trim();
+      if (sha && /^[0-9a-f]{40}$/.test(sha)) return sha;
+    } catch {}
+  }
+  return undefined;
+}
 
-export default nextConfig;
+/**
+ * Production builds display logos from jsDelivr (see lib/logo-src.ts), but only once a real file
+ * of that exact commit answers — a commit not pushed to the public repo keeps the local files.
+ */
+async function logosCdn(): Promise<string> {
+  if (process.env.NODE_ENV !== "production" || process.env.LOGOS_CDN === "off") return "";
+  const sha = logosCommit();
+  if (!sha) return "";
+  const base = `https://cdn.jsdelivr.net/gh/terravidhal/logoforge@${sha}/logos`;
+  try {
+    const res = await fetch(`${base}/stripe/icon.svg`, { method: "HEAD", signal: AbortSignal.timeout(8000) });
+    if (res.ok) {
+      console.log(`✓ logos displayed from jsDelivr @${sha.slice(0, 7)}`);
+      return base;
+    }
+  } catch {}
+  console.warn("⚠ jsDelivr check failed: logos stay on /logos/…");
+  return "";
+}
+
+export default async function config(): Promise<NextConfig> {
+  return {
+    env: { NEXT_PUBLIC_LOGOS_CDN: await logosCdn() },
+    // The MCP server reads any logo's SVG or component source at request time
+    // (everything else is prerendered): ship those files with its function.
+    outputFileTracingIncludes: {
+      "/mcp": ["./logos-data/logos/**/*.svg", "./logos-data/components/**/*.tsx"],
+    },
+    async headers() {
+      return [
+        { source: "/logos/:slug/:file.svg", headers: cachedForAWeek },
+        { source: "/sponsors/:path*", headers: cachedForAWeek },
+        { source: "/shoutouts/:path*", headers: cachedForAWeek },
+      ];
+    },
+  };
+}

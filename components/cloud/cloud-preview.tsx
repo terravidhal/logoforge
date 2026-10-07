@@ -1,6 +1,7 @@
 import type { DropTarget } from "@/components/cloud/dnd";
 import { cloudClasses as c, gridColumns, type CloudConfig } from "@/lib/cloud";
 import { cn } from "@/lib/utils";
+import { logoSrc } from "@/lib/logo-src";
 
 type PreviewLogo = { slug: string; name: string; variants: string[] };
 
@@ -37,7 +38,7 @@ function PreviewLogo({
   return (
     // eslint-disable-next-line @next/next/no-img-element -- SVG preview
     <img
-      src={`/logos/${logo.slug}/${file}.svg`}
+      src={logoSrc(logo.slug, file)}
       alt={config.names ? "" : logo.name}
       draggable={false}
       className={cn(size, "max-w-[70%] object-contain", extra)}

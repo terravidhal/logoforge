@@ -5,6 +5,7 @@ import { useCallback, useState } from "react";
 import { LogoLoader } from "@/components/logo/logo-loader";
 import type { Variant } from "@/lib/logos";
 import { cn } from "@/lib/utils";
+import { logoSrc } from "@/lib/logo-src";
 
 /**
  * A logo file as <img>, theme-aware:
@@ -46,7 +47,7 @@ export function LogoImage({
     if (node && !node.complete && node.getClientRects().length > 0) setPending(true);
   }, []);
 
-  const src = (v: string) => `/logos/${slug}/${v}.svg`;
+  const src = (v: string) => logoSrc(slug, v);
   const alt = `${name} ${kind === "wordmark" ? "wordmark" : "logo"}`;
   const img = (v: string, extra?: string) => (
     // eslint-disable-next-line @next/next/no-img-element -- SVG files, no optimization to gain
