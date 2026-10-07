@@ -22,6 +22,7 @@
 | 09 | [`09-VIDEO-LANCEMENT.md`](09-VIDEO-LANCEMENT.md) | Pour la vidéo promo |
 | 10 | [`10-CHECKLIST-NOUVEAU-PROJET.md`](10-CHECKLIST-NOUVEAU-PROJET.md) | **Le fil conducteur, de l'idée au lancement** |
 | 11 | [`11-LECONS-ET-PIEGES.md`](11-LECONS-ET-PIEGES.md) | Avant chaque phase (5 min, évite des heures perdues) |
+| 12 | [`12-IDEES-PRODUITS.md`](12-IDEES-PRODUITS.md) | Pour choisir le prochain produit |
 
 ## Comment démarrer un nouveau projet
 
