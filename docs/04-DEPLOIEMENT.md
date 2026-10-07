@@ -70,7 +70,8 @@ Vercel. Enregistrements liés aux projets :
 | `cvmalin` | CNAME | `6d08c5f110852213.vercel-dns-017.com.` | CV Malin |
 
 Ne pas toucher aux autres enregistrements (`www`, Resend : `send`, `resend._domainkey`, `_dmarc`,
-vérification Google sur `@`).
+vérification Google sur `@`, et depuis le 2026-10-07 les **MX ImprovMX** sur `@` + le SPF fusionné de `@` —
+voir `starter-kit/13-EMAIL-DOMAINE.md`).
 
 ### Avec la CLI Hostinger
 

@@ -29,6 +29,7 @@ déploiement, paiement, promotion, vidéo de lancement et leçons apprises.
 | [`10-CHECKLIST-NOUVEAU-PROJET.md`](10-CHECKLIST-NOUVEAU-PROJET.md) | Le fil conducteur, phase par phase |
 | [`11-LECONS-ET-PIEGES.md`](11-LECONS-ET-PIEGES.md) | Tous les pièges déjà rencontrés |
 | [`12-IDEES-PRODUITS.md`](12-IDEES-PRODUITS.md) | Idées de produits notées en route (ex. annuaire « Built in Africa ») |
+| [`13-EMAIL-DOMAINE.md`](13-EMAIL-DOMAINE.md) | Adresse `vidhal@terravidhal.me` : recevoir (ImprovMX) et envoyer depuis Gmail (Resend), gratuit |
 | [`PROMPT-DEMARRAGE.md`](PROMPT-DEMARRAGE.md) | Le prompt à coller pour démarrer |
 
 ## Règle de vie du kit

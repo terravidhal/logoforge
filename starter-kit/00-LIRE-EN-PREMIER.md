@@ -23,6 +23,7 @@
 | 10 | [`10-CHECKLIST-NOUVEAU-PROJET.md`](10-CHECKLIST-NOUVEAU-PROJET.md) | **Le fil conducteur, de l'idée au lancement** |
 | 11 | [`11-LECONS-ET-PIEGES.md`](11-LECONS-ET-PIEGES.md) | Avant chaque phase (5 min, évite des heures perdues) |
 | 12 | [`12-IDEES-PRODUITS.md`](12-IDEES-PRODUITS.md) | Pour choisir le prochain produit |
+| 13 | [`13-EMAIL-DOMAINE.md`](13-EMAIL-DOMAINE.md) | Pour une adresse e-mail sur le domaine (réception + envoi depuis Gmail) |
 
 ## Comment démarrer un nouveau projet
 
