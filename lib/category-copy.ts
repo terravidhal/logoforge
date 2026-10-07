@@ -28,6 +28,9 @@ export const categoryCopy: Record<string, string> = {
   platforms: "Operating systems, Linux distributions, hardware makers and dev boards.",
   browsers: "Web browsers and browser engines — Chrome, Firefox, Safari, Edge, Arc and more.",
   social: "Social networks, developer communities and creator platforms.",
+  gaming: "Game stores, consoles and gaming platforms — Steam, Epic Games, PlayStation, Roblox and CurseForge.",
+  media: "Streaming, music and live-video brands, plus the tools creators broadcast with — Netflix, Apple Music, SoundCloud, OBS Studio.",
+  commerce: "Marketplaces and consumer services your app may link to, pay through or integrate — Airbnb, Uber, eBay.",
   web3: "Blockchains, wallets and smart-contract tooling.",
   "african-brands":
     "Mobile money, fintech and marketplace brands from across Africa — the logos your users actually pay with.",

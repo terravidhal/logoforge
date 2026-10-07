@@ -9,7 +9,7 @@
 
 | Domaine | État |
 |---|---|
-| Produit (site, **971 logos**, builder, docs, registry, MCP, API) | ✅ **En production** — https://logoforge.terravidhal.me |
+| Produit (site, **1 011 logos**, builder, docs, registry, MCP, API) | ✅ **En production** — https://logoforge.terravidhal.me |
 | Dépôts GitHub | ✅ Public `terravidhal/logoforge` (★ 1) · privé `terravidhal/logoforge-site` |
 | Annuaire officiel shadcn | ✅ **Accepté** (PR #12105, 2026-10-02) — `npx shadcn add @logoforge/<logo>` sans configuration |
 | SEO technique | ✅ Fait (metadata, canonical, sitemap 1 007 URL, robots, JSON-LD, images OG) |
@@ -69,7 +69,6 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 | **Search Console J+7 / J+14** | Pages indexées, pages exclues et pourquoi, premières requêtes | ensemble |
 | **Vue / Svelte** (v2) | Générer des composants `.vue` / `.svelte` + registries shadcn-vue / shadcn-svelte | à décider |
 | **Microsoft Clarity** | Cartes de chaleur / sessions (prévu par le starter-kit) — optionnel, Vercel Analytics suffit au début | à décider |
-| **Logos — lot 2** (grand public, ~40 en CC0, Simple Icons) | Voir la section « Logos restant à ajouter » plus bas | à décider |
 | **Logos — ajouts manuels** (pas de source CC0) | Voir la section « Logos restant à ajouter » plus bas | au fil de l'eau |
 | **Serveur de dev local** | Bloqué par l'erreur Windows `0xc0000142` tant que le PC n'a pas redémarré | toi (redémarrage) |
 
@@ -78,17 +77,15 @@ Légende : ✅ fait · ⏳ en attente (d'un tiers ou d'un délai) · 🟡 en cou
 
 ## Logos restant à ajouter (inventaire du 2026-10-03)
 
-Déjà fait : lot 1 (+61, catégorie **Learning**) et **Coding Dojo** → **971 logos**. Méthode d'ajout :
+Déjà fait : lot 1 (+61, catégorie **Learning**), **Coding Dojo**, puis **lot 2 (+40, le 2026-10-07)** avec 3 nouvelles catégories **Gaming**, **Media & music**, **Commerce** → **1 011 logos, 30 catégories**. Méthode d'ajout :
 [02-LOGOS-ET-CONTRIBUTIONS.md](02-LOGOS-ET-CONTRIBUTIONS.md). Vérifier chaque slug Simple Icons et sa licence (CC0) au moment de l'import.
 
-### Lot 2 — grand public, disponibles en CC0 (Simple Icons) · ~40 logos
-| Catégorie (à créer ou existante) | Logos |
-|---|---|
-| Stores & plateformes | App Store (`appstore`), Google Play (`googleplay`), Steam (`steam`), Epic Games (`epicgames`), PlayStation (`playstation`), Roblox (`roblox`), CurseForge (`curseforge`) |
-| Médias & musique | Netflix (`netflix`), Apple Music (`applemusic`), YouTube Music (`youtubemusic`), SoundCloud (`soundcloud`), TIDAL (`tidal`), Kick (`kick`), Sky (`sky`) |
-| Google | Google Maps (`googlemaps`), Google Sheets (`googlesheets`), Google Slides (`googleslides`), Google Chat (`googlechat`) |
-| Services & commerce | Airbnb (`airbnb`), Uber (`uber`), eBay (`ebay`), AliExpress (`aliexpress`), GoDaddy (`godaddy`), DuckDuckGo (`duckduckgo`), Proton Mail (`protonmail`), Proton VPN (`protonvpn`), VK (`vk`), OBS Studio (`obsstudio`), Milanote (`milanote`), Bento (`bento`), Photopea (`photopea`), Glide (`glide`) |
-| Crypto (catégorie `web3`) | Binance (`binance`), Tether (`tether`), XRP (`xrp`), TON (`ton`), Dogecoin (`dogecoin`), Litecoin (`litecoin`), Algorand (`algorand`), Nano (`nano`), OpenSea (`opensea`) |
+### ✅ Lot 2 — fait le 2026-10-07 (+40, Simple Icons CC0, logotypes gilbarbara quand ils existent)
+App Store, Google Play · Steam, Epic Games, PlayStation, Roblox, CurseForge (**Gaming**) · Netflix, Apple Music,
+YouTube Music, SoundCloud, TIDAL, Kick, Sky, OBS Studio (**Media & music**) · Google Maps / Sheets / Slides / Chat ·
+Airbnb, Uber, eBay (**Commerce**) · GoDaddy, DuckDuckGo, Proton Mail, Proton VPN, VK, Bento, Milanote, Photopea, Glide ·
+Binance, Tether, XRP, TON, Dogecoin, Litecoin, Algorand, Nano, OpenSea (Web3).
+**Écarté à la revue : AliExpress** — la seule version CC0 est un logotype très large, illisible en icône.
 
 ### Ajouts manuels — pas de source CC0 (logo officiel de la marque + `source.json`)
 Une marque à la fois, uniquement si la marque publie un **SVG officiel** (jamais de PNG vectorisé).
