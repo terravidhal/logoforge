@@ -1,7 +1,8 @@
 # 10 — Migration de Logoforge vers Cloudflare (Workers + fichiers statiques)
 
-> Décidé le 8/10/2026. **Code prêt et testé le 8/10** (voir « État »). Reste : créer le projet Pages
-> (Terra), tester l'adresse `*.pages.dev`, basculer le CNAME, puis mettre le projet Vercel en pause.
+> **En ligne sur Cloudflare depuis le 8/10/2026** : https://logoforge.terravidhal.me est servi par le Worker
+> `logoforge-site` (centre Cloudflare de Douala pour les visiteurs du Cameroun). Reste : mettre le projet Vercel en
+> pause après quelques jours, et brancher la reconstruction de nuit (voir « Bascule faite »).
 
 ## Pourquoi
 
@@ -157,6 +158,46 @@ Ce qui a changé dans le code :
    Cloudflare l'accepte. **À décider avec Terra avant de toucher au DNS.**
 5. Quelques jours sans souci → `vercel project pause logoforge-site`. Le projet reste là : `unpause` et le DNS
    remis vers Vercel suffisent pour revenir en arrière.
+
+## Bascule faite le 8/10/2026
+
+1. **Compte Cloudflare** : infiniterraetincelle@gmail.com (« Infiniterraetincelle@gmail.com's Account »,
+   id `f0764892b7a81734505fa1f96179f52f`).
+2. **Worker `logoforge-site`** relié au dépôt `terravidhal/logoforge-site` (Workers Builds) :
+   - build `npm run build:cf`, déploiement `npx wrangler deploy`, variable `NODE_VERSION=22` ;
+   - chaque push sur `main` met en ligne.
+   - Premier build : 7 min, 12 594 fichiers.
+3. **Zone DNS `terravidhal.me` déplacée vers Cloudflare** (offre Free, zone `062959f8a38a96beaa5b68b6051f6cfb`) :
+   - les 15 enregistrements de Hostinger ont été recopiés à l'identique, en « DNS only » ;
+   - vérification : chaque nom × type interrogé chez Hostinger et chez Cloudflare, **0 différence** ;
+   - pas de DNSSEC ;
+   - serveurs de noms changés avec la CLI Hostinger
+     (`hostinger domains portfolio update-nameservers terravidhal.me --ns1 gabriella.ns.cloudflare.com
+     --ns2 stanley.ns.cloudflare.com`). Les anciens étaient `byte.dns-parking.com` et `pixel.dns-parking.com`.
+   - **Retour arrière** : remettre ces deux anciens serveurs. Rien n'a été supprimé chez Hostinger.
+4. **`logoforge.terravidhal.me` → domaine personnalisé du Worker** :
+   - le CNAME vers Vercel a été retiré de la zone Cloudflare ;
+   - le domaine est attaché par l'API (`PUT /accounts/<id>/workers/domains`) ;
+   - HTTPS valide.
+5. **Vérifié** :
+   - e2e **20/20** sur le vrai domaine. Chrome a été forcé vers l'IP Cloudflare, car la box de Terra gardait
+     l'ancienne réponse en cache quelques minutes ;
+   - MCP : 6 outils ;
+   - portfolio, Certifstudio, Blockforge, CVMalin répondent (toujours sur Vercel) ;
+   - MX ImprovMX en place.
+6. **Clé d'API Cloudflare** : jeton « Claude Code - migration DNS » (Zone Edit, DNS Edit, Workers Scripts Edit),
+   **valable jusqu'au 08/11/2026**, rangé dans `~/.cloudflare-token` (jamais dans le dépôt ni dans le chat).
+
+### Encore à faire
+
+- [ ] Terra : e-mail test vers `vidhal@terravidhal.me` (réception ImprovMX) et connexion à Certifstudio par lien
+  magique (envoi Resend).
+- [ ] Dans 2-3 jours, quand tous les caches DNS sont à jour : `vercel project pause logoforge-site`, et retirer le
+  domaine du projet Vercel.
+- [ ] Reconstruction de nuit (sponsors) : Workers Builds n'a pas de « deploy hook » comme Pages. Adapter
+  `.github/workflows/cloudflare-daily.yml` pour déclencher un build par l'API (trigger Workers Builds) ou faire
+  `wrangler deploy` depuis l'action, avec un jeton dédié en secret GitHub.
+- [ ] Optionnel : `preview_urls = false` dans `wrangler.toml` (avertissement au déploiement).
 
 ## Autres économies possibles (si besoin avant la migration)
 
