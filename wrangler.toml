@@ -1,5 +1,17 @@
-# Logoforge on Cloudflare Pages — built by `npm run build:cf` (docs/10-MIGRATION-CLOUDFLARE.md)
-name = "logoforge"
-pages_build_output_dir = "out"
+# Logoforge on Cloudflare Workers (static assets + a small Worker) — docs/10-MIGRATION-CLOUDFLARE.md
+# Build: `npm run build:cf` (scripts/build-cf.mts). Deploy: `npx wrangler deploy` (Workers Builds, on push).
+# Requests for a file in out/ are served as static assets: free and unlimited. Only what is not a file
+# runs the Worker: /mcp, /r/cloud.json, and unknown paths (404 page).
+name = "logoforge-site"
+main = ".cloudflare/worker.js"
 compatibility_date = "2026-09-01"
 compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "out"
+binding = "ASSETS"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
+
+[observability]
+enabled = true

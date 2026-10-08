@@ -1,4 +1,4 @@
-# 10 — Migration de Logoforge vers Cloudflare Pages
+# 10 — Migration de Logoforge vers Cloudflare (Workers + fichiers statiques)
 
 > Décidé le 8/10/2026. **Code prêt et testé le 8/10** (voir « État »). Reste : créer le projet Pages
 > (Terra), tester l'adresse `*.pages.dev`, basculer le CNAME, puis mettre le projet Vercel en pause.
@@ -119,22 +119,43 @@ Un seul dépôt, deux builds. Le build Vercel (`npm run build`) est inchangé. L
   le simulateur local est chargé ; seul, il passe 4/4.
 - **Version Vercel** : `npm run e2e` **20/20**, unitaires **42/42**.
 
+### Changement du 8/10 : Workers plutôt que Pages
+
+À la création du projet, le tableau de bord de Cloudflare propose désormais les **Workers avec fichiers statiques**,
+plutôt que Pages. C'est le même modèle :
+
+- un fichier présent dans `out/` est servi comme fichier statique, **gratuit et illimité** ;
+- seul ce qui ne correspond à aucun fichier lance le Worker : `/mcp`, `/r/cloud.json` et les adresses inconnues,
+  renvoyées vers la page 404. Quota : 100 000 par jour en gratuit.
+
+Ce qui a changé dans le code :
+
+- `wrangler.toml` : `main = ".cloudflare/worker.js"` et `[assets] directory = "out"`, binding `ASSETS`,
+  `not_found_handling = "404-page"`, `html_handling = "auto-trailing-slash"`.
+- Le Worker est construit **hors de `out/`** (`.cloudflare/worker.js`), pour que son code ne soit pas publié.
+- Plus de `_routes.json` : c'était le format de Pages. `_headers` et `_redirects` marchent pareil.
+- Le build va chercher le sous-module `logos-data` s'il manque (`git submodule update --init`).
+- `wrangler` ajouté aux dépendances de développement.
+- Test local : `npx wrangler dev --port 8789`, puis `E2E_BASE_URL=http://localhost:8789 npm run e2e` → **20/20**.
+
 ## Prochaines étapes (dans l'ordre)
 
-1. **Terra** : dans Cloudflare → Workers & Pages → Create → Pages → **Connect to Git** → dépôt
-   `terravidhal/logoforge-site`, branche `main`. Réglages de build :
-   - Framework preset : *None* ;
+1. **Terra** : Cloudflare → Build → Compute → Workers & Pages → Create application → Import a repository →
+   `terravidhal/logoforge-site`. Réglages :
+   - Project name : `logoforge-site` (le même que `name` dans `wrangler.toml`) ;
    - Build command : `npm run build:cf` ;
-   - Build output directory : `out` ;
-   - Variable d'environnement : `NODE_VERSION` = `22`.
-
-   Le sous-module `logos-data` (dépôt public) est récupéré par Cloudflare.
-2. Premier déploiement sur `logoforge-xxx.pages.dev` → lancer `E2E_BASE_URL=https://<adresse>.pages.dev npm run e2e`,
-   puis des appels MCP réels.
-3. Deploy hook (Settings → Builds) → secret GitHub `CF_PAGES_DEPLOY_HOOK`, pour la reconstruction de nuit.
-4. **Bascule** : dans Pages → Custom domains → `logoforge.terravidhal.me`, puis chez Hostinger, CNAME `logoforge`
-   vers l'adresse `*.pages.dev`. Vérifier HTTPS, `/mcp`, `/r/cloud.json`, sitemap.
-5. Quelques jours sans souci → `vercel project pause logoforge-site`. Le projet reste là : `unpause` et le CNAME
+   - Deploy command : `npx wrangler deploy` ;
+   - Advanced settings → Build variables : `NODE_VERSION` = `22` ;
+   - jeton d'API : laisser Cloudflare le créer.
+2. Premier déploiement sur `logoforge-site.<compte>.workers.dev` →
+   `E2E_BASE_URL=https://logoforge-site.<compte>.workers.dev npm run e2e`, puis des appels MCP réels.
+3. Reconstruction de nuit : une fois le déploiement en place, ajouter un « deploy hook » (ou un jeton d'API) et le
+   secret GitHub `CF_PAGES_DEPLOY_HOOK` (l'action `cloudflare-daily.yml` ne fait rien sans lui).
+4. **Bascule** : dans le Worker → Settings → Domains & Routes → Custom domain `logoforge.terravidhal.me`. La zone DNS
+   doit alors être sur Cloudflare : soit on y passe `terravidhal.me` (nameservers chez Hostinger, toutes les
+   entrées DNS recopiées : Vercel, ImprovMX…), soit on garde Hostinger avec un CNAME vers `workers.dev` si
+   Cloudflare l'accepte. **À décider avec Terra avant de toucher au DNS.**
+5. Quelques jours sans souci → `vercel project pause logoforge-site`. Le projet reste là : `unpause` et le DNS
    remis vers Vercel suffisent pour revenir en arrière.
 
 ## Autres économies possibles (si besoin avant la migration)

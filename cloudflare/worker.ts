@@ -5,11 +5,11 @@ import { CLOUD_ITEM_HEADERS, cloudItem } from "@/lib/cloud-item";
 import { MCP_SERVER_INFO, registerTools } from "@/lib/mcp-tools";
 
 /**
- * Logoforge on Cloudflare Pages (docs/10-MIGRATION-CLOUDFLARE.md). Everything is static (out/),
- * served free and without a request limit; _routes.json sends only these two paths here:
+ * Logoforge on Cloudflare Workers (docs/10-MIGRATION-CLOUDFLARE.md). Everything is static (out/),
+ * served free and without a request limit; only requests that match no file reach this Worker:
  *   /mcp           the MCP server (stateless streamable HTTP), its tools reading the static files
  *   /r/cloud.json  the logo cloud registry item, configured by its query string
- * Bundled by scripts/build-cf.mts into out/_worker.js.
+ * and unknown paths (handed to the static 404 page). Bundled by scripts/build-cf.mts into .cloudflare/worker.js.
  */
 
 type Env = { ASSETS: { fetch: (request: Request | string) => Promise<Response> } };
