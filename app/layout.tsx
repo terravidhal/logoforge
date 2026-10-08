@@ -8,6 +8,13 @@ import { ToastProvider } from "@/components/toast";
 import { siteConfig, siteUrl } from "@/lib/site";
 import "./globals.css";
 
+/**
+ * The site's preview image, served by jsDelivr from the public logos repo, not by Vercel: it was
+ * shown in newsletters and directories, and every display counted as a Vercel CDN request (half
+ * of Logoforge's traffic on 2026-10-07). Pinned to the commit that added it.
+ */
+const OG_IMAGE = "https://cdn.jsdelivr.net/gh/terravidhal/logoforge@a7277c36d4e39dc3a66054f0623a3e9cc0f829d9/og/logoforge.png";
+
 const geistSans = Geist({
   variable: "--font-sans",
   subsets: ["latin"],
@@ -50,12 +57,14 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title,
     description: siteConfig.description,
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: `${siteConfig.name} — ${siteConfig.tagline}` }],
   },
   twitter: {
     card: "summary_large_image",
     title,
     description: siteConfig.description,
     creator: "@TerraVidhal",
+    images: [OG_IMAGE],
   },
   robots: {
     index: true,

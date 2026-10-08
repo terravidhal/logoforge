@@ -57,6 +57,17 @@ export default async function config(): Promise<NextConfig> {
     outputFileTracingIncludes: {
       "/mcp": ["./logos-data/logos/**/*.svg", "./logos-data/components/**/*.tsx"],
     },
+    // Old links to the preview image (newsletters, directories) go to its jsDelivr copy;
+    // permanent, so browsers remember it and stop asking Vercel.
+    async redirects() {
+      return [
+        {
+          source: "/opengraph-image",
+          destination: "https://cdn.jsdelivr.net/gh/terravidhal/logoforge@a7277c36d4e39dc3a66054f0623a3e9cc0f829d9/og/logoforge.png",
+          permanent: true,
+        },
+      ];
+    },
     async headers() {
       return [
         { source: "/logos/:slug/:file.svg", headers: cachedForAWeek },
