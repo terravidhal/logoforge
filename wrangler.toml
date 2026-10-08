@@ -1,0 +1,5 @@
+# Logoforge on Cloudflare Pages — built by `npm run build:cf` (docs/10-MIGRATION-CLOUDFLARE.md)
+name = "logoforge"
+pages_build_output_dir = "out"
+compatibility_date = "2026-09-01"
+compatibility_flags = ["nodejs_compat"]

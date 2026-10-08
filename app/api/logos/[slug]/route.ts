@@ -3,6 +3,9 @@ import { NextResponse } from "next/server";
 import { API_HEADERS, apiLogo } from "@/lib/api";
 import { getLogo, logos } from "@/lib/logos";
 
+// Built once (also for the static Cloudflare export, scripts/build-cf.mts).
+export const dynamic = "force-static";
+
 export function generateStaticParams() {
   return logos.map((logo) => ({ slug: `${logo.slug}.json` }));
 }

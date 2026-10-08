@@ -1,6 +1,7 @@
-# 10 — Migration de Logoforge vers Cloudflare Pages (à faire)
+# 10 — Migration de Logoforge vers Cloudflare Pages
 
-> Décidé le 8/10/2026, **en attente** : on termine d'abord Certifstudio, puis on reprend ici.
+> Décidé le 8/10/2026. **Code prêt et testé le 8/10** (voir « État »). Reste : créer le projet Pages
+> (Terra), tester l'adresse `*.pages.dev`, basculer le CNAME, puis mettre le projet Vercel en pause.
 
 ## Pourquoi
 
@@ -78,6 +79,63 @@ Limites gratuites à surveiller : **20 000 fichiers** par déploiement (estimati
 
 - `npx wrangler login` (compte Cloudflare existant, celui de R2), à lancer soi-même dans le terminal.
 - Valider la bascule du CNAME après les tests.
+
+## État au 8/10 — ce qui est fait dans le code
+
+Un seul dépôt, deux builds. Le build Vercel (`npm run build`) est inchangé. Le build Cloudflare se lance avec
+`npm run build:cf` (`scripts/build-cf.mts`) :
+
+1. `next build` avec `CF_EXPORT=1` : `output: "export"` dans `out/`, images non optimisées, logos servis par le
+   site lui-même (`LOGOS_CDN=off` : sur Cloudflare le statique est gratuit et illimité). L'adresse publique vaut
+   `https://logoforge.terravidhal.me` par défaut.
+2. Les deux routes dynamiques s'appellent maintenant **`route.vercel.ts`** :
+   - `pageExtensions` inclut `vercel.ts` seulement pour le build Vercel ;
+   - sur Cloudflare, c'est le **Worker** `cloudflare/worker.ts` qui les sert, regroupé dans `out/_worker.js` ;
+   - `_routes.json` n'envoie au Worker que `/mcp` et `/r/cloud.json`.
+3. MCP : les outils sont dans `lib/mcp-tools.ts` (`registerTools`), communs aux deux hébergeurs.
+   - Vercel : `lib/mcp.ts` (`mcp-handler`, lecture sur disque).
+   - Cloudflare : SDK MCP `WebStandardStreamableHTTPServerTransport` (sans état), qui lit les SVG et les sources
+     des composants dans les fichiers statiques (`/logos/…svg`, `/r/<slug>.json`).
+   - Le nuage de logos : `lib/cloud-item.ts`, partagé.
+4. `_headers` : SVG des logos (`/logos/*.svg`), sponsors et shoutouts en cache une semaine, `_next/static` un an,
+   CORS sur `/api/*` et `/r/*`. `_redirects` : `/opengraph-image` → jsDelivr.
+5. **Préchargement des pages** : Next écrit `logos/x/__next.logos/$d$slug/__PAGE__.txt`, alors que le navigateur
+   demande `logos/x/__next.logos.$d$slug.__PAGE__.txt`. Le script renomme ces fichiers (sinon 404 et navigation
+   plus lente).
+6. Routes générées marquées `export const dynamic = "force-static"` (robots, sitemap, API, registry, images) :
+   exigé par l'export, sans effet sur Vercel.
+7. Vercel Web Analytics n'est chargé que sur Vercel (`NEXT_PUBLIC_HOST`).
+8. **Sponsors** : `.github/workflows/cloudflare-daily.yml` reconstruit chaque nuit (3 h 17 UTC) via le secret
+   GitHub `CF_PAGES_DEPLOY_HOOK`. Sans ce secret, l'action ne fait rien.
+
+**Chiffres :**
+- **12 598 fichiers** sur 20 000 autorisés ; ~12 fichiers par logo, donc place pour environ 600 logos de plus ;
+  au-delà, il faudra réduire.
+- Worker de **1,5 Mo** (limite gratuite : 3 Mo).
+
+**Tests du 8/10 :**
+- **Cloudflare en local** (`npx wrangler pages dev out --port 8788`), toute la suite e2e avec
+  `E2E_BASE_URL=http://localhost:8788 npm run e2e` : **20/20**. Le test de recherche peut dépasser le délai quand
+  le simulateur local est chargé ; seul, il passe 4/4.
+- **Version Vercel** : `npm run e2e` **20/20**, unitaires **42/42**.
+
+## Prochaines étapes (dans l'ordre)
+
+1. **Terra** : dans Cloudflare → Workers & Pages → Create → Pages → **Connect to Git** → dépôt
+   `terravidhal/logoforge-site`, branche `main`. Réglages de build :
+   - Framework preset : *None* ;
+   - Build command : `npm run build:cf` ;
+   - Build output directory : `out` ;
+   - Variable d'environnement : `NODE_VERSION` = `22`.
+
+   Le sous-module `logos-data` (dépôt public) est récupéré par Cloudflare.
+2. Premier déploiement sur `logoforge-xxx.pages.dev` → lancer `E2E_BASE_URL=https://<adresse>.pages.dev npm run e2e`,
+   puis des appels MCP réels.
+3. Deploy hook (Settings → Builds) → secret GitHub `CF_PAGES_DEPLOY_HOOK`, pour la reconstruction de nuit.
+4. **Bascule** : dans Pages → Custom domains → `logoforge.terravidhal.me`, puis chez Hostinger, CNAME `logoforge`
+   vers l'adresse `*.pages.dev`. Vérifier HTTPS, `/mcp`, `/r/cloud.json`, sitemap.
+5. Quelques jours sans souci → `vercel project pause logoforge-site`. Le projet reste là : `unpause` et le CNAME
+   remis vers Vercel suffisent pour revenir en arrière.
 
 ## Autres économies possibles (si besoin avant la migration)
 

@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 
 import { siteUrl } from "@/lib/site";
 
+// Built once (also for the static Cloudflare export, scripts/build-cf.mts).
+export const dynamic = "force-static";
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {

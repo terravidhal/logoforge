@@ -10,6 +10,8 @@ const eslintConfig = defineConfig([
     // Default ignores of eslint-config-next:
     ".next/**",
     "out/**",
+    ".next-e2e/**", // the e2e production build
+    ".wrangler/**", // the local Cloudflare simulator (wrangler pages dev)
     "build/**",
     "next-env.d.ts",
   ]),

@@ -42,7 +42,7 @@ les prochaines étapes de la campagne. À lire en premier.
 | [07-COMPTES-ET-OUTILS.md](07-COMPTES-ET-OUTILS.md) | Quels comptes, quels CLI, où sont les jetons, quoi renouveler |
 | [08-JOURNAL.md](08-JOURNAL.md) | Historique des étapes et décisions |
 | [09-TESTS.md](09-TESTS.md) | Les tests unitaires et de bout en bout : quoi, comment les lancer, que faire s'ils échouent |
-| [10-MIGRATION-CLOUDFLARE.md](10-MIGRATION-CLOUDFLARE.md) | **À faire** : passer Logoforge sur Cloudflare Pages (quota Vercel), analyse et plan pas à pas |
+| [10-MIGRATION-CLOUDFLARE.md](10-MIGRATION-CLOUDFLARE.md) | **Code prêt** : passer Logoforge sur Cloudflare Pages (quota Vercel), analyse et plan pas à pas |
 | [ETAT-DES-LIEUX.md](ETAT-DES-LIEUX.md) | **Tableau de bord** : avancement, attentes, prochaines étapes |
 | [CROISSANCE-ETOILES.md](CROISSANCE-ETOILES.md) | Plan pour les étoiles GitHub (objectif 5 000), lancement Hacker News, Reddit, newsletters — et ce qu'il ne faut jamais faire |
 | [PROGRAMMES-OPEN-SOURCE.md](PROGRAMMES-OPEN-SOURCE.md) | Où candidater (Vercel OSS, Codex, Claude for OSS…) |

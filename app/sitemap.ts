@@ -4,6 +4,8 @@ import { docsNav } from "@/lib/docs-nav";
 import { categories, logos } from "@/lib/logos";
 import { siteUrl } from "@/lib/site";
 
+// Built once (also for the static Cloudflare export, scripts/build-cf.mts).
+export const dynamic = "force-static";
 /** Every public page: home, categories, one page per logo. New routes go here. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

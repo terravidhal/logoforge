@@ -47,8 +47,28 @@ async function logosCdn(): Promise<string> {
   return "";
 }
 
+/**
+ * Cloudflare Pages build (`npm run build:cf` → scripts/build-cf.mts, docs/10-MIGRATION-CLOUDFLARE.md): the whole site as
+ * static files in out/, served free with no request limit. The two dynamic routes (/mcp,
+ * /r/cloud.json) are `route.vercel.ts` files, only seen by the Vercel build; on Cloudflare they
+ * are answered by the Worker built from cloudflare/worker.ts. Headers and redirects go to the
+ * _headers / _redirects files written by scripts/build-cf.mts.
+ */
+const CF = process.env.CF_EXPORT === "1";
+
 export default async function config(): Promise<NextConfig> {
+  if (CF) {
+    return {
+      output: "export",
+      distDir: "out", // with output: "export", the export itself is written here
+      pageExtensions: ["tsx", "ts"],
+      images: { unoptimized: true },
+      env: { NEXT_PUBLIC_LOGOS_CDN: await logosCdn(), NEXT_PUBLIC_HOST: "cloudflare" },
+    };
+  }
   return {
+    // route.vercel.ts: the dynamic routes, served by Vercel functions (see CF above)
+    pageExtensions: ["tsx", "ts", "vercel.ts"],
     // e2e tests build into their own folder, so they never clobber a dev or production build
     distDir: process.env.E2E_DIST_DIR || ".next",
     env: { NEXT_PUBLIC_LOGOS_CDN: await logosCdn() },

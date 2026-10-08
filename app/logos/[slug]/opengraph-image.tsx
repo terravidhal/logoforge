@@ -7,6 +7,9 @@ import { BrandMark } from "@/components/brand-mark";
 import { getLogo, logos } from "@/lib/logos";
 import { geistAscii } from "@/lib/og-font";
 
+// Built once (also for the static Cloudflare export, scripts/build-cf.mts).
+export const dynamic = "force-static";
+
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const alt = "Logo on Logoforge";

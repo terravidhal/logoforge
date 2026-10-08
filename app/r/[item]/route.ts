@@ -3,6 +3,8 @@ import { NextResponse } from "next/server";
 import { logos } from "@/lib/logos";
 import { buildRegistryItem } from "@/lib/registry";
 
+// Built once (also for the static Cloudflare export, scripts/build-cf.mts).
+export const dynamic = "force-static";
 /** Prerendered at build time: one static JSON file per logo. */
 export function generateStaticParams() {
   return logos.map((logo) => ({ item: `${logo.slug}.json` }));

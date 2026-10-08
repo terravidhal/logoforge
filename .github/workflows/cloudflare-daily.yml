@@ -1,0 +1,21 @@
+# Rebuilds Logoforge on Cloudflare Pages every night, so an expired sponsor card disappears without
+# a commit (on Vercel, `revalidate = 86400` did this). Calls the Pages deploy hook stored in the
+# repository secret CF_PAGES_DEPLOY_HOOK (Cloudflare → Pages → logoforge → Settings → Builds →
+# Deploy hooks). Without the secret, it does nothing. docs/10-MIGRATION-CLOUDFLARE.md
+name: Cloudflare daily rebuild
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the Cloudflare Pages build
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "CF_PAGES_DEPLOY_HOOK not set: nothing to do"; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Cloudflare build requested"

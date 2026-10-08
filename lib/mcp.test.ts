@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { POST } from "@/app/mcp/route";
+import { POST } from "@/app/mcp/route.vercel";
 
 /**
  * The MCP server, driven like an AI client would: JSON-RPC over streamable HTTP on /mcp.

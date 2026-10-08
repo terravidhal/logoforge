@@ -89,7 +89,8 @@ export default function RootLayout({
           <NavigationTracker />
           <ToastProvider>{children}</ToastProvider>
         </ThemeProvider>
-        <Analytics />
+        {/* Vercel Web Analytics only exists on Vercel */}
+        {process.env.NEXT_PUBLIC_HOST !== "cloudflare" && <Analytics />}
       </body>
     </html>
   );
