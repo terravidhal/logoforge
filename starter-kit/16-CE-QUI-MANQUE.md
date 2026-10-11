@@ -109,8 +109,8 @@ n'existe plus depuis le VPS.
 
 | Fonction Vercel | Remplacement chez nous | Coût | État |
 |---|---|---|---|
-| **Analytics** (visites, pages, pays, appareils, navigateurs, sources) | **Cloudflare Web Analytics** : mêmes informations, sans cookie (donc sans bandeau de consentement pour ça), injecté automatiquement sur les sites passant par le proxy | 0 € | ❌ à activer (Terra, tableau de bord Cloudflare) |
-| **Speed Insights** (vitesse ressentie) | Inclus dans Cloudflare Web Analytics (Web Vitals : LCP, INP, CLS) | 0 € | ❌ à activer avec le précédent |
+| **Analytics** (visites, pages, pays, appareils, navigateurs, sources) | **Cloudflare Web Analytics** : mêmes informations, sans cookie (donc sans bandeau de consentement pour ça), injecté automatiquement sur les sites passant par le proxy | 0 € | ✅ actif (vérifié le 11/10) |
+| **Speed Insights** (vitesse ressentie) | Inclus dans Cloudflare Web Analytics (Web Vitals : LCP, INP, CLS) | 0 € | ✅ actif avec le précédent |
 | **Logs** | Aujourd'hui, Coolify montre les journaux en direct, mais chaque conteneur n'en garde que 30 Mo (rotation Docker vérifiée le 11/10) et ils disparaissent à chaque redéploiement. **Solution** : envoyer les journaux à **Sentry**, déjà prévu pour les erreurs (5 Go de journaux par mois inclus dans l'offre gratuite) : recherche, historique de 30 jours | 0 € | ❌ à ajouter avec Sentry |
 | **Suivi des erreurs** (Vercel Observability) | **Sentry**, offre gratuite « Developer » : 1 utilisateur, 5 000 erreurs par mois, 30 jours d'historique, erreurs serveur et navigateur, alerte par e-mail. Au-delà, les erreurs en trop sont ignorées, pas facturées | 0 € | ❌ à ajouter |
 | **Déploiements de prévisualisation** (une adresse par branche ou PR) | Coolify le fait aussi pour les pull requests GitHub | 0 € | ⚪ à activer si on travaille par PR |
@@ -162,7 +162,7 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 2. ✅ Suppression des adresses `-vps` (moi) — faite le 11/10 : retirées de Coolify (3 applis redéployées) et du DNS.
 3. ⏳ Double authentification partout, Coolify en premier (Terra) — 11/10 : Coolify, GitHub, Google (`infiniterraetincelle@`), Cloudflare (mot de passe créé, le compte était en connexion Google) ✅, puis Hostinger, Vercel, Resend, Chariow ✅ ; reste Neon et la validation en deux étapes de `vidhalelame@` (à confirmer).
 4. UptimeRobot + notifications Coolify (Terra crée le compte, je configure).
-5. Cloudflare Web Analytics sur les 3 applications (Terra, quelques clics).
+5. ✅ Cloudflare Web Analytics — déjà actif depuis l'ajout du domaine (8/10, réglage automatique sur `terravidhal.me`). Script vérifié le 11/10 sur Certifstudio, CVMalin, Blockforge et Logoforge. Pas sur le portfolio (racine en DNS seul, servie par Vercel, qui a ses propres statistiques).
 6. ✅ Mentions légales de Certifstudio corrigées (moi) — 11/10 : Hostinger (serveur en France) et Cloudflare au lieu de Vercel, aussi dans les politiques de confidentialité de Certifstudio et CVMalin. Blockforge : à traiter avec le point 11.
 
 **Étape 2 — dans la semaine**
