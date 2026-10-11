@@ -106,3 +106,75 @@ La propriété **Domaine** `sc-domain:terravidhal.me` existe déjà (voir `04-�
 - **Microsoft Clarity** (gratuit) : voir où les visiteurs décrochent.
 - Une vraie **doc multi-pages** (une URL par sujet, sidebar) plutôt qu'une page à ancres :
   chaque page a son title/description → plus de pages indexées.
+
+## 10. Méthode SEO avec Claude (à lancer quand la Search Console a des données)
+
+Tirée de l'article de Nicholas Dulait (« How to use Claude Opus 5.5 for SEO », X, 8/10/2026), adaptée à nos sites.
+L'article vend ChatSEO (payant) ; tout ce qui suit se fait avec **la Search Console (gratuite) et Claude Code**.
+
+**Prérequis** : sitemaps soumis dans la Search Console, puis **3 à 4 semaines** de données. L'IA ne connaît ni les
+volumes de recherche ni nos positions : sans données réelles, elle devine. Règle : **ne jamais inventer un volume** ;
+une case vide vaut mieux qu'un chiffre plausible.
+
+**L'ordre (chaque étape n'a de sens que si la précédente existe)**
+
+1. **Choisir l'argent** : viser les recherches de gens prêts à acheter (« alternative à X », « X vs Y »,
+   « modèle de … »), pas le trafic d'ego (« qu'est-ce qu'un certificat »). Pour lire l'intention, regarder ce que
+   Google classe : pages produit ou service = commercial (on vise) ; articles et définitions = informatif (plus tard).
+2. **Travailler par motifs** : une même intention où un seul mot change. Les nôtres :
+   - Certifstudio : « modèle de certificat de [type] » (31 types, 2 051 modèles) ;
+   - CVMalin : « modèle CV [métier] » ;
+   - Logoforge : « logo [marque] SVG » (971 logos) ;
+   - Blockforge : « [composant] shadcn », « alternative à [concurrent] ».
+
+   Outils gratuits : Google Suggest (ajouter `*` au début ou à la fin du mot), Keyword Planner de Google Ads pour
+   les volumes.
+3. **Pour un logiciel, l'ordre des types de pages** : alternatives, comparatifs, intégrations, contraintes
+   (« sans abonnement », « gratuit »), prix, cas d'usage, problèmes, fonctionnalités. Rester honnête dans les
+   comparatifs, y compris là où l'on perd.
+4. **Une requête = une page.** Avant d'écrire : Search Console → Performances → filtrer la requête → onglet Pages.
+   Si une page a déjà des clics ou des impressions, on l'améliore au lieu d'en créer une seconde (sinon les deux se
+   concurrencent).
+5. **Mieux que les 3 premiers, plus une chose qu'ils n'ont pas** : un vrai modèle à essayer, un outil, un simulateur,
+   nos propres chiffres, de vraies images. **Sinon on ne publie pas.** Google sanctionne le contenu peu original
+   produit en masse (« scaled content abuse », mars 2024), qu'il soit écrit par une IA ou par un humain, et les pages
+   où seul un mot change (« doorway pages »). **C'est le piège n° 1 pour nos pages par type et par métier : chaque
+   variante doit dire quelque chose que seule elle peut dire.**
+6. **Sur la page** : un seul H1 avec le mot-clé ; le titre est l'élément le plus fort (un mot de plus peut couvrir
+   deux requêtes) ; la meta description sert à faire cliquer ; données structurées ; **au moins 5 liens internes**
+   vers chaque nouvelle page, placés dans le texte de pages proches (un lien de menu ne dit rien à Google).
+7. **Un gabarit de page et un fichier de process**, pas un prompt : refaire une page qu'on aime comme gabarit, et
+   écrire un fichier de règles que Claude lit avant chaque page (gabarit, 5 liens internes, données structurées,
+   **mise à jour du sitemap**, demande d'indexation).
+8. **Garde-fous de l'agent** :
+   - **contrôle des pertes** : avant toute publication, lister ce qui existait dans l'ancienne version et manque
+     dans la nouvelle (tableaux, quiz, formulaires, images, liens). L'auteur a perdu des quiz et des tableaux de
+     classement à cause d'un agent qui réécrivait ses pages ;
+   - **jamais de suppression de page décidée par l'IA** : elle classe, on décide ;
+   - autorisé : lire les données, écrire des brouillons. Avec accord : publier, changer un titre qui a des clics,
+     ajouter une redirection. Interdit : supprimer une page, toucher à `robots.txt` ou aux canonicals, envoyer un
+     e-mail, acheter.
+9. **La régularité est la stratégie** : 2 pages par semaine pendant un an plutôt que 30 d'un coup, et **une page par
+   jour au maximum** sur un domaine récent. Un humain relit chaque page.
+10. **Réparer avant de publier plus** : couper les pages sans clic depuis 90 jours (sauf celles de moins de 3 mois) ;
+    réorienter les pages vers les requêtes que Google leur donne déjà (H1, meta, 100 premiers mots, contenu) ; puis
+    regrouper par thèmes avec une page centrale.
+11. **Les liens (autorité)**, du gratuit au payant : réclamer les mentions sans lien ; écrire aux sites qui classent
+    déjà là où l'on veut être ; demander à entrer dans les listes « meilleurs outils » où un concurrent figure déjà ;
+    publier nos propres classements honnêtes ; publier des données à nous, qu'on peut citer. **Acheter en dernier**
+    (Google l'interdit sans `rel="sponsored"`), et se méfier d'un profil de liens « trop propre ».
+12. **GEO (être cité par ChatGPT et les IA)** : ça commence par un bon SEO, car ChatGPT cherche sur Google. Les IA
+    réécrivent la question en requêtes du type « meilleur … 2026 [pays] », « avis [marque] », « alternative à
+    [concurrent] ». Il faut donc être **listé dans les classements des autres**, et présent sur Reddit, YouTube,
+    LinkedIn. Ne pas se classer soi-même premier dans ses propres classements (les IA l'ont appris). `llms.txt` ne
+    sert à rien d'après la documentation de Google.
+13. **Patience** : environ 6 mois avant qu'un nouveau domaine décolle ; après une modification, attendre jusqu'à
+    2 mois ; ne pas toucher une page modifiée depuis moins de 60 jours.
+
+**Routine du lundi** (Claude Code et un export de la Search Console) : comparer les 28 derniers jours aux 28
+précédents. Une page qui perd des clics a soit perdu sa position (il faut une meilleure page), soit perdu du taux de
+clic à position égale (il faut un meilleur titre, ou une réponse d'IA s'affiche au-dessus). Les pages qui entrent
+dans le top 10 passent en priorité. Finir par 5 actions classées par valeur pour le business, pas par trafic.
+
+**Premier chantier proposé** : un seul site (Certifstudio, qui vend), une page de référence faite à la main pour son
+meilleur motif, puis 2 pages par semaine.

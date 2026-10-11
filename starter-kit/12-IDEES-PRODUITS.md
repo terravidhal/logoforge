@@ -49,3 +49,20 @@ outils pour développeurs…), avec fiches soignées et canaux machine.
 ### À trancher le moment venu
 Nom et domaine · périmètre (seulement l'Afrique francophone d'abord ?) · prix de la mise en avant · revue manuelle
 ou semi-automatique des soumissions · Vercel Pro dès le départ (usage commercial).
+
+## Blog tech et IA, monétisé par la publicité Google
+
+Noté le 11/10/2026, idée de Terra.
+
+- **L'idée** : un blog sur la tech et l'IA, traité comme une application à part entière, qui gagne de l'argent avec
+  la publicité Google. Le service s'appelle **AdSense** (afficher des annonces sur ses pages) ; « Google Ads » sert à
+  l'inverse, à acheter de la publicité.
+- **Ce qu'on a déjà** : la série d'articles du blog du portfolio (hébergement, VPS, sécurité) peut servir de contenu
+  de lancement.
+- **À trancher le moment venu** :
+  - sous-domaine (`blog.terravidhal.me`) ou domaine à part (le domaine gratuit terradevui / vidhaldevui) ;
+  - hébergement : site statique sur Cloudflare (gratuit, sans limite de requêtes), comme Logoforge ;
+  - AdSense demande un site avec assez de contenu original et des pages légales (confidentialité, contact) ;
+  - les annonces déposent des cookies, donc **bandeau de consentement obligatoire** pour les visiteurs européens ;
+  - la méthode SEO de [`05-SEO.md`](05-SEO.md), section 10, s'applique directement : contenu original, 2 articles par
+    semaine, rien en masse.
