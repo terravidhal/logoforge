@@ -178,6 +178,20 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 13. ✅ Pare-feu limité à Cloudflare (11/10) : pare-feu Hostinger 375520 = SSH (22) ouvert + ports 80 à 443 seulement depuis les 15 plages IPv4 et 7 plages IPv6 de Cloudflare ; accès direct à l'IP refusé, sites, webhooks, UptimeRobot et SSH vérifiés. IPv6 : impossible de tester de l'extérieur, donc filtrage aussi sur le serveur (`pare-feu-ipv6`, service systemd au démarrage, copie dans `vps/pare-feu-ipv6.sh`). **Si Cloudflare publie de nouvelles plages** (cloudflare.com/ips) : ajouter les règles Hostinger et relancer le script. **Toute nouvelle adresse vers le VPS doit avoir le proxy activé**, sinon elle ne répond pas.
 14. ✅ Registre des traitements et procédure de fuite (11/10) : [`17-RGPD-REGISTRE.md`](17-RGPD-REGISTRE.md). Restent dedans : accords de sous-traitance à archiver, formalités APDP (Cameroun) à vérifier, suppression de compte par l'utilisateur, nettoyage des sessions expirées.
 15. ✅ Article public sur le blog (11/10) : série « Héberger ses SaaS seul, sans se ruiner », 5 parties FR + EN, schémas animés, sans détail sensible (IP, adresses d'administration, chemins internes, horaires, identifiants). terravidhal.me/blog.
+16. ⏳ **Mise en cache des pages publiques par Cloudflare** (noté le 11/10, à faire plus tard, sur décision de Terra).
+    - **Constat (mesures du 11/10, depuis le PC de Terra)** : accueil de Certifstudio en ~0,87 s sur Vercel, contre
+      1,35 à 1,9 s sur le VPS derrière Cloudflare (2,6 s avant Cloudflare). Cloudflare compresse en brotli et met en
+      cache les fichiers techniques, mais **pas le HTML** (`cf-cache-status: DYNAMIC`) : chaque page fait
+      l'aller-retour jusqu'au serveur en France. Plancher depuis le Cameroun (sortie par Johannesburg) : ~0,8 s, même
+      pour Logoforge servi entièrement par Cloudflare.
+    - **Solution** : une règle de cache Cloudflare (gratuite) qui garde les pages publiques déjà générées à l'identique
+      pour tous (`x-nextjs-cache: HIT`, `s-maxage`) : accueil, modèles, tarifs, aide… de Certifstudio et Blockforge.
+      Exclure tout ce qui est personnel : `/api/*`, comptes, éditeur, connexion, toute requête avec un cookie de
+      session.
+    - **Piège à éviter** : après un déploiement, Cloudflare servirait l'ancienne page, qui pointe vers des fichiers
+      JavaScript supprimés, donc une page cassée. Il faut **vider le cache Cloudflare à chaque déploiement** (étape
+      après déploiement dans Coolify, ou webhook, qui appelle l'API Cloudflare « purge »), et garder une durée courte.
+    - **Gain attendu** : se rapprocher de Vercel (~0,9 s depuis le Cameroun, bien moins depuis l'Europe).
 
 ## Sources
 
