@@ -218,6 +218,38 @@ Let's Encrypt obtenu du premier coup.
 - Terra teste une vraie connexion (Google et e-mail) et un export PDF avec son compte ;
 - dans 1 à 2 jours, `vercel project pause cvmalin`.
 
+### Certifstudio → VPS (11/10/2026)
+
+**Application Coolify** :
+- `certifstudio` (uuid `hdfnqxfym9imbzlhif0trjre`), branche `main`, déploiement automatique à chaque push ;
+- domaines `https://certifstudio.terravidhal.me` et `https://certifstudio-vps.terravidhal.me` ;
+- build pack **Nixpacks**, Node 22, construit du premier coup.
+
+**Variables** : celles de `certifstudio/.env` (base = branche principale Neon, vérifiée), avec `BETTER_AUTH_URL` et
+`NEXT_PUBLIC_SITE_URL` sur le vrai domaine.
+
+**PDF serveur** (e-mails Pro, image d'aperçu) : resvg et les polices de `lib/certs/fonts` marchent tels quels
+sur le VPS, sans paquet système.
+
+**Tâche quotidienne** (remplace le cron Vercel `/api/cron/rattrapage`, 6 h UTC) :
+- `/etc/cron.d/certifstudio` lance `/usr/local/bin/certifstudio-rattrapage` à 6 h UTC (le VPS est en UTC) ;
+- le script appelle la route avec `Authorization: Bearer` et le secret lu dans `/root/.certifstudio-cron-secret`
+  (droits 600, copié depuis `.env` sans l'afficher) ;
+- journal : `/var/log/certifstudio-rattrapage.log` ;
+- essai à la main : `{"ok":true,"total":0,"granted":0}`.
+
+**Vitesse** : sans compression, l'accueil pèse 1,9 Mo de HTML (certificats en SVG). Derrière le proxy
+Cloudflare, il part en **brotli** comme sur Vercel. Mesurer avec `Accept-Encoding: br,gzip`, sinon les chiffres
+sont faux.
+
+**DNS** : `certifstudio` est passé de **A 76.76.21.21** (Vercel) à **A 91.108.112.248, proxy activé**. Le DNS a été
+changé avant d'ajouter le domaine dans Coolify : certificat Let's Encrypt obtenu du premier coup.
+
+**Reste** :
+- Terra teste la connexion Google et un achat réel sur le vrai domaine ;
+- dans 1 à 2 jours, `vercel project pause certifstudio` (son cron Vercel s'arrête avec ; il est sans effet en
+  double, la route ne rattrape que ce qui manque).
+
 ## Ce que Cloudflare apporte d'autre (fil X du 6/10/2026, tri fait)
 
 - **R2** : ZIP de Certifstudio au-delà de 4,5 Mo, fonds importés, sauvegardes.
