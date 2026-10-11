@@ -62,7 +62,19 @@ Chaque point a une solution, un coût et **qui** le fait. Rien n'est lancé sans
 | 4.5 | L'IP du VPS peut fuiter un jour | N'accepter 80/443 **que depuis Cloudflare** (pare-feu Hostinger), après avoir vérifié le renouvellement des certificats | 0 € | moi, plus tard |
 | 4.6 | « Combien de backdoors ? » | **Audit** que Terra lance lui-même : clés SSH autorisées, comptes, tâches planifiées, ports, conteneurs. Je fournis le script et j'explique chaque ligne. | 0 € | Terra + moi |
 | 4.7 | Mises à jour de Coolify et redémarrages | Vérifier la mise à jour automatique de Coolify ; redémarrer le VPS une fois par mois, à heure creuse | 0 € | moi |
+| 4.9 | Le VPS a aussi une adresse **IPv6**, et les ports internes de Coolify (8000, 8080, 6001, 6002) y écoutent. En IPv4 ils sont bien bloqués (testé le 11/10) ; en IPv6, impossible de tester depuis le PC de Terra (pas d'IPv6) | Tester depuis l'extérieur en IPv6 ; si ça passe, ajouter les règles IPv6 au pare-feu Hostinger | 0 € | moi |
 | 4.8 | Jetons qui expirent | Cloudflare le **8/11/2026**, Coolify vers le **9/01/2027** : les renouveler avant | 0 € | Terra (création), moi (rappel) |
+
+**Commandes de l'audit 4.6** (à lancer en SSH, je commente le résultat) :
+
+```
+cat ~/.ssh/authorized_keys                      # une seule clé : celle de Terra
+cut -d: -f1,7 /etc/passwd | grep -v nologin     # comptes qui peuvent se connecter
+ls /etc/cron.d; crontab -l                      # tâches planifiées
+ss -tlnp                                        # ce qui écoute sur le réseau
+docker ps                                       # conteneurs en marche
+last -n 20                                      # dernières connexions
+```
 
 ## 5. RGPD et obligations légales — à mettre à jour
 
@@ -73,10 +85,11 @@ réagir en cas de fuite.
 | Solution | Qui |
 |---|---|
 | **Mentions légales** : remplacer Vercel par l'hébergeur réel (Hostinger, plus Cloudflare). C'est une obligation légale (LCEN). | moi |
-| **Politiques de confidentialité** des 3 applications : liste à jour des prestataires (Hostinger en France, Cloudflare, Neon, Resend, Chariow, Google pour la connexion), données collectées, durée de conservation, droits et comment les exercer, droit de réclamer auprès de la CNIL. | moi ; Terra relit |
+| **Politiques de confidentialité** des 3 applications (vérifié le 11/10 : celles de Certifstudio et CVMalin citent encore Vercel ; celle de Blockforge ne cite aucun prestataire) : liste à jour des prestataires (Hostinger en France, Cloudflare, Neon, Resend, Chariow, Google pour la connexion), données collectées, durée de conservation, droits et comment les exercer, droit de réclamer auprès de la CNIL. | moi ; Terra relit |
 | **Accords de sous-traitance** : Hostinger, Cloudflare, Neon et Resend en proposent un (souvent accepté avec leurs conditions). Vérifier et garder les liens. | moi (recherche), Terra (acceptation si besoin) |
 | **Registre des traitements** : un simple tableau par application (quelles données, pourquoi, combien de temps, chez qui). | moi |
 | **Procédure en cas de fuite** : prévenir la CNIL sous **72 heures** si la fuite présente un risque, et tenir un registre des incidents même sans notification. | moi (procédure écrite) |
+| **Loi 25 (Québec)**, citée dans les réponses X : elle ne s'applique que si on vise des utilisateurs au Québec. Le RGPD suffit pour l'instant ; à revoir si on cible le Canada. | — |
 | **Droit à l'effacement** : vérifier que chaque application permet de supprimer son compte et ses données. | moi |
 
 ## 6. Ce que Vercel faisait pour nous, et par quoi on le remplace
