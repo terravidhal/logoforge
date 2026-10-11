@@ -287,7 +287,7 @@ Panne longue : restaurer le **snapshot** ou la **sauvegarde hebdomadaire Hosting
 
 1. **Nouveau VPS** : Hostinger, Ubuntu 24.04 avec le modèle Coolify (ou n'importe quel VPS + `curl -fsSL
    https://cdn.coollabs.io/coolify/install.sh | bash`).
-2. **Sécurité avant tout** : pare-feu Hostinger 22/80/443 seulement, clé SSH `id_ed25519_vps`, fichier
+2. **Sécurité avant tout** : pare-feu Hostinger 22 ouvert et 80 à 443 seulement depuis les plages de Cloudflare (une fois les adresses passées par le proxy), filtrage IPv6 [`vps/pare-feu-ipv6.sh`](vps/pare-feu-ipv6.sh) en service systemd, clé SSH `id_ed25519_vps`, fichier
    `/etc/ssh/sshd_config.d/00-hardening.conf` (voir [`vps/crontab-et-ssh.txt`](vps/crontab-et-ssh.txt)), fail2ban.
 3. **Coolify** : compte admin créé à travers un tunnel SSH (`ssh -L 8000:localhost:8000`), double authentification,
    jeton d'API, application GitHub `coolify-terravidhal` réinstallée, alertes e-mail (Resend).
