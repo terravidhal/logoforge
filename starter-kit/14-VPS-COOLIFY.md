@@ -250,32 +250,10 @@ changé avant d'ajouter le domaine dans Coolify : certificat Let's Encrypt obten
 - dans 1 à 2 jours, `vercel project pause certifstudio` (son cron Vercel s'arrête avec ; il est sans effet en
   double, la route ne rattrape que ce qui manque).
 
-## En attente : durcissement et article public (noté le 11/10/2026)
+## En attente : durcissement, sauvegardes, surveillance, RGPD
 
-Mis en attente à la demande de Terra, à reprendre après son feu vert.
-
-**Constat** : décrire l'architecture n'aide presque pas un attaquant. Les sous-domaines sont publics (DNS et
-registres des certificats), Cloudflare et Next.js se reconnaissent aux en-têtes, les ports se scannent.
-Ce qui compte, ce sont les verrous.
-
-**Les deux vraies ouvertures** :
-1. Les adresses de test `*-vps` sont en DNS seul : elles révèlent l'IP du VPS et permettent de contourner
-   Cloudflare. → **Les supprimer** du DNS et de Coolify (elles ne servent plus depuis les bascules).
-2. L'interface Coolify est publique, protégée par le seul mot de passe. → Terra active la **double
-   authentification** dans Coolify ; ensuite, mettre `coolify.terravidhal.me` derrière **Cloudflare Access**
-   (gratuit, code envoyé par e-mail avant la page de connexion).
-
-**Plus tard** :
-- n'accepter les ports 80/443 que depuis les IP de Cloudflare (pare-feu Hostinger), après avoir vérifié que
-  le renouvellement Let's Encrypt continue de marcher ;
-- double authentification sur GitHub, Cloudflare, Hostinger et Neon (Terra).
-
-**Article public** pour le blog du portfolio (`refonte-fusion`, puis avance rapide de `main`), tiré de
-`15-COMPRENDRE-HEBERGEMENT.md` et de la page privée « Coulisses de terravidhal.me » :
-- retirer l'IP, l'adresse de l'interface Coolify, les adresses `-vps`, les noms des routes internes
-  (cron, webhooks), les dates de renouvellement et les prix exacts ;
-- reformuler « pas de sauvegarde » et « un seul serveur » en choix assumés, sans détail exploitable ;
-- la version détaillée reste privée.
+Tout est regroupé et priorisé dans [`16-CE-QUI-MANQUE.md`](16-CE-QUI-MANQUE.md) (bilan du 11/10/2026).
+Rien n'est lancé sans le feu vert de Terra.
 
 ## Ce que Cloudflare apporte d'autre (fil X du 6/10/2026, tri fait)
 

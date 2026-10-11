@@ -32,6 +32,7 @@ déploiement, paiement, promotion, vidéo de lancement et leçons apprises.
 | [`13-EMAIL-DOMAINE.md`](13-EMAIL-DOMAINE.md) | Adresse `vidhal@terravidhal.me` : recevoir (ImprovMX) et envoyer depuis Gmail (Resend), gratuit |
 | [`14-VPS-COOLIFY.md`](14-VPS-COOLIFY.md) | Héberger 40 projets sans facture qui grimpe : Cloudflare Pages (statique) + VPS + Coolify (applications), ordre des migrations |
 | [`15-COMPRENDRE-HEBERGEMENT.md`](15-COMPRENDRE-HEBERGEMENT.md) | Expliquer simplement domaine, DNS, Cloudflare, VPS, Coolify et notre architecture (entretien, amis) |
+| [`16-CE-QUI-MANQUE.md`](16-CE-QUI-MANQUE.md) | Ce qui manque encore (surveillance, sauvegardes, sécurité, RGPD), avec solutions et ordre |
 | [`PROMPT-DEMARRAGE.md`](PROMPT-DEMARRAGE.md) | Le prompt à coller pour démarrer |
 
 ## Règle de vie du kit
