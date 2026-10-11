@@ -62,8 +62,8 @@ Chaque point a une solution, un coût et **qui** le fait. Rien n'est lancé sans
 | 4.5 | L'IP du VPS peut fuiter un jour | N'accepter 80/443 **que depuis Cloudflare** (pare-feu Hostinger), après avoir vérifié le renouvellement des certificats | 0 € | moi, plus tard |
 | 4.6 | « Combien de backdoors ? » | **Audit** que Terra lance lui-même : clés SSH autorisées, comptes, tâches planifiées, ports, conteneurs. Je fournis le script et j'explique chaque ligne. | 0 € | Terra + moi |
 | 4.7 | Mises à jour de Coolify et redémarrages | Vérifier la mise à jour automatique de Coolify ; redémarrer le VPS une fois par mois, à heure creuse | 0 € | moi |
-| 4.9 | Le VPS a aussi une adresse **IPv6**, et les ports internes de Coolify (8000, 8080, 6001, 6002) y écoutent. En IPv4 ils sont bien bloqués (testé le 11/10) ; en IPv6, impossible de tester depuis le PC de Terra (pas d'IPv6) | Tester depuis l'extérieur en IPv6 ; si ça passe, ajouter les règles IPv6 au pare-feu Hostinger | 0 € | moi |
-| 4.8 | Jetons qui expirent | Cloudflare le **8/11/2026**, Coolify vers le **9/01/2027** : les renouveler avant | 0 € | Terra (création), moi (rappel) |
+| 4.8 | Le VPS a aussi une adresse **IPv6**, et les ports internes de Coolify (8000, 8080, 6001, 6002) y écoutent. En IPv4 ils sont bien bloqués (testé le 11/10) ; en IPv6, impossible de tester depuis le PC de Terra (pas d'IPv6) | Tester depuis l'extérieur en IPv6 ; si ça passe, ajouter les règles IPv6 au pare-feu Hostinger | 0 € | moi |
+| 4.9 | Jetons qui expirent | Cloudflare le **8/11/2026**, Coolify vers le **9/01/2027** : les renouveler avant | 0 € | Terra (création), moi (rappel) |
 
 **Commandes de l'audit 4.6** (à lancer en SSH, je commente le résultat) :
 
