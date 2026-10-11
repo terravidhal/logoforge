@@ -63,7 +63,7 @@ application rapportera de quoi le payer.
 
 | # | Problème | Solution | Coût | Qui |
 |---|---|---|---|---|
-| 4.1 | Les adresses de test `*-vps` révèlent l'IP du VPS et contournent Cloudflare | Les supprimer du DNS et de Coolify | 0 € | moi |
+| 4.1 ✅ | Les adresses de test `*-vps` révèlent l'IP du VPS et contournent Cloudflare | Les supprimer du DNS et de Coolify | 0 € | moi |
 | 4.2 | Coolify est protégé par un seul mot de passe | **Double authentification** dans Coolify | 0 € | Terra (page Profil de Coolify) |
 | 4.3 | La page de connexion Coolify est visible par tous | **Cloudflare Access** devant `coolify.terravidhal.me` : code envoyé à l'e-mail de Terra avant même la page de connexion (gratuit jusqu'à 50 utilisateurs) | 0 € | moi, après 4.2 |
 | 4.4 | Les comptes qui contrôlent tout | **Double authentification** sur GitHub, Cloudflare, Hostinger, Neon, Vercel, Resend, Chariow, Google | 0 € | Terra |
@@ -158,12 +158,12 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 ## Ordre proposé
 
 **Étape 1 — tout de suite, gratuit, environ 1 h au total**
-1. Snapshot Hostinger (moi).
-2. Suppression des adresses `-vps` (moi).
+1. ✅ Snapshot Hostinger (moi) — fait le 11/10 à 11 h 20 UTC. Attention : Hostinger l'annonce valable jusqu'au 12/10 seulement ; à refaire avant chaque gros changement.
+2. ✅ Suppression des adresses `-vps` (moi) — faite le 11/10 : retirées de Coolify (3 applis redéployées) et du DNS.
 3. Double authentification partout, Coolify en premier (Terra).
 4. UptimeRobot + notifications Coolify (Terra crée le compte, je configure).
 5. Cloudflare Web Analytics sur les 3 applications (Terra, quelques clics).
-6. Mentions légales de Certifstudio corrigées (moi).
+6. ✅ Mentions légales de Certifstudio corrigées (moi) — 11/10 : Hostinger (serveur en France) et Cloudflare au lieu de Vercel, aussi dans les politiques de confidentialité de Certifstudio et CVMalin. Blockforge : à traiter avec le point 11.
 
 **Étape 2 — dans la semaine**
 7. Plan de reconstruction écrit et page de secours Cloudflare (redondance, niveaux 0 et 1).
