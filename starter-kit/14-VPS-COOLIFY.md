@@ -140,6 +140,44 @@ avant le 11/11 : continuer au mois, s'engager sur une durée plus longue, ou arr
    Cloudflare).
 3. Premier déploiement : **Blockforge**, sur une adresse de test, e2e, puis bascule du DNS.
 
+## Migrations faites
+
+### Blockforge → VPS (11/10/2026)
+
+**Application Coolify** :
+- `blockforge` (uuid `q45t1uul3e9elgaainqduryn`), projet « Terra » ;
+- source : la GitHub App `coolify-terravidhal` (installée sur tous les dépôts de terravidhal) ;
+- **branche `master`** (pas `main`) ;
+- Nixpacks, `NIXPACKS_NODE_VERSION=22`, port 3000 ;
+- **déploiement automatique à chaque push** (activé).
+
+**Domaines** : `https://blockforge.terravidhal.me` et l'adresse de test `https://blockforge-vps.terravidhal.me`.
+
+**Variables** : les variables « Sensitive » de Vercel ne se relisent pas (`vercel env pull` renvoie une valeur
+masquée, identique pour toutes). Les valeurs viennent donc du `.env` local de Blockforge
+(`D:\TERRA_F\TECH\ssass_avc_fable`). Vérifié avec `neonctl` que sa `DATABASE_URL` est bien la branche Neon
+« production » (la seule du projet). `BETTER_AUTH_URL` et `NEXT_PUBLIC_SITE_URL` sont forcés sur le vrai domaine.
+Si le secret Better Auth diffère de celui de Vercel, les utilisateurs se reconnectent une fois.
+
+**DNS** :
+- `blockforge` est passé du CNAME Vercel (`b6e29557aa6665ca.vercel-dns-017.com`) à **A 91.108.112.248**,
+  **proxy Cloudflare activé** ;
+- `blockforge-vps` : A, DNS only.
+
+**Piège rencontré** : Traefik avait demandé le certificat Let's Encrypt avant le changement de DNS, et Let's
+Encrypt était tombé sur Vercel (403). Il servait alors son certificat par défaut. Le proxy Cloudflare a couvert
+les visiteurs (SSL côté Cloudflare), puis `docker restart coolify-proxy` a obtenu le vrai certificat.
+**À l'avenir : changer le DNS d'abord, ajouter le domaine dans Coolify ensuite.**
+
+**Vérifié** :
+- pages, session, MCP (7 outils), route du webhook Chariow ;
+- tous les autres sites répondent ;
+- vitesse depuis le Cameroun : ~1,2 à 1,9 s par page dynamique (HTML non mis en cache, `cf-cache-status:
+  DYNAMIC`).
+
+**Reste** : dans 1 à 2 jours, `vercel project pause blockforge` (Terra tape la confirmation).
+Retour arrière : remettre le CNAME Vercel et `unpause`.
+
 ## Ce que Cloudflare apporte d'autre (fil X du 6/10/2026, tri fait)
 
 - **R2** : ZIP de Certifstudio au-delà de 4,5 Mo, fonds importés, sauvegardes.
