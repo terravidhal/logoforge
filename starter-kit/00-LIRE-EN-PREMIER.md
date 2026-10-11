@@ -25,6 +25,7 @@
 | 12 | [`12-IDEES-PRODUITS.md`](12-IDEES-PRODUITS.md) | Pour choisir le prochain produit |
 | 13 | [`13-EMAIL-DOMAINE.md`](13-EMAIL-DOMAINE.md) | Pour une adresse e-mail sur le domaine (réception + envoi depuis Gmail) |
 | 14 | [`14-VPS-COOLIFY.md`](14-VPS-COOLIFY.md) | Pour choisir où héberger (Cloudflare Pages, VPS + Coolify) et migrer depuis Vercel |
+| 15 | [`15-COMPRENDRE-HEBERGEMENT.md`](15-COMPRENDRE-HEBERGEMENT.md) | Pour comprendre et savoir raconter toute l'architecture d'hébergement |
 
 ## Comment démarrer un nouveau projet
 
