@@ -79,7 +79,49 @@ réagir en cas de fuite.
 | **Procédure en cas de fuite** : prévenir la CNIL sous **72 heures** si la fuite présente un risque, et tenir un registre des incidents même sans notification. | moi (procédure écrite) |
 | **Droit à l'effacement** : vérifier que chaque application permet de supprimer son compte et ses données. | moi |
 
-## 6. Ce qui restait déjà en attente
+## 6. Ce que Vercel faisait pour nous, et par quoi on le remplace
+
+Idée de Terra : regarder ce que Vercel et Cloudflare offrent, pour voir ce qu'on a perdu en partant.
+Constat vérifié le 11/10 : **aucune des trois applications n'a de mesure d'audience aujourd'hui**. Le code
+n'utilise ni `@vercel/analytics` ni un autre outil, et ce que Terra voyait dans le tableau de bord Vercel
+n'existe plus depuis le VPS.
+
+| Fonction Vercel | Remplacement chez nous | Coût | État |
+|---|---|---|---|
+| **Analytics** (visites, pages, pays, appareils, navigateurs, sources) | **Cloudflare Web Analytics** : mêmes informations, sans cookie (donc sans bandeau de consentement pour ça), injecté automatiquement sur les sites passant par le proxy | 0 € | ❌ à activer (Terra, tableau de bord Cloudflare) |
+| **Speed Insights** (vitesse ressentie) | Inclus dans Cloudflare Web Analytics (Web Vitals : LCP, INP, CLS) | 0 € | ❌ à activer avec le précédent |
+| **Logs** | Coolify affiche les journaux des conteneurs en direct, mais sans recherche ni long historique | 0 € | ⚠️ partiel |
+| **Suivi des erreurs** (Vercel Observability) | **Sentry**, offre gratuite (erreurs serveur et navigateur, alerte par e-mail) | 0 € | ❌ à ajouter |
+| **Déploiements de prévisualisation** (une adresse par branche ou PR) | Coolify le fait aussi pour les pull requests GitHub | 0 € | ⚪ à activer si on travaille par PR |
+| **Retour arrière instantané** | Coolify redéploie une version précédente, tant que son image est encore sur le disque | 0 € | ✅ |
+| **Cron** | Tâche système du VPS (ou tâches planifiées Coolify) | 0 € | ✅ |
+| **CDN mondial** | Proxy Cloudflare (cache des fichiers statiques, compression) | 0 € | ✅ |
+| **Pare-feu, anti-DDoS** | Cloudflare : anti-DDoS inclus, règles de pare-feu, « Bot Fight Mode », une règle de limitation de débit | 0 € | ⚠️ à régler (bots, limitation sur les pages de connexion) |
+| **Protection des déploiements** (mot de passe) | Cloudflare Access | 0 € | ⚠️ prévu pour Coolify (4.3) |
+| **Optimisation des images** | Next.js le fait sur le serveur lui-même (CPU du VPS) | 0 € | ✅ |
+| **Tableau d'usage** | Coolify Sentinel : processeur, mémoire, disque du VPS | 0 € | ✅ (à surveiller) |
+| **Mise à l'échelle automatique, multi-régions** | Aucun : un seul serveur en France | — | assumé (voir 3) |
+
+Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
+- **Turnstile** : un captcha gratuit et invisible, contre le spam sur les formulaires (newsletter, inscription, contact) ;
+- **règles de pare-feu** et **limitation de débit** : bloquer les robots qui essaient des mots de passe ou abusent
+  des formulaires ;
+- **R2** : stockage de fichiers, prévu pour les sauvegardes (point 2).
+
+### Coolify est-il gratuit, et aussi complet que Vercel ?
+
+- **Gratuit** : oui. La version installée sur notre VPS est libre (licence Apache 2.0), **sans limite** de
+  fonctions, de serveurs ou de déploiements. Seule l'offre « Coolify Cloud », où eux hébergent le tableau de bord,
+  est payante (5 $ par mois) ; on n'en a pas besoin. On paie seulement le VPS.
+- **Moins complet que Vercel** sur : la mesure d'audience, le suivi des erreurs, les logs avancés, le réseau mondial
+  et la mise à l'échelle automatique, et la finition de l'interface. Et c'est nous qui administrons le serveur.
+- **Plus complet que Vercel** sur : il fait tourner n'importe quoi en Docker (pas seulement du JavaScript), il crée
+  des bases de données et plus de 280 services en un clic (Umami ou Plausible pour l'audience, n8n, Redis…), et il
+  n'y a **aucune facturation à l'usage**.
+- Ne **pas** installer la surveillance sur le même VPS (ex. Uptime Kuma) : si le serveur tombe, l'alerte tombe avec.
+  Elle doit venir de l'extérieur (UptimeRobot).
+
+## 7. Ce qui restait déjà en attente
 
 - Terra : `vercel project pause blockforge / cvmalin / certifstudio` vers le **13/10**.
 - Terra : un **achat réel** sur Certifstudio.
@@ -99,18 +141,20 @@ réagir en cas de fuite.
 2. Suppression des adresses `-vps` (moi).
 3. Double authentification partout, Coolify en premier (Terra).
 4. UptimeRobot + notifications Coolify (Terra crée le compte, je configure).
-5. Mentions légales de Certifstudio corrigées (moi).
+5. Cloudflare Web Analytics sur les 3 applications (Terra, quelques clics).
+6. Mentions légales de Certifstudio corrigées (moi).
 
 **Étape 2 — dans la semaine**
-6. Sauvegarde quotidienne des bases vers R2 et premier essai de restauration.
-7. Cloudflare Access devant Coolify.
-8. Audit « backdoors » avec Terra.
-9. Politiques de confidentialité des 3 applications.
+7. Sauvegarde quotidienne des bases vers R2 et premier essai de restauration.
+8. Cloudflare Access devant Coolify.
+9. Audit « backdoors » avec Terra.
+10. Politiques de confidentialité des 3 applications.
+11. Sentry pour les erreurs, Turnstile et limitation de débit sur les formulaires.
 
 **Étape 3 — plus tard**
-10. Pare-feu limité à Cloudflare.
-11. Registre des traitements, procédure de fuite, accords de sous-traitance.
-12. Article public sur le blog.
+12. Pare-feu limité à Cloudflare.
+13. Registre des traitements, procédure de fuite, accords de sous-traitance.
+14. Article public sur le blog.
 
 ## Sources
 
@@ -119,6 +163,9 @@ réagir en cas de fuite.
 - Hostinger VPS, sauvegardes hebdomadaires gratuites : https://www.hostinger.com/vps-hosting
 - Cloudflare Access, gratuit jusqu'à 50 utilisateurs : https://www.cloudflare.com/products/zero-trust/access/
 - Coolify, notifications : https://coolify.io/docs/core/notifications/events
+- Cloudflare Web Analytics : https://www.cloudflare.com/web-analytics/
+- Coolify auto-hébergé gratuit vs Coolify Cloud : https://coolify.io/docs/core/selfhosted-cloud-comparison
+- Coolify, déploiements de prévisualisation : https://coolify.io/docs/applications/sources/github/preview-deploy
 - Coolify, double authentification : https://coolify.io/docs/core/security/authentication/2fa
 - RGPD pour un éditeur SaaS : https://www.donneespersonnelles.fr/rgpd-editeur-saas
 - Notification d'une violation sous 72 h (article 33) : https://www.donneespersonnelles.fr/article-33-rgpd
