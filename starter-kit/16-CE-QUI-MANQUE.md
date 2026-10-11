@@ -44,12 +44,20 @@ Chaque point a une solution, un coût et **qui** le fait. Rien n'est lancé sans
 
 **Problème** : si le VPS tombe, les trois applications tombent.
 
-**Proposition** : l'**assumer** à ce stade (c'est le cas de la plupart des petits SaaS), mais avoir un plan écrit :
-- les projets Vercel sont seulement **en pause**, donc réactivables en quelques minutes en cas de panne longue
-  (remettre le DNS vers Vercel) ;
-- avec les sauvegardes du point 2, reconstruire sur un nouveau VPS prend environ une heure (Coolify + dépôts
-  GitHub + variables) ;
-- un deuxième serveur ne vaudra le coup que quand une application rapportera de quoi le payer.
+**Bonne nouvelle d'abord** : la partie la plus difficile à doubler, la **base de données**, n'est déjà pas sur le VPS.
+Neon la gère et la réplique. Si le VPS meurt, on ne perd aucune donnée : il « suffit » de relancer les applications
+ailleurs. Il existe plusieurs niveaux de solution, du gratuit au payant :
+
+| Niveau | Solution | Ce que ça donne | Coût |
+|---|---|---|---|
+| 0 | **Plan de reconstruction écrit** : nouveau VPS + Coolify + dépôts GitHub + variables (sauvegardées) | retour en ligne en ~1 h, à la main | 0 € |
+| 1 | **Page de secours Cloudflare** : un Worker devant les applications affiche une page propre (« maintenance, revenez dans quelques minutes ») si le VPS ne répond pas | le visiteur ne voit plus une erreur brute ; rien ne tourne pour autant. Workers gratuits : 100 000 requêtes par jour, à surveiller quand le trafic grandit | 0 € |
+| 2 | **Serveur de secours gratuit** : Oracle Cloud « Always Free » (processeur ARM, 2 cœurs et 12 Go de mémoire depuis août 2026), ajouté à Coolify comme 2ᵉ serveur, avec les mêmes applications déployées dessus. En cas de panne, bascule du DNS (à la main, ou automatique avec un petit script toutes les 5 minutes via GitHub Actions et l'API Cloudflare) | une vraie copie qui tourne. **Limites** : inscription parfois refusée, capacité ARM souvent épuisée, et Oracle peut supprimer une machine jugée inactive, ce qui est justement le cas d'un serveur de secours. Bien pour apprendre, pas une garantie | 0 € |
+| 3 | **Petit 2ᵉ VPS payant** (Hetzner ou Hostinger, ~5 €/mois) + **Cloudflare Load Balancing** (~5 $/mois) : Cloudflare vérifie la santé des deux serveurs et bascule tout seul en quelques secondes | vraie redondance automatique | ~10 €/mois |
+| — | Réactiver les projets Vercel en pause | dépannage d'urgence seulement : l'offre gratuite de Vercel interdit l'usage commercial | 0 € |
+
+**Proposition** : niveaux 0 et 1 maintenant (gratuits), niveau 2 si Terra veut expérimenter, niveau 3 quand une
+application rapportera de quoi le payer.
 
 ## 4. Sécurité — les verrous à ajouter
 
@@ -104,7 +112,7 @@ n'existe plus depuis le VPS.
 | **Analytics** (visites, pages, pays, appareils, navigateurs, sources) | **Cloudflare Web Analytics** : mêmes informations, sans cookie (donc sans bandeau de consentement pour ça), injecté automatiquement sur les sites passant par le proxy | 0 € | ❌ à activer (Terra, tableau de bord Cloudflare) |
 | **Speed Insights** (vitesse ressentie) | Inclus dans Cloudflare Web Analytics (Web Vitals : LCP, INP, CLS) | 0 € | ❌ à activer avec le précédent |
 | **Logs** | Coolify affiche les journaux des conteneurs en direct, mais sans recherche ni long historique | 0 € | ⚠️ partiel |
-| **Suivi des erreurs** (Vercel Observability) | **Sentry**, offre gratuite (erreurs serveur et navigateur, alerte par e-mail) | 0 € | ❌ à ajouter |
+| **Suivi des erreurs** (Vercel Observability) | **Sentry**, offre gratuite « Developer » : 1 utilisateur, 5 000 erreurs par mois, 30 jours d'historique, erreurs serveur et navigateur, alerte par e-mail. Au-delà, les erreurs en trop sont ignorées, pas facturées | 0 € | ❌ à ajouter |
 | **Déploiements de prévisualisation** (une adresse par branche ou PR) | Coolify le fait aussi pour les pull requests GitHub | 0 € | ⚪ à activer si on travaille par PR |
 | **Retour arrière instantané** | Coolify redéploie une version précédente, tant que son image est encore sur le disque | 0 € | ✅ |
 | **Cron** | Tâche système du VPS (ou tâches planifiées Coolify) | 0 € | ✅ |
@@ -158,6 +166,7 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 6. Mentions légales de Certifstudio corrigées (moi).
 
 **Étape 2 — dans la semaine**
+7bis. Plan de reconstruction écrit et page de secours Cloudflare (redondance, niveaux 0 et 1).
 7. Sauvegarde quotidienne des bases vers R2 et premier essai de restauration.
 8. Cloudflare Access devant Coolify.
 9. Audit « backdoors » avec Terra.
@@ -179,6 +188,9 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 - Cloudflare Web Analytics : https://www.cloudflare.com/web-analytics/
 - Coolify auto-hébergé gratuit vs Coolify Cloud : https://coolify.io/docs/core/selfhosted-cloud-comparison
 - Coolify, déploiements de prévisualisation : https://coolify.io/docs/applications/sources/github/preview-deploy
+- Oracle Cloud Always Free (limites réduites en 2026) : https://docs.oracle.com/en-us/iaas/Content/FreeTier/resourceref.htm
+- Cloudflare Load Balancing, prix : https://costbench.com/software/load-balancers/cloudflare-load-balancing/
+- Sentry, offre gratuite : https://costbench.com/software/developer-tools/sentry/free-plan/
 - Coolify, double authentification : https://coolify.io/docs/core/security/authentication/2fa
 - RGPD pour un éditeur SaaS : https://www.donneespersonnelles.fr/rgpd-editeur-saas
 - Notification d'une violation sous 72 h (article 33) : https://www.donneespersonnelles.fr/article-33-rgpd
