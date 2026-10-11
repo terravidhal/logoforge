@@ -246,7 +246,7 @@ sont faux.
 changé avant d'ajouter le domaine dans Coolify : certificat Let's Encrypt obtenu du premier coup.
 
 **Reste** :
-- Terra teste la connexion Google et un achat réel sur le vrai domaine ;
+- connexion Google testée par Terra sur le vrai domaine : OK (11/10) ; reste un achat réel ;
 - dans 1 à 2 jours, `vercel project pause certifstudio` (son cron Vercel s'arrête avec ; il est sans effet en
   double, la route ne rattrape que ce qui manque).
 
