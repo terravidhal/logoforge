@@ -27,6 +27,7 @@
 | 14 | [`14-VPS-COOLIFY.md`](14-VPS-COOLIFY.md) | Pour choisir où héberger (Cloudflare Pages, VPS + Coolify) et migrer depuis Vercel |
 | 15 | [`15-COMPRENDRE-HEBERGEMENT.md`](15-COMPRENDRE-HEBERGEMENT.md) | Pour comprendre et savoir raconter toute l'architecture d'hébergement |
 | 16 | [`16-CE-QUI-MANQUE.md`](16-CE-QUI-MANQUE.md) | Pour savoir ce qui reste à sécuriser et à mettre en conformité |
+| 17 | [`17-RGPD-REGISTRE.md`](17-RGPD-REGISTRE.md) | Pour répondre à une demande RGPD ou réagir à une fuite de données |
 
 ## Comment démarrer un nouveau projet
 

@@ -33,6 +33,7 @@ déploiement, paiement, promotion, vidéo de lancement et leçons apprises.
 | [`14-VPS-COOLIFY.md`](14-VPS-COOLIFY.md) | Héberger 40 projets sans facture qui grimpe : Cloudflare Pages (statique) + VPS + Coolify (applications), ordre des migrations |
 | [`15-COMPRENDRE-HEBERGEMENT.md`](15-COMPRENDRE-HEBERGEMENT.md) | Expliquer simplement domaine, DNS, Cloudflare, VPS, Coolify et notre architecture (entretien, amis) |
 | [`16-CE-QUI-MANQUE.md`](16-CE-QUI-MANQUE.md) | Ce qui manque encore (surveillance, sauvegardes, sécurité, RGPD), avec solutions et ordre |
+| [`17-RGPD-REGISTRE.md`](17-RGPD-REGISTRE.md) | Registre des traitements (RGPD, loi camerounaise), sous-traitants, demandes des personnes, procédure en cas de fuite |
 | [`PROMPT-DEMARRAGE.md`](PROMPT-DEMARRAGE.md) | Le prompt à coller pour démarrer |
 
 ## Règle de vie du kit
