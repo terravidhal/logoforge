@@ -166,7 +166,7 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 6. ✅ Mentions légales de Certifstudio corrigées (moi) — 11/10 : Hostinger (serveur en France) et Cloudflare au lieu de Vercel, aussi dans les politiques de confidentialité de Certifstudio et CVMalin. Blockforge : à traiter avec le point 11.
 
 **Étape 2 — dans la semaine**
-7. ⏳ Plan de reconstruction écrit ✅ (11/10, dans `14-VPS-COOLIFY.md`) ; page de secours Cloudflare : attend le droit « Workers Routes » sur le jeton.
+7. ✅ Plan de reconstruction écrit (11/10, dans `14-VPS-COOLIFY.md`) et page de secours Cloudflare : Worker `page-secours` (code dans `vps/page-secours/`) sur Certifstudio, CVMalin et Blockforge ; si le VPS ne répond pas, les visiteurs voient une page de maintenance (503, « réessayer »), les API et webhooks gardent leur vraie erreur. `/_next/*` exclu du Worker pour économiser le quota gratuit ; si le quota de 100 000 requêtes par jour était dépassé, le Worker s'efface (« fail open »). Testé le 11/10 sur une adresse temporaire pointant vers un serveur injoignable.
 8. ✅ Sauvegarde quotidienne des bases vers R2 et premier essai de restauration — 11/10 : chaque nuit à 3 h 15 UTC, 30 jours gardés, alerte e-mail si échec ; restauration testée, identique à la production.
 9. Cloudflare Access devant Coolify.
 10. Audit « backdoors » avec Terra.

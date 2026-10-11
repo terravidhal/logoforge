@@ -304,6 +304,9 @@ Panne longue : restaurer le **snapshot** ou la **sauvegarde hebdomadaire Hosting
    `/root/.certifstudio-cron-secret` et `/root/.sauvegardes.env` à partir des `.env` locaux.
 7. **Vérifier** : pages, connexion Google, paiement (webhook Chariow), UptimeRobot au vert.
 
+**Pendant la panne**, le Worker `page-secours` affiche déjà une page de maintenance aux visiteurs
+(code et déploiement : [`vps/page-secours/`](vps/page-secours/)).
+
 **Dépannage d'urgence** pendant la reconstruction : réactiver le projet Vercel en pause et remettre son DNS
 (l'offre gratuite de Vercel interdit l'usage commercial : quelques heures seulement).
 

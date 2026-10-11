@@ -1,0 +1,12 @@
+# Page de secours devant les applications du VPS (voir 16-CE-QUI-MANQUE.md, redondance niveau 1).
+# Déploiement : CLOUDFLARE_API_TOKEN=... npx wrangler deploy   (depuis ce dossier)
+name = "page-secours"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+routes = [
+  { pattern = "certifstudio.terravidhal.me/*", zone_name = "terravidhal.me" },
+  { pattern = "cvmalin.terravidhal.me/*", zone_name = "terravidhal.me" },
+  { pattern = "blockforge.terravidhal.me/*", zone_name = "terravidhal.me" },
+]
