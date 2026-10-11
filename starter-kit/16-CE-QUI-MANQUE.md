@@ -111,8 +111,8 @@ n'existe plus depuis le VPS.
 |---|---|---|---|
 | **Analytics** (visites, pages, pays, appareils, navigateurs, sources) | **Cloudflare Web Analytics** : mêmes informations, sans cookie (donc sans bandeau de consentement pour ça), injecté automatiquement sur les sites passant par le proxy | 0 € | ✅ actif (vérifié le 11/10) |
 | **Speed Insights** (vitesse ressentie) | Inclus dans Cloudflare Web Analytics (Web Vitals : LCP, INP, CLS) | 0 € | ✅ actif avec le précédent |
-| **Logs** | Aujourd'hui, Coolify montre les journaux en direct, mais chaque conteneur n'en garde que 30 Mo (rotation Docker vérifiée le 11/10) et ils disparaissent à chaque redéploiement. **Solution** : envoyer les journaux à **Sentry**, déjà prévu pour les erreurs (5 Go de journaux par mois inclus dans l'offre gratuite) : recherche, historique de 30 jours | 0 € | ❌ à ajouter avec Sentry |
-| **Suivi des erreurs** (Vercel Observability) | **Sentry**, offre gratuite « Developer » : 1 utilisateur, 5 000 erreurs par mois, 30 jours d'historique, erreurs serveur et navigateur, alerte par e-mail. Au-delà, les erreurs en trop sont ignorées, pas facturées | 0 € | ❌ à ajouter |
+| **Logs** | Aujourd'hui, Coolify montre les journaux en direct, mais chaque conteneur n'en garde que 30 Mo (rotation Docker vérifiée le 11/10) et ils disparaissent à chaque redéploiement. **Solution** : envoyer les journaux à **Sentry**, déjà prévu pour les erreurs (5 Go de journaux par mois inclus dans l'offre gratuite) : recherche, historique de 30 jours | 0 € | ✅ avec Sentry (11/10) |
+| **Suivi des erreurs** (Vercel Observability) | **Sentry**, offre gratuite « Developer » : 1 utilisateur, 5 000 erreurs par mois, 30 jours d'historique, erreurs serveur et navigateur, alerte par e-mail. Au-delà, les erreurs en trop sont ignorées, pas facturées | 0 € | ✅ ajouté (11/10) |
 | **Déploiements de prévisualisation** (une adresse par branche ou PR) | Coolify le fait aussi pour les pull requests GitHub | 0 € | ⚪ à activer si on travaille par PR |
 | **Retour arrière instantané** | Coolify redéploie une version précédente, tant que son image est encore sur le disque | 0 € | ✅ |
 | **Cron** | Tâche système du VPS (ou tâches planifiées Coolify) | 0 € | ✅ |
@@ -172,7 +172,7 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 10. Audit « backdoors » avec Terra.
 11. ✅ Politiques de confidentialité des 3 applications — publiées le 11/10 (prestataires, audience sans cookie, conservation et sauvegardes, sécurité, recours CNIL et Autorité camerounaise, loi n° 2024/017). Éditeur : « Terra Vidhal » (CVMalin affichait « [Nom de l'exploitant] »).
     ⚠️ **CVMalin et Gemini gratuit** : les conditions de l'API Gemini interdisent d'envoyer des données personnelles à l'offre gratuite et réservent l'offre payante aux services ouverts aux utilisateurs européens ; Google peut utiliser et faire relire les textes envoyés. L'import de CV envoie le CV complet. Terra refuse la facturation Gemini. **En attente à la demande de Terra (11/10)** : on garde tel quel pour l’instant ; pistes notées : A. IA sur le VPS (Ollama, déjà prévu dans le code), B. retirer nom, e-mail et téléphone avant l’envoi, C. mettre l’import IA en pause.
-12. Sentry pour les erreurs, Turnstile et limitation de débit sur les formulaires.
+12. ⏳ Sentry ✅ (11/10 : organisation `terravidhal` en UE, projets certifstudio, cvmalin, blockforge ; `@sentry/nextjs` 11.6 via `instrumentation.ts` et `instrumentation-client.ts`, actif seulement sur les vrais domaines ; rien de personnel collecté (`dataCollection` tout à faux, IP masquées côté Sentry) ; journaux `console.warn/error` du serveur ; e-mail sur les nouvelles erreurs importantes ; jeton dans `~/.sentry-token`). Reste : Turnstile et limitation de débit sur les formulaires.
 
 **Étape 3 — plus tard**
 13. Pare-feu limité à Cloudflare.
