@@ -1,0 +1,7 @@
+0 6 * * * root /usr/local/bin/certifstudio-rattrapage >> /var/log/certifstudio-rattrapage.log 2>&1
+15 3 * * * root /usr/local/bin/sauvegarde-bases >> /var/log/sauvegarde-bases.log 2>&1
+# Clés SSH uniquement (posé le 11/10/2026). Coolify garde son accès root par clé.
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin prohibit-password
+MaxAuthTries 3

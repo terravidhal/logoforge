@@ -250,6 +250,63 @@ changé avant d'ajouter le domaine dans Coolify : certificat Let's Encrypt obten
 - dans 1 à 2 jours, `vercel project pause certifstudio` (son cron Vercel s'arrête avec ; il est sans effet en
   double, la route ne rattrape que ce qui manque).
 
+## Sauvegardes des bases (depuis le 11/10/2026)
+
+- `/usr/local/bin/sauvegarde-bases` (copie : [`vps/sauvegarde-bases.sh`](vps/sauvegarde-bases.sh)), lancé chaque nuit
+  à **3 h 15 UTC** par `/etc/cron.d/sauvegarde-bases`.
+- Pour chaque application : `pg_dump` (image `postgres:18-alpine`, Neon est en Postgres 18) sur la connexion
+  **directe** (sans `-pooler`), format compressé, puis envoi dans le bucket R2 **`sauvegardes-vps`**, un dossier
+  par jour (`2026-10-11/certifstudio.dump`…). Les dossiers de plus de **30 jours** sont effacés.
+- Secrets : `/root/.sauvegardes.env` (droits 600) : adresses des 3 bases, clés R2 (jeton « Object Read & Write »
+  limité au bucket), clé Resend. Copies locales des clés R2 : `~/.r2-access-key-id`, `~/.r2-secret-access-key`.
+- En cas d'échec : e-mail à Terra via Resend. Journal : `/var/log/sauvegarde-bases.log`.
+- Tailles au 11/10 : 24 Ko, 136 Ko, 12 Ko.
+- **Essai de restauration fait le 11/10** : téléchargement depuis R2, `pg_restore` dans un Postgres temporaire,
+  même nombre de lignes et de tables qu'en production pour les 3 bases. À refaire une fois par trimestre.
+
+**Restaurer une base** (après une suppression par erreur, par exemple) :
+
+```
+# sur le VPS : récupérer la sauvegarde du jour voulu
+set -a; . /root/.sauvegardes.env; set +a
+docker run --rm -v /tmp/r:/data -e RCLONE_CONFIG_R2_TYPE=s3 -e RCLONE_CONFIG_R2_PROVIDER=Cloudflare   -e RCLONE_CONFIG_R2_ACCESS_KEY_ID="$R2_ACCESS_KEY_ID" -e RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$R2_SECRET_ACCESS_KEY"   -e RCLONE_CONFIG_R2_ENDPOINT="$R2_ENDPOINT" rclone/rclone copy r2:sauvegardes-vps/2026-10-11 /data
+# la restaurer dans une NOUVELLE branche Neon (jamais directement sur la production sans vérifier)
+docker run --rm -v /tmp/r:/d postgres:18-alpine pg_restore --no-owner --no-acl -d "<URL de la branche>" /d/certifstudio.dump
+```
+
+## Plan de reconstruction (si le VPS est perdu)
+
+Les **données ne sont pas sur le VPS** (elles sont chez Neon, sauvegardées dans R2) : reconstruire, c'est
+relancer les applications ailleurs. Durée visée : environ 1 h.
+
+**0. Panne courte ?** Attendre : UptimeRobot et Coolify préviennent, Hostinger relance souvent la machine.
+Panne longue : restaurer le **snapshot** ou la **sauvegarde hebdomadaire Hostinger**
+(`hostinger vps snapshots restore 2052488`, ou hPanel → VPS → Sauvegardes). Si la machine est irrécupérable :
+
+1. **Nouveau VPS** : Hostinger, Ubuntu 24.04 avec le modèle Coolify (ou n'importe quel VPS + `curl -fsSL
+   https://cdn.coollabs.io/coolify/install.sh | bash`).
+2. **Sécurité avant tout** : pare-feu Hostinger 22/80/443 seulement, clé SSH `id_ed25519_vps`, fichier
+   `/etc/ssh/sshd_config.d/00-hardening.conf` (voir [`vps/crontab-et-ssh.txt`](vps/crontab-et-ssh.txt)), fail2ban.
+3. **Coolify** : compte admin créé à travers un tunnel SSH (`ssh -L 8000:localhost:8000`), double authentification,
+   jeton d'API, application GitHub `coolify-terravidhal` réinstallée, alertes e-mail (Resend).
+4. **DNS d'abord** (Cloudflare) : `coolify`, `certifstudio`, `cvmalin`, `blockforge` → nouvelle IP, proxy activé
+   sauf `coolify`.
+5. **Applications**, puis leurs domaines :
+
+| Application | Dépôt, branche | Construction | Variables (sources) |
+|---|---|---|---|
+| Certifstudio | `terravidhal/certifstudio`, `main` | Nixpacks, `NIXPACKS_NODE_VERSION=22`, port 3000 | `certifstudio/.env` ; `BETTER_AUTH_URL` et `NEXT_PUBLIC_SITE_URL` = vrai domaine |
+| CVMalin | `terravidhal/cvmalin`, `main` | **Dockerfile** du dépôt, port 3000 | `cv_genius/.env.local` ; `AUTH_TRUST_HOST=true`, `AUTH_URL` |
+| Blockforge | `terravidhal/blockforge`, **`master`** | Nixpacks, Node 22, port 3000 | `ssass_avc_fable/.env` ; `BETTER_AUTH_URL`, `NEXT_PUBLIC_SITE_URL` |
+
+6. **Tâches du serveur** : recopier [`vps/certifstudio-rattrapage.sh`](vps/certifstudio-rattrapage.sh) et
+   [`vps/sauvegarde-bases.sh`](vps/sauvegarde-bases.sh) dans `/usr/local/bin/`, leurs lignes cron, et recréer
+   `/root/.certifstudio-cron-secret` et `/root/.sauvegardes.env` à partir des `.env` locaux.
+7. **Vérifier** : pages, connexion Google, paiement (webhook Chariow), UptimeRobot au vert.
+
+**Dépannage d'urgence** pendant la reconstruction : réactiver le projet Vercel en pause et remettre son DNS
+(l'offre gratuite de Vercel interdit l'usage commercial : quelques heures seulement).
+
 ## En attente : durcissement, sauvegardes, surveillance, RGPD
 
 Tout est regroupé et priorisé dans [`16-CE-QUI-MANQUE.md`](16-CE-QUI-MANQUE.md) (bilan du 11/10/2026).
