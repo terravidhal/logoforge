@@ -160,7 +160,7 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 **Étape 1 — tout de suite, gratuit, environ 1 h au total**
 1. ✅ Snapshot Hostinger (moi) — fait le 11/10 à 11 h 20 UTC. Attention : Hostinger l'annonce valable jusqu'au 12/10 seulement ; à refaire avant chaque gros changement.
 2. ✅ Suppression des adresses `-vps` (moi) — faite le 11/10 : retirées de Coolify (3 applis redéployées) et du DNS.
-3. Double authentification partout, Coolify en premier (Terra).
+3. ⏳ Double authentification partout, Coolify en premier (Terra) — 11/10 : Coolify, GitHub, Google (`infiniterraetincelle@`), Cloudflare (mot de passe créé, le compte était en connexion Google) ✅ ; reste Hostinger, puis Neon, Vercel, Resend, Chariow et `vidhalelame@`.
 4. UptimeRobot + notifications Coolify (Terra crée le compte, je configure).
 5. Cloudflare Web Analytics sur les 3 applications (Terra, quelques clics).
 6. ✅ Mentions légales de Certifstudio corrigées (moi) — 11/10 : Hostinger (serveur en France) et Cloudflare au lieu de Vercel, aussi dans les politiques de confidentialité de Certifstudio et CVMalin. Blockforge : à traiter avec le point 11.
