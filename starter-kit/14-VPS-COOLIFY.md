@@ -178,6 +178,46 @@ les visiteurs (SSL côté Cloudflare), puis `docker restart coolify-proxy` a obt
 **Reste** : dans 1 à 2 jours, `vercel project pause blockforge` (Terra tape la confirmation).
 Retour arrière : remettre le CNAME Vercel et `unpause`.
 
+### CVMalin → VPS (11/10/2026)
+
+**Application Coolify** :
+- `cvmalin` (uuid `fjjtrloaz3hh58gj47zjy6w0`), branche `main`, déploiement automatique à chaque push ;
+- domaines `https://cvmalin.terravidhal.me` et `https://cvmalin-vps.terravidhal.me` ;
+- **build pack Dockerfile** (`Dockerfile` et `.dockerignore` ajoutés au dépôt ; Vercel les ignore).
+
+**Pourquoi un Dockerfile** :
+- le Node 22 de Nixpacks est trop ancien pour Prisma 7 (22.12+ exigé) ;
+- pnpm récent refuse les scripts d'installation (`ERR_PNPM_IGNORED_BUILDS`) → on fixe **pnpm 10.4.1**, la
+  version de la machine de développement ;
+- on veut le Chromium de Debian pour l'export PDF.
+
+**Export PDF** :
+- `src/lib/pdf/browser.ts` trouve `/usr/bin/chromium` (ou `CHROME_EXECUTABLE_PATH`) ;
+- sur Linux, il le lance avec `--no-sandbox --disable-setuid-sandbox --disable-dev-shm-usage --disable-gpu`
+  (conteneur en root, `/dev/shm` de 64 Mo) ;
+- vérifié dans le conteneur : PDF A4 généré en 1,4 s.
+
+**Variables** : celles de `cv_genius/.env.local`. Vercel masque les variables sensibles, mais laisse lire
+`NEXT_PUBLIC_SITE_URL`, `ADMIN_EMAILS` et `PASS_OFFERTS`, prises en production. On ajoute :
+- `AUTH_TRUST_HOST=true` et `AUTH_URL` : NextAuth hors de Vercel, derrière Traefik et Cloudflare ;
+- `NIXPACKS_*` : inutiles depuis le Dockerfile.
+
+Vérifications :
+- `DATABASE_URL` = endpoint de la branche Neon « production » ;
+- **jeton du webhook Chariow comparé à l'URL du Pulse (copiée par Terra) : identique**, sans l'afficher ;
+- connexion Google : la redirection vers Google affiche la vraie page de connexion (client OAuth valide, adresse
+  de retour autorisée).
+
+**DNS** : `cvmalin` est passé du CNAME Vercel (`6d08c5f110852213.vercel-dns-017.com`) à **A 91.108.112.248,
+proxy Cloudflare activé**. Le DNS a été changé **avant** d'ajouter le domaine dans Coolify : certificat
+Let's Encrypt obtenu du premier coup.
+
+**Ressources après les deux migrations** : ~190 Mo de mémoire par application, 6,2 Go disponibles, disque 21 %.
+
+**Reste** :
+- Terra teste une vraie connexion (Google et e-mail) et un export PDF avec son compte ;
+- dans 1 à 2 jours, `vercel project pause cvmalin`.
+
 ## Ce que Cloudflare apporte d'autre (fil X du 6/10/2026, tri fait)
 
 - **R2** : ZIP de Certifstudio au-delà de 4,5 Mo, fonds importés, sauvegardes.
