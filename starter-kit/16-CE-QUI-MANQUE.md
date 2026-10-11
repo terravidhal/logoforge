@@ -111,7 +111,7 @@ n'existe plus depuis le VPS.
 |---|---|---|---|
 | **Analytics** (visites, pages, pays, appareils, navigateurs, sources) | **Cloudflare Web Analytics** : mêmes informations, sans cookie (donc sans bandeau de consentement pour ça), injecté automatiquement sur les sites passant par le proxy | 0 € | ❌ à activer (Terra, tableau de bord Cloudflare) |
 | **Speed Insights** (vitesse ressentie) | Inclus dans Cloudflare Web Analytics (Web Vitals : LCP, INP, CLS) | 0 € | ❌ à activer avec le précédent |
-| **Logs** | Coolify affiche les journaux des conteneurs en direct, mais sans recherche ni long historique | 0 € | ⚠️ partiel |
+| **Logs** | Aujourd'hui, Coolify montre les journaux en direct, mais chaque conteneur n'en garde que 30 Mo (rotation Docker vérifiée le 11/10) et ils disparaissent à chaque redéploiement. **Solution** : envoyer les journaux à **Sentry**, déjà prévu pour les erreurs (5 Go de journaux par mois inclus dans l'offre gratuite) : recherche, historique de 30 jours | 0 € | ❌ à ajouter avec Sentry |
 | **Suivi des erreurs** (Vercel Observability) | **Sentry**, offre gratuite « Developer » : 1 utilisateur, 5 000 erreurs par mois, 30 jours d'historique, erreurs serveur et navigateur, alerte par e-mail. Au-delà, les erreurs en trop sont ignorées, pas facturées | 0 € | ❌ à ajouter |
 | **Déploiements de prévisualisation** (une adresse par branche ou PR) | Coolify le fait aussi pour les pull requests GitHub | 0 € | ⚪ à activer si on travaille par PR |
 | **Retour arrière instantané** | Coolify redéploie une version précédente, tant que son image est encore sur le disque | 0 € | ✅ |
@@ -121,7 +121,7 @@ n'existe plus depuis le VPS.
 | **Protection des déploiements** (mot de passe) | Cloudflare Access | 0 € | ⚠️ prévu pour Coolify (4.3) |
 | **Optimisation des images** | Next.js le fait sur le serveur lui-même (CPU du VPS) | 0 € | ✅ |
 | **Tableau d'usage** | Coolify Sentinel : processeur, mémoire, disque du VPS | 0 € | ✅ (à surveiller) |
-| **Mise à l'échelle automatique, multi-régions** | Aucun : un seul serveur en France | — | assumé (voir 3) |
+| **Mise à l'échelle automatique, multi-régions** | **Vers le haut** : passer le VPS en KVM 4 ou KVM 8 depuis Hostinger, sans réinstaller. **En largeur** : ajouter des serveurs dans Coolify, répartis par Cloudflare Load Balancing (niveau 3 de la redondance). **Régions** : les fichiers statiques sont déjà servis par Cloudflare dans le monde entier ; seules les pages dynamiques viennent de France | selon besoin | ⚪ pas nécessaire aujourd'hui (2 Go de mémoire utilisés sur 8) |
 
 Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 - **Turnstile** : un captcha gratuit et invisible, contre le spam sur les formulaires (newsletter, inscription, contact) ;
