@@ -166,17 +166,17 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 6. Mentions légales de Certifstudio corrigées (moi).
 
 **Étape 2 — dans la semaine**
-7bis. Plan de reconstruction écrit et page de secours Cloudflare (redondance, niveaux 0 et 1).
-7. Sauvegarde quotidienne des bases vers R2 et premier essai de restauration.
-8. Cloudflare Access devant Coolify.
-9. Audit « backdoors » avec Terra.
-10. Politiques de confidentialité des 3 applications.
-11. Sentry pour les erreurs, Turnstile et limitation de débit sur les formulaires.
+7. Plan de reconstruction écrit et page de secours Cloudflare (redondance, niveaux 0 et 1).
+8. Sauvegarde quotidienne des bases vers R2 et premier essai de restauration.
+9. Cloudflare Access devant Coolify.
+10. Audit « backdoors » avec Terra.
+11. Politiques de confidentialité des 3 applications.
+12. Sentry pour les erreurs, Turnstile et limitation de débit sur les formulaires.
 
 **Étape 3 — plus tard**
-12. Pare-feu limité à Cloudflare.
-13. Registre des traitements, procédure de fuite, accords de sous-traitance.
-14. Article public sur le blog.
+13. Pare-feu limité à Cloudflare.
+14. Registre des traitements, procédure de fuite, accords de sous-traitance.
+15. Article public sur le blog.
 
 ## Sources
 
