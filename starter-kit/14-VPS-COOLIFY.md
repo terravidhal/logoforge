@@ -214,6 +214,8 @@ Let's Encrypt obtenu du premier coup.
 
 **Ressources après les deux migrations** : ~190 Mo de mémoire par application, 6,2 Go disponibles, disque 21 %.
 
+**Piège trouvé le 11/10** : le `.env.local` de CVMalin contenait une clé Resend de test et l'expéditeur `onboarding@resend.dev`, qui n'envoie qu'au propriétaire du compte. Depuis la migration, la connexion par e-mail échouait pour tous les autres (« error=Configuration »). Corrigé dans Coolify : `EMAIL_FROM=CVMalin <cvmalin@terravidhal.me>` et la clé Resend du domaine `terravidhal.me` (celle de Certifstudio). **Leçon : avant une bascule, tester l'envoi d'e-mail vers une adresse qui n'est pas celle du propriétaire.**
+
 **Reste** :
 - Terra teste une vraie connexion (Google et e-mail) et un export PDF avec son compte ;
 - dans 1 à 2 jours, `vercel project pause cvmalin`.
