@@ -177,7 +177,7 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 **Étape 3 — plus tard**
 13. ✅ Pare-feu limité à Cloudflare (11/10) : pare-feu Hostinger 375520 = SSH (22) ouvert + ports 80 à 443 seulement depuis les 15 plages IPv4 et 7 plages IPv6 de Cloudflare ; accès direct à l'IP refusé, sites, webhooks, UptimeRobot et SSH vérifiés. IPv6 : impossible de tester de l'extérieur, donc filtrage aussi sur le serveur (`pare-feu-ipv6`, service systemd au démarrage, copie dans `vps/pare-feu-ipv6.sh`). **Si Cloudflare publie de nouvelles plages** (cloudflare.com/ips) : ajouter les règles Hostinger et relancer le script. **Toute nouvelle adresse vers le VPS doit avoir le proxy activé**, sinon elle ne répond pas.
 14. ✅ Registre des traitements et procédure de fuite (11/10) : [`17-RGPD-REGISTRE.md`](17-RGPD-REGISTRE.md). Restent dedans : accords de sous-traitance à archiver, formalités APDP (Cameroun) à vérifier, suppression de compte par l'utilisateur, nettoyage des sessions expirées.
-15. Article public sur le blog.
+15. ✅ Article public sur le blog (11/10) : série « Héberger ses SaaS seul, sans se ruiner », 5 parties FR + EN, schémas animés, sans détail sensible (IP, adresses d'administration, chemins internes, horaires, identifiants). terravidhal.me/blog.
 
 ## Sources
 
