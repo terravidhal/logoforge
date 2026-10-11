@@ -170,7 +170,8 @@ Ce que **Cloudflare** offre en plus et qu'on n'utilise pas encore :
 8. ✅ Sauvegarde quotidienne des bases vers R2 et premier essai de restauration — 11/10 : chaque nuit à 3 h 15 UTC, 30 jours gardés, alerte e-mail si échec ; restauration testée, identique à la production.
 9. Cloudflare Access devant Coolify.
 10. Audit « backdoors » avec Terra.
-11. Politiques de confidentialité des 3 applications.
+11. ✅ Politiques de confidentialité des 3 applications — publiées le 11/10 (prestataires, audience sans cookie, conservation et sauvegardes, sécurité, recours CNIL et Autorité camerounaise, loi n° 2024/017). Éditeur : « Terra Vidhal » (CVMalin affichait « [Nom de l'exploitant] »).
+    ⚠️ **CVMalin et Gemini gratuit** : les conditions de l'API Gemini interdisent d'envoyer des données personnelles à l'offre gratuite et réservent l'offre payante aux services ouverts aux utilisateurs européens ; Google peut utiliser et faire relire les textes envoyés. L'import de CV envoie le CV complet. Terra refuse la facturation Gemini → solution à choisir.
 12. Sentry pour les erreurs, Turnstile et limitation de débit sur les formulaires.
 
 **Étape 3 — plus tard**
