@@ -192,8 +192,9 @@ Ce qui a changé dans le code :
 
 - [ ] Terra : e-mail test vers `vidhal@terravidhal.me` (réception ImprovMX) et connexion à Certifstudio par lien
   magique (envoi Resend).
-- [ ] Dans 2-3 jours, quand tous les caches DNS sont à jour : `vercel project pause logoforge-site`, et retirer le
-  domaine du projet Vercel.
+- [x] **11/10 : projet Vercel `logoforge-site` mis en pause** par Terra. Vercel exige une confirmation tapée à la
+  main, impossible depuis l'agent. Vérifié : `logoforge-site.vercel.app` répond 503, le domaine répond 200 depuis
+  Cloudflare, MCP OK. Pour revenir en arrière : `vercel project unpause logoforge-site` et remettre le CNAME.
 - [ ] Reconstruction de nuit (sponsors) : Workers Builds n'a pas de « deploy hook » comme Pages. Adapter
   `.github/workflows/cloudflare-daily.yml` pour déclencher un build par l'API (trigger Workers Builds) ou faire
   `wrangler deploy` depuis l'action, avec un jeton dédié en secret GitHub.
