@@ -20,6 +20,9 @@ Les étapes 1, 2 et 3 ci-dessous sont **faites** (sécurité, sauvegardes, alert
       (VPS, domaine), expiration des jetons, sauvegarde de la nuit, test de restauration trimestriel automatique,
       changement des plages d'IP de Cloudflare, certificats, disque, rappels ponctuels jusqu'à « fait ».
       Puis Hermes et les agents (dossier `D:\TERRA_F\TECH\essai_agent_local`).
+- [ ] **Agents sur le VPS** (décisions du 12/10) : compte X « dépôts GitHub », vidéos Instagram avec
+      personnages originaux, veille Product Hunt, Blockforge (Claude, semaine suivante), concurrent de BrainrotShorts
+      plus tard → `D:\TERRA_F\TECH\essai_agent_local\PLAN-VPS-AGENTS.md`.
 
 **Plus tard**
 - [ ] Suppression de compte par l'utilisateur (3 applis) · accords de sous-traitance à archiver · formalités APDP
