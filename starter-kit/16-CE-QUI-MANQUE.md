@@ -30,9 +30,9 @@ Les étapes 1, 2 et 3 ci-dessous sont **faites** (sécurité, sauvegardes, alert
       alerter si l'un répond autre chose qu'une erreur. À confier au gardien de rappels (chaque nuit).
       Test du 12/10 : Certifstudio, CVMalin, Blockforge → 404 partout ✅ ; Coolify → page Cloudflare Access ✅ ;
       IP directe du VPS (80, 443, 8000) → aucune réponse, le pare-feu « Cloudflare uniquement » marche ✅.
-      **Reste à vérifier par Terra dans le navigateur** : `blockforge.terravidhal.me/.env` et
-      `logoforge.terravidhal.me/.env` (pas de réponse à temps pendant le test), `terravidhal.me/.env` et
-      `terravidhal.me/.git/config` (non testés) → il faut une erreur ou une 404, jamais du texte.
+      Vérifié par Terra dans le navigateur le 12/10 : `blockforge.terravidhal.me/.env`,
+      `logoforge.terravidhal.me/.env`, `terravidhal.me/.env`, `terravidhal.me/.git/config` → 404 ✅.
+      **Aucune fuite sur nos domaines** ; reste seulement à automatiser le contrôle.
 - [ ] **SEO programmatique** (CVMalin « Exemple de CV [métier] » en premier) → `05-SEO.md` §11.
 - [ ] **Crédits Cloudflare pour startups** (jusqu'à 10 000 $ sans investisseur, selon un post du 9/10 — conditions à
       vérifier sur cloudflare.com/startups) : candidature au nom d'un produit (Logoforge ?), avec une **adresse e-mail
