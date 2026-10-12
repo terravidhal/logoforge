@@ -178,3 +178,31 @@ dans le top 10 passent en priorité. Finir par 5 actions classées par valeur po
 
 **Premier chantier proposé** : un seul site (Certifstudio, qui vend), une page de référence faite à la main pour son
 meilleur motif, puis 2 pages par semaine.
+
+## 11. SEO programmatique (noté le 12/10/2026, à lancer après le §10)
+
+Source : article de NoimosAI sur X (9/10). Principe : **un modèle de page + une base de données = une page par
+recherche précise** (Zapier « connecter [A] et [B] », Canva « modèles de [type] », Wise « [devise A] en [devise B] »).
+Les recherches à faible volume deviennent rentables parce que chaque page coûte peu à produire.
+
+**Nos motifs possibles**
+
+| Site | Motif | Ce qui change d'une page à l'autre |
+|---|---|---|
+| **CVMalin** (meilleur cas) | « Exemple de CV [métier] », « CV [métier] sans expérience » | un vrai exemple de CV, les compétences et mots-clés du métier, les erreurs fréquentes, bouton « créer le mien » |
+| **Certifstudio** | « Questions d'examen [certification] », « Préparer [certification] » | questions d'exemple, programme, durée, conseils |
+| **Blockforge** | « Bloc [type] shadcn » (pricing, hero, FAQ…) | la démo en direct et le code à installer |
+| **Logoforge** | « Logo SVG [technologie] » | **prudence** : logos de marques déposées, vérifier les conditions de chaque marque |
+
+**Méthode**
+1. Trouver un motif : une partie fixe + une partie qui change ; regarder ce que Google affiche déjà pour comprendre
+   ce que les gens attendent.
+2. Rassembler des données **propres à chaque page** (nos exemples, nos questions, nos composants) ; noter la source
+   et la date de ce qui peut changer.
+3. Une ligne par page dans un tableau : identifiant stable, mot-clé, titre, adresse, contenu.
+4. Un seul modèle de page en Next.js (`generateStaticParams`), maillage entre pages voisines, entrées dans le sitemap.
+5. **Pilote de 5 à 10 pages**, puis vérifier : la page répond-elle vraiment ? est-elle indexée ? amène-t-elle des
+   inscriptions ? On n'élargit que ce qui marche.
+
+**Règle de Google** : les pages produites en masse **sans valeur propre** (seul le titre change) sont du spam.
+Une combinaison sans contenu à elle → on ne la publie pas.

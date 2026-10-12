@@ -24,6 +24,26 @@ Les étapes 1, 2 et 3 ci-dessous sont **faites** (sécurité, sauvegardes, alert
       personnages originaux, veille Product Hunt, Blockforge (Claude, semaine suivante), concurrent de BrainrotShorts
       plus tard → `D:\TERRA_F\TECH\essai_agent_local\PLAN-VPS-AGENTS.md`.
 
+**Idées des posts X du 12/10** (rien n'est lancé)
+- [ ] **Contrôle anti-fuite après chaque déploiement** (idée du post « les robots cherchent `.env` ») : tenter de
+      récupérer `/.env`, `/.env.local`, `/.git/config`, `/backup.sql`, `/docker-compose.yml` sur chaque domaine et
+      alerter si l'un répond autre chose qu'une erreur. À confier au gardien de rappels (chaque nuit).
+      Test du 12/10 : Certifstudio, CVMalin, Blockforge → 404 partout ✅ ; Coolify → page Cloudflare Access ✅ ;
+      IP directe du VPS (80, 443, 8000) → aucune réponse, le pare-feu « Cloudflare uniquement » marche ✅.
+      **Reste à vérifier par Terra dans le navigateur** : `blockforge.terravidhal.me/.env` et
+      `logoforge.terravidhal.me/.env` (pas de réponse à temps pendant le test), `terravidhal.me/.env` et
+      `terravidhal.me/.git/config` (non testés) → il faut une erreur ou une 404, jamais du texte.
+- [ ] **SEO programmatique** (CVMalin « Exemple de CV [métier] » en premier) → `05-SEO.md` §11.
+- [ ] **Crédits Cloudflare pour startups** (jusqu'à 10 000 $ sans investisseur, selon un post du 9/10 — conditions à
+      vérifier sur cloudflare.com/startups) : candidature au nom d'un produit (Logoforge ?), avec une **adresse e-mail
+      sur notre domaine** (pas Gmail) et un site en ligne ; ne pas se présenter comme agence ou blog ; une seule
+      chance par entreprise, crédits valables 12 mois → postuler quand on a vraiment de quoi les consommer.
+- [ ] **Serveur MCP** pour Blockforge ou Logoforge (post « le SaaS de l'ère des agents ») : qu'un agent puisse
+      chercher et installer un bloc ou un logo sans ouvrir le site ; bon argument de lancement.
+- Écartés : Kubernetes, déploiement progressif et bascule entre régions (trop lourd pour notre taille) ; quitter
+  Next.js pour la mémoire (le post parle d'un VPS de 2 Go, le nôtre en a 8 ; surveiller seulement la mémoire quand
+  plusieurs compilations Coolify tournent en même temps).
+
 **Plus tard**
 - [ ] Suppression de compte par l'utilisateur (3 applis) · accords de sous-traitance à archiver · formalités APDP
       (Cameroun) · nettoyage des sessions expirées (`17-RGPD-REGISTRE.md` §7).
