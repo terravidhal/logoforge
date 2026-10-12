@@ -1,5 +1,38 @@
 # 16 — Ce qui nous manque (bilan du 11/10/2026)
 
+## ▶ Reprendre ici (mis à jour le 12/10/2026)
+
+Les étapes 1, 2 et 3 ci-dessous sont **faites** (sécurité, sauvegardes, alertes, RGPD, blog). Ce qui reste :
+
+**À faire par Terra**
+- [ ] **13/10** : `vercel project pause blockforge`, `vercel project pause cvmalin`, `vercel project pause certifstudio`.
+- [ ] Un **achat réel** sur Certifstudio (paiement Chariow de bout en bout).
+- [ ] **Soumettre les sitemaps** dans la Search Console (point de départ de la méthode SEO, `05-SEO.md` §10).
+- [ ] Envoyer à **GitHub Support** la demande de rafraîchir les contributeurs de `terravidhal/logoforge`
+      (Claude y figure à cause d'un premier commit réécrit le 30/09 ; l'historique actuel est propre).
+
+**En attente, sur décision de Terra**
+- [ ] CVMalin et **Gemini gratuit** (§5 de ce fichier, point 11) : pistes A (IA sur le VPS), B (anonymiser), C (pause).
+- [ ] **Mise en cache des pages par Cloudflare** (point 16 de l'ordre ci-dessous).
+- [ ] **Méthode SEO** (`05-SEO.md` §10) : à lancer 3 à 4 semaines après les sitemaps.
+- [ ] **Gardien de rappels** sur le VPS (proposé le 12/10, pas encore validé) : programme **sans IA**, chaque
+      matin, qui écrit sur Telegram (`@vidhal_forge_bot`) seulement s'il y a quelque chose : renouvellements
+      (VPS, domaine), expiration des jetons, sauvegarde de la nuit, test de restauration trimestriel automatique,
+      changement des plages d'IP de Cloudflare, certificats, disque, rappels ponctuels jusqu'à « fait ».
+      Puis Hermes et les agents (dossier `D:\TERRA_F\TECH\essai_agent_local`).
+
+**Plus tard**
+- [ ] Suppression de compte par l'utilisateur (3 applis) · accords de sous-traitance à archiver · formalités APDP
+      (Cameroun) · nettoyage des sessions expirées (`17-RGPD-REGISTRE.md` §7).
+- [ ] Reconstruction de nuit de Logoforge sur Cloudflare (`docs/10-MIGRATION-CLOUDFLARE.md`).
+- [ ] Refaire un **snapshot du VPS** avant le prochain gros changement (celui du 11/10 a expiré).
+
+**Dates à ne pas rater**
+- **8/11/2026** : jeton API Cloudflare (`~/.cloudflare-token`) expire → le renouveler avant.
+- **11/11/2026** : renouvellement du VPS Hostinger, 21,49 €.
+- **~9/01/2027** : jeton API Coolify (90 jours).
+- **11/10/2027** : jeton de service Cloudflare Access (`agent-claude-coolify-api`).
+
 Tout ce qui manque pour faire tourner nos applications **de façon fiable, sûre et légale**, après la migration
 vers le VPS. Deux sources :
 - **(a)** la discussion autour des posts X sur le « VPS configuré par une IA en 15 minutes » : surveillance,
