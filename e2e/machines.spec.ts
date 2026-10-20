@@ -41,6 +41,12 @@ test("the MCP endpoint answers a real client", async ({ request }) => {
   expect(await res.text()).toContain("search_logos");
 });
 
+test("a GET on the MCP endpoint is refused at once (no hanging stream)", async ({ request }) => {
+  const res = await request.get("/mcp", { headers: { accept: "text/event-stream" }, timeout: 10_000 });
+  expect(res.status()).toBe(405);
+  expect(res.headers()["allow"]).toBe("POST");
+});
+
 test("logo files are cached a week; robots and sitemap are in place", async ({ request }) => {
   const svg = await request.get("/logos/stripe/icon.svg");
   expect(svg.ok()).toBe(true);

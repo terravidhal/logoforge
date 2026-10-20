@@ -21,6 +21,14 @@ async function asset(env: Env, origin: string, path: string) {
 }
 
 async function mcp(request: Request, env: Env) {
+  // Stateless server: no SSE stream to open. Without this, a GET hangs until the runtime cancels it and clients
+  // (Claude Code) reconnect in a loop: 140,000 failed requests on 19/10, over the daily Workers limit.
+  if (request.method === "GET" || request.method === "HEAD") {
+    return new Response(JSON.stringify({ jsonrpc: "2.0", error: { code: -32000, message: "Method not allowed." }, id: null }), {
+      status: 405,
+      headers: { Allow: "POST", "Content-Type": "application/json" },
+    });
+  }
   const { origin } = new URL(request.url);
   const server = new McpServer(MCP_SERVER_INFO);
   registerTools(server, {
