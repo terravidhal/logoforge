@@ -7,7 +7,8 @@ export function Cross({ className }: { className?: string }) {
       viewBox="0 0 17 17"
       fill="none"
       className={cn(
-        "pointer-events-none absolute z-10 size-4.25 text-muted-foreground/60",
+        // only where the rails have room around them: on narrower screens a cross would stick out of the page
+        "pointer-events-none absolute z-10 hidden size-4.25 text-muted-foreground/60 xl:block",
         className,
       )}
     >
