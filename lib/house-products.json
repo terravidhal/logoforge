@@ -11,5 +11,11 @@
     "url": "https://cvmalin.terravidhal.me/?ref=logoforge",
     "tagline": "The clever CV, built to land interviews",
     "logo": "/sponsors/cvmalin.svg"
+  },
+  {
+    "name": "Certifstudio",
+    "url": "https://certifstudio.terravidhal.me/?ref=logoforge",
+    "tagline": "Beautiful certificates, verifiable with a scan",
+    "logo": "/sponsors/certifstudio.svg"
   }
 ]
