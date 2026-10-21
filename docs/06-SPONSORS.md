@@ -24,6 +24,13 @@ Emplacement libre → une carte « Your brand here · $40 / 30 days » qui mène
 Le `?ref=logoforge` permet de voir dans les statistiques de ces sites les visites venues de Logoforge.
 Pour libérer un emplacement : supprimer l'entrée dans `lib/sponsors.ts` (ou avancer `until`).
 
+**Produits maison (depuis le 21/10)** : ils ne sont plus dans `sponsors` mais dans `lib/house-products.json`
+(nom, lien `?ref=logoforge`, accroche, logo dans `public/sponsors/`). L'usine du VPS y ajoute seule chaque nouveau SaaS
+mis en ligne. Dans la galerie, `gallerySponsors()` : les sponsors payants d'abord ; les produits maison remplissent les
+places restantes **sauf la dernière**, et tournent chaque jour (le site est reconstruit chaque nuit) ; la 3e place
+reste donc toujours à vendre (« Your brand here »). Sur les pages logo, `activeSponsors()` répartit payants et
+produits maison.
+
 ## Où les sponsors apparaissent
 
 | Endroit | Détail |

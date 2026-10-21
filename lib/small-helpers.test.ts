@@ -4,7 +4,7 @@ import { displayColor } from "./color";
 import { componentName, installCommand } from "./component-name";
 import { catalog } from "./logos";
 import { normalize, searchCatalog } from "./search";
-import { activeSponsors, sponsors } from "./sponsors";
+import { activeSponsors, gallerySponsors, houseProducts, sponsors } from "./sponsors";
 
 describe("search", () => {
   it("treats Next.js, next-js and nextjs alike, and ignores accents", () => {
@@ -54,14 +54,39 @@ describe("brand colour on the page", () => {
 
 describe("sponsors", () => {
   it("shows a card up to and including its last day, then hides it", () => {
-    const until = sponsors[0].until;
-    expect(activeSponsors(new Date(`${until}T12:00:00Z`))).toContainEqual(sponsors[0]);
-    const after = new Date(new Date(`${until}T00:00:00Z`).getTime() + 2 * 86_400_000);
-    expect(activeSponsors(after)).not.toContainEqual(sponsors[0]);
+    const card = { ...houseProducts[0], name: "Acme", until: "2026-11-01" };
+    sponsors.push(card);
+    try {
+      expect(activeSponsors(new Date("2026-11-01T12:00:00Z"))).toContainEqual(card);
+      expect(activeSponsors(new Date("2026-11-03T00:00:00Z"))).not.toContainEqual(card);
+    } finally {
+      sponsors.pop();
+    }
+  });
+
+  it("keeps the last gallery slot for a paid sponsor, and in-house products take turns", () => {
+    const today = gallerySponsors(new Date("2026-10-21T12:00:00Z"));
+    expect(today.length).toBeLessThanOrEqual(2);
+    expect(today.every((s) => houseProducts.includes(s))).toBe(true);
+    if (houseProducts.length > 2) {
+      const tomorrow = gallerySponsors(new Date("2026-10-22T12:00:00Z"));
+      expect(tomorrow[0]).not.toEqual(today[0]);
+    }
+  });
+
+  it("puts a paid sponsor first", () => {
+    const card = { ...houseProducts[0], name: "Acme", until: "2099-01-01" };
+    sponsors.push(card);
+    try {
+      expect(gallerySponsors()[0]).toEqual(card);
+      expect(gallerySponsors()).toHaveLength(2);
+    } finally {
+      sponsors.pop();
+    }
   });
 
   it("every sponsor has a link, a logo and a valid date", () => {
-    for (const s of sponsors) {
+    for (const s of [...sponsors, ...houseProducts]) {
       expect(s.url).toMatch(/^https:\/\//);
       expect(s.logo).toMatch(/^\/(sponsors|logos)\//);
       expect(Number.isNaN(Date.parse(s.until))).toBe(false);

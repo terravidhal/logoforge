@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Blockforge",
+    "url": "https://blockforge.terravidhal.me/?ref=logoforge",
+    "tagline": "shadcn/ui blocks, forged to ship",
+    "logo": "/sponsors/blockforge-light.svg",
+    "logoDark": "/sponsors/blockforge-dark.svg"
+  },
+  {
+    "name": "CVMalin",
+    "url": "https://cvmalin.terravidhal.me/?ref=logoforge",
+    "tagline": "The clever CV, built to land interviews",
+    "logo": "/sponsors/cvmalin.svg"
+  }
+]

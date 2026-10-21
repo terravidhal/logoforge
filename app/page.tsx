@@ -13,7 +13,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { faqs } from "@/lib/faqs";
 import { catalog, categories } from "@/lib/logos";
-import { activeSponsors } from "@/lib/sponsors";
+import { gallerySponsors } from "@/lib/sponsors";
 
 // Re-render daily so an expired sponsor card disappears without a redeploy.
 export const revalidate = 86400;
@@ -29,7 +29,7 @@ export default function Home() {
         <div className="mx-auto w-full max-w-6xl border-x border-border/60">
           <Hero />
           <LogoMarquee />
-          <Gallery items={catalog()} categories={categories} sponsors={activeSponsors()} />
+          <Gallery items={catalog()} categories={categories} sponsors={gallerySponsors()} />
           <Shoutouts />
           <ShipWays />
           <CloudTeaser />
