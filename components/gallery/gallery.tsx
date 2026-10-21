@@ -23,10 +23,17 @@ type Props = {
   items: CatalogItem[];
   categories: { slug: string; name: string; count: number }[];
   /** Pinned first in the unfiltered grid; free slots invite a sponsor. */
-  sponsors?: Sponsor[];
+  /** Pinned cards from gallerySponsors(); `undefined` = the "your brand here" card. */
+  sponsors?: (Sponsor | undefined)[];
 };
 
-const SPONSOR_SLOTS = 3;
+/** Sponsor cells stop at two rows of the current width (3 / 4 / 6 / 8 columns). */
+function twoRows(i: number) {
+  if (i < 6) return "";
+  if (i < 8) return "hidden sm:block";
+  if (i < 12) return "hidden md:block";
+  return "hidden lg:block";
+}
 
 function Tile({
   item,
@@ -80,7 +87,7 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
   // Pagination (?page=N): sponsor cards take the first slots of every page of
   // the plain gallery, so a page always holds PAGE_TILES tiles.
   const withSponsors = !q && !cat;
-  const perPage = withSponsors ? PAGE_TILES - SPONSOR_SLOTS : PAGE_TILES;
+  const perPage = withSponsors ? PAGE_TILES - sponsors.length : PAGE_TILES;
   const pages = Math.max(1, Math.ceil(results.length / perPage));
   const page = Math.min(pages, Math.max(1, Number.parseInt(params.get("page") ?? "1", 10) || 1));
 
@@ -200,9 +207,9 @@ export function Gallery({ items, categories, sponsors = [] }: Props) {
           <ul className="-mr-px -mb-px grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8">
             {/* Sponsor slots: only on the plain gallery, never inside a search or filter. */}
             {withSponsors &&
-              Array.from({ length: SPONSOR_SLOTS }, (_, i) => (
-                <li key={`sponsor-${i}`} className="aspect-square border-r border-b border-border/60">
-                  <SponsorCard sponsor={sponsors[i]} />
+              sponsors.map((sponsor, i) => (
+                <li key={sponsor?.name ?? "invite"} className={cn("aspect-square border-r border-b border-border/60", twoRows(i))}>
+                  <SponsorCard sponsor={sponsor} />
                 </li>
               ))}
             {shown.map((item) => (

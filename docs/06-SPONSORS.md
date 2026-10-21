@@ -26,10 +26,13 @@ Pour libérer un emplacement : supprimer l'entrée dans `lib/sponsors.ts` (ou av
 
 **Produits maison (depuis le 21/10)** : ils ne sont plus dans `sponsors` mais dans `lib/house-products.json`
 (nom, lien `?ref=logoforge`, accroche, logo dans `public/sponsors/`). L'usine du VPS y ajoute seule chaque nouveau SaaS
-mis en ligne. Dans la galerie, `gallerySponsors()` : les sponsors payants d'abord ; les produits maison remplissent les
-places restantes **sauf la dernière**, et tournent chaque jour (le site est reconstruit chaque nuit) ; la 3e place
-reste donc toujours à vendre (« Your brand here »). Sur les pages logo, `activeSponsors()` répartit payants et
-produits maison.
+mis en ligne. Dans la galerie (décision de Vidhal du 21/10 : Logoforge sert à faire connaître tous ses SaaS),
+`gallerySponsors()` : **jusqu'à 2 lignes** de cartes (6 sur téléphone, 8, 12, 16 sur grand écran ; `twoRows()` dans
+`components/gallery/gallery.tsx` cache ce qui dépasse) — les **sponsors payants en premier**, puis **tous** les produits
+maison ; la carte « Your brand here » reste en 3e position **tant que personne n'a payé**. L'ordre des produits maison
+change chaque jour (reconstruction de nuit) pour que ceux qui dépassent sur petit écran passent à leur tour.
+En bas de l'accueil, la bande **« More from the maker »** (`components/landing/more-from-maker.tsx`) les montre tous,
+toujours. Sur les pages logo, `activeSponsors()` répartit payants et produits maison.
 
 ## Où les sponsors apparaissent
 

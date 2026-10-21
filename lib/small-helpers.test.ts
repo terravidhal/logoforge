@@ -64,22 +64,26 @@ describe("sponsors", () => {
     }
   });
 
-  it("keeps the last gallery slot for a paid sponsor, and in-house products take turns", () => {
+  it("shows every in-house product, with the 'your brand here' card in the first row", () => {
     const today = gallerySponsors(new Date("2026-10-21T12:00:00Z"));
-    expect(today.length).toBeLessThanOrEqual(2);
-    expect(today.every((s) => houseProducts.includes(s))).toBe(true);
-    if (houseProducts.length > 2) {
-      const tomorrow = gallerySponsors(new Date("2026-10-22T12:00:00Z"));
-      expect(tomorrow[0]).not.toEqual(today[0]);
-    }
+    for (const p of houseProducts) expect(today).toContainEqual(p);
+    expect(today.indexOf(undefined)).toBe(Math.min(2, houseProducts.length));
+    expect(today.length).toBeLessThanOrEqual(16);
   });
 
-  it("puts a paid sponsor first", () => {
+  it("changes the order of in-house products from one day to the next", () => {
+    if (houseProducts.length < 2) return;
+    const today = gallerySponsors(new Date("2026-10-21T12:00:00Z"));
+    const tomorrow = gallerySponsors(new Date("2026-10-22T12:00:00Z"));
+    expect(tomorrow[0]).not.toEqual(today[0]);
+  });
+
+  it("puts a paid sponsor first and drops the invitation", () => {
     const card = { ...houseProducts[0], name: "Acme", until: "2099-01-01" };
     sponsors.push(card);
     try {
       expect(gallerySponsors()[0]).toEqual(card);
-      expect(gallerySponsors()).toHaveLength(2);
+      expect(gallerySponsors()).not.toContain(undefined);
     } finally {
       sponsors.pop();
     }

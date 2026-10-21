@@ -42,8 +42,13 @@ export const houseProducts: Sponsor[] = (house as Omit<Sponsor, "until" | "badge
   badge: "sponsored" as const,
 }));
 
-/** Gallery slots per page; the last one always stays for a paid sponsor (or "your brand here"). */
-const GALLERY_SLOTS = 3;
+/**
+ * Gallery sponsor cells: at most two rows at every width (3 / 4 / 6 / 8 columns → 6 / 8 / 12 / 16 cells); cells past
+ * two rows of the current width are hidden by the gallery.
+ */
+export const GALLERY_MAX = 16;
+/** Where the "your brand here" card sits while nobody pays: inside the first row on every screen. */
+const INVITE_AT = 2;
 
 export const BADGE_LABEL: Record<SponsorBadge, string> = {
   sponsored: "Sponsor",
@@ -57,17 +62,17 @@ export function activeSponsors(now = new Date()) {
 }
 
 /**
- * The gallery's pinned cards: paid sponsors first; in-house products fill what is left of the first slots, taking
- * turns day after day (the site is rebuilt every night); the last slot is never given to an in-house product, so
- * there is always room to sell.
+ * The gallery's pinned cards, in order: paid sponsors first (they paid, they lead), then every in-house product.
+ * `undefined` is the "your brand here" card: it stays in the first row until someone pays. In-house products change
+ * places day after day (the site is rebuilt every night), so the ones past two rows on a small screen get their turn.
  */
-export function gallerySponsors(now = new Date()) {
+export function gallerySponsors(now = new Date()): (Sponsor | undefined)[] {
   const today = now.toISOString().slice(0, 10);
-  const paid = sponsors.filter((s) => s.until >= today).slice(0, GALLERY_SLOTS);
-  const free = Math.max(0, GALLERY_SLOTS - 1 - paid.length);
-  if (free === 0 || houseProducts.length === 0) return paid;
+  const paid = sponsors.filter((s) => s.until >= today);
   const day = Math.floor(now.getTime() / 86_400_000);
-  const start = day % houseProducts.length;
-  const turn = [...houseProducts.slice(start), ...houseProducts.slice(0, start)];
-  return [...paid, ...turn.slice(0, free)];
+  const start = houseProducts.length ? day % houseProducts.length : 0;
+  const house = [...houseProducts.slice(start), ...houseProducts.slice(0, start)];
+  const cards: (Sponsor | undefined)[] = [...paid, ...house];
+  if (paid.length === 0) cards.splice(Math.min(INVITE_AT, cards.length), 0, undefined);
+  return cards.slice(0, GALLERY_MAX);
 }

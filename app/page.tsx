@@ -7,6 +7,7 @@ import { FinalCta } from "@/components/landing/final-cta";
 import { Hero } from "@/components/landing/hero";
 import { LogoMarquee } from "@/components/landing/logo-marquee";
 import { McpOrbit } from "@/components/landing/mcp-orbit";
+import { MoreFromMaker } from "@/components/landing/more-from-maker";
 import { ShipWays } from "@/components/landing/ship-ways";
 import { Shoutouts } from "@/components/landing/shoutouts";
 import { SiteFooter } from "@/components/site-footer";
@@ -36,6 +37,7 @@ export default function Home() {
           <McpOrbit />
           <AfricanBrands />
           <Faq />
+          <MoreFromMaker />
           <FinalCta />
         </div>
       </main>
