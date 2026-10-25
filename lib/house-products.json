@@ -23,5 +23,11 @@
     "url": "https://citedby.terravidhal.me/?ref=logoforge",
     "tagline": "See if AI recommends your brand",
     "logo": "/sponsors/citedby.svg"
+  },
+  {
+    "name": "Cloak",
+    "url": "https://cloak.terravidhal.me/?ref=logoforge",
+    "tagline": "See what your AI agents send",
+    "logo": "/sponsors/cloak.svg"
   }
 ]

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <style>
+    .hood { stroke: #161a22; }
+    .veil { fill: #b8420e; }
+    @media (prefers-color-scheme: dark) {
+      .hood { stroke: #eceef2; }
+      .veil { fill: #ff8a4c; }
+    }
+  </style>
+  <path class="hood" d="M4 21c1.3-1.7 1.7-4.3 1.7-8.7C5.7 7.1 8.5 3 12 3s6.3 4.1 6.3 9.3c0 4.4.4 7 1.7 8.7Z" stroke-width="1.9" stroke-linejoin="round" />
+  <path class="veil" d="M9.3 10.5h5.4a1.5 1.5 0 0 1 0 3H9.3a1.5 1.5 0 0 1 0-3Z" />
+</svg>
