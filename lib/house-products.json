@@ -17,5 +17,11 @@
     "url": "https://certifstudio.terravidhal.me/?ref=logoforge",
     "tagline": "Beautiful certificates, verifiable with a scan",
     "logo": "/sponsors/certifstudio.svg"
+  },
+  {
+    "name": "CitedBy",
+    "url": "https://citedby.terravidhal.me/?ref=logoforge",
+    "tagline": "See if AI recommends your brand",
+    "logo": "/sponsors/citedby.svg"
   }
 ]
