@@ -29,5 +29,11 @@
     "url": "https://cloak.terravidhal.me/?ref=logoforge",
     "tagline": "See what your AI agents send",
     "logo": "/sponsors/cloak.svg"
+  },
+  {
+    "name": "Leadfeed",
+    "url": "https://leadfeed.terravidhal.me/?ref=logoforge",
+    "tagline": "Every buyer already asking for what you built",
+    "logo": "/sponsors/leadfeed.svg"
   }
 ]
