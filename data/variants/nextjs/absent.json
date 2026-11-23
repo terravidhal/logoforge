@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nextjs",
+  "checked": [
+    {
+      "page": "https://vercel.com/brand",
+      "date": "2026-11-23",
+      "result": "Assets Next.js : symbol et logotype (wordmark) ; aucun lockup horizontal/vertical dans le kit SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : symbol et wordmark fournis séparément, sans lockup."
+}
