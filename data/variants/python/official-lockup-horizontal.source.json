@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Python",
+  "origin": "official-site",
+  "page": "https://www.python.org/community/logos/",
+  "pageTitle": "The Python Logo",
+  "file": "https://www.python.org/static/community_logos/python-logo-generic.svg",
+  "fileLabel": "python-logo-generic.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.python.org/psf/trademarks/",
+  "conditions": "Le logo Python est une marque de la Python Software Foundation ; usage encouragé pour indiquer la compatibilité, sans suggérer d'affiliation ; ne pas modifier.",
+  "termsQuote": "Projects and companies that use Python are encouraged to incorporate the Python logo on their websites, brochures, packaging, and elsewhere to indicate suitability for use with Python or implementation in Python.",
+  "transformation": "none",
+  "sha256": "0305d6b2bb2e2761502d072e8e2db1248dbd1a99f51fb4b4bcb9e43c486ef6b2",
+  "bytes": 15301,
+  "notes": "SVG générique officiel (icône + wordmark) proposé sur python.org, conservé tel quel. Fichier Inkscape d'origine sans viewBox (largeur/hauteur en pt) : à normaliser côté génération (viewBox à ajouter sans toucher aux tracés)."
+}
