@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Nuxt",
+  "origin": "official-github",
+  "page": "https://github.com/nuxt/nuxt",
+  "pageTitle": "nuxt/nuxt — official repository artwork (.github)",
+  "file": "https://raw.githubusercontent.com/nuxt/nuxt/main/.github/logo.svg",
+  "fileLabel": ".github/logo.svg",
+  "retrieved": "2026-11-23",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/nuxt/nuxt/blob/main/LICENSE",
+  "conditions": "Nuxt artwork from the official nuxt/nuxt repository. The repository is MIT-licensed; the Nuxt name and logo remain trademarks, so use the mark only to refer to Nuxt.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "496bb73bd8b29c95ad1c9efa14fb0c6dd3befafd6fbb6bbf94907edceeb31bc8",
+  "bytes": 3424,
+  "notes": "Lockup horizontal Nuxt (texte ardoise + triangles verts) pour fond clair, depuis .github du dépôt officiel nuxt/nuxt, fichier conservé tel quel."
+}

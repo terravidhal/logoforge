@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Flask",
+  "origin": "official-github",
+  "page": "https://github.com/pallets/flask",
+  "pageTitle": "pallets/flask — official artwork (docs/_static)",
+  "file": "https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-icon.svg",
+  "fileLabel": "flask-icon.svg",
+  "retrieved": "2026-11-23",
+  "license": "other",
+  "licenseUrl": "https://github.com/pallets/flask/blob/main/LICENSE.txt",
+  "conditions": "Flask artwork from the official Pallets repository. The repository is under the BSD-3-Clause licence; no trademark rights are granted. Use the mark only to refer to Flask and follow the project's brand usage.",
+  "termsQuote": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+  "transformation": "none",
+  "sha256": "15a96b930d2669772c903e80a0270fcc859148816b53e18d203cb743d4c586f6",
+  "bytes": 1999,
+  "notes": "Icône Flask (fiole) depuis docs/_static du dépôt officiel pallets/flask, fichier conservé tel quel (SVG brut)."
+}

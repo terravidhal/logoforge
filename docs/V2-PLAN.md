@@ -1,6 +1,8 @@
 # V2 — Versions officielles des logos
 
 > Statut : plan de travail, branche `v2-versions`. Aucune publication, aucun déploiement.
+> Pipeline : `npm run import` / `npm run check` lisent `data/variants/` depuis 2026-11-23, et le
+> registre shadcn expose `@logoforge/<slug>-<suffix>` (horizontal, vertical, wordmark, extras).
 > Objet : ajouter, **en plus** des variantes `icon` / `icon-mono` / `-dark` déjà générées,
 > les fichiers **officiels** fournis par la marque : icône seule, lockup horizontal,
 > lockup vertical, wordmark, et les extras du kit quand ils existent.

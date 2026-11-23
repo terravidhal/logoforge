@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "FastAPI",
+  "origin": "official-github",
+  "page": "https://github.com/tiangolo/fastapi",
+  "pageTitle": "tiangolo/fastapi — official docs artwork",
+  "file": "https://raw.githubusercontent.com/tiangolo/fastapi/master/docs/en/docs/img/icon-white.svg",
+  "fileLabel": "icon-white.svg",
+  "retrieved": "2026-11-23",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/tiangolo/fastapi/blob/master/LICENSE",
+  "conditions": "FastAPI artwork from the official tiangolo/fastapi repository. The repository is MIT-licensed; the FastAPI name and logo remain trademarks, so use the mark only to refer to FastAPI.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "4df893703e4f165e5fc1f0270fe70d63aea454135ebdb98a646a2d7967ceef6e",
+  "bytes": 1363,
+  "notes": "Icône blanche (pour fond sombre) depuis docs/en/docs/img du dépôt officiel tiangolo/fastapi, fichier conservé tel quel."
+}

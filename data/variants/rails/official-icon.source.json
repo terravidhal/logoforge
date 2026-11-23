@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Ruby on Rails",
+  "origin": "official-github",
+  "page": "https://github.com/rails/rails",
+  "pageTitle": "rails/rails — official guides artwork",
+  "file": "https://raw.githubusercontent.com/rails/rails/main/guides/assets/images/logo_rails-circle.svg",
+  "fileLabel": "logo_rails-circle.svg",
+  "retrieved": "2026-11-23",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/rails/rails/blob/main/MIT-LICENSE",
+  "conditions": "Rails artwork from the official rails/rails repository. The repository is MIT-licensed; the Rails name and logo remain trademarks of their owner, so use the mark only to refer to Rails.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "f3b681a804926668eab97420d134b3775b84271fdd62856f49a9f014e9613557",
+  "bytes": 2966,
+  "notes": "Logo circulaire Rails depuis guides/assets/images du dépôt officiel rails/rails, fichier conservé tel quel."
+}

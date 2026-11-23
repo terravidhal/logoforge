@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "FastAPI",
+  "origin": "official-github",
+  "page": "https://github.com/tiangolo/fastapi",
+  "pageTitle": "tiangolo/fastapi — official docs artwork",
+  "file": "https://raw.githubusercontent.com/tiangolo/fastapi/master/docs/en/docs/img/logo-teal-vector.svg",
+  "fileLabel": "logo-teal-vector.svg",
+  "retrieved": "2026-11-23",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/tiangolo/fastapi/blob/master/LICENSE",
+  "conditions": "FastAPI artwork from the official tiangolo/fastapi repository. The repository is MIT-licensed; the FastAPI name and logo remain trademarks, so use the mark only to refer to FastAPI.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "90b195ca3aac3a7ed940946ab8a64f48961d7f77bbf7f808c58b14f3b3e6f812",
+  "bytes": 6309,
+  "notes": "Lockup horizontal FastAPI teal (cercle + mot FastAPI) depuis docs/en/docs/img du dépôt officiel tiangolo/fastapi, fichier conservé tel quel."
+}

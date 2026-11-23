@@ -12084,7 +12084,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -12110,10 +12112,63 @@
           "file": "fastapi.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/fastapi.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/tiangolo/fastapi/master/docs/en/docs/img/icon-white.svg",
+          "url": "https://github.com/tiangolo/fastapi",
+          "license": "MIT"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/tiangolo/fastapi/master/docs/en/docs/img/logo-teal-vector.svg",
+          "url": "https://github.com/tiangolo/fastapi",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/tiangolo/fastapi",
+          "pageTitle": "tiangolo/fastapi — official docs artwork",
+          "file": "https://raw.githubusercontent.com/tiangolo/fastapi/master/docs/en/docs/img/icon-white.svg",
+          "fileLabel": "icon-white.svg",
+          "retrieved": "2026-11-23",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/tiangolo/fastapi/blob/master/LICENSE",
+          "conditions": "FastAPI artwork from the official tiangolo/fastapi repository. The repository is MIT-licensed; the FastAPI name and logo remain trademarks, so use the mark only to refer to FastAPI.",
+          "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+          "transformation": "none",
+          "sha256": "4df893703e4f165e5fc1f0270fe70d63aea454135ebdb98a646a2d7967ceef6e",
+          "bytes": 1363,
+          "notes": "Icône blanche (pour fond sombre) depuis docs/en/docs/img du dépôt officiel tiangolo/fastapi, fichier conservé tel quel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/tiangolo/fastapi",
+          "pageTitle": "tiangolo/fastapi — official docs artwork",
+          "file": "https://raw.githubusercontent.com/tiangolo/fastapi/master/docs/en/docs/img/logo-teal-vector.svg",
+          "fileLabel": "logo-teal-vector.svg",
+          "retrieved": "2026-11-23",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/tiangolo/fastapi/blob/master/LICENSE",
+          "conditions": "FastAPI artwork from the official tiangolo/fastapi repository. The repository is MIT-licensed; the FastAPI name and logo remain trademarks, so use the mark only to refer to FastAPI.",
+          "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+          "transformation": "none",
+          "sha256": "90b195ca3aac3a7ed940946ab8a64f48961d7f77bbf7f808c58b14f3b3e6f812",
+          "bytes": 6309,
+          "notes": "Lockup horizontal FastAPI teal (cercle + mot FastAPI) depuis docs/en/docs/img du dépôt officiel tiangolo/fastapi, fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "fastify",
@@ -12693,7 +12748,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-square",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -12713,10 +12771,85 @@
           "file": "flask.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/flask.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-square": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-logo.svg",
+          "url": "https://github.com/pallets/flask",
+          "license": "other"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-icon.svg",
+          "url": "https://github.com/pallets/flask",
+          "license": "other"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-name.svg",
+          "url": "https://github.com/pallets/flask",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-square",
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-square": {
+          "origin": "official-github",
+          "page": "https://github.com/pallets/flask",
+          "pageTitle": "pallets/flask — official artwork (docs/_static)",
+          "file": "https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-logo.svg",
+          "fileLabel": "flask-logo.svg",
+          "retrieved": "2026-11-23",
+          "license": "other",
+          "licenseUrl": "https://github.com/pallets/flask/blob/main/LICENSE.txt",
+          "conditions": "Flask artwork from the official Pallets repository. The repository is under the BSD-3-Clause licence; no trademark rights are granted. Use the mark only to refer to Flask and follow the project's brand usage.",
+          "termsQuote": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+          "transformation": "none",
+          "sha256": "8c6575b215bf0588eab1b41202ba626381bd2626da283547e17cf4c1c176251e",
+          "bytes": 3455,
+          "notes": "Icône carrée (badge arrondi, fiole blanche) depuis docs/_static du dépôt officiel pallets/flask, fichier conservé tel quel."
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/pallets/flask",
+          "pageTitle": "pallets/flask — official artwork (docs/_static)",
+          "file": "https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-icon.svg",
+          "fileLabel": "flask-icon.svg",
+          "retrieved": "2026-11-23",
+          "license": "other",
+          "licenseUrl": "https://github.com/pallets/flask/blob/main/LICENSE.txt",
+          "conditions": "Flask artwork from the official Pallets repository. The repository is under the BSD-3-Clause licence; no trademark rights are granted. Use the mark only to refer to Flask and follow the project's brand usage.",
+          "termsQuote": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+          "transformation": "none",
+          "sha256": "15a96b930d2669772c903e80a0270fcc859148816b53e18d203cb743d4c586f6",
+          "bytes": 1999,
+          "notes": "Icône Flask (fiole) depuis docs/_static du dépôt officiel pallets/flask, fichier conservé tel quel (SVG brut)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/pallets/flask",
+          "pageTitle": "pallets/flask — official artwork (docs/_static)",
+          "file": "https://raw.githubusercontent.com/pallets/flask/main/docs/_static/flask-name.svg",
+          "fileLabel": "flask-name.svg",
+          "retrieved": "2026-11-23",
+          "license": "other",
+          "licenseUrl": "https://github.com/pallets/flask/blob/main/LICENSE.txt",
+          "conditions": "Flask artwork from the official Pallets repository. The repository is under the BSD-3-Clause licence; no trademark rights are granted. Use the mark only to refer to Flask and follow the project's brand usage.",
+          "termsQuote": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+          "transformation": "none",
+          "sha256": "d04bb08aa90285c8702555a7b3c352bb59defb1f5e736598ea7ad9df4bc06024",
+          "bytes": 5311,
+          "notes": "Lockup horizontal (badge + nom « Flask ») depuis docs/_static du dépôt officiel pallets/flask, fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "flowable",
@@ -26017,7 +26150,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -26043,10 +26178,63 @@
           "file": "nuxt.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/nuxt.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/nuxt/nuxt/main/.github/logo-light.svg",
+          "url": "https://github.com/nuxt/nuxt",
+          "license": "MIT"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/nuxt/nuxt/main/.github/logo.svg",
+          "url": "https://github.com/nuxt/nuxt",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/nuxt/nuxt",
+          "pageTitle": "nuxt/nuxt — official repository artwork (.github)",
+          "file": "https://raw.githubusercontent.com/nuxt/nuxt/main/.github/logo-light.svg",
+          "fileLabel": ".github/logo-light.svg",
+          "retrieved": "2026-11-23",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/nuxt/nuxt/blob/main/LICENSE",
+          "conditions": "Nuxt artwork from the official nuxt/nuxt repository. The repository is MIT-licensed; the Nuxt name and logo remain trademarks, so use the mark only to refer to Nuxt.",
+          "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+          "transformation": "none",
+          "sha256": "3b97e7cd8a038a55fec73e89c2643a5a45cf9d67758d9a9c4fcfb6b9c8de8280",
+          "bytes": 3412,
+          "notes": "Lockup horizontal Nuxt pour fond sombre (texte blanc + triangles verts), depuis .github du dépôt officiel nuxt/nuxt, fichier conservé tel quel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/nuxt/nuxt",
+          "pageTitle": "nuxt/nuxt — official repository artwork (.github)",
+          "file": "https://raw.githubusercontent.com/nuxt/nuxt/main/.github/logo.svg",
+          "fileLabel": ".github/logo.svg",
+          "retrieved": "2026-11-23",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/nuxt/nuxt/blob/main/LICENSE",
+          "conditions": "Nuxt artwork from the official nuxt/nuxt repository. The repository is MIT-licensed; the Nuxt name and logo remain trademarks, so use the mark only to refer to Nuxt.",
+          "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+          "transformation": "none",
+          "sha256": "496bb73bd8b29c95ad1c9efa14fb0c6dd3befafd6fbb6bbf94907edceeb31bc8",
+          "bytes": 3424,
+          "notes": "Lockup horizontal Nuxt (texte ardoise + triangles verts) pour fond clair, depuis .github du dépôt officiel nuxt/nuxt, fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "nvidia",
@@ -31044,7 +31232,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -31064,10 +31253,40 @@
           "file": "rails.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rails.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/rails/rails/main/guides/assets/images/logo_rails-circle.svg",
+          "url": "https://github.com/rails/rails",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/rails/rails",
+          "pageTitle": "rails/rails — official guides artwork",
+          "file": "https://raw.githubusercontent.com/rails/rails/main/guides/assets/images/logo_rails-circle.svg",
+          "fileLabel": "logo_rails-circle.svg",
+          "retrieved": "2026-11-23",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/rails/rails/blob/main/MIT-LICENSE",
+          "conditions": "Rails artwork from the official rails/rails repository. The repository is MIT-licensed; the Rails name and logo remain trademarks of their owner, so use the mark only to refer to Rails.",
+          "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+          "transformation": "none",
+          "sha256": "f3b681a804926668eab97420d134b3775b84271fdd62856f49a9f014e9613557",
+          "bytes": 2966,
+          "notes": "Logo circulaire Rails depuis guides/assets/images du dépôt officiel rails/rails, fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "railway",

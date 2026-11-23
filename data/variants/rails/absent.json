@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rails",
+  "checked": [
+    {
+      "page": "https://github.com/rails/rails/tree/main/guides/assets/images",
+      "date": "2026-11-23",
+      "result": "Dépôt officiel : logo_rails-circle.svg (logo circulaire) seulement ; aucun lockup horizontal/vertical ni wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le dépôt officiel ne contient que le logo circulaire."
+}

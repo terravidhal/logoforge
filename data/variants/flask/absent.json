@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "flask",
+  "checked": [
+    {
+      "page": "https://github.com/pallets/flask/tree/main/docs/_static",
+      "date": "2026-11-23",
+      "result": "Dépôt officiel (docs/_static) : flask-icon.svg (icône), flask-logo.svg (icône carrée) et flask-name.svg (lockup horizontal badge + nom) ; aucun wordmark seul ni lockup vertical.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le dépôt officiel ne publie que l'icône, l'icône carrée et le lockup horizontal."
+}

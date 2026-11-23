@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nuxt",
+  "checked": [
+    {
+      "page": "https://github.com/nuxt/nuxt/tree/main/.github",
+      "date": "2026-11-23",
+      "result": "Dépôt officiel (.github) : logo.svg (fond clair) et logo-light.svg (fond sombre), tous deux des lockups horizontaux ; aucun SVG d'icône seule, de lockup vertical ou de wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le dépôt officiel ne publie que le lockup horizontal (clair et sombre)."
+}

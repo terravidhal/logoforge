@@ -130,6 +130,12 @@ si le kit les propose.
 | 59 | Astro (`astro`) | Frameworks | https://astro.build/ (+ dépôt `withastro/astro`) | icône, H, WM |
 | 60 | Nuxt (`nuxt`) | Frameworks | https://nuxt.com/ (+ dépôt `nuxt/nuxt`) | icône, WM |
 
+> **Lot 3 (en cours, 2026-11-23)** — sourcés depuis le dépôt officiel de chaque projet :
+> Rails 53 (icône), FastAPI 57 (lockup H + icône blanche pour fond sombre), Flask 58
+> (icône, icône carrée, lockup H), Nuxt 60 (lockups H clair et sombre). Chaque dossier a son
+> `source.json` et un `absent.json` pour les versions non publiées. Le pipeline (`npm run import`,
+> `npm run check`) génère désormais les `official-*` et le registre `@logoforge/<slug>-<suffix>`.
+
 ## 8. Palier 7 — Éditeurs et outils du quotidien (61–70)
 
 | # | Logo (slug) | Famille | Kit officiel probable | À chercher |
