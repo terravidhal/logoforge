@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "docker",
+  "checked": [
+    {
+      "page": "https://www.docker.com/company/newsroom/media-resources/",
+      "date": "2026-11-23",
+      "result": "La page brand fournit la marque Docker en SVG (docker-mark-ether.svg) et un kit ; aucun lockup ni wordmark SVG direct.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seul le mark Docker est publié en SVG direct."
+}

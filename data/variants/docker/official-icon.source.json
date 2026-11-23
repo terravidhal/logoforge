@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Docker",
+  "origin": "official-site",
+  "page": "https://www.docker.com/company/newsroom/media-resources/",
+  "pageTitle": "Docker Logo, Icon, and Brand Guidelines",
+  "file": "https://www.docker.com/app/uploads/brand/logo/docker-mark-ether.svg",
+  "fileLabel": "docker-mark-ether.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+  "conditions": "Marque Docker ; suivre les brand guidelines Docker, ne pas modifier.",
+  "termsQuote": "Share the magic with our curated Docker logo kit and its guidelines for use.",
+  "transformation": "none",
+  "sha256": "1dc3f65bc4255375fc6c2c6fc7ab6159eb7083b372ff5925d63e0ce28676c7d5",
+  "bytes": 490,
+  "notes": "Marque Docker (baleine) servie directement par docker.com."
+}
