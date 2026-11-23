@@ -72,33 +72,33 @@ si le kit les propose.
 
 ## 4. Palier 3 — IA, données et cloud (21–30)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 21 | Anthropic (`anthropic`) | AI | https://www.anthropic.com/ (mentions de marque) | icône, WM |
-| 22 | Claude (`claude`) | AI | https://www.anthropic.com/ (Claude) | icône, WM |
-| 23 | Google Gemini (`google-gemini`) | AI | https://about.google/brand-resource-center/ | icône, WM |
-| 24 | Hugging Face (`hugging-face`) | AI | https://huggingface.co/brand | icône, WM |
-| 25 | Supabase (`supabase`) | Databases | https://supabase.com/brand-assets | icône, WM |
-| 26 | Firebase (`firebase`) | Cloud & hosting | https://firebase.google.com/ (brand Google) | icône, WM |
-| 27 | Cloudflare (`cloudflare`) | Cloud & hosting | https://www.cloudflare.com/brand-assets/ | icône, H, WM |
-| 28 | PostgreSQL (`postgresql`) | Databases | https://www.postgresql.org/about/ (politique logo) | icône, WM |
-| 29 | MongoDB (`mongodb`) | Databases | https://www.mongodb.com/brand-resources | icône, H, WM |
-| 30 | Redis (`redis`) | Databases | https://redis.io/brand/ | icône, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 2) |
+|---:|---|---|---|---|---|
+| 21 | Anthropic (`anthropic`) | AI | https://www.anthropic.com/press-kit | icône, WM | ✓ icon, WM — H/V absents |
+| 22 | Claude (`claude`) | AI | https://www.anthropic.com/press-kit | icône, WM | ✓ icon, icon-square, lockup H — WM/V absents |
+| 23 | Google Gemini (`google-gemini`) | AI | https://about.google/brand-resource-center/ | icône, WM | absent (ressources Gemini derrière un accès partenariat) |
+| 24 | Hugging Face (`hugging-face`) | AI | https://huggingface.co/brand | icône, WM | ✓ icon, icon-mono, lockup H — WM/V absents |
+| 25 | Supabase (`supabase`) | Databases | https://supabase.com/brand-assets | icône, WM | ✓ icon, lockup H, H-dark, H-mono — WM/V absents |
+| 26 | Firebase (`firebase`) | Cloud & hosting | https://firebase.google.com/brand-guidelines | icône, WM | ✓ icon, icon-mono, lockup H, H-dark, lockup V — WM absent |
+| 27 | Cloudflare (`cloudflare`) | Cloud & hosting | https://www.cloudflare.com/brand/logo/ | icône, H, WM | ✓ lockup H, H-dark — icon/WM/V absents |
+| 28 | PostgreSQL (`postgresql`) | Databases | https://wiki.postgresql.org/wiki/Logo | icône, WM | ✓ icon, icon-mono — H/V/WM absents |
+| 29 | MongoDB (`mongodb`) | Databases | https://www.mongodb.com/brand-resources | icône, H, WM | ✓ lockup H, H-dark — icon/WM/V absents |
+| 30 | Redis (`redis`) | Databases | https://github.com/redis/docs (dépôt officiel) | icône, WM | ✓ icon, lockup H — V/WM absents |
 
 ## 5. Palier 4 — Données, collaboration et gestion (31–40)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 31 | MySQL (`mysql`) | Databases | https://www.mysql.com/about/legal/logos.html | icône, WM |
-| 32 | Prisma (`prisma`) | Databases | https://www.prisma.io/brand | icône, WM |
-| 33 | Git (`git`) | Developer tools | https://git-scm.com/ (+ dépôt `git/git`) | icône, WM |
-| 34 | GitLab (`gitlab`) | DevOps | https://about.gitlab.com/press/press-kit/ | icône, H, V, WM |
-| 35 | Slack (`slack`) | Communication | https://slack.com/brand-guidelines | icône, H, WM |
-| 36 | Discord (`discord`) | Communication | https://discord.com/branding | icône, WM |
-| 37 | Notion (`notion`) | Productivity | https://www.notion.com/help/notion-brand-guidelines | icône, WM |
-| 38 | Linear (`linear`) | Productivity | https://linear.app/brand | icône, WM |
-| 39 | Jira (`jira`) | Productivity | https://www.atlassian.com/company/newsroom/media-center | icône, WM |
-| 40 | Atlassian (`atlassian`) | Productivity | https://www.atlassian.com/company/newsroom/media-center | icône, H, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 2) |
+|---:|---|---|---|---|---|
+| 31 | MySQL (`mysql`) | Databases | https://www.mysql.com/about/legal/logos.html | icône, WM | absent (PNG/EPS uniquement) |
+| 32 | Prisma (`prisma`) | Databases | https://github.com/prisma/presskit | icône, WM | ✓ icon, lockup H — V/WM absents |
+| 33 | Git (`git`) | Developer tools | https://git-scm.com/community/logos | icône, WM | ✓ icon, lockup H — V/WM absents |
+| 34 | GitLab (`gitlab`) | DevOps | https://about.gitlab.com/press/press-kit/ | icône, H, V, WM | ✓ icon, lockup H — V/WM absents |
+| 35 | Slack (`slack`) | Communication | https://slack.com/brand-guidelines | icône, H, WM | ✓ icon — H/V/WM absents (portail tiers) |
+| 36 | Discord (`discord`) | Communication | https://discord.com/branding | icône, WM | ✓ icon, icon-mono, icon-inverse, lockup H, H-mono, H-dark — V/WM absents |
+| 37 | Notion (`notion`) | Productivity | https://www.notion.com/ (media kit) | icône, WM | ✓ icon — H/V/WM absents |
+| 38 | Linear (`linear`) | Productivity | https://linear.app/brand | icône, WM | ✓ icon, icon-mono, icon-inverse, lockup H, H-dark — WM/V absents |
+| 39 | Jira (`jira`) | Productivity | https://atlassian.design/foundations/logos | icône, WM | ✓ icon, lockup H, H-dark — V/WM absents |
+| 40 | Atlassian (`atlassian`) | Productivity | https://atlassian.design/foundations/logos | icône, H, WM | ✓ icon, icon-mono, lockup H, H-mono, H-dark — WM/V absents |
 
 ## 6. Palier 5 — Langages et frameworks (41–50)
 
