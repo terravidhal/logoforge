@@ -25,7 +25,11 @@ function suffixIds(svg: string, suffix: string) {
 }
 
 async function toJsx(svg: string, name: string) {
-  const clean = svg.replace(/<title>[\s\S]*?<\/title>/g, "");
+  // Editor-only style declarations (Inkscape, …) are not valid CSS properties
+  // and would reach JSX as camel-cased props TypeScript rejects.
+  const clean = svg
+    .replace(/<title>[\s\S]*?<\/title>/g, "")
+    .replace(/-inkscape-[a-z-]+\s*:\s*[^;"]+;?/gi, "");
   const code = await transform(
     clean,
     {

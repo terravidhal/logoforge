@@ -21,7 +21,6 @@ const FastapiHorizontalLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns=
     fontSize: "79.7151px",
     lineHeight: 1.25,
     fontFamily: "Ubuntu",
-    InkscapeFontSpecification: "Ubuntu",
     letterSpacing: 0,
     wordSpacing: 0,
     fill: "#009688",
