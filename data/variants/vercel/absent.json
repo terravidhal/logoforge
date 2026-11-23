@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vercel",
+  "checked": [
+    {
+      "page": "https://vercel.com/brand",
+      "date": "2026-11-23",
+      "result": "Assets : symbol et logotype (symbole + nom) ; pas de wordmark seul ni lockup vertical en SVG.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le kit ne fournit pas de wordmark seul."
+}
