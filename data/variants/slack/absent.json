@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "slack",
+  "checked": [
+    {
+      "page": "https://slack.com/media-kit",
+      "date": "2026-11-23",
+      "result": "Le media kit renvoie vers salesforce.widencollective.com (portail tiers) ; aucun SVG de lockup ou wordmark directement sur un domaine officiel.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://slack.com/brand-guidelines",
+      "date": "2026-11-23",
+      "result": "La page ne sert en SVG que le logo de navigation (icône hash) ; les fichiers de marque complets sont sur un portail tiers.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seul le hash Slack est téléchargeable en SVG depuis un domaine officiel."
+}

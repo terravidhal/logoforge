@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Prisma",
+  "origin": "official-github",
+  "page": "https://github.com/prisma/presskit",
+  "pageTitle": "Prisma presskit — Full Color",
+  "file": "https://raw.githubusercontent.com/prisma/presskit/main/Assets/full-color/full-color.svg",
+  "fileLabel": "Assets/full-color/full-color.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.prisma.io/brand-kit",
+  "conditions": "Ne pas altérer le logo Prisma ni l'utiliser pour suggérer un parrainage ou une association sans autorisation.",
+  "termsQuote": "Please do not alter the Prisma logo or use it to imply sponsorship or association with Prisma without our explicit permission.",
+  "transformation": "none",
+  "sha256": "3340bcd4bd47fb15280f9e45dacb073ca5374616e5b4f975ee190472b36b097f",
+  "bytes": 6104,
+  "notes": "Lockup horizontal couleur officiel du dépôt prisma/presskit."
+}

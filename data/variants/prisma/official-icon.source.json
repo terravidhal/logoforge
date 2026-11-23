@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Prisma",
+  "origin": "official-github",
+  "page": "https://github.com/prisma/presskit",
+  "pageTitle": "Prisma presskit — Logo Mark",
+  "file": "https://raw.githubusercontent.com/prisma/presskit/main/Assets/logo-mark/logo-mark.svg",
+  "fileLabel": "Assets/logo-mark/logo-mark.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.prisma.io/brand-kit",
+  "conditions": "Ne pas altérer le logo Prisma ni l'utiliser pour suggérer un parrainage ou une association sans autorisation.",
+  "termsQuote": "Please do not alter the Prisma logo or use it to imply sponsorship or association with Prisma without our explicit permission.",
+  "transformation": "none",
+  "sha256": "55c618ce090b34530647a6760caaac3597b39f722034c9b0f9feb7e44a0debbb",
+  "bytes": 819,
+  "notes": "Logo mark officiel du dépôt prisma/presskit (organisation officielle)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "GitLab",
+  "origin": "official-site",
+  "page": "https://about.gitlab.com/press/press-kit/",
+  "pageTitle": "GitLab Logos and Brand Assets",
+  "file": "https://about.gitlab.com/images/press/gitlab-logo-700-rgb.svg",
+  "fileLabel": "gitlab-logo-700-rgb.svg (Logomark)",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/",
+  "conditions": "Vérifier les Brand Guidelines GitLab avant usage ; ne pas modifier les fichiers.",
+  "termsQuote": "GitLab logos and brand assets Please review the Brand Guidelines before working with our brand assets.",
+  "transformation": "none",
+  "sha256": "3bf4ef1aa318ea98e07fd5c98ee5532a2b05aed019182d3be413ac3be72acc83",
+  "bytes": 530,
+  "notes": "Logomark officiel (tanuki seul), press kit about.gitlab.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Slack",
+  "origin": "official-site",
+  "page": "https://slack.com/media-kit",
+  "pageTitle": "Slack Media Kit",
+  "file": "https://a.slack-edge.com/1f40066/marketing/img/nav/logo.svg",
+  "fileLabel": "logo.svg (Slack hash mark)",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://slack.com/terms-of-service/slack-brand",
+  "conditions": "Usage limité aux circonstances prévues par les Slack Brand Guidelines ; ne pas modifier.",
+  "termsQuote": "Slack permits its customers, third-party developers, partners and the media (\"you\") to use its name, trademarks, logos, web pages, screenshots and other brand features (the \"Slack brand features,\" \"marks\" or \"logos\") only in limited circumstances and as specified in these guidelines.",
+  "transformation": "none",
+  "sha256": "1f40066b694020057218c46eb2a11982b278d89b2dc8f96a21e4ea04e2b9db3b",
+  "bytes": 2101,
+  "notes": "Icône Slack (hash) servie par le CDN officiel a.slack-edge.com."
+}

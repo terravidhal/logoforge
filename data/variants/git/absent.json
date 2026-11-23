@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "git",
+  "checked": [
+    {
+      "page": "https://git-scm.com/community/logos",
+      "date": "2026-11-23",
+      "result": "La page officielle fournit le logo complet et le logomark ; aucun wordmark seul ni lockup vertical en SVG.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark Git seul ni de lockup vertical."
+}

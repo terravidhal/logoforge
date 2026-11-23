@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "gitlab",
+  "checked": [
+    {
+      "page": "https://about.gitlab.com/press/press-kit/",
+      "date": "2026-11-23",
+      "result": "Le press kit fournit le core logo et le logomark (couleur, blanc, une couleur) ; aucun wordmark seul ni lockup vertical en SVG.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark GitLab seul ni de lockup vertical."
+}

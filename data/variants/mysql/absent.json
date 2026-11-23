@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mysql",
+  "checked": [
+    {
+      "page": "https://www.mysql.com/about/legal/logos.html",
+      "date": "2026-11-23",
+      "result": "Les logos MySQL sont proposés uniquement en PNG et EPS ; aucun fichier SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : aucun SVG officiel MySQL n'est publié sur la page de logos."
+}
