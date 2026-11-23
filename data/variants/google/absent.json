@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "google",
+  "checked": [
+    {
+      "page": "https://about.google/brand-resource-center/",
+      "date": "2026-11-23",
+      "result": "Le wordmark Google est servi en SVG par gstatic ; les icônes et lockups ne sont proposés qu'en PNG ou via le portail d'assets, sans URL SVG directe.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seul le wordmark officiel en SVG a pu être sourcé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Google",
+  "origin": "official-site",
+  "page": "https://about.google/brand-resource-center/",
+  "pageTitle": "Google Brand Resource Center",
+  "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg",
+  "fileLabel": "googlelogo_clr_74x24px.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://about.google/brand-resource-center/",
+  "conditions": "Marque Google ; usage selon les guidelines du Brand Resource Center, sans suggérer d'affiliation ni modifier le logo.",
+  "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+  "transformation": "none",
+  "sha256": "99bf4aa403643a6d41c028e5db29c79c17cbc815b3e10cd5c6b8f90567a03e52",
+  "bytes": 1660,
+  "notes": "Wordmark Google servi par le CDN officiel gstatic.com (googlelogo_clr_74x24px.svg)."
+}
