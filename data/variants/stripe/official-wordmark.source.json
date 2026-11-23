@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Stripe",
+  "origin": "official-site",
+  "page": "https://stripe.com/newsroom/brand-assets",
+  "pageTitle": "Stripe brand assets",
+  "file": "https://assets.stripeassets.com/fzn2n1nzq965/7q0dJGs6fRS1LRmMpChoAF/87def4edfbb7fd5aef4ab9baf904b2db/Stripe_logo_kit.zip",
+  "fileLabel": "Stripe wordmark - Blurple.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://stripe.com/newsroom/brand-assets",
+  "conditions": "Marques déposées, logos et éléments de marque Stripe soumis au Stripe Marks Usage Agreement ; usage pour désigner Stripe, sans modification.",
+  "termsQuote": "L'ensemble des marques déposées, logos et autres éléments de marque de Stripe sont soumis au Contrat d'utilisation des marques de Stripe.",
+  "transformation": "none",
+  "sha256": "4448c4b4f954285d2b2aeb6d92391c85fdc290e008c2679d2c006d6d72ae1ae9",
+  "bytes": 2139,
+  "notes": "Extrait de Stripe_logo_kit.zip (CDN officiel stripeassets.com), fichier interne asset-wordmark/Stripe wordmark - Blurple.svg."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Stripe",
+  "origin": "official-site",
+  "page": "https://stripe.com/newsroom/brand-assets",
+  "pageTitle": "Stripe brand assets",
+  "file": "https://assets.stripeassets.com/fzn2n1nzq965/7q0dJGs6fRS1LRmMpChoAF/87def4edfbb7fd5aef4ab9baf904b2db/Stripe_logo_kit.zip",
+  "fileLabel": "Stripe wordmark - White.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://stripe.com/newsroom/brand-assets",
+  "conditions": "Wordmark Stripe blanc officiel pour fonds sombres ; mêmes conditions que le logo Stripe.",
+  "termsQuote": "L'ensemble des marques déposées, logos et autres éléments de marque de Stripe sont soumis au Contrat d'utilisation des marques de Stripe.",
+  "transformation": "none",
+  "sha256": "c3b7d6fce2f2beb40d808a094b02b32eaa60ff8fa2f97e8bc7a7785e7a859a2b",
+  "bytes": 2176,
+  "notes": "Extrait de Stripe_logo_kit.zip, fichier interne asset-wordmark/Stripe wordmark - White.svg."
+}

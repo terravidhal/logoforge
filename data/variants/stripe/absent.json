@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "stripe",
+  "checked": [
+    {
+      "page": "https://stripe.com/newsroom/brand-assets",
+      "date": "2026-11-23",
+      "result": "Stripe_logo_kit.zip : uniquement le wordmark Stripe (3 couleurs) ; pas d'icône ni de lockup en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seul le wordmark est publié en SVG."
+}
