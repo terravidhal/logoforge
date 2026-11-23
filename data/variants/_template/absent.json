@@ -1,0 +1,25 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "example",
+  "checked": [
+    {
+      "page": "https://example.com/brand",
+      "date": "2026-11-23",
+      "result": "PNG uniquement, aucun SVG téléchargeable",
+      "covers": ["official-icon", "official-wordmark"]
+    },
+    {
+      "page": "https://github.com/example/brand",
+      "date": "2026-11-23",
+      "result": "dépôt sans fichier SVG",
+      "covers": ["official-lockup-horizontal", "official-lockup-vertical"]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel publié au 2026-11-23 ; réessayer lors d'une mise à jour du kit."
+}

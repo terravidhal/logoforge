@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://logoforge.terravidhal.me/schemas/variant-source.json",
+  "title": "Logoforge — source d'une version officielle",
+  "description": "Métadonnées d'un fichier SVG officiel stocké dans data/variants/<slug>/<variant>.svg. Le fichier SVG lui-même est conservé tel quel, octet pour octet.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "variant",
+    "brand",
+    "origin",
+    "page",
+    "file",
+    "retrieved",
+    "license",
+    "conditions",
+    "termsQuote",
+    "transformation",
+    "sha256",
+    "bytes"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Chemin relatif vers ce schéma, ex. ../source.schema.json"
+    },
+    "variant": {
+      "type": "string",
+      "pattern": "^official-(icon|lockup-horizontal|lockup-vertical|wordmark|icon-square)(-(mono|dark|inverse|compact|stacked))?$",
+      "description": "Doit être identique au nom du fichier SVG sans extension."
+    },
+    "brand": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nom affiché de la marque."
+    },
+    "origin": {
+      "type": "string",
+      "enum": ["official-site", "official-github"],
+      "description": "official-site = domaine officiel de la marque ; official-github = dépôt de l'organisation officielle."
+    },
+    "page": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "Page officielle (brand / press / media kit / guidelines) où le fichier est proposé."
+    },
+    "pageTitle": {
+      "type": "string",
+      "description": "Titre lisible de la page."
+    },
+    "file": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "URL exacte du SVG téléchargé, sur le domaine officiel ou raw.githubusercontent.com d'un dépôt officiel."
+    },
+    "fileLabel": {
+      "type": "string",
+      "description": "Libellé du fichier dans le kit."
+    },
+    "retrieved": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Date du téléchargement (ISO 8601)."
+    },
+    "license": {
+      "type": "string",
+      "enum": ["trademark", "public-domain", "CC0-1.0", "MIT", "Apache-2.0", "other"],
+      "description": "Nature juridique du fichier. La plupart des kits sont sous 'trademark' (aucune licence libre accordée sur la marque)."
+    },
+    "licenseUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "Page de licence ou de politique de marque."
+    },
+    "conditions": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Résumé fidèle des conditions d'usage publiées par la marque."
+    },
+    "termsQuote": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Citation exacte (entre guillemets) des conditions trouvées sur la page officielle."
+    },
+    "transformation": {
+      "type": "string",
+      "enum": ["none", "metadata-strip", "trademark-symbol-removal"],
+      "description": "none = fichier intact ; metadata-strip = nettoyage métadonnées seulement ; trademark-symbol-removal = ®/™ retirés uniquement si le kit l'autorise explicitement."
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "Empreinte SHA-256 du fichier SVG stocké (brut), vérifiée à chaque check."
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Taille en octets du fichier stocké."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Précisions utiles (fichier direct, extrait de ZIP, particularité du kit)."
+    }
+  }
+}

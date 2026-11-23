@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Brand Name",
+  "origin": "official-site",
+  "page": "https://example.com/brand",
+  "pageTitle": "Brand assets",
+  "file": "https://example.com/brand/brand-icon.svg",
+  "fileLabel": "Primary icon",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://example.com/legal/trademarks",
+  "conditions": "Décrire ici les conditions d'usage publiées par la marque.",
+  "termsQuote": "« Citation exacte des conditions trouvées sur la page officielle. »",
+  "transformation": "none",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "bytes": 0,
+  "notes": "Modèle à copier — remplacer toutes les valeurs par celles du fichier réel."
+}
