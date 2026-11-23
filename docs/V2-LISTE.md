@@ -42,33 +42,33 @@ si le kit les propose.
 
 ## 2. Palier 1 — Big Tech, IA et infrastructure (1–10)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 1 | GitHub (`github`) | Developer tools | https://github.com/logos | icône, WM |
-| 2 | Google (`google`) | OS & hardware | https://about.google/brand-resource-center/ | icône, WM, lockups |
-| 3 | Microsoft (`microsoft`) | OS & hardware | https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks | icône, WM, icônes produits |
-| 4 | Apple (`apple`) | OS & hardware | https://www.apple.com/newsroom/image-gallery/ · https://developer.apple.com/app-store/marketing/guidelines/ | icône, icône app |
-| 5 | AWS (`aws`) | Cloud & hosting | https://aws.amazon.com/architecture/icons/ · https://aws.amazon.com/logos/ | icône, H, icônes services |
-| 6 | OpenAI (`openai`) | AI | https://openai.com/brand/ | icône, H, V, WM |
-| 7 | Meta (`meta`) | Social | https://about.meta.com/brand/resources/ | icône, WM |
-| 8 | NVIDIA (`nvidia`) | OS & hardware | https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/ | icône, WM |
-| 9 | Docker (`docker`) | DevOps | https://www.docker.com/company/newsroom/media-resources/ | icône, H, V, WM |
-| 10 | Kubernetes (`kubernetes`) | DevOps | https://www.cncf.io/artwork/ (Kubernetes) | icône, H, V, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 1) |
+|---:|---|---|---|---|---|
+| 1 | GitHub (`github`) | Developer tools | https://github.com/logos | icône, WM | ✓ icon, icon-dark, lockup H, lockup H-dark — WM/V absents |
+| 2 | Google (`google`) | OS & hardware | https://about.google/brand-resource-center/ | icône, WM, lockups | ✓ WM — icon/H/V absents |
+| 3 | Microsoft (`microsoft`) | OS & hardware | https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks | icône, WM, icônes produits | absent (PDF uniquement) |
+| 4 | Apple (`apple`) | OS & hardware | https://www.apple.com/newsroom/image-gallery/ · https://developer.apple.com/app-store/marketing/guidelines/ | icône, icône app | absent (PNG/PDF) |
+| 5 | AWS (`aws`) | Cloud & hosting | https://aws.amazon.com/architecture/icons/ · https://aws.amazon.com/logos/ | icône, H, icônes services | absent (aucun SVG marque) |
+| 6 | OpenAI (`openai`) | AI | https://openai.com/brand/ | icône, H, V, WM | ✓ icon, icon-dark, WM, WM-dark — H/V absents |
+| 7 | Meta (`meta`) | Social | https://about.meta.com/brand/resources/ | icône, WM | absent (portail d'assets) |
+| 8 | NVIDIA (`nvidia`) | OS & hardware | https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/ | icône, WM | ✓ lockup H, lockup V — icon/WM absents |
+| 9 | Docker (`docker`) | DevOps | https://www.docker.com/company/newsroom/media-resources/ | icône, H, V, WM | ✓ icon — H/V/WM absents |
+| 10 | Kubernetes (`kubernetes`) | DevOps | https://www.cncf.io/artwork/ (Kubernetes) | icône, H, V, WM | ✓ icon, icon-mono, lockup H, lockup V — WM absent |
 
 ## 3. Palier 2 — Cœur de la stack web (11–20)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 11 | React (`react`) | Frameworks | https://react.dev/ (+ dépôt `facebook/react`) | icône, WM |
-| 12 | Next.js (`nextjs`) | Frameworks | https://vercel.com/design/brands (Next.js) | icône, H, WM |
-| 13 | TypeScript (`typescript`) | Languages | https://www.typescriptlang.org/branding/ | icône, WM |
-| 14 | Node.js (`nodejs`) | Runtimes | https://nodejs.org/en/about/resources/ | icône, H, WM |
-| 15 | Python (`python`) | Languages | https://www.python.org/community/logos/ | icône, H, V, WM |
-| 16 | JavaScript (`javascript`) | Languages | https://www.javascript.com/ | icône, WM |
-| 17 | Vercel (`vercel`) | Cloud & hosting | https://vercel.com/brand | icône, WM |
-| 18 | Stripe (`stripe`) | Payments | https://stripe.com/newsroom/brand-assets | icône, H, V, WM |
-| 19 | Tailwind CSS (`tailwindcss`) | UI & CSS | https://tailwindcss.com/brand | icône, WM |
-| 20 | Figma (`figma`) | Design | https://www.figma.com/brand/ | icône, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 1) |
+|---:|---|---|---|---|---|
+| 11 | React (`react`) | Frameworks | https://react.dev/ (+ dépôt `facebook/react`) | icône, WM | ✓ icon, WM — H/V absents |
+| 12 | Next.js (`nextjs`) | Frameworks | https://vercel.com/design/brands (Next.js) | icône, H, WM | ✓ icon, WM — H/V absents |
+| 13 | TypeScript (`typescript`) | Languages | https://www.typescriptlang.org/branding/ | icône, WM | ✓ icon — WM/H/V absents |
+| 14 | Node.js (`nodejs`) | Runtimes | https://nodejs.org/en/about/resources/ | icône, H, WM | ✓ icon, lockup H, H-dark, lockup V, V-dark — WM absent |
+| 15 | Python (`python`) | Languages | https://www.python.org/community/logos/ | icône, H, V, WM | ✓ lockup H (SVG d'origine sans viewBox) — icon/V/WM absents |
+| 16 | JavaScript (`javascript`) | Languages | https://www.javascript.com/ | icône, WM | absent (aucun kit officiel) |
+| 17 | Vercel (`vercel`) | Cloud & hosting | https://vercel.com/brand | icône, WM | ✓ icon, lockup H — WM/V absents |
+| 18 | Stripe (`stripe`) | Payments | https://stripe.com/newsroom/brand-assets | icône, H, V, WM | ✓ WM, WM-dark — icon/H/V absents |
+| 19 | Tailwind CSS (`tailwindcss`) | UI & CSS | https://tailwindcss.com/brand | icône, WM | ✓ icon, lockup H — WM/V absents |
+| 20 | Figma (`figma`) | Design | https://www.figma.com/brand/ | icône, WM | ✓ icon — H/V/WM absents |
 
 ## 4. Palier 3 — IA, données et cloud (21–30)
 
