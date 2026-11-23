@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Redis",
+  "origin": "official-github",
+  "page": "https://github.com/redis/docs",
+  "pageTitle": "Redis docs — static/images",
+  "file": "https://raw.githubusercontent.com/redis/docs/main/static/images/icon-redis.svg",
+  "fileLabel": "static/images/icon-redis.svg",
+  "retrieved": "2026-11-23",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "conditions": "Documentation Redis sous CC BY-NC-SA 4.0 ; le logo reste une marque de Redis Ltd. ; attribution requise.",
+  "termsQuote": "The Redis Website and Documentation by Redis Ltd. is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License",
+  "transformation": "none",
+  "sha256": "e61e4a0d35028a8ec5bae421597f23a4c439a5f7056cd5dd54a3de93defba1a1",
+  "bytes": 3460,
+  "notes": "Icône officielle du dépôt GitHub redis/docs."
+}

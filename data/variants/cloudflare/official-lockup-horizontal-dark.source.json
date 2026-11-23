@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Cloudflare",
+  "origin": "official-site",
+  "page": "https://www.cloudflare.com/brand/logo/",
+  "pageTitle": "Cloudflare Brand Guidelines — Logo",
+  "file": "https://cf-assets.www.cloudflare.com/dzlvafdwdttg/5hEMO0prBW3wDvchZU0iBZ/8e05bb4c55f8906e58d09dbc861c0f22/CF_logo_horizontal_singlecolor_wht.svg",
+  "fileLabel": "CF_logo_horizontal_singlecolor_wht.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.cloudflare.com/trademark/",
+  "conditions": "Usage des marques Cloudflare interdit sauf autorisation expresse des guidelines ou permission écrite.",
+  "termsQuote": "Use of Cloudflare trademarks and logos is prohibited, unless expressly authorized under these guidelines or you have first obtained written permission from Cloudflare to use them.",
+  "transformation": "none",
+  "sha256": "3157e06dba72462f946e5c28bdfa2f3b72c86fd29321009de3d32be7601d37c9",
+  "bytes": 2778,
+  "notes": "Lockup horizontal blanc officiel (fond sombre), servi par cf-assets.www.cloudflare.com."
+}

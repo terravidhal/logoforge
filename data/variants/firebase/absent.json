@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "firebase",
+  "checked": [
+    {
+      "page": "https://firebase.google.com/brand-guidelines",
+      "date": "2026-11-23",
+      "result": "Le kit fournit logomark, lockups horizontal et vertical, monochromes ; aucun wordmark Firebase seul.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark seul dans firebase-brand-assets.zip."
+}

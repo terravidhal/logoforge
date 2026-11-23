@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "PostgreSQL",
+  "origin": "official-site",
+  "page": "https://wiki.postgresql.org/wiki/Logo",
+  "pageTitle": "PostgreSQL wiki — Logo",
+  "file": "https://wiki.postgresql.org/wiki/Special:Redirect/file/PostgreSQL_logo.1color_blue.svg",
+  "fileLabel": "PostgreSQL_logo.1color_blue.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.postgresql.org/about/policies/trademarks/",
+  "conditions": "Postgres, PostgreSQL et l'éléphant Slonik sont des marques déposées ; respecter la Trademark Policy.",
+  "termsQuote": "Specifically, the terms Postgres and PostgreSQL and the Elephant Logo (Slonik) are all registered trademarks of the PostgreSQL Community Association of Canada .",
+  "transformation": "none",
+  "sha256": "ecb961c8aa4a3c70a1ebdcc538992c13c3874aec00baa5598e0421f3d632f6c0",
+  "bytes": 7299,
+  "notes": "Éléphant Slonik une couleur (bleu), fichier officiel du wiki PostgreSQL."
+}

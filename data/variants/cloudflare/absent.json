@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cloudflare",
+  "checked": [
+    {
+      "page": "https://www.cloudflare.com/brand/logo/",
+      "date": "2026-11-23",
+      "result": "Les fichiers SVG directs sont les lockups horizontaux couleur et blanc ; pas de logomark, wordmark seul ni lockup vertical en SVG.",
+      "covers": [
+        "official-icon",
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    },
+    {
+      "page": "https://www.cloudflare.com/press/press-kit",
+      "date": "2026-11-23",
+      "result": "Logos.zip ne contient que JPG/PNG ; les SVG ne sont pas inclus.",
+      "covers": [
+        "official-icon",
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seuls les lockups horizontaux sont publiés en SVG."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "MongoDB",
+  "origin": "official-site",
+  "page": "https://www.mongodb.com/brand-resources",
+  "pageTitle": "MongoDB Brand Resources",
+  "file": "https://webimages.mongodb.com/_com_assets/cms/kuyj3d95v5vbmm2f4-horizontal_white.svg",
+  "fileLabel": "horizontal_white.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.mongodb.com/brand-resources",
+  "conditions": "Logo principal MongoDB (feuille + nom) ; usage selon les guidelines, sans modification.",
+  "termsQuote": "We have a few guidelines for correctly using our brand resources.",
+  "transformation": "none",
+  "sha256": "3fe501468758e0d435a0a231d060befa20344a7713a11c1e06e9ee4ef9043103",
+  "bytes": 11418,
+  "notes": "Lockup horizontal blanc officiel pour fond sombre."
+}

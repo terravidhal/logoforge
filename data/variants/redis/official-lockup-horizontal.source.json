@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Redis",
+  "origin": "official-github",
+  "page": "https://github.com/redis/docs",
+  "pageTitle": "Redis docs — static/images/icon_logo",
+  "file": "https://raw.githubusercontent.com/redis/docs/main/static/images/icon_logo/logo-redis-3.svg",
+  "fileLabel": "static/images/icon_logo/logo-redis-3.svg",
+  "retrieved": "2026-11-23",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "conditions": "Documentation Redis sous CC BY-NC-SA 4.0 ; le logo reste une marque de Redis Ltd. ; attribution requise.",
+  "termsQuote": "The Redis Website and Documentation by Redis Ltd. is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License",
+  "transformation": "none",
+  "sha256": "fe67ac79a00a1d62e20de8a8e4a10478dbacdf38c6ad46c130a6f2c2b8fe6b9e",
+  "bytes": 5700,
+  "notes": "Lockup horizontal officiel (pile + wordmark redis), dépôt redis/docs."
+}

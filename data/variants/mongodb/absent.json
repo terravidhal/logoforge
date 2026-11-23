@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mongodb",
+  "checked": [
+    {
+      "page": "https://www.mongodb.com/brand-resources",
+      "date": "2026-11-23",
+      "result": "Les SVG unitaires directs sont les lockups horizontaux (slate blue, blanc) ; les planches de logomarks ne sont pas des fichiers unitaires.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de SVG unitaire de la feuille seule ni de wordmark."
+}
