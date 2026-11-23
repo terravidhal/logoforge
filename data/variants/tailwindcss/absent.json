@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "tailwindcss",
+  "checked": [
+    {
+      "page": "https://tailwindcss.com/brand",
+      "date": "2026-11-23",
+      "result": "Assets fournis : mark (icône) et logotype (icône + nom) ; pas de wordmark seul ni de lockup vertical en SVG.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : mark et logotype complets seulement."
+}

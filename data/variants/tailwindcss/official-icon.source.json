@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Tailwind CSS",
+  "origin": "official-github",
+  "page": "https://tailwindcss.com/brand",
+  "pageTitle": "Brand - Tailwind CSS",
+  "file": "https://raw.githubusercontent.com/tailwindlabs/tailwindcss.com/main/src/app/(docs)/brand/img/tailwindcss-mark.svg",
+  "fileLabel": "tailwindcss-mark.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://tailwindcss.com/brand",
+  "conditions": "Tailwind et ses logos sont des marques de Tailwind Labs Inc. ; ne pas suggérer de connexion officielle ni utiliser pour du merchandise sans accord écrit.",
+  "termsQuote": "The Tailwind name and logos are trademarks of Tailwind Labs Inc.",
+  "transformation": "none",
+  "sha256": "7c29d9706e21cb4dec8e2c19f7bcb7814df8c105ce28b684c88a5b3e2e98fb6d",
+  "bytes": 771,
+  "notes": "SVG officiel du dépôt tailwindlabs/tailwindcss.com (page /brand)."
+}

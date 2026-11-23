@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Tailwind CSS",
+  "origin": "official-github",
+  "page": "https://tailwindcss.com/brand",
+  "pageTitle": "Brand - Tailwind CSS",
+  "file": "https://raw.githubusercontent.com/tailwindlabs/tailwindcss.com/main/src/app/(docs)/brand/img/tailwindcss-logotype.svg",
+  "fileLabel": "tailwindcss-logotype.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://tailwindcss.com/brand",
+  "conditions": "Logotype officiel Tailwind CSS (symbole + nom) ; ne pas modifier.",
+  "termsQuote": "The Tailwind name and logos are trademarks of Tailwind Labs Inc.",
+  "transformation": "none",
+  "sha256": "cf29c93be67aa8fe04745abc98eb965c79469d73a2d839071ed870dcaf6d309c",
+  "bytes": 3259,
+  "notes": "SVG officiel du dépôt tailwindlabs/tailwindcss.com (logotype complet)."
+}
