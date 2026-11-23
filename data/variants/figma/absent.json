@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "figma",
+  "checked": [
+    {
+      "page": "https://www.figma.com/using-the-figma-brand/",
+      "date": "2026-11-23",
+      "result": "La page brand fournit des guidelines PDF et l'icône (favicon.svg) ; wordmark et lockups non proposés en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seule l'icône est publiée en SVG."
+}

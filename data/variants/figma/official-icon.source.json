@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Figma",
+  "origin": "official-site",
+  "page": "https://www.figma.com/using-the-figma-brand/",
+  "pageTitle": "Figma Logo & Brand Usage Guidelines",
+  "file": "https://static.figma.com/app/icon/2/favicon.svg",
+  "fileLabel": "favicon.svg (icône de marque)",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.figma.com/using-the-figma-brand/",
+  "conditions": "Marque Figma ; suivre les Figma Trademark Guidelines ; ne pas modifier.",
+  "termsQuote": "These guidelines show how to properly use the Figma name, logo, and wordmark out in the wild.",
+  "transformation": "none",
+  "sha256": "e6227b7dbc49c86da6f4ccfa02ba439428106b0ca627a0a33ea6ad1e09f335b3",
+  "bytes": 864,
+  "notes": "Icône officielle Figma servie par static.figma.com (favicon de marque référencé par la page brand)."
+}
