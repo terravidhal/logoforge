@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "OpenAI",
+  "origin": "official-site",
+  "page": "https://openai.com/brand/",
+  "pageTitle": "OpenAI Design Guidelines",
+  "file": "https://cdn.openai.com/brand/openai-logos.zip",
+  "fileLabel": "OAI_OpenAI_Wordmark_Black.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://openai.com/brand/",
+  "conditions": "Wordmark OpenAI officiel ; ne pas l'intégrer à sa propre marque ni créer un logo similaire.",
+  "termsQuote": "The \"OpenAI\" name, the OpenAI logo, the \"ChatGPT\" and “GPT” brands, and other OpenAI trademarks, are property of OpenAI.",
+  "transformation": "none",
+  "sha256": "6b5116a32769087308e1acee6f5f593e8989addc760f69dd37f59e54a3926d2d",
+  "bytes": 2149,
+  "notes": "Extrait de openai-logos.zip, fichier interne SVGs/OAI_OpenAI_Wordmark_Black.svg."
+}

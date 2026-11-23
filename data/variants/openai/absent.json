@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "openai",
+  "checked": [
+    {
+      "page": "https://openai.com/brand/",
+      "date": "2026-11-23",
+      "result": "Le kit openai-logos.zip contient le symbole (Blossom) et le wordmark, en noir et blanc ; aucun lockup icône+nom en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le kit officiel ne fournit pas de lockup combiné."
+}

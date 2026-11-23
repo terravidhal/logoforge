@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "OpenAI",
+  "origin": "official-site",
+  "page": "https://openai.com/brand/",
+  "pageTitle": "OpenAI Design Guidelines",
+  "file": "https://cdn.openai.com/brand/openai-logos.zip",
+  "fileLabel": "OAI_OpenAI-Blossom_White.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://openai.com/brand/",
+  "conditions": "Version blanche officielle du symbole OpenAI pour fonds sombres ; mêmes conditions que le logo OpenAI.",
+  "termsQuote": "The \"OpenAI\" name, the OpenAI logo, the \"ChatGPT\" and “GPT” brands, and other OpenAI trademarks, are property of OpenAI.",
+  "transformation": "none",
+  "sha256": "01d158767c4eec0e47bd617e67759c33da0accd1438be1a8d29dfdb99ce87285",
+  "bytes": 2415,
+  "notes": "Extrait de openai-logos.zip, fichier interne SVGs/OAI_OpenAI-Blossom_White.svg."
+}
