@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "GitHub",
+  "origin": "official-site",
+  "page": "https://brand.github.com/foundations/logo",
+  "pageTitle": "GitHub Brand Toolkit — Logo",
+  "file": "https://brand.github.com/GitHub_Logos.zip",
+  "fileLabel": "GitHub_Invertocat_White.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/logos",
+  "conditions": "Version blanche officielle de l'Invertocat pour fonds sombres ; même conditions que le logo GitHub.",
+  "termsQuote": "No adaptation or use of any kind of any of our registered trademarks or copyrights, or any other contents of this website, is allowed without the express written permission of GitHub, Inc.",
+  "transformation": "none",
+  "sha256": "ccd84c89b1056345608fc3489357f8acc7397e49a3cdc2d418b6c8016911d47b",
+  "bytes": 1559,
+  "notes": "Extrait de GitHub_Logos.zip, fichier interne GitHub Logos/SVG/GitHub_Invertocat_White.svg."
+}

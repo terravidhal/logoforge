@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "github",
+  "checked": [
+    {
+      "page": "https://brand.github.com/foundations/logo",
+      "date": "2026-11-23",
+      "result": "Kit officiel GitHub_Logos.zip : Invertocat (noir/blanc) et lockups horizontaux (noir/blanc) uniquement ; aucun wordmark seul ni lockup vertical.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le kit officiel ne publie que l'icône et le lockup horizontal."
+}

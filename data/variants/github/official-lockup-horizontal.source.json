@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "GitHub",
+  "origin": "official-site",
+  "page": "https://brand.github.com/foundations/logo",
+  "pageTitle": "GitHub Brand Toolkit — Logo",
+  "file": "https://brand.github.com/GitHub_Logos.zip",
+  "fileLabel": "GitHub_Lockup_Black.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/logos",
+  "conditions": "Lockup horizontal officiel (Invertocat + wordmark GitHub) ; ne pas modifier.",
+  "termsQuote": "No adaptation or use of any kind of any of our registered trademarks or copyrights, or any other contents of this website, is allowed without the express written permission of GitHub, Inc.",
+  "transformation": "none",
+  "sha256": "802172fd58f2956be454f45e07c351d5c3d6830554632796b8f16fcecc7d273b",
+  "bytes": 3946,
+  "notes": "Extrait de GitHub_Logos.zip, fichier interne GitHub Logos/SVG/GitHub_Lockup_Black.svg."
+}

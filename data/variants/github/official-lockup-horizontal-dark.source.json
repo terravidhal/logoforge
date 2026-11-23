@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "GitHub",
+  "origin": "official-site",
+  "page": "https://brand.github.com/foundations/logo",
+  "pageTitle": "GitHub Brand Toolkit — Logo",
+  "file": "https://brand.github.com/GitHub_Logos.zip",
+  "fileLabel": "GitHub_Lockup_White.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/logos",
+  "conditions": "Lockup horizontal blanc officiel pour fonds sombres ; ne pas modifier.",
+  "termsQuote": "No adaptation or use of any kind of any of our registered trademarks or copyrights, or any other contents of this website, is allowed without the express written permission of GitHub, Inc.",
+  "transformation": "none",
+  "sha256": "d26a77282b5f0fc5e36d52aa64d0a8dfeb042dab5b65802805ce83373d72f5f5",
+  "bytes": 3946,
+  "notes": "Extrait de GitHub_Logos.zip, fichier interne GitHub Logos/SVG/GitHub_Lockup_White.svg."
+}
