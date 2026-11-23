@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Node.js",
+  "origin": "official-github",
+  "page": "https://github.com/nodejs/nodejs.org/tree/main/apps/site/public/static/logos",
+  "pageTitle": "Node.js logos (nodejs.org repository)",
+  "file": "https://raw.githubusercontent.com/nodejs/nodejs.org/main/apps/site/public/static/logos/nodejsDark.svg",
+  "fileLabel": "nodejsDark.svg",
+  "retrieved": "2026-11-23",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/nodejs/node/blob/main/LICENSE",
+  "conditions": "Lockup horizontal officiel (texte sombre, pour fond clair) ; Node.js et le logo sont des marques de l'OpenJS Foundation, usage selon la trademark policy OpenJS.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software.",
+  "transformation": "none",
+  "sha256": "69fe820a6dfdb829a0767eb2450b42a7d376257b4c15de72d4361e4d888459b3",
+  "bytes": 5844,
+  "notes": "SVG officiel du dépôt nodejs/nodejs.org (nodejsDark.svg, wordmark sombre lisible sur fond clair)."
+}

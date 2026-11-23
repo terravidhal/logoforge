@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nodejs",
+  "checked": [
+    {
+      "page": "https://github.com/nodejs/nodejs.org/tree/main/apps/site/public/static/logos",
+      "date": "2026-11-23",
+      "result": "Logos officiels : icône hexagone, lockups horizontal et vertical ; aucun wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le mot seul n'est pas fourni."
+}

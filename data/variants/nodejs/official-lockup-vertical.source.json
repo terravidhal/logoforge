@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Node.js",
+  "origin": "official-github",
+  "page": "https://github.com/nodejs/nodejs.org/tree/main/apps/site/public/static/logos",
+  "pageTitle": "Node.js logos (nodejs.org repository)",
+  "file": "https://raw.githubusercontent.com/nodejs/nodejs.org/main/apps/site/public/static/logos/nodejsStackedBlack.svg",
+  "fileLabel": "nodejsStackedBlack.svg",
+  "retrieved": "2026-11-23",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/nodejs/node/blob/main/LICENSE",
+  "conditions": "Lockup vertical officiel (texte noir, pour fond clair) ; mêmes conditions que l'icône.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction.",
+  "transformation": "none",
+  "sha256": "0483414e2d7625028112a649e8cd7ded7c771161bc72235b183af2ef3cba25fc",
+  "bytes": 6094,
+  "notes": "SVG officiel du dépôt nodejs/nodejs.org (nodejsStackedBlack.svg, disposition verticale sur fond clair)."
+}
