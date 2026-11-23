@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "React",
+  "origin": "official-github",
+  "page": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
+  "pageTitle": "React brand assets (react.dev repository)",
+  "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/wordmark_light.svg",
+  "fileLabel": "wordmark_light.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md",
+  "conditions": "Wordmark React officiel ; ne pas modifier ; marque de Meta.",
+  "termsQuote": "Patent and trademark rights are not licensed under this Public License.",
+  "transformation": "none",
+  "sha256": "138dfd57d0cb47847e7416c77efbb1259f16af65cf9d587575cb7c8a19babc7c",
+  "bytes": 12970,
+  "notes": "SVG officiel du dépôt reactjs/react.dev (wordmark seul)."
+}

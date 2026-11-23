@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "React",
+  "origin": "official-github",
+  "page": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
+  "pageTitle": "React brand assets (react.dev repository)",
+  "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/logo_light.svg",
+  "fileLabel": "logo_light.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md",
+  "conditions": "Artwork du dépôt officiel react.dev (contenu sous CC BY 4.0) ; le logo et le nom React sont des marques de Meta ; les droits de marque ne sont pas concédés.",
+  "termsQuote": "Patent and trademark rights are not licensed under this Public License.",
+  "transformation": "none",
+  "sha256": "ebdfad4916a4c4b5ec0bdf80fe9c8476a7cb8b7e925e502f78260098cd65a543",
+  "bytes": 6644,
+  "notes": "SVG officiel du dépôt reactjs/react.dev (logo atome)."
+}
