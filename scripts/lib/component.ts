@@ -143,3 +143,51 @@ ${hasWordmark ? `\n  if (type === "wordmark") {\n    return ${pair("Wordmark", f
 export default ${componentName};
 `;
 }
+
+/**
+ * A dedicated component for one official variant, e.g. `StripeHorizontalLogo`
+ * for data/variants/stripe/official-lockup-horizontal.svg. The registry installs
+ * it as @logoforge/stripe-horizontal.
+ */
+export async function buildOfficialComponent(opts: {
+  slug: string;
+  name: string;
+  componentName: string;
+  label: string;
+  variant: string;
+  svg: string;
+  credit: string;
+  siteUrl: string;
+}) {
+  const { slug, name, componentName, label, variant, svg, credit, siteUrl } = opts;
+  const artName = `${componentName}Art`;
+  const art = await toJsx(suffixIds(svg, `-${variant}`), artName);
+  const esc = (s: string) => s.replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+
+  return `/**
+ * ${name} logo — ${label} (official file, kept as published).
+ * Logoforge (${siteUrl}/logos/${slug}) · Artwork: ${credit}.
+ * ${name} is a trademark of its respective owner.
+ */
+import type { SVGProps } from "react";
+
+${art}
+
+export function ${componentName}({
+  title = "${esc(name)}",
+  className,
+  ...props
+}: Omit<SVGProps<SVGSVGElement>, "title"> & { title?: string }) {
+  return (
+    <${artName}
+      height="1em"
+      {...(title ? { role: "img", "aria-label": title } : { "aria-hidden": true })}
+      {...props}
+      className={className}
+    />
+  );
+}
+
+export default ${componentName};
+`;
+}

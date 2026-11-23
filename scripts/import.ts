@@ -12,7 +12,7 @@
  * Every file is optimized (SVGO, ids prefixed with the slug) and rejected if it
  * could execute or load anything. Output is fully regenerated on each run.
  */
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import {
@@ -38,8 +38,12 @@ import {
   viewBoxAspect,
   type DarkMode,
 } from "./lib/svg";
-import { buildComponent } from "./lib/component";
-import { componentName, SITE_URL } from "./lib/names";
+import { buildComponent, buildOfficialComponent } from "./lib/component";
+import { componentName, officialLabel, officialSuffix, SITE_URL, variantComponentName } from "./lib/names";
+import {
+  readOfficialVariants,
+  type OfficialSourceSummary,
+} from "./lib/variants";
 
 type Curated = {
   slug: string;
@@ -94,6 +98,11 @@ export type LogoRecord = {
   guidelines: string | null;
   variants: string[];
   sources: Record<string, Source>;
+  /** Official files published by the brand (data/variants/<slug>/), if any. */
+  officialVariants: string[];
+  officialSources: Record<string, OfficialSourceSummary>;
+  /** Canonical official versions the brand does not publish (data/variants/<slug>/absent.json). */
+  officialMissing?: string[];
 };
 
 type ReportRow = { slug: string; variants: string[]; notes: string[] };
@@ -118,6 +127,16 @@ async function main() {
   const rows: ReportRow[] = [];
   const excluded: { slug: string; reason: string }[] = [];
   const files = new Map<string, string>(); // "slug/variant" -> svg
+  const officialComponents: {
+    slug: string;
+    name: string;
+    componentName: string;
+    label: string;
+    suffix: string;
+    variant: string;
+    svg: string;
+    credit: string;
+  }[] = [];
 
   for (const c of curation) {
     const notes: string[] = [];
@@ -272,12 +291,73 @@ async function main() {
       }
     }
 
+    // ── official files (data/variants/<slug>/) ──────────────────────────
+    // Published by the brand itself: kept as-is, only metadata cleanup applied.
+    const brandName =
+      c.name ?? si.icon?.title ?? gbEntry?.name.replace(/\s*\(.*\)\s*$/, "").trim() ?? c.slug;
+    const official = await readOfficialVariants(c.slug);
+    for (const problem of official.problems) notes.push(`REJECTED official: ${problem}`);
+    const officialVariants: string[] = [];
+    const officialSources: Record<string, OfficialSourceSummary> = {};
+    for (const { variant, raw, source } of official.files) {
+      let text = raw.toString("utf-8");
+      if (source.transformation === "trademark-symbol-removal") {
+        text = text.replace(/[®™]/g, "");
+      }
+      const cleaned = optimizeSvg(text, `${c.slug}-${variant}`);
+      const danger = securityIssues(cleaned);
+      if (danger.length) {
+        notes.push(`REJECTED official ${variant}: ${danger.join(", ")}`);
+        continue;
+      }
+      variants[variant] = cleaned;
+      sources[variant] = {
+        origin: source.origin,
+        file: source.file,
+        url: source.page,
+        license: source.license,
+      };
+      officialVariants.push(variant);
+      officialSources[variant] = {
+        origin: source.origin,
+        page: source.page,
+        pageTitle: source.pageTitle,
+        file: source.file,
+        fileLabel: source.fileLabel,
+        retrieved: source.retrieved,
+        license: source.license,
+        licenseUrl: source.licenseUrl,
+        conditions: source.conditions,
+        termsQuote: source.termsQuote,
+        transformation: source.transformation,
+        sha256: source.sha256,
+        bytes: source.bytes,
+        notes: source.notes,
+      };
+      officialComponents.push({
+        slug: c.slug,
+        name: brandName,
+        componentName: variantComponentName(c.slug, officialSuffix(variant)),
+        label: officialLabel(variant),
+        suffix: officialSuffix(variant),
+        variant,
+        svg: cleaned,
+        credit: `${source.origin} (${source.license})`,
+      });
+      notes.push(`official ${variant} (${source.origin}, ${source.license}, ${source.retrieved})`);
+    }
+    if (official.absent) {
+      notes.push(
+        `official absent: ${official.absent.missing.join(", ")} (${official.absent.checked.length} page(s) checked)`,
+      );
+    }
+
     for (const [variant, svg] of Object.entries(variants)) files.set(`${c.slug}/${variant}`, svg);
 
     records.push({
       slug: c.slug,
       // gilbarbara names can carry a gloss ("R (Language)"): keep the brand name only.
-      name: c.name ?? si.icon?.title ?? gbEntry?.name.replace(/\s*\(.*\)\s*$/, "").trim() ?? c.slug,
+      name: brandName,
       aliases: [...new Set([...(c.aliases ?? []), ...(si.icon?.aliases?.aka ?? [])])],
       categories: c.categories,
       hex: c.hex ?? (si.icon ? `#${si.icon.hex.toLowerCase()}` : icon ? dominantColor(icon) : null),
@@ -285,6 +365,9 @@ async function main() {
       guidelines: si.icon?.guidelines ?? null,
       variants: Object.keys(variants),
       sources,
+      officialVariants,
+      officialSources,
+      ...(official.absent ? { officialMissing: official.absent.missing } : {}),
     });
     rows.push({
       slug: c.slug,
@@ -305,9 +388,12 @@ async function main() {
   // Typed React components (the shadcn registry ships these files as-is).
   await rm(path.join(ROOT, "components"), { recursive: true, force: true });
   await mkdir(path.join(ROOT, "components"), { recursive: true });
+  const DERIVED_VARIANTS = new Set(["icon", "icon-dark", "icon-mono", "wordmark", "wordmark-dark"]);
   for (const record of records) {
     const variantFiles = Object.fromEntries(
-      record.variants.map((v) => [v, files.get(`${record.slug}/${v}`)!]),
+      record.variants
+        .filter((v) => DERIVED_VARIANTS.has(v))
+        .map((v) => [v, files.get(`${record.slug}/${v}`)!]),
     );
     const icon = record.sources.icon;
     const code = await buildComponent({
@@ -323,6 +409,25 @@ async function main() {
       siteUrl: SITE_URL,
     });
     await writeFile(path.join(ROOT, "components", `${record.slug}.tsx`), code);
+  }
+  // One dedicated component per official file: @logoforge/<slug>-<suffix>.
+  const baseSlugs = new Set(records.map((record) => record.slug));
+  for (const official of officialComponents) {
+    const stem = `${official.slug}-${official.suffix}`;
+    if (baseSlugs.has(stem)) {
+      throw new Error(`official component "${stem}" would overwrite the component of logo "${stem}"`);
+    }
+    const code = await buildOfficialComponent({
+      slug: official.slug,
+      name: official.name,
+      componentName: official.componentName,
+      label: official.label,
+      variant: official.variant,
+      svg: official.svg,
+      credit: official.credit,
+      siteUrl: SITE_URL,
+    });
+    await writeFile(path.join(ROOT, "components", `${stem}.tsx`), code);
   }
 
   records.sort((a, b) => a.slug.localeCompare(b.slug));
@@ -341,8 +446,13 @@ async function main() {
   );
 
   // Contact sheets, 60 logos per page (a single page gets too tall to review).
-  await rm(path.join(ROOT, "reports"), { recursive: true, force: true });
+  // Only replace the generated files: hand-committed sheets (reports/v2/…) stay.
   await mkdir(path.join(ROOT, "reports"), { recursive: true });
+  for (const file of await readdir(path.join(ROOT, "reports"))) {
+    if (file === "import-report.md" || /^review-\d+\.html$/.test(file)) {
+      await rm(path.join(ROOT, "reports", file), { force: true });
+    }
+  }
   await writeFile(path.join(ROOT, "reports", "import-report.md"), report(rows, excluded, lock));
   const PAGE = 60;
   for (let i = 0; i * PAGE < records.length; i++) {
@@ -362,14 +472,21 @@ async function main() {
 
 function report(rows: ReportRow[], excluded: { slug: string; reason: string }[], lock: Lock) {
   const count = (v: string) => rows.filter((r) => r.variants.includes(v)).length;
+  const officialRows = rows.filter((r) => r.variants.some((v) => v.startsWith("official-")));
+  const officialFiles = rows.reduce(
+    (n, r) => n + r.variants.filter((v) => v.startsWith("official-")).length,
+    0,
+  );
   const lines = [
     "# Import report",
     "",
     `Sources: simple-icons@${lock.simpleIcons.version} · gilbarbara/logos@${lock.gilbarbara.sha.slice(0, 7)} (CC0 only)`,
     "",
-    `| Logos | icon | icon-mono | icon-dark | wordmark | wordmark-dark | Excluded |`,
-    `|---|---|---|---|---|---|---|`,
-    `| ${rows.length} | ${count("icon")} | ${count("icon-mono")} | ${count("icon-dark")} | ${count("wordmark")} | ${count("wordmark-dark")} | ${excluded.length} |`,
+    `Official files (data/variants): ${officialFiles} across ${officialRows.length} brands.`,
+    "",
+    `| Logos | icon | icon-mono | icon-dark | wordmark | wordmark-dark | official | Excluded |`,
+    `|---|---|---|---|---|---|---|---|`,
+    `| ${rows.length} | ${count("icon")} | ${count("icon-mono")} | ${count("icon-dark")} | ${count("wordmark")} | ${count("wordmark-dark")} | ${officialFiles} | ${excluded.length} |`,
     "",
     "## Excluded",
     "",

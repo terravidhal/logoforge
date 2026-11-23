@@ -1,0 +1,25 @@
+/**
+ * OpenAI logo — Wordmark · dark (official file, kept as published).
+ * Logoforge (https://logoforge.terravidhal.me/logos/openai) · Artwork: official-site (trademark).
+ * OpenAI is a trademark of its respective owner.
+ */
+import type { SVGProps } from "react";
+
+const OpenaiWordmarkDarkLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 1212 542" {...props}><path fill="#fff" d="M272.424 181.125c49.75 0 90.25 40.5 90.25 90.25s-40.5 90.25-90.25 90.25-90.25-40.5-90.25-90.25 40.5-90.25 90.25-90.25m.5 148c30 0 54.75-24 54.75-57.75s-24.75-57.75-54.75-57.75h-1c-30 0-54.75 24-54.75 57.75s24.75 57.75 54.75 57.75zm107.086 79.75v-175h32.5v13c7.25-8.5 20.5-15.75 38-15.75 35 0 62 28.75 62 65.25s-27 65.25-62 65.25c-17.5 0-30.75-7.25-38-15.75v63zm66.25-76c18.25 0 33.75-14.25 33.75-36.25s-15.5-36.75-33.75-36.75h-1c-18.25 0-33.75 14.75-33.75 36.75s15.5 36.25 33.75 36.25zm142.105 28.75c-37 0-64-26.75-64-64.75s28.5-65.75 64-65.75 63 25.5 63 67.75c0 2.75 0 5.5-.25 8.5h-94.25c.5 11.5 11.5 28 30.25 28h1c13.75 0 24.25-7.5 28.5-15.75h33c-5.75 19.25-25.5 42-61.25 42m29.75-78c-1-13.25-12.5-26.25-30-26.25h-1c-16 0-27.5 12.75-30 26.25zm52.666 75.25v-125h32.5v13c7-8.25 20-15.75 36.25-15.75 29.25 0 48.75 19.5 48.75 52v75.75h-32.5v-71.75c0-17.25-9.75-27-25-27h-1c-15.75 0-26.5 14-26.5 32.25v66.5zm130.061 0 71.75-175h39.5l70 175h-36.5l-15-38.25h-79.25l-15.25 38.25zm62.25-68.25h55.75l-27.75-70.5zm132.234 68.25v-175h34.504v175z" /></svg>;
+
+export function OpenaiWordmarkDarkLogo({
+  title = "OpenAI",
+  className,
+  ...props
+}: Omit<SVGProps<SVGSVGElement>, "title"> & { title?: string }) {
+  return (
+    <OpenaiWordmarkDarkLogoArt
+      height="1em"
+      {...(title ? { role: "img", "aria-label": title } : { "aria-hidden": true })}
+      {...props}
+      className={className}
+    />
+  );
+}
+
+export default OpenaiWordmarkDarkLogo;
