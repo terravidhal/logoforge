@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-square",
+  "brand": "Claude",
+  "origin": "official-site",
+  "page": "https://www.anthropic.com/press-kit",
+  "pageTitle": "Anthropic press kit — Claude logos",
+  "file": "https://www-cdn.anthropic.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip",
+  "fileLabel": "Anthropic media resources/Anthropic logos/Claude logos/4 Claude icon/SVG/ClaudeIcon-Rounded.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.anthropic.com/legal/terms",
+  "conditions": "Marque d'Anthropic PBC ; ne pas utiliser sans permission écrite préalable ni suggérer une affiliation.",
+  "termsQuote": "You may not, without our prior written permission, use our name, logos, or other trademarks in connection with products or services other than the Services, or in any other way that implies our affiliation, endorsement, or sponsorship.",
+  "transformation": "none",
+  "sha256": "059e22f525d67c6258c4f64514f0b0e717c914df8a706936d0299d5e6b8082d9",
+  "bytes": 3064,
+  "notes": "Icône applicative Claude arrondie, extraite de l'archive Anthropic media resources."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "anthropic",
+  "checked": [
+    {
+      "page": "https://www.anthropic.com/press-kit",
+      "date": "2026-11-23",
+      "result": "L'archive officielle ne contient que le wordmark Anthropic et le symbole A\\ ; aucun lockup icône+nom.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le kit officiel Anthropic ne fournit pas de lockup combiné."
+}

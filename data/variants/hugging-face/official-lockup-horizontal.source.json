@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Hugging Face",
+  "origin": "official-site",
+  "page": "https://huggingface.co/brand",
+  "pageTitle": "Hugging Face Brand Assets",
+  "file": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo-with-title.svg",
+  "fileLabel": "hf-logo-with-title.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://huggingface.co/terms-of-service",
+  "conditions": "Assets de marque Hugging Face fournis pour identifier Hugging Face ; ne pas modifier ni suggérer une affiliation.",
+  "termsQuote": "Download the official Hugging Face brand assets to use in your projects.",
+  "transformation": "none",
+  "sha256": "fc95837e1bacb9b2cdbff9ae5d681ed8f20233b8fc72a65cdb38321ea9ddc015",
+  "bytes": 46913,
+  "notes": "Lockup horizontal officiel (emoji + wordmark), dataset brand-assets."
+}

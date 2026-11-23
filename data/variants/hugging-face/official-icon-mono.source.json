@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Hugging Face",
+  "origin": "official-site",
+  "page": "https://huggingface.co/brand",
+  "pageTitle": "Hugging Face Brand Assets",
+  "file": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo-monochrome.svg",
+  "fileLabel": "hf-logo-monochrome.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://huggingface.co/terms-of-service",
+  "conditions": "Assets de marque Hugging Face fournis pour identifier Hugging Face ; ne pas modifier ni suggérer une affiliation.",
+  "termsQuote": "Download the official Hugging Face brand assets to use in your projects.",
+  "transformation": "none",
+  "sha256": "87ac947dc4f0a9146fcd42aad52b657909bef9860eb284c651a6690e935e0595",
+  "bytes": 7890,
+  "notes": "Version monochrome officielle, dataset brand-assets de huggingface.co."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "hugging-face",
+  "checked": [
+    {
+      "page": "https://huggingface.co/brand",
+      "date": "2026-11-23",
+      "result": "Le kit fournit l'icône, sa version monochrome et le lockup horizontal ; aucun wordmark seul ni lockup vertical.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark seul ni de lockup vertical dans le kit Hugging Face."
+}

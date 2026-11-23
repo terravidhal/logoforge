@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "claude",
+  "checked": [
+    {
+      "page": "https://www.anthropic.com/press-kit",
+      "date": "2026-11-23",
+      "result": "Le kit Claude fournit le lockup horizontal (Spark + Claude), le Spark seul et une icône carrée ; aucun wordmark seul ni lockup vertical.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark Claude seul ni de lockup vertical dans le kit."
+}

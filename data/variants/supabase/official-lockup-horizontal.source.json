@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Supabase",
+  "origin": "official-site",
+  "page": "https://supabase.com/brand-assets",
+  "pageTitle": "Supabase Brand Guidelines — Logos and Icons",
+  "file": "https://supabase.com/brand-assets/supabase-logo-green-black-transparent.svg",
+  "fileLabel": "supabase-logo-green-black-transparent.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://supabase.com/terms",
+  "conditions": "Logos officiels Supabase pour fonds clairs et sombres ; ne pas modifier ; usage d'identification uniquement.",
+  "termsQuote": "Official Supabase logos and colors, as SVG and PNG files for light and dark backgrounds",
+  "transformation": "none",
+  "sha256": "48fec684d8f9f7b0f93fa94fb4fbaa195d3cb299263c3c0fdaea11b43745ceb3",
+  "bytes": 5822,
+  "notes": "Wordmark officiel (symbole vert + lettrage noir), fond clair."
+}

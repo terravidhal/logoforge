@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "google-gemini",
+  "checked": [
+    {
+      "page": "https://about.google/brand-resource-center/brand-elements",
+      "date": "2026-11-23",
+      "result": "Les ressources Gemini sont derrière une demande d'accès/partenariat ; aucun lien SVG direct téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://gemini.google.com/",
+      "date": "2026-11-23",
+      "result": "Récupération impossible depuis l'environnement (transport error) ; aucun SVG direct exposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://deepmind.google/models/gemini/",
+      "date": "2026-11-23",
+      "result": "Page produit sans fichier SVG de marque téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel Gemini accessible sans accès au Brand Resource Center au 2026-11-23."
+}

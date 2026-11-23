@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Supabase",
+  "origin": "official-site",
+  "page": "https://supabase.com/brand-assets",
+  "pageTitle": "Supabase Brand Guidelines — Logos and Icons",
+  "file": "https://supabase.com/brand-assets/supabase-logo-black-transparent.svg",
+  "fileLabel": "supabase-logo-black-transparent.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://supabase.com/terms",
+  "conditions": "Logos officiels Supabase pour fonds clairs et sombres ; ne pas modifier ; usage d'identification uniquement.",
+  "termsQuote": "Official Supabase logos and colors, as SVG and PNG files for light and dark backgrounds",
+  "transformation": "none",
+  "sha256": "d2c5a2e63b87ad84475ab5d0d3eeb678b007aa48bcafb2ceb1854028fe236513",
+  "bytes": 3063,
+  "notes": "Wordmark une couleur officiel (noir)."
+}
