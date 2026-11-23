@@ -1,0 +1,33 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "apple",
+  "checked": [
+    {
+      "page": "https://developer.apple.com/app-store/marketing/guidelines/",
+      "date": "2026-11-23",
+      "result": "Badges App Store et ressources Apple fournis en PNG/PDF ; aucun SVG du logo Apple.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.apple.com/newsroom/image-gallery/",
+      "date": "2026-11-23",
+      "result": "Galerie d'images Apple en PNG/JPEG ; aucun SVG.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : Apple ne publie pas ses logos en SVG."
+}
