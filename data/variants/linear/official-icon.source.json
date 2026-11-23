@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Linear",
+  "origin": "official-site",
+  "page": "https://linear.app/brand",
+  "pageTitle": "Linear Brand Guidelines",
+  "file": "https://static.linear.app/design-assets/Linear-Brand-Assets.zip?v=3",
+  "fileLabel": "linear-icon.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://linear.app/terms",
+  "conditions": "Utiliser les assets officiels Linear ; l'usage monochrome est préféré avec les couleurs de marque.",
+  "termsQuote": "Monochrome usage is preferred with the brand colors below.",
+  "transformation": "none",
+  "sha256": "9326c9bb47752fe51157e5e024e0282875e9163ee22825151f80999037760d78",
+  "bytes": 7575,
+  "notes": "Icône applicative officielle, extraite de Linear-Brand-Assets.zip (static.linear.app)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Discord",
+  "origin": "official-site",
+  "page": "https://discord.com/branding",
+  "pageTitle": "Discord Brand Guidelines",
+  "file": "https://cdn.discordapp.com/assets/content/10d54a8f6f1bf8d4c3ea94925bab8b27a17dee99ad0b09472f75a45c0c2f2c73.zip",
+  "fileLabel": "Discord_Logo_Black/Discord-Logo-Black.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://discord.com/branding",
+  "conditions": "Ne pas modifier, déformer, recolorer ou reconfigurer le logo Discord ; usage conformément aux Brand Guidelines.",
+  "termsQuote": "Please do not edit, change, distort, recolor, or reconfigure the Discord logo.",
+  "transformation": "none",
+  "sha256": "c745b44a82e4025d521954783352d17938891b8ea60fd7ba85253fd9a2add463",
+  "bytes": 5495,
+  "notes": "Lockup horizontal noir officiel, extrait de l'archive cdn.discordapp.com."
+}

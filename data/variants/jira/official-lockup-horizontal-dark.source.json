@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Jira",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/97d038eb1b6c/logos/jira_attribution.zip",
+  "fileLabel": "jira attribution/SVG/Jira_attribution_dark.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Utiliser les logos Atlassian officiels sans modification ; ne pas combiner avec sa propre marque.",
+  "termsQuote": "All uses of Atlassian’s trademarks must abide by these Guidelines, and any other terms that may apply, as specified, in any separate agreement you may have with Atlassian, including but not limited to the Atlassian Marketplace Partner Agreement.",
+  "transformation": "none",
+  "sha256": "d45b45f521d046ba42587623ff50ce3fb3d2626071c56385a6476e9f0f509d48",
+  "bytes": 5029,
+  "notes": "Lockup d'attribution Jira pour fond sombre, extrait de jira_attribution.zip."
+}

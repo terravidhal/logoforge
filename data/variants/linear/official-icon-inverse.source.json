@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-inverse",
+  "brand": "Linear",
+  "origin": "official-site",
+  "page": "https://linear.app/brand",
+  "pageTitle": "Linear Brand Guidelines",
+  "file": "https://static.linear.app/design-assets/Linear-Brand-Assets.zip?v=3",
+  "fileLabel": "logo-light.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://linear.app/terms",
+  "conditions": "Utiliser les assets officiels Linear ; l'usage monochrome est préféré avec les couleurs de marque.",
+  "termsQuote": "Monochrome usage is preferred with the brand colors below.",
+  "transformation": "none",
+  "sha256": "32f9883452188b39787f8242c7bfce723ded255f35f13254e727871d3dae2fd1",
+  "bytes": 1057,
+  "notes": "Logomark monochrome clair officiel (fond sombre), extrait de Linear-Brand-Assets.zip."
+}

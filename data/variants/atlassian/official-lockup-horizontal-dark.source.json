@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Atlassian",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/97d038eb1b6c/logos/atlassian_logo.zip",
+  "fileLabel": "Atlassian/Atlassian Logo Horizontal/SVG/Atlassian logo inverse RGB.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Utiliser les logos Atlassian officiels sans modification ; ne pas combiner avec sa propre marque.",
+  "termsQuote": "All uses of Atlassian’s trademarks must abide by these Guidelines, and any other terms that may apply, as specified, in any separate agreement you may have with Atlassian, including but not limited to the Atlassian Marketplace Partner Agreement.",
+  "transformation": "none",
+  "sha256": "64c72d7705a1428a5418d2401a344e2cda2102dfcc95dd95598f87f397220e08",
+  "bytes": 3990,
+  "notes": "Lockup horizontal Atlassian inversé officiel (fond sombre), extrait de atlassian_logo.zip."
+}

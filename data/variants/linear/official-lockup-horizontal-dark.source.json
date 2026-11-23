@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Linear",
+  "origin": "official-site",
+  "page": "https://linear.app/brand",
+  "pageTitle": "Linear Brand Guidelines",
+  "file": "https://static.linear.app/design-assets/Linear-Brand-Assets.zip?v=3",
+  "fileLabel": "wordmark-light.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://linear.app/terms",
+  "conditions": "Utiliser les assets officiels Linear ; l'usage monochrome est préféré avec les couleurs de marque.",
+  "termsQuote": "Monochrome usage is preferred with the brand colors below.",
+  "transformation": "none",
+  "sha256": "38edb7e21a41025b9c9c173557ddc2dac97bb0c3d977a2aab75d3586170f08ff",
+  "bytes": 4620,
+  "notes": "Lockup horizontal clair officiel pour fond sombre, extrait de Linear-Brand-Assets.zip."
+}

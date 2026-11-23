@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "linear",
+  "checked": [
+    {
+      "page": "https://linear.app/brand",
+      "date": "2026-11-23",
+      "result": "Linear-Brand-Assets.zip contient l'icône, le logomark mono et le lockup horizontal (clair/sombre) ; aucun wordmark seul ni lockup vertical.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark seul ni de lockup vertical dans les assets Linear."
+}

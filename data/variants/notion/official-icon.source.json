@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Notion",
+  "origin": "official-site",
+  "page": "https://www.notion.com/",
+  "pageTitle": "Notion — site officiel",
+  "file": "https://www.notion.com/images/notion-logo-block-main.svg",
+  "fileLabel": "notion-logo-block-main.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.notion.com/terms",
+  "conditions": "Logo fourni par Notion pour la presse ; ne pas modifier ni suggérer une affiliation.",
+  "termsQuote": "Thanks for your interest in Notion! Here are links to our logo, product screenshots, San Francisco Headquarters office photos, and illustrations.",
+  "transformation": "none",
+  "sha256": "59462b4c554e9fd24059ecaedf686b9952a39ad4b73681899d8bec7128c1300b",
+  "bytes": 2283,
+  "notes": "Cube Notion officiel servi directement par notion.com."
+}

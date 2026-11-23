@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "notion",
+  "checked": [
+    {
+      "page": "https://notion.notion.site/Media-Kit-205535b1d9c4440497a3d7a2ac096286",
+      "date": "2026-11-23",
+      "result": "NotionLogoFiles.zip est proposé mais l'URL signée n'est pas exposée dans le HTML public ; aucun SVG de lockup ou wordmark servi directement sur notion.com.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.notion.com/brand",
+      "date": "2026-11-23",
+      "result": "Page inaccessible sans session Notion (HTTP 401).",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seul le cube Notion est récupérable en SVG depuis notion.com."
+}

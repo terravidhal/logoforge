@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-inverse",
+  "brand": "Discord",
+  "origin": "official-site",
+  "page": "https://discord.com/branding",
+  "pageTitle": "Discord Brand Guidelines",
+  "file": "https://cdn.discordapp.com/assets/content/80af2c38f13b4a7d2cb3572e1220f6e958d3c3aedccc7c7d3ddc9832f6b3d725.zip",
+  "fileLabel": "Discord_Symbol_White/Discord-Symbol-White.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://discord.com/branding",
+  "conditions": "Ne pas modifier, déformer, recolorer ou reconfigurer le logo Discord ; usage conformément aux Brand Guidelines.",
+  "termsQuote": "Please do not edit, change, distort, recolor, or reconfigure the Discord logo.",
+  "transformation": "none",
+  "sha256": "de4cc484cdc0e3a8f3a58a84b0c80c5ac8acefeebf730930545ff3b279b5d0a3",
+  "bytes": 1237,
+  "notes": "Symbole blanc officiel, extrait de l'archive cdn.discordapp.com."
+}

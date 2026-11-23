@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Atlassian",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/97d038eb1b6c/logos/atlassian_logo.zip",
+  "fileLabel": "Atlassian/Atlassian Mark/SVG/Atlassian mark brand RGB.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Utiliser les logos Atlassian officiels sans modification ; ne pas combiner avec sa propre marque.",
+  "termsQuote": "All uses of Atlassian’s trademarks must abide by these Guidelines, and any other terms that may apply, as specified, in any separate agreement you may have with Atlassian, including but not limited to the Atlassian Marketplace Partner Agreement.",
+  "transformation": "none",
+  "sha256": "4bde9a5f2253655b939847e8df0434bb718bd979922e2f13008a4ffe750c361d",
+  "bytes": 1138,
+  "notes": "Logomark Atlassian officiel, extrait de atlassian_logo.zip."
+}

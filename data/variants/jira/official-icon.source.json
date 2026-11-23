@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Jira",
+  "origin": "official-site",
+  "page": "https://www.atlassian.com/software/jira",
+  "pageTitle": "Jira — Atlassian",
+  "file": "https://wac-cdn.atlassian.com/misc-assets/adg4-nav/prod-icon-Jira.svg",
+  "fileLabel": "prod-icon-Jira.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Utiliser les logos Atlassian officiels sans modification ; ne pas combiner avec sa propre marque.",
+  "termsQuote": "All uses of Atlassian’s trademarks must abide by these Guidelines, and any other terms that may apply, as specified, in any separate agreement you may have with Atlassian, including but not limited to the Atlassian Marketplace Partner Agreement.",
+  "transformation": "none",
+  "sha256": "a70347eec137cae0db47952ab2ee85a2991c560dd720b827d7974cb73bd789b3",
+  "bytes": 1019,
+  "notes": "Icône produit Jira officielle, servie par wac-cdn.atlassian.com."
+}

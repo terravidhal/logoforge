@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "atlassian",
+  "checked": [
+    {
+      "page": "https://atlassian.design/foundations/logos",
+      "date": "2026-11-23",
+      "result": "L'archive officielle fournit logomark et lockups horizontaux (couleur, neutre, inversé) ; aucun wordmark Atlassian seul ni lockup vertical SVG.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark seul ni de lockup vertical dans atlassian_logo.zip."
+}
