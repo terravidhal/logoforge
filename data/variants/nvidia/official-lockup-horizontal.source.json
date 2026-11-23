@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "NVIDIA",
+  "origin": "official-site",
+  "page": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+  "pageTitle": "NVIDIA Logo and Brand Guidelines",
+  "file": "https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container_412055486/nv_image.coreimg.svg/1776076920317/nvidia-logo-horz.svg",
+  "fileLabel": "nvidia-logo-horz.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+  "conditions": "Marques et logo NVIDIA ; ne pas s'approprier les marques NVIDIA avec ses propres noms, marques, logos, site, slogan ou design.",
+  "termsQuote": "Do not appropriate NVIDIA intellectual trademarks (logo, names) with your own names, brands, logos, website, slogan, or design.",
+  "transformation": "none",
+  "sha256": "4325ea0c4078941bce84b2b1c6f045c3daf36de44cfc4c89ac5c49186f4874e8",
+  "bytes": 2783,
+  "notes": "SVG servi par nvidia.com (lockup horizontal officiel de la page Logo & Brand Guidelines)."
+}

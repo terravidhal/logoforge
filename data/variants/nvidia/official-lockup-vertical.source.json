@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "NVIDIA",
+  "origin": "official-site",
+  "page": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+  "pageTitle": "NVIDIA Logo and Brand Guidelines",
+  "file": "https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container/nv_image.coreimg.svg/1776076920288/nvidia-logo-vert.svg",
+  "fileLabel": "nvidia-logo-vert.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+  "conditions": "Lockup vertical officiel NVIDIA ; mêmes conditions que le logo NVIDIA.",
+  "termsQuote": "Do not appropriate NVIDIA intellectual trademarks (logo, names) with your own names, brands, logos, website, slogan, or design.",
+  "transformation": "none",
+  "sha256": "5347e5188c74204767d2d4daa17b59b5a18ccd7ad0a7281e7961a83c20c96808",
+  "bytes": 2832,
+  "notes": "SVG servi par nvidia.com (lockup vertical officiel)."
+}

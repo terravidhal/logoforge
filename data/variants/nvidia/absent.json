@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nvidia",
+  "checked": [
+    {
+      "page": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+      "date": "2026-11-23",
+      "result": "La page fournit les lockups horizontal et vertical ; aucun fichier symbole seul ni wordmark seul en SVG.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seuls les lockups sont publiés en SVG."
+}
