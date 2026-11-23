@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "kubernetes",
+  "checked": [
+    {
+      "page": "https://github.com/cncf/artwork/tree/main/projects/kubernetes",
+      "date": "2026-11-23",
+      "result": "Dépôt CNCF : icon, horizontal et stacked ; aucun fichier wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : le mot seul n'est pas fourni."
+}

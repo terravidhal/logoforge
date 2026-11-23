@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Kubernetes",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/kubernetes",
+  "pageTitle": "CNCF Artwork — Kubernetes",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/kubernetes/icon/color/kubernetes-icon-color.svg",
+  "fileLabel": "kubernetes-icon-color.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork CNCF sous Linux Foundation trademark usage guidelines ; usage pour désigner Kubernetes, sans suggérer d'affiliation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines.",
+  "transformation": "none",
+  "sha256": "ff5427cfeeff39e82834ab1b4fe3ed61fc08596225a17eed56adc04f7cc1f712",
+  "bytes": 9286,
+  "notes": "SVG officiel du dépôt CNCF artwork (icône couleur)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Kubernetes",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/kubernetes",
+  "pageTitle": "CNCF Artwork — Kubernetes",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/kubernetes/stacked/color/kubernetes-stacked-color.svg",
+  "fileLabel": "kubernetes-stacked-color.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Lockup vertical (« stacked ») officiel Kubernetes (icône au-dessus du nom).",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines.",
+  "transformation": "none",
+  "sha256": "b962b9df49084ee98e0574d42528ae7345dd75c6e1e42070a8bea68171e33afc",
+  "bytes": 15753,
+  "notes": "SVG officiel du dépôt CNCF artwork (stacked couleur)."
+}

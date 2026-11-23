@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Kubernetes",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/kubernetes",
+  "pageTitle": "CNCF Artwork — Kubernetes",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/kubernetes/horizontal/color/kubernetes-horizontal-color.svg",
+  "fileLabel": "kubernetes-horizontal-color.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Lockup horizontal officiel Kubernetes (icône + nom).",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines.",
+  "transformation": "none",
+  "sha256": "faed825800a5c9b56a26b72a8395fc775e63be5bb59df6643d0d0177102b6ca4",
+  "bytes": 15393,
+  "notes": "SVG officiel du dépôt CNCF artwork (horizontal couleur)."
+}
