@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "typescript",
+  "checked": [
+    {
+      "page": "https://www.typescriptlang.org/branding/",
+      "date": "2026-11-23",
+      "result": "Pack typescript-design-assets : logos TS (variantes carrée/ronde) ; aucun wordmark « TypeScript » ni lockup en SVG.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : seul le monogramme TS est publié en SVG."
+}

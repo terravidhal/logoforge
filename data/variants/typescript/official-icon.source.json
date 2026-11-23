@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "TypeScript",
+  "origin": "official-site",
+  "page": "https://www.typescriptlang.org/branding/",
+  "pageTitle": "TypeScript: Branding",
+  "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip",
+  "fileLabel": "ts-logo-512.svg",
+  "retrieved": "2026-11-23",
+  "license": "trademark",
+  "licenseUrl": "https://www.typescriptlang.org/branding/",
+  "conditions": "Utiliser la marque bleue TypeScript comme logo principal ; ne pas modifier la forme, ne pas l'intégrer au logo d'un produit.",
+  "termsQuote": "Please use the blue TypeScript mark above as the primary logo for TypeScript.",
+  "transformation": "none",
+  "sha256": "139ae451b37a00251fe24358191699efa665f63f1c8369cb9dad833159e159e2",
+  "bytes": 1729,
+  "notes": "Extrait de typescript-design-assets.zip (pack officiel de la page branding), fichier interne ts-logo-512.svg."
+}
