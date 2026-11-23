@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "javascript",
+  "checked": [
+    {
+      "page": "https://www.javascript.com/",
+      "date": "2026-11-23",
+      "result": "Le site ne publie aucun fichier de logo (aucun SVG/ZIP) ; pas de kit officiel pour le logo JavaScript.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-11-23 : aucun kit officiel de logo JavaScript."
+}
