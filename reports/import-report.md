@@ -239,7 +239,7 @@ None.
 | curseforge | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | cursor | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | customerio | icon, icon-mono, wordmark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| cypress | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon, official-lockup-horizontal | official official-icon (official-site, MIT, 2026-11-24); official official-lockup-horizontal (official-site, MIT, 2026-11-24); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| cypress | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon, official-lockup-horizontal | official official-icon (official-github, MIT, 2026-11-24); official official-lockup-horizontal (official-site, MIT, 2026-11-24); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | d3 | icon, icon-mono |  |
 | dailydev | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | daisyui | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
