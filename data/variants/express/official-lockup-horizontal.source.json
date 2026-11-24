@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Express",
+  "origin": "official-github",
+  "page": "https://expressjs.com/en/resources/community/",
+  "pageTitle": "Express.js logo and trademarks",
+  "file": "https://raw.githubusercontent.com/openjs-foundation/artwork/master/projects/express/express-logo-horizontal-black.svg",
+  "fileLabel": "express-logo-horizontal-black.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://trademark-policy.openjsf.org/",
+  "conditions": "Express est un projet de la OpenJS Foundation ; usage des logos selon la politique de marque OpenJS, sans suggérer d'approbation.",
+  "termsQuote": "Express is a project of the OpenJS Foundation. Please review the trademark policy for information about permissible use of Express.js logos and marks.",
+  "transformation": "none",
+  "sha256": "f2d5eb3a525336532adc1e1b1f07780f55297d7b2df3b91aa569aa7cbaddf3a1",
+  "bytes": 5541,
+  "notes": "Lockup horizontal officiel Express (OpenJS Foundation artwork)."
+}

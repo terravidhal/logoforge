@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "astro",
+  "checked": [
+    {
+      "page": "https://astro.build/press",
+      "date": "2026-11-24",
+      "result": "Le press kit fournit des logomarks et des logos horizontaux (clair/sombre) ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Astro non publiés au 2026-11-24 ; réessayer lors d'une mise à jour du press kit."
+}

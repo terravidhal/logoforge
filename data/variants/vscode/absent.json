@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vscode",
+  "checked": [
+    {
+      "page": "https://code.visualstudio.com/brand",
+      "date": "2026-11-24",
+      "result": "La page brand fournit l'icône (pack SVG) et une variante blanche ; aucun lockup horizontal/vertical ni wordmark (l'usage en lockup est explicitement interdit).",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "VS Code ne publie que des icônes ; les lockups et le wordmark sont interdits/non fournis au 2026-11-24."
+}

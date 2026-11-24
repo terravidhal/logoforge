@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "swift",
+  "checked": [
+    {
+      "page": "https://www.swift.org/",
+      "date": "2026-11-24",
+      "result": "Les sites officiels fournissent l'icône et le lockup horizontal ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Swift non publiés en SVG au 2026-11-24."
+}

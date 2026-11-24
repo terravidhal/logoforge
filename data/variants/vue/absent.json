@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vue",
+  "checked": [
+    {
+      "page": "https://github.com/vuejs/art",
+      "date": "2026-11-24",
+      "result": "Le dépôt officiel fournit le logo V (couleur, mono, blanc) ; aucun lockup horizontal/vertical ni wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vue n'expose que le logo V (icône) en SVG au 2026-11-24."
+}

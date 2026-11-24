@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "JetBrains",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.svg",
+  "fileLabel": "jetbrains.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/JetBrains/logos/blob/master/LICENSE.txt",
+  "conditions": "Logos JetBrains officiels ; usage non modifié, en couleurs d'origine, uniquement pour pointer vers JetBrains, sans suggérer d'affiliation.",
+  "termsQuote": "The JetBrains logos can only be used unaltered, without fancy enhancements, in original colors, original typography, and always in accordance with JetBrains brand guidelines",
+  "transformation": "none",
+  "sha256": "35a8069078a8d2d3c02205eda4fe994f114e04461884852fac96a54a83894693",
+  "bytes": 4175,
+  "notes": "Logo JetBrains officiel (icône + nom) servi par le CDN officiel resources.jetbrains.com."
+}

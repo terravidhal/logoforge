@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "spring",
+  "checked": [
+    {
+      "page": "https://spring.io/trademarks",
+      "date": "2026-11-24",
+      "result": "spring.io fournit l'icône Spring (spring.svg) ; aucun lockup horizontal/vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône Spring est publiée en SVG au 2026-11-24."
+}

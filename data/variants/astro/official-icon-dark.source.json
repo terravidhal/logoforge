@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Astro",
+  "origin": "official-site",
+  "page": "https://astro.build/press",
+  "pageTitle": "Astro Press Resources",
+  "file": "https://astro.build/assets/press/astro-icon-light-gradient.svg",
+  "fileLabel": "astro-icon-light-gradient.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://astro.build/press",
+  "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+  "termsQuote": "Don’t modify the Astro logo or change its colors",
+  "transformation": "none",
+  "sha256": "98322d9b01357ae0284fda0c1a27df15823684852f8b745b13b1464b523f5d97",
+  "bytes": 2300,
+  "notes": "Logomark Astro officiel en dégradé pour fond sombre (astro.build/press)."
+}

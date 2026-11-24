@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nestjs",
+  "checked": [
+    {
+      "page": "https://nestjs.com/",
+      "date": "2026-11-24",
+      "result": "Le site fournit l'icône (logo-small.svg) ; aucun lockup horizontal/vertical ni wordmark seul en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône NestJS est publiée en SVG au 2026-11-24."
+}

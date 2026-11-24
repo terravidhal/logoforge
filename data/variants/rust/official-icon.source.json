@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Rust",
+  "origin": "official-site",
+  "page": "https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/",
+  "pageTitle": "Rust Language Trademark Policy",
+  "file": "https://www.rust-lang.org/static/images/rust-logo-blk.svg",
+  "fileLabel": "rust-logo-blk.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Logo Rust sous CC BY 4.0 (attribution) et soumis à la politique de marque Rust ; ne pas suggérer d'affiliation officielle.",
+  "termsQuote": "The Rust and Cargo logos (bitmap and vector) are owned by the Rust Foundation and distributed under the terms of the Creative Commons Attribution license (CC-BY).",
+  "transformation": "none",
+  "sha256": "6d6e0fd29e2015bec5ca9bdbdc11ede1e84fb792c560599b58e564346825a229",
+  "bytes": 2396,
+  "notes": "Logo Rust (engrenage + R) noir, servi par rust-lang.org."
+}

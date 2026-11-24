@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "express",
+  "checked": [
+    {
+      "page": "https://expressjs.com/en/resources/community/",
+      "date": "2026-11-24",
+      "result": "Les assets officiels (OpenJS Foundation) fournissent l'icône et un lockup horizontal ; aucun lockup vertical ni wordmark seul en SVG.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Express non publiés en SVG au 2026-11-24."
+}

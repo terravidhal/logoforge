@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-inverse",
+  "brand": "Django",
+  "origin": "official-site",
+  "page": "https://www.djangoproject.com/community/logos/",
+  "pageTitle": "Official Django Logos",
+  "file": "https://www.djangoproject.com/m/img/logos/django-logo-negative.svg",
+  "fileLabel": "django-logo-negative.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.djangoproject.com/trademarks/",
+  "conditions": "Logo Django, marque déposée de la Django Software Foundation ; usage selon le Django Trademark Licensing Agreement, proportions et couleurs conservées.",
+  "termsQuote": "Django and the Django logo are registered trademarks of Django Software Foundation. Usage of the Django trademarks are subject to the Django Trademark licensing Agreement.",
+  "transformation": "none",
+  "sha256": "4433a5209b51ddce33a9214203733eb47aa61832f70559539ea5913632d18f44",
+  "bytes": 3475,
+  "notes": "Logo Django officiel inversé (blanc sur vert)."
+}

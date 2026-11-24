@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Astro",
+  "origin": "official-site",
+  "page": "https://astro.build/press",
+  "pageTitle": "Astro Press Resources",
+  "file": "https://astro.build/assets/press/astro-logo-dark.svg",
+  "fileLabel": "astro-logo-dark.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://astro.build/press",
+  "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+  "termsQuote": "Don’t modify the Astro logo or change its colors",
+  "transformation": "none",
+  "sha256": "3715854e907bf8fa68a729f4b6637c7f745ec41d02174ad5006470e9d0ac51de",
+  "bytes": 4748,
+  "notes": "Logo Astro officiel (logomark + nom) pour fond clair (astro.build/press)."
+}

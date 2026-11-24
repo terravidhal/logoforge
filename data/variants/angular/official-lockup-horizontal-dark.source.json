@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Angular",
+  "origin": "official-site",
+  "page": "https://angular.dev/press-kit",
+  "pageTitle": "Angular Press Kit",
+  "file": "https://drive.google.com/uc?export=download&id=1BpjUKstcwiwct2tWjhyvjRHhulYf1jWf",
+  "fileLabel": "lockup_angular_wht.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Graphismes du logo Angular fournis par le press kit officiel sous CC BY 4.0 ; attribution requise.",
+  "termsQuote": "The logo graphics available for download on this page are provided under CC BY 4.0.",
+  "transformation": "none",
+  "sha256": "798163110555b3cb3f815c5784b23f9edea22d25481cdb0849bf2c9d75ff0d73",
+  "bytes": 3713,
+  "notes": "Lockup horizontal Angular blanc officiel pour fond sombre, press kit officiel (Google Drive lié par angular.dev/press-kit)."
+}

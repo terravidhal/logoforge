@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Vue.js",
+  "origin": "official-github",
+  "page": "https://github.com/vuejs/art",
+  "pageTitle": "vuejs/art — Vue.js artworks",
+  "file": "https://raw.githubusercontent.com/vuejs/art/master/logo-monochrome.svg",
+  "fileLabel": "logo-monochrome.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://github.com/vuejs/art/blob/master/README.md",
+  "conditions": "Artwork Vue.js sous CC BY-NC-SA 4.0 avec conditions additionnelles ; usage autorisé pour projets open source/non commerciaux et intégration documentée.",
+  "termsQuote": "Vue.js artworks are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, with the following extra conditions",
+  "transformation": "none",
+  "sha256": "b43ade160a90347e307954dfc5cb493674724039c49e9a34b2dec534e4968397",
+  "bytes": 1155,
+  "notes": "Version monochrome officielle du logo Vue.js (vuejs/art)."
+}

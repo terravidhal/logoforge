@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Django",
+  "origin": "official-site",
+  "page": "https://www.djangoproject.com/community/logos/",
+  "pageTitle": "Official Django Logos",
+  "file": "https://www.djangoproject.com/m/img/logos/django-logo-positive.svg",
+  "fileLabel": "django-logo-positive.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.djangoproject.com/trademarks/",
+  "conditions": "Logo Django, marque déposée de la Django Software Foundation ; usage selon le Django Trademark Licensing Agreement, proportions et couleurs conservées.",
+  "termsQuote": "Django and the Django logo are registered trademarks of Django Software Foundation. Usage of the Django trademarks are subject to the Django Trademark licensing Agreement.",
+  "transformation": "none",
+  "sha256": "58f48afff7856ee6c25c38160ebd14552de71da2dfbf8eb668a3472e2bddbc4c",
+  "bytes": 3268,
+  "notes": "Logo Django officiel vert sur fond clair."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "intellij-idea",
+  "checked": [
+    {
+      "page": "https://www.jetbrains.com/company/brand/",
+      "date": "2026-11-24",
+      "result": "Le kit JetBrains fournit l'icône produit en SVG ; aucun lockup horizontal/vertical ni wordmark seul accessible au format SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône IntelliJ IDEA est publiée en SVG au 2026-11-24."
+}

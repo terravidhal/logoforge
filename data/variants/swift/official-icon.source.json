@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Swift",
+  "origin": "official-site",
+  "page": "https://developer.apple.com/swift/",
+  "pageTitle": "Swift - Apple Developer",
+  "file": "https://developer.apple.com/swift/images/swift-logo.svg",
+  "fileLabel": "swift-logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.swift.org/legal/license.html",
+  "conditions": "Swift et le logo Swift sont des marques d'Apple Inc. ; usage pour désigner Swift sans modification ni suggestion d'affiliation.",
+  "termsQuote": "Swift and the Swift logo are trademarks of Apple Inc.",
+  "transformation": "none",
+  "sha256": "02dec46e53c6ab1675fe4a79851da8a15234108bdf17ad88cc08fc25602e9e82",
+  "bytes": 2022,
+  "notes": "Icône Swift officielle (oiseau) servie par developer.apple.com."
+}

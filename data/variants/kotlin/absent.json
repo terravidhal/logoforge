@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "kotlin",
+  "checked": [
+    {
+      "page": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+      "date": "2026-11-24",
+      "result": "Le kit fournit l'icône et le logo horizontal (clair/sombre) ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Kotlin non publiés dans le kit officiel au 2026-11-24."
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Kotlin",
+  "origin": "official-site",
+  "page": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+  "pageTitle": "Kotlin brand assets",
+  "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Kotlin icon.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://kotlinfoundation.org/guidelines/",
+  "conditions": "Logos Kotlin officiels du kit JetBrains ; le logo ne doit pas être modifié, combiné ni utilisé de façon suggérant une approbation.",
+  "termsQuote": "The Kotlin logo is a distinctive symbol of the Kotlin Foundation and the Kotlin programming language. To ensure proper usage, the Kotlin logo may only be used for official or pre-approved purposes.",
+  "transformation": "none",
+  "sha256": "d8028c48b8e1d20a6ebe7c19354dd1b48945e8721316cbacfd763bdc8decd7c2",
+  "bytes": 499,
+  "notes": "Kit officiel Kotlin (kotlin_logos.zip, 1,6 Mo). Extrait de kotlin_logos.zip (Kotlin Ecosystem Logos/Kotlin/Primary/Kotlin icon.svg), fichier conservé tel quel."
+}

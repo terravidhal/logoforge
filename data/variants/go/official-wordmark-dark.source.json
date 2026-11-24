@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Go",
+  "origin": "official-site",
+  "page": "https://go.dev/brand",
+  "pageTitle": "Brand and Trademark Usage Guidelines",
+  "file": "https://go.dev/images/go-logo-white.svg",
+  "fileLabel": "go-logo-white.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://go.dev/brand",
+  "conditions": "Logo Go officiel ; usage référentiel pour désigner le langage Go, sans modification ni suggestion d'affiliation ; usage commercial ou modification soumis à autorisation.",
+  "termsQuote": "In general, we want the word mark “Go” and the Go Logo to be used freely to refer to the Go programming language.",
+  "transformation": "none",
+  "sha256": "a2a1586673c0c44484a58d10733e4e3e208c4d65f22359ea384626b1d6c6ab2e",
+  "bytes": 1472,
+  "notes": "Version blanche officielle du logo Go pour fond sombre, servie par go.dev."
+}

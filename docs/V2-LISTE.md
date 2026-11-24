@@ -102,54 +102,60 @@ si le kit les propose.
 
 ## 6. Palier 5 — Langages et frameworks (41–50)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 41 | Java (`java`) | Languages | https://www.oracle.com/java/technologies/ (+ brand Oracle) | icône, WM |
-| 42 | PHP (`php`) | Languages | https://www.php.net/download-logos.php | icône, H, WM |
-| 43 | Ruby (`ruby`) | Languages | https://www.ruby-lang.org/en/about/logo/ | icône, WM |
-| 44 | Go (`go`) | Languages | https://go.dev/blog/go-brand | icône, WM |
-| 45 | Rust (`rust`) | Languages | https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/ | icône, H, WM |
-| 46 | Kotlin (`kotlin`) | Languages | https://kotlinlang.org/docs/kotlin-brand-assets.html | icône, WM |
-| 47 | Swift (`swift`) | Languages | https://developer.apple.com/swift/resources/ | icône, WM |
-| 48 | Angular (`angular`) | Frameworks | https://angular.dev/press-kit | icône, WM |
-| 49 | Vue (`vue`) | Frameworks | https://github.com/vuejs/artwork | icône, WM |
-| 50 | Svelte (`svelte`) | Frameworks | https://svelte.dev/ (+ dépôt `sveltejs/svelte`) | icône, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 3, 24/11) |
+|---:|---|---|---|---|---|
+| 41 | Java (`java`) | Languages | https://www.oracle.com/java/technologies/ (+ brand Oracle) | icône, WM | absent (PNG/PDF seulement) |
+| 42 | PHP (`php`) | Languages | https://www.php.net/download-logos.php | icône, H, WM | ✓ WM — icon/H/V absents |
+| 43 | Ruby (`ruby`) | Languages | https://www.ruby-lang.org/en/about/logo/ | icône, WM | ✓ icon — H/V/WM absents (kit sans SVG) |
+| 44 | Go (`go`) | Languages | https://go.dev/blog/go-brand | icône, WM | ✓ WM, WM-dark — icon/H/V absents |
+| 45 | Rust (`rust`) | Languages | https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/ | icône, H, WM | ✓ icon — H/V/WM absents |
+| 46 | Kotlin (`kotlin`) | Languages | https://kotlinlang.org/docs/kotlin-brand-assets.html | icône, WM | ✓ icon, H, H-dark — V/WM absents |
+| 47 | Swift (`swift`) | Languages | https://developer.apple.com/swift/resources/ | icône, WM | ✓ icon, H — V/WM absents |
+| 48 | Angular (`angular`) | Frameworks | https://angular.dev/press-kit | icône, WM | ✓ icon, H (+dark) — V/WM absents |
+| 49 | Vue (`vue`) | Frameworks | https://github.com/vuejs/art | icône, WM | ✓ icon, icon-mono, icon-dark — H/V/WM absents |
+| 50 | Svelte (`svelte`) | Frameworks | https://svelte.dev/ (+ dépôt `sveltejs/branding`) | icône, WM | ✓ icon, H, V, WM, icon-square |
 
 ## 7. Palier 6 — Frameworks serveur et méta-frameworks (51–60)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 51 | Django (`django`) | Frameworks | https://www.djangoproject.com/community/logos/ | icône, V, WM |
-| 52 | Laravel (`laravel`) | Frameworks | https://laravel.com/ (+ dépôt `laravel/laravel`) | icône, H, WM |
-| 53 | Ruby on Rails (`rails`) | Frameworks | https://rubyonrails.org/ (+ dépôt `rails/rails`) | icône, WM |
-| 54 | Spring (`spring`) | Frameworks | https://spring.io/ (trademarks) | icône, WM |
-| 55 | Express (`express`) | Frameworks | https://expressjs.com/ (+ dépôt `expressjs/express`) | icône, WM |
-| 56 | NestJS (`nestjs`) | Frameworks | https://nestjs.com/ (+ dépôt `nestjs/nest`) | icône, WM |
-| 57 | FastAPI (`fastapi`) | Frameworks | https://fastapi.tiangolo.com/ (+ dépôt `tiangolo/fastapi`) | icône, WM |
-| 58 | Flask (`flask`) | Frameworks | https://flask.palletsprojects.com/ (+ dépôt `pallets/flask`) | icône, WM |
-| 59 | Astro (`astro`) | Frameworks | https://astro.build/ (+ dépôt `withastro/astro`) | icône, H, WM |
-| 60 | Nuxt (`nuxt`) | Frameworks | https://nuxt.com/ (+ dépôt `nuxt/nuxt`) | icône, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 3, 24/11) |
+|---:|---|---|---|---|---|
+| 51 | Django (`django`) | Frameworks | https://www.djangoproject.com/community/logos/ | icône, V, WM | ✓ WM, WM-inverse — icon/H/V absents |
+| 52 | Laravel (`laravel`) | Frameworks | https://laravel.com/ (+ dépôt `laravel/laravel`) | icône, H, WM | ✓ icon, WM — H/V absents |
+| 53 | Ruby on Rails (`rails`) | Frameworks | https://rubyonrails.org/ (+ dépôt `rails/rails`) | icône, WM | ✓ icon (lot 3) — WM/H/V absents |
+| 54 | Spring (`spring`) | Frameworks | https://spring.io/ (trademarks) | icône, WM | ✓ icon — H/V/WM absents |
+| 55 | Express (`express`) | Frameworks | https://expressjs.com/ (+ dépôt `expressjs/express`) | icône, WM | ✓ icon, H — V/WM absents |
+| 56 | NestJS (`nestjs`) | Frameworks | https://nestjs.com/ (+ dépôt `nestjs/nest`) | icône, WM | ✓ icon — H/V/WM absents |
+| 57 | FastAPI (`fastapi`) | Frameworks | https://fastapi.tiangolo.com/ (+ dépôt `tiangolo/fastapi`) | icône, WM | ✓ H, icon-dark (lot 3) — icon/V/WM absents |
+| 58 | Flask (`flask`) | Frameworks | https://flask.palletsprojects.com/ (+ dépôt `pallets/flask`) | icône, WM | ✓ icon, icon-square, H (lot 3) — V/WM absents |
+| 59 | Astro (`astro`) | Frameworks | https://astro.build/ (+ dépôt `withastro/astro`) | icône, H, WM | ✓ icon, H (+dark) — V/WM absents |
+| 60 | Nuxt (`nuxt`) | Frameworks | https://nuxt.com/ (+ dépôt `nuxt/nuxt`) | icône, WM | ✓ H, H-dark (lot 3) — icon/V/WM absents |
 
-> **Lot 3 (en cours, 2026-11-23)** — sourcés depuis le dépôt officiel de chaque projet :
-> Rails 53 (icône), FastAPI 57 (lockup H + icône blanche pour fond sombre), Flask 58
-> (icône, icône carrée, lockup H), Nuxt 60 (lockups H clair et sombre). Chaque dossier a son
-> `source.json` et un `absent.json` pour les versions non publiées. Le pipeline (`npm run import`,
-> `npm run check`) génère désormais les `official-*` et le registre `@logoforge/<slug>-<suffix>`.
+> **Lot 3 terminé (2026-11-24)** — les 20 logos manquants du palier 41–64 sont traités.
+> Nouveaux dossiers sourcés depuis les kits officiels : PHP (wordmark), Ruby (icône gemme),
+> Go (wordmark clair/sombre), Rust (icône), Kotlin (icône + lockup H clair/sombre),
+> Swift (icône + lockup H), Angular (icône + lockup H, clair/sombre via le press kit),
+> Vue (icône couleur/mono/blanche), Svelte (icône, H, V, wordmark, icône carrée),
+> Django (wordmark + inverse), Laravel (logomark + logotype), Spring (icône), Express (icône + H),
+> NestJS (icône), Astro (icône + H, clair/sombre), VS Code (icône + variante blanche),
+> JetBrains (lockup H), IntelliJ IDEA (icône) et Postman (lockups H + V). Java reste `absent`
+> (Oracle/Dev.java ne publient que PNG/PDF). Rails 53, FastAPI 57, Flask 58 et Nuxt 60 étaient
+> déjà livrés. Chaque dossier a ses `source.json` et un `absent.json` pour les versions non
+> publiées ; `npm run import` puis `npm run check` sont verts.
 
 ## 8. Palier 7 — Éditeurs et outils du quotidien (61–70)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 61 | VS Code (`vscode`) | Editors & IDEs | https://code.visualstudio.com/ (+ dépôt `microsoft/vscode`) | icône, WM |
-| 62 | JetBrains (`jetbrains`) | Editors & IDEs | https://www.jetbrains.com/company/brand/ | icône, logos produits |
-| 63 | IntelliJ IDEA (`intellij-idea`) | Editors & IDEs | https://www.jetbrains.com/company/brand/ | icône, WM |
-| 64 | Postman (`postman`) | Developer tools | https://www.postman.com/company/brand-resources/ | icône, WM |
-| 65 | npm (`npm`) | Developer tools | https://www.npmjs.com/ (+ dépôt `npm/cli`) | icône, WM |
-| 66 | Yarn (`yarn`) | Developer tools | https://yarnpkg.com/ (+ dépôt `yarnpkg`) | icône, WM |
-| 67 | pnpm (`pnpm`) | Developer tools | https://pnpm.io/ (+ dépôt `pnpm/pnpm`) | icône, WM |
-| 68 | Bun (`bun`) | Runtimes | https://bun.sh/ (+ dépôt `oven-sh/bun`) | icône, WM |
-| 69 | Deno (`deno`) | Runtimes | https://deno.com/ (+ dépôt `denoland`) | icône, WM |
-| 70 | Chrome (`chrome`) | Browsers | https://www.google.com/chrome/ (+ brand Google) | icône, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 3/4, 24/11) |
+|---:|---|---|---|---|---|
+| 61 | VS Code (`vscode`) | Editors & IDEs | https://code.visualstudio.com/ (+ dépôt `microsoft/vscode`) | icône, WM | ✓ icon, icon-dark — H/V/WM absents |
+| 62 | JetBrains (`jetbrains`) | Editors & IDEs | https://www.jetbrains.com/company/brand/ | icône, logos produits | ✓ H — icon/V/WM absents |
+| 63 | IntelliJ IDEA (`intellij-idea`) | Editors & IDEs | https://www.jetbrains.com/company/brand/ | icône, WM | ✓ icon — H/V/WM absents |
+| 64 | Postman (`postman`) | Developer tools | https://www.postman.com/company/press-media/ | icône, WM | ✓ H, V — icon/WM absents |
+| 65 | npm (`npm`) | Developer tools | https://www.npmjs.com/ (+ dépôt `npm/cli`) | icône, WM | (lot 4) |
+| 66 | Yarn (`yarn`) | Developer tools | https://yarnpkg.com/ (+ dépôt `yarnpkg`) | icône, WM | (lot 4) |
+| 67 | pnpm (`pnpm`) | Developer tools | https://pnpm.io/ (+ dépôt `pnpm/pnpm`) | icône, WM | (lot 4) |
+| 68 | Bun (`bun`) | Runtimes | https://bun.sh/ (+ dépôt `oven-sh/bun`) | icône, WM | (lot 4) |
+| 69 | Deno (`deno`) | Runtimes | https://deno.com/ (+ dépôt `denoland`) | icône, WM | (lot 4) |
+| 70 | Chrome (`chrome`) | Browsers | https://www.google.com/chrome/ (+ brand Google) | icône, WM | (lot 4) |
 
 ## 9. Palier 8 — Build, tests et qualité (71–80)
 

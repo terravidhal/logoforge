@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Svelte",
+  "origin": "official-github",
+  "page": "https://github.com/sveltejs/branding",
+  "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+  "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logotype.svg",
+  "fileLabel": "svelte-logotype.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+  "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+  "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+  "transformation": "none",
+  "sha256": "a52b63c7a9cbd52c25b8b138e9706bc178ae8c97f86aa1b473daf4e9593ca069",
+  "bytes": 1759,
+  "notes": "Wordmark Svelte officiel (sveltejs/branding)."
+}

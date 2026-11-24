@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Swift",
+  "origin": "official-site",
+  "page": "https://www.swift.org/",
+  "pageTitle": "Swift Programming Language",
+  "file": "https://www.swift.org/assets/images/swift.svg",
+  "fileLabel": "swift.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.swift.org/legal/license.html",
+  "conditions": "Swift et le logo Swift sont des marques d'Apple Inc. ; usage pour désigner Swift sans modification ni suggestion d'affiliation.",
+  "termsQuote": "Swift and the Swift logo are trademarks of Apple Inc.",
+  "transformation": "none",
+  "sha256": "254abf7ea9b9ac621e7bbdec5d76758d8444c2c2e8b2ca8824eda778969e4c82",
+  "bytes": 3145,
+  "notes": "Lockup horizontal officiel Swift (oiseau + « swift ») servi par swift.org."
+}

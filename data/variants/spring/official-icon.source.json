@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Spring",
+  "origin": "official-site",
+  "page": "https://spring.io/trademarks",
+  "pageTitle": "Spring Trademark Guidelines",
+  "file": "https://spring.io/img/spring.svg",
+  "fileLabel": "spring.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://spring.io/trademarks",
+  "conditions": "Marque Spring de Broadcom ; les logos Spring sont réservés à Broadcom, à utiliser non modifiés ; attribution requise.",
+  "termsQuote": "Use of any Spring Marks logo is reserved solely for use by Broadcom in its unaltered form.",
+  "transformation": "none",
+  "sha256": "a8978d28bc1ea903f65195f1bc95d5d1b8dd3c45291bb0732a617740b9226d79",
+  "bytes": 703,
+  "notes": "Icône Spring officielle (feuille), servie par spring.io."
+}

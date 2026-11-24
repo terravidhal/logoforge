@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "laravel",
+  "checked": [
+    {
+      "page": "https://laravel.com/legal/trademark",
+      "date": "2026-11-24",
+      "result": "laravel.com fournit le logomark (icône) et le logotype (wordmark) ; aucun lockup horizontal ni vertical combiné en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Les lockups Laravel ne sont pas publiés séparément en SVG au 2026-11-24."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Laravel",
+  "origin": "official-site",
+  "page": "https://laravel.com/legal/trademark",
+  "pageTitle": "Laravel Trademark Policy",
+  "file": "https://laravel.com/img/logomark.min.svg",
+  "fileLabel": "logomark.min.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://laravel.com/legal/trademark",
+  "conditions": "Laravel et le logo Laravel sont des marques de Laravel Holdings Inc. ; usage descriptif autorisé, usage commercial du logo soumis à autorisation.",
+  "termsQuote": "Laravel and the Laravel logo are trademarks of Laravel Holdings Inc.",
+  "transformation": "none",
+  "sha256": "126479e1dc46c84f3fd828c13d0d5af79077d73134b75601bfe188a23fce527c",
+  "bytes": 2087,
+  "notes": "Logomark Laravel officiel (icône), servi par laravel.com."
+}

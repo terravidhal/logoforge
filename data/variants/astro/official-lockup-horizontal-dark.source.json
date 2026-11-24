@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Astro",
+  "origin": "official-site",
+  "page": "https://astro.build/press",
+  "pageTitle": "Astro Press Resources",
+  "file": "https://astro.build/assets/press/astro-logo-light-gradient.svg",
+  "fileLabel": "astro-logo-light-gradient.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://astro.build/press",
+  "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+  "termsQuote": "Don’t modify the Astro logo or change its colors",
+  "transformation": "none",
+  "sha256": "d457e09e03ff65594c9f58fae933238484d805a225a39822724a9eab80746dd4",
+  "bytes": 5742,
+  "notes": "Logo Astro officiel en dégradé pour fond sombre (astro.build/press)."
+}

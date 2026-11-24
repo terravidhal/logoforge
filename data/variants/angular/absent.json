@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "angular",
+  "checked": [
+    {
+      "page": "https://angular.dev/press-kit",
+      "date": "2026-11-24",
+      "result": "Le press kit ne fournit que l'icône et le lockup horizontal (SVG/PNG) ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Angular non publiés au 2026-11-24 ; réessayer lors d'une mise à jour du press kit."
+}

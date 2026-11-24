@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Express",
+  "origin": "official-github",
+  "page": "https://expressjs.com/en/resources/community/",
+  "pageTitle": "Express.js logo and trademarks",
+  "file": "https://raw.githubusercontent.com/openjs-foundation/artwork/master/projects/express/express-icon-black.svg",
+  "fileLabel": "express-icon-black.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://trademark-policy.openjsf.org/",
+  "conditions": "Express est un projet de la OpenJS Foundation ; usage des logos selon la politique de marque OpenJS, sans suggérer d'approbation.",
+  "termsQuote": "Express is a project of the OpenJS Foundation. Please review the trademark policy for information about permissible use of Express.js logos and marks.",
+  "transformation": "none",
+  "sha256": "a9363bb90c782bb37a1397740f389b57b91ec7f31d82199e3676fd0b5c9f85a4",
+  "bytes": 2063,
+  "notes": "Icône Express officielle du dépôt d'artwork de la OpenJS Foundation (organisation officielle du projet)."
+}

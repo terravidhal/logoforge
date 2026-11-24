@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Postman",
+  "origin": "official-site",
+  "page": "https://www.postman.com/company/press-media/",
+  "pageTitle": "Postman — Press and Media",
+  "file": "https://voyager.postman.com/logo/postman-logo-orange.svg",
+  "fileLabel": "postman-logo-orange.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.postman.com/legal/logo-usage/",
+  "conditions": "Logos Postman officiels ; ne pas modifier, déformer, recolorer ni altérer ; usage soumis à autorisation.",
+  "termsQuote": "The Postman logo represents our brand across all of our communications. Please do not edit, change, distort, recolor, or alter our logo in any way.",
+  "transformation": "none",
+  "sha256": "abdea44176680a3f00e4450fbd5f383e51cc22e89cbbe75202ba67bc3eff0ebd",
+  "bytes": 5670,
+  "notes": "Lockup horizontal officiel Postman, téléchargé depuis le CDN officiel voyager.postman.com (lien de la page presse)."
+}

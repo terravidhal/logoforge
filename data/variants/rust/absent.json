@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rust",
+  "checked": [
+    {
+      "page": "https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/",
+      "date": "2026-11-24",
+      "result": "La politique fournit le logo (icône) en SVG ; aucun lockup horizontal/vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône Rust est publiée en SVG au 2026-11-24."
+}

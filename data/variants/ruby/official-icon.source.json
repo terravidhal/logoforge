@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Ruby",
+  "origin": "official-site",
+  "page": "https://www.ruby-lang.org/en/about/logo/",
+  "pageTitle": "The Ruby Logo",
+  "file": "https://www.ruby-lang.org/images/header-ruby-logo.svg",
+  "fileLabel": "header-ruby-logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+  "conditions": "Logo Ruby Copyright © 2006 Yukihiro Matsumoto, sous licence Creative Commons Attribution-ShareAlike 2.5 ; attribution et partage à l'identique.",
+  "termsQuote": "The Ruby logo is Copyright © 2006, Yukihiro Matsumoto. It is licensed under the terms of the Creative Commons Attribution-ShareAlike 2.5 License agreement.",
+  "transformation": "none",
+  "sha256": "128ab0befae77abb5b74f6082b9b9185a0d99558d04c98b1e56de1fa65c28ce6",
+  "bytes": 3504,
+  "notes": "SVG du logo Ruby (gemme) servi par ruby-lang.org ; le Ruby Logo Kit officiel ne contient que PNG/JPG/PDF/AI/SWF/XAR, pas de SVG."
+}

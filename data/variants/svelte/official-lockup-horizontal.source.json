@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Svelte",
+  "origin": "official-github",
+  "page": "https://github.com/sveltejs/branding",
+  "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+  "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-horizontal.svg",
+  "fileLabel": "svelte-horizontal.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+  "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+  "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+  "transformation": "none",
+  "sha256": "2f80e62267519162b32bab58a636e1525665cd4731abe822726d21f739899ac5",
+  "bytes": 3548,
+  "notes": "Lockup horizontal officiel Svelte (sveltejs/branding)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "IntelliJ IDEA",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/IntelliJ_IDEA_icon.svg",
+  "fileLabel": "IntelliJ_IDEA_icon.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/JetBrains/logos/blob/master/LICENSE.txt",
+  "conditions": "Logos JetBrains officiels ; usage non modifié, en couleurs d'origine, uniquement pour pointer vers JetBrains, sans suggérer d'affiliation.",
+  "termsQuote": "The JetBrains logos can only be used unaltered, without fancy enhancements, in original colors, original typography, and always in accordance with JetBrains brand guidelines",
+  "transformation": "none",
+  "sha256": "77950f507eab46765204cf67639808bd37f7233dce6223954dacae45bd246a84",
+  "bytes": 2105,
+  "notes": "Icône officielle IntelliJ IDEA, servie par le CDN officiel resources.jetbrains.com."
+}

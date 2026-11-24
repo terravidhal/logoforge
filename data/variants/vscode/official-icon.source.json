@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Visual Studio Code",
+  "origin": "official-site",
+  "page": "https://code.visualstudio.com/brand",
+  "pageTitle": "Visual Studio Code and VS Code icons and names usage guidelines",
+  "file": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip#visual-studio-code-icons/vscode.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://code.visualstudio.com/brand",
+  "conditions": "Icônes VS Code officielles ; ne pas modifier, ne pas les utiliser comme lockup du nom, usage pour désigner Visual Studio Code uniquement.",
+  "termsQuote": "Visual Studio Code, VS Code, and the Visual Studio Code icon are trademarks of Microsoft Corporation. All rights reserved.",
+  "transformation": "none",
+  "sha256": "74ad401c6487a0dc5af1f6b2935556ab2d3553ae45effc7e1697b4d117d046b6",
+  "bytes": 4451,
+  "notes": "Pack d'icônes officiel VS Code (code.visualstudio.com/assets/branding). Extrait de visual-studio-code-icons.zip (visual-studio-code-icons/vscode.svg), fichier conservé tel quel."
+}

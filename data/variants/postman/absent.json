@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "postman",
+  "checked": [
+    {
+      "page": "https://www.postman.com/company/press-media/",
+      "date": "2026-11-24",
+      "result": "La page presse fournit les lockups horizontal et vertical ; aucune icône seule ni wordmark seul en SVG.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône et wordmark Postman non publiés en SVG au 2026-11-24."
+}

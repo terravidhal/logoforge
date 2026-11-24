@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Vue.js",
+  "origin": "official-github",
+  "page": "https://github.com/vuejs/art",
+  "pageTitle": "vuejs/art — Vue.js artworks",
+  "file": "https://raw.githubusercontent.com/vuejs/art/master/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://github.com/vuejs/art/blob/master/README.md",
+  "conditions": "Artwork Vue.js sous CC BY-NC-SA 4.0 avec conditions additionnelles ; usage autorisé pour projets open source/non commerciaux et intégration documentée, pas comme produit commercial.",
+  "termsQuote": "Vue.js artworks are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, with the following extra conditions",
+  "transformation": "none",
+  "sha256": "2367ae20c4a1fe95fea9b03def3b11097bcebaf60ebb744eb96667990599153a",
+  "bytes": 261,
+  "notes": "Logo Vue.js officiel (V) du dépôt officiel vuejs/art, fichier conservé tel quel."
+}

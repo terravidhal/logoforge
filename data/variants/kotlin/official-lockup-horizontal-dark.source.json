@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Kotlin",
+  "origin": "official-site",
+  "page": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+  "pageTitle": "Kotlin brand assets",
+  "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Dark/Kotlin Logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://kotlinfoundation.org/guidelines/",
+  "conditions": "Logos Kotlin officiels du kit JetBrains ; le logo ne doit pas être modifié, combiné ni utilisé de façon suggérant une approbation.",
+  "termsQuote": "The Kotlin logo is a distinctive symbol of the Kotlin Foundation and the Kotlin programming language. To ensure proper usage, the Kotlin logo may only be used for official or pre-approved purposes.",
+  "transformation": "none",
+  "sha256": "bf119af1fafe6d352803c64f99e68b90eba8b80155da8c11e4fae34854f5f4b0",
+  "bytes": 2944,
+  "notes": "Kit officiel Kotlin (kotlin_logos.zip, 1,6 Mo). Extrait de kotlin_logos.zip (Kotlin Ecosystem Logos/Kotlin/Primary/Dark/Kotlin Logo.svg), fichier conservé tel quel."
+}

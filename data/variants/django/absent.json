@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "django",
+  "checked": [
+    {
+      "page": "https://www.djangoproject.com/community/logos/",
+      "date": "2026-11-24",
+      "result": "Seul le logo complet (wordmark) est publié en SVG (positif/négatif) ; aucune icône seule ni lockup horizontal/vertical.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Icône et lockups Django non publiés au 2026-11-24 ; la page logos ne propose que le wordmark complet."
+}

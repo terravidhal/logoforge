@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "NestJS",
+  "origin": "official-site",
+  "page": "https://nestjs.com/",
+  "pageTitle": "NestJS — A progressive Node.js framework",
+  "file": "https://nestjs.com/img/logo-small.svg",
+  "fileLabel": "logo-small.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/nestjs/nest/blob/master/LICENSE",
+  "conditions": "Logo NestJS officiel, publié sous licence MIT ; NestJS est une marque de Kamil Mysliwiec, usage sans suggestion d'affiliation.",
+  "termsQuote": "Released under the MIT License / Copyright © 2017 - 2026 Kamil Mysliwiec",
+  "transformation": "none",
+  "sha256": "b968226a04dcc2f6201611fec5f91cb3f9a6b1c7357c02a17febd1495cad5719",
+  "bytes": 11624,
+  "notes": "Icône NestJS officielle (chat), servie par nestjs.com."
+}

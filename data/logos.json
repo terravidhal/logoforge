@@ -1239,7 +1239,11 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -1265,10 +1269,108 @@
           "file": "angular-icon.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/angular-icon.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://drive.google.com/uc?export=download&id=1haie-aYvy0AkbLwYmKMRgcMWxOk4yUAE",
+          "url": "https://angular.dev/press-kit",
+          "license": "other"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://drive.google.com/uc?export=download&id=1NoCZIMFMP2xPTbjQ_WA8ZpH6mKUIuNcT",
+          "url": "https://angular.dev/press-kit",
+          "license": "other"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://drive.google.com/uc?export=download&id=1BpjUKstcwiwct2tWjhyvjRHhulYf1jWf",
+          "url": "https://angular.dev/press-kit",
+          "license": "other"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://drive.google.com/uc?export=download&id=1zxyrxEF9uhaCyPhd0H38yvI3kPLHAy4B",
+          "url": "https://angular.dev/press-kit",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://angular.dev/press-kit",
+          "pageTitle": "Angular Press Kit",
+          "file": "https://drive.google.com/uc?export=download&id=1haie-aYvy0AkbLwYmKMRgcMWxOk4yUAE",
+          "fileLabel": "icon_angular_wht.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Graphismes du logo Angular fournis par le press kit officiel sous CC BY 4.0 ; attribution requise.",
+          "termsQuote": "The logo graphics available for download on this page are provided under CC BY 4.0.",
+          "transformation": "none",
+          "sha256": "f29e00200131aa9308e5d88db142e8bd1fb09cd388093798dc8be64472593a3c",
+          "bytes": 750,
+          "notes": "Icône Angular blanche officielle pour fond sombre, press kit officiel (Google Drive lié par angular.dev/press-kit)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://angular.dev/press-kit",
+          "pageTitle": "Angular Press Kit",
+          "file": "https://drive.google.com/uc?export=download&id=1NoCZIMFMP2xPTbjQ_WA8ZpH6mKUIuNcT",
+          "fileLabel": "icon_angular.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Graphismes du logo Angular fournis par le press kit officiel sous CC BY 4.0 ; attribution requise.",
+          "termsQuote": "The logo graphics available for download on this page are provided under CC BY 4.0.",
+          "transformation": "none",
+          "sha256": "5f40a9d270fd5e8d2bb41102df7a4b88448aa81103ae0cc8b96faf0da7658993",
+          "bytes": 648,
+          "notes": "Fichier SVG officiel du press kit Angular, servi depuis le dossier Google Drive lié par angular.dev/press-kit."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://angular.dev/press-kit",
+          "pageTitle": "Angular Press Kit",
+          "file": "https://drive.google.com/uc?export=download&id=1BpjUKstcwiwct2tWjhyvjRHhulYf1jWf",
+          "fileLabel": "lockup_angular_wht.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Graphismes du logo Angular fournis par le press kit officiel sous CC BY 4.0 ; attribution requise.",
+          "termsQuote": "The logo graphics available for download on this page are provided under CC BY 4.0.",
+          "transformation": "none",
+          "sha256": "798163110555b3cb3f815c5784b23f9edea22d25481cdb0849bf2c9d75ff0d73",
+          "bytes": 3713,
+          "notes": "Lockup horizontal Angular blanc officiel pour fond sombre, press kit officiel (Google Drive lié par angular.dev/press-kit)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://angular.dev/press-kit",
+          "pageTitle": "Angular Press Kit",
+          "file": "https://drive.google.com/uc?export=download&id=1zxyrxEF9uhaCyPhd0H38yvI3kPLHAy4B",
+          "fileLabel": "lockup_angular.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Graphismes du logo Angular fournis par le press kit officiel sous CC BY 4.0 ; attribution requise.",
+          "termsQuote": "The logo graphics available for download on this page are provided under CC BY 4.0.",
+          "transformation": "none",
+          "sha256": "c26e6d5e111288bef3f953f4e25ce6d6e66669cfd10610d11680beb406646172",
+          "bytes": 3713,
+          "notes": "Lockup horizontal officiel Angular, press kit officiel (Google Drive lié par angular.dev/press-kit)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ansible",
@@ -2466,7 +2568,11 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -2498,10 +2604,108 @@
           "file": "astro.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/astro.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://astro.build/assets/press/astro-icon-light-gradient.svg",
+          "url": "https://astro.build/press",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://astro.build/assets/press/astro-icon-dark.svg",
+          "url": "https://astro.build/press",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://astro.build/assets/press/astro-logo-light-gradient.svg",
+          "url": "https://astro.build/press",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://astro.build/assets/press/astro-logo-dark.svg",
+          "url": "https://astro.build/press",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://astro.build/press",
+          "pageTitle": "Astro Press Resources",
+          "file": "https://astro.build/assets/press/astro-icon-light-gradient.svg",
+          "fileLabel": "astro-icon-light-gradient.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://astro.build/press",
+          "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+          "termsQuote": "Don’t modify the Astro logo or change its colors",
+          "transformation": "none",
+          "sha256": "98322d9b01357ae0284fda0c1a27df15823684852f8b745b13b1464b523f5d97",
+          "bytes": 2300,
+          "notes": "Logomark Astro officiel en dégradé pour fond sombre (astro.build/press)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://astro.build/press",
+          "pageTitle": "Astro Press Resources",
+          "file": "https://astro.build/assets/press/astro-icon-dark.svg",
+          "fileLabel": "astro-icon-dark.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://astro.build/press",
+          "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+          "termsQuote": "Don’t modify the Astro logo or change its colors",
+          "transformation": "none",
+          "sha256": "00939d022ca137ae549d7a1210180be1149ca3701aa126c147a1fabc5a399ec4",
+          "bytes": 1298,
+          "notes": "Logomark Astro officiel pour fond clair (astro.build/press)."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://astro.build/press",
+          "pageTitle": "Astro Press Resources",
+          "file": "https://astro.build/assets/press/astro-logo-light-gradient.svg",
+          "fileLabel": "astro-logo-light-gradient.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://astro.build/press",
+          "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+          "termsQuote": "Don’t modify the Astro logo or change its colors",
+          "transformation": "none",
+          "sha256": "d457e09e03ff65594c9f58fae933238484d805a225a39822724a9eab80746dd4",
+          "bytes": 5742,
+          "notes": "Logo Astro officiel en dégradé pour fond sombre (astro.build/press)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://astro.build/press",
+          "pageTitle": "Astro Press Resources",
+          "file": "https://astro.build/assets/press/astro-logo-dark.svg",
+          "fileLabel": "astro-logo-dark.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://astro.build/press",
+          "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+          "termsQuote": "Don’t modify the Astro logo or change its colors",
+          "transformation": "none",
+          "sha256": "3715854e907bf8fa68a729f4b6637c7f745ec41d02174ad5006470e9d0ac51de",
+          "bytes": 4748,
+          "notes": "Logo Astro officiel (logomark + nom) pour fond clair (astro.build/press)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "atlassian",
@@ -9964,7 +10168,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-wordmark-inverse",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -9996,10 +10202,63 @@
           "file": "django.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/django.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "file": "https://www.djangoproject.com/m/img/logos/django-logo-negative.svg",
+          "url": "https://www.djangoproject.com/community/logos/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.djangoproject.com/m/img/logos/django-logo-positive.svg",
+          "url": "https://www.djangoproject.com/community/logos/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark-inverse",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://www.djangoproject.com/community/logos/",
+          "pageTitle": "Official Django Logos",
+          "file": "https://www.djangoproject.com/m/img/logos/django-logo-negative.svg",
+          "fileLabel": "django-logo-negative.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.djangoproject.com/trademarks/",
+          "conditions": "Logo Django, marque déposée de la Django Software Foundation ; usage selon le Django Trademark Licensing Agreement, proportions et couleurs conservées.",
+          "termsQuote": "Django and the Django logo are registered trademarks of Django Software Foundation. Usage of the Django trademarks are subject to the Django Trademark licensing Agreement.",
+          "transformation": "none",
+          "sha256": "4433a5209b51ddce33a9214203733eb47aa61832f70559539ea5913632d18f44",
+          "bytes": 3475,
+          "notes": "Logo Django officiel inversé (blanc sur vert)."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.djangoproject.com/community/logos/",
+          "pageTitle": "Official Django Logos",
+          "file": "https://www.djangoproject.com/m/img/logos/django-logo-positive.svg",
+          "fileLabel": "django-logo-positive.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.djangoproject.com/trademarks/",
+          "conditions": "Logo Django, marque déposée de la Django Software Foundation ; usage selon le Django Trademark Licensing Agreement, proportions et couleurs conservées.",
+          "termsQuote": "Django and the Django logo are registered trademarks of Django Software Foundation. Usage of the Django trademarks are subject to the Django Trademark licensing Agreement.",
+          "transformation": "none",
+          "sha256": "58f48afff7856ee6c25c38160ebd14552de71da2dfbf8eb668a3472e2bddbc4c",
+          "bytes": 3268,
+          "notes": "Logo Django officiel vert sur fond clair."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "docker",
@@ -11940,7 +12199,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -11972,10 +12233,62 @@
           "file": "express.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/express.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/openjs-foundation/artwork/master/projects/express/express-icon-black.svg",
+          "url": "https://expressjs.com/en/resources/community/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/openjs-foundation/artwork/master/projects/express/express-logo-horizontal-black.svg",
+          "url": "https://expressjs.com/en/resources/community/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://expressjs.com/en/resources/community/",
+          "pageTitle": "Express.js logo and trademarks",
+          "file": "https://raw.githubusercontent.com/openjs-foundation/artwork/master/projects/express/express-icon-black.svg",
+          "fileLabel": "express-icon-black.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://trademark-policy.openjsf.org/",
+          "conditions": "Express est un projet de la OpenJS Foundation ; usage des logos selon la politique de marque OpenJS, sans suggérer d'approbation.",
+          "termsQuote": "Express is a project of the OpenJS Foundation. Please review the trademark policy for information about permissible use of Express.js logos and marks.",
+          "transformation": "none",
+          "sha256": "a9363bb90c782bb37a1397740f389b57b91ec7f31d82199e3676fd0b5c9f85a4",
+          "bytes": 2063,
+          "notes": "Icône Express officielle du dépôt d'artwork de la OpenJS Foundation (organisation officielle du projet)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://expressjs.com/en/resources/community/",
+          "pageTitle": "Express.js logo and trademarks",
+          "file": "https://raw.githubusercontent.com/openjs-foundation/artwork/master/projects/express/express-logo-horizontal-black.svg",
+          "fileLabel": "express-logo-horizontal-black.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://trademark-policy.openjsf.org/",
+          "conditions": "Express est un projet de la OpenJS Foundation ; usage des logos selon la politique de marque OpenJS, sans suggérer d'approbation.",
+          "termsQuote": "Express is a project of the OpenJS Foundation. Please review the trademark policy for information about permissible use of Express.js logos and marks.",
+          "transformation": "none",
+          "sha256": "f2d5eb3a525336532adc1e1b1f07780f55297d7b2df3b91aa569aa7cbaddf3a1",
+          "bytes": 5541,
+          "notes": "Lockup horizontal officiel Express (OpenJS Foundation artwork)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "fabbo",
@@ -14189,7 +14502,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -14209,10 +14524,63 @@
           "file": "go.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/go.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://go.dev/images/go-logo-white.svg",
+          "url": "https://go.dev/brand",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://go.dev/images/go-logo-blue.svg",
+          "url": "https://go.dev/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark-dark",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://go.dev/brand",
+          "pageTitle": "Brand and Trademark Usage Guidelines",
+          "file": "https://go.dev/images/go-logo-white.svg",
+          "fileLabel": "go-logo-white.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://go.dev/brand",
+          "conditions": "Logo Go officiel ; usage référentiel pour désigner le langage Go, sans modification ni suggestion d'affiliation ; usage commercial ou modification soumis à autorisation.",
+          "termsQuote": "In general, we want the word mark “Go” and the Go Logo to be used freely to refer to the Go programming language.",
+          "transformation": "none",
+          "sha256": "a2a1586673c0c44484a58d10733e4e3e208c4d65f22359ea384626b1d6c6ab2e",
+          "bytes": 1472,
+          "notes": "Version blanche officielle du logo Go pour fond sombre, servie par go.dev."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://go.dev/brand",
+          "pageTitle": "Brand and Trademark Usage Guidelines",
+          "file": "https://go.dev/images/go-logo-blue.svg",
+          "fileLabel": "go-logo-blue.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://go.dev/brand",
+          "conditions": "Logo Go officiel ; usage référentiel pour désigner le langage Go, sans modification ni suggestion d'affiliation ; usage commercial ou modification soumis à autorisation.",
+          "termsQuote": "In general, we want the word mark “Go” and the Go Logo to be used freely to refer to the Go programming language.",
+          "transformation": "none",
+          "sha256": "c89d8c4a31dd4f6487e69bc3bdb6585a52466a393f6e8d863bfc1a0189bc213c",
+          "bytes": 1472,
+          "notes": "Logo Go (mot-symbole « Go ») pour fond clair, servi par go.dev."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "gocd",
@@ -17888,7 +18256,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -17908,10 +18277,40 @@
           "file": "intellij-idea.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/intellij-idea.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/IntelliJ_IDEA_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/IntelliJ_IDEA_icon.svg",
+          "fileLabel": "IntelliJ_IDEA_icon.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/JetBrains/logos/blob/master/LICENSE.txt",
+          "conditions": "Logos JetBrains officiels ; usage non modifié, en couleurs d'origine, uniquement pour pointer vers JetBrains, sans suggérer d'affiliation.",
+          "termsQuote": "The JetBrains logos can only be used unaltered, without fancy enhancements, in original colors, original typography, and always in accordance with JetBrains brand guidelines",
+          "transformation": "none",
+          "sha256": "77950f507eab46765204cf67639808bd37f7233dce6223954dacae45bd246a84",
+          "bytes": 2105,
+          "notes": "Icône officielle IntelliJ IDEA, servie par le CDN officiel resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "intercom",
@@ -18356,7 +18755,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "javascript",
@@ -18556,7 +18961,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -18576,10 +18982,40 @@
           "file": "jetbrains.svg",
           "url": "https://www.jetbrains.com/company/brand/logos/",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.svg",
+          "fileLabel": "jetbrains.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/JetBrains/logos/blob/master/LICENSE.txt",
+          "conditions": "Logos JetBrains officiels ; usage non modifié, en couleurs d'origine, uniquement pour pointer vers JetBrains, sans suggérer d'affiliation.",
+          "termsQuote": "The JetBrains logos can only be used unaltered, without fancy enhancements, in original colors, original typography, and always in accordance with JetBrains brand guidelines",
+          "transformation": "none",
+          "sha256": "35a8069078a8d2d3c02205eda4fe994f114e04461884852fac96a54a83894693",
+          "bytes": 4175,
+          "notes": "Logo JetBrains officiel (icône + nom) servi par le CDN officiel resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "jira",
@@ -20060,7 +20496,10 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -20086,10 +20525,82 @@
           "file": "kotlin.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/kotlin.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Kotlin icon.svg",
+          "url": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Dark/Kotlin Logo.svg",
+          "url": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Light/Kotlin Logo.svg",
+          "url": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+          "pageTitle": "Kotlin brand assets",
+          "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Kotlin icon.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://kotlinfoundation.org/guidelines/",
+          "conditions": "Logos Kotlin officiels du kit JetBrains ; le logo ne doit pas être modifié, combiné ni utilisé de façon suggérant une approbation.",
+          "termsQuote": "The Kotlin logo is a distinctive symbol of the Kotlin Foundation and the Kotlin programming language. To ensure proper usage, the Kotlin logo may only be used for official or pre-approved purposes.",
+          "transformation": "none",
+          "sha256": "d8028c48b8e1d20a6ebe7c19354dd1b48945e8721316cbacfd763bdc8decd7c2",
+          "bytes": 499,
+          "notes": "Kit officiel Kotlin (kotlin_logos.zip, 1,6 Mo). Extrait de kotlin_logos.zip (Kotlin Ecosystem Logos/Kotlin/Primary/Kotlin icon.svg), fichier conservé tel quel."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+          "pageTitle": "Kotlin brand assets",
+          "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Dark/Kotlin Logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://kotlinfoundation.org/guidelines/",
+          "conditions": "Logos Kotlin officiels du kit JetBrains ; le logo ne doit pas être modifié, combiné ni utilisé de façon suggérant une approbation.",
+          "termsQuote": "The Kotlin logo is a distinctive symbol of the Kotlin Foundation and the Kotlin programming language. To ensure proper usage, the Kotlin logo may only be used for official or pre-approved purposes.",
+          "transformation": "none",
+          "sha256": "bf119af1fafe6d352803c64f99e68b90eba8b80155da8c11e4fae34854f5f4b0",
+          "bytes": 2944,
+          "notes": "Kit officiel Kotlin (kotlin_logos.zip, 1,6 Mo). Extrait de kotlin_logos.zip (Kotlin Ecosystem Logos/Kotlin/Primary/Dark/Kotlin Logo.svg), fichier conservé tel quel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://kotlinlang.org/docs/kotlin-brand-assets.html",
+          "pageTitle": "Kotlin brand assets",
+          "file": "https://resources.jetbrains.com/storage/products/kotlin/docs/kotlin_logos.zip#Kotlin Ecosystem Logos/Kotlin/Primary/Light/Kotlin Logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://kotlinfoundation.org/guidelines/",
+          "conditions": "Logos Kotlin officiels du kit JetBrains ; le logo ne doit pas être modifié, combiné ni utilisé de façon suggérant une approbation.",
+          "termsQuote": "The Kotlin logo is a distinctive symbol of the Kotlin Foundation and the Kotlin programming language. To ensure proper usage, the Kotlin logo may only be used for official or pre-approved purposes.",
+          "transformation": "none",
+          "sha256": "213502661e0a13a04d47ebfd4b7d9a8fe0f389100ae11e66775644533c7cd52d",
+          "bytes": 2944,
+          "notes": "Kit officiel Kotlin (kotlin_logos.zip, 1,6 Mo). Extrait de kotlin_logos.zip (Kotlin Ecosystem Logos/Kotlin/Primary/Light/Kotlin Logo.svg), fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "koyeb",
@@ -20347,7 +20858,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -20361,10 +20874,62 @@
           "file": "laravel.svg",
           "url": "https://github.com/laravel/art/tree/5a8325b064634b900f25dbb6f1cafd888b2d2211",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://laravel.com/img/logomark.min.svg",
+          "url": "https://laravel.com/legal/trademark",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://laravel.com/img/logotype.min.svg",
+          "url": "https://laravel.com/legal/trademark",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://laravel.com/legal/trademark",
+          "pageTitle": "Laravel Trademark Policy",
+          "file": "https://laravel.com/img/logomark.min.svg",
+          "fileLabel": "logomark.min.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://laravel.com/legal/trademark",
+          "conditions": "Laravel et le logo Laravel sont des marques de Laravel Holdings Inc. ; usage descriptif autorisé, usage commercial du logo soumis à autorisation.",
+          "termsQuote": "Laravel and the Laravel logo are trademarks of Laravel Holdings Inc.",
+          "transformation": "none",
+          "sha256": "126479e1dc46c84f3fd828c13d0d5af79077d73134b75601bfe188a23fce527c",
+          "bytes": 2087,
+          "notes": "Logomark Laravel officiel (icône), servi par laravel.com."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://laravel.com/legal/trademark",
+          "pageTitle": "Laravel Trademark Policy",
+          "file": "https://laravel.com/img/logotype.min.svg",
+          "fileLabel": "logotype.min.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://laravel.com/legal/trademark",
+          "conditions": "Laravel et le logo Laravel sont des marques de Laravel Holdings Inc. ; usage descriptif autorisé, usage commercial du logo soumis à autorisation.",
+          "termsQuote": "Laravel and the Laravel logo are trademarks of Laravel Holdings Inc.",
+          "transformation": "none",
+          "sha256": "06e4bb7113ab28e459cf26cdeb6852ae008ca2996c5f4023424674999b5f5a51",
+          "bytes": 2388,
+          "notes": "Logotype Laravel officiel (mot « laravel »), servi par laravel.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "lastpass",
@@ -25154,7 +25719,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -25168,10 +25734,40 @@
           "file": "nestjs.svg",
           "url": "https://nestjs.com",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://nestjs.com/img/logo-small.svg",
+          "url": "https://nestjs.com/",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://nestjs.com/",
+          "pageTitle": "NestJS — A progressive Node.js framework",
+          "file": "https://nestjs.com/img/logo-small.svg",
+          "fileLabel": "logo-small.svg",
+          "retrieved": "2026-11-24",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/nestjs/nest/blob/master/LICENSE",
+          "conditions": "Logo NestJS officiel, publié sous licence MIT ; NestJS est une marque de Kamil Mysliwiec, usage sans suggestion d'affiliation.",
+          "termsQuote": "Released under the MIT License / Copyright © 2017 - 2026 Kamil Mysliwiec",
+          "transformation": "none",
+          "sha256": "b968226a04dcc2f6201611fec5f91cb3f9a6b1c7357c02a17febd1495cad5719",
+          "bytes": 11624,
+          "notes": "Icône NestJS officielle (chat), servie par nestjs.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "netbeans",
@@ -28728,7 +29324,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-dark"
+        "icon-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -28742,10 +29339,40 @@
           "file": "php.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/php.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.php.net/images/logos/new-php-logo.svg",
+          "url": "https://www.php.net/download-logos.php",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.php.net/download-logos.php",
+          "pageTitle": "PHP: Download Logos",
+          "file": "https://www.php.net/images/logos/new-php-logo.svg",
+          "fileLabel": "new-php-logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "conditions": "Logo PHP officiel de Colin Viebrock, publié sous Creative Commons Attribution-ShareAlike 4.0 ; attribution et partage à l'identique requis.",
+          "termsQuote": "The author Colin Viebrock released the PHP logo as Creative Commons Attribution-Share Alike 4.0 International, feel free to reuse, do not forget the terms of use",
+          "transformation": "none",
+          "sha256": "2132ce6951ad588f001d6e17d7b8d6389de2f64d659c5eeb2615551ade79a9aa",
+          "bytes": 10316,
+          "notes": "Logo PHP officiel (ovale « php ») servi directement par php.net, fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "phpstorm",
@@ -29854,7 +30481,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -29874,10 +30503,62 @@
           "file": "postman.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/postman.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://voyager.postman.com/logo/postman-logo-orange.svg",
+          "url": "https://www.postman.com/company/press-media/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://voyager.postman.com/logo/postman-logo-orange-stacked.svg",
+          "url": "https://www.postman.com/company/press-media/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.postman.com/company/press-media/",
+          "pageTitle": "Postman — Press and Media",
+          "file": "https://voyager.postman.com/logo/postman-logo-orange.svg",
+          "fileLabel": "postman-logo-orange.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.postman.com/legal/logo-usage/",
+          "conditions": "Logos Postman officiels ; ne pas modifier, déformer, recolorer ni altérer ; usage soumis à autorisation.",
+          "termsQuote": "The Postman logo represents our brand across all of our communications. Please do not edit, change, distort, recolor, or alter our logo in any way.",
+          "transformation": "none",
+          "sha256": "abdea44176680a3f00e4450fbd5f383e51cc22e89cbbe75202ba67bc3eff0ebd",
+          "bytes": 5670,
+          "notes": "Lockup horizontal officiel Postman, téléchargé depuis le CDN officiel voyager.postman.com (lien de la page presse)."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://www.postman.com/company/press-media/",
+          "pageTitle": "Postman — Press and Media",
+          "file": "https://voyager.postman.com/logo/postman-logo-orange-stacked.svg",
+          "fileLabel": "postman-logo-orange-stacked.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.postman.com/legal/logo-usage/",
+          "conditions": "Logos Postman officiels ; ne pas modifier, déformer, recolorer ni altérer ; usage soumis à autorisation.",
+          "termsQuote": "The Postman logo represents our brand across all of our communications. Please do not edit, change, distort, recolor, or alter our logo in any way.",
+          "transformation": "none",
+          "sha256": "8a302c9e0017376d3b1a873652c73c281cc09c9ee0a2ef92785aee5d2d92d537",
+          "bytes": 7231,
+          "notes": "Lockup vertical (stacked) officiel Postman, CDN officiel voyager.postman.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "preact",
@@ -33127,7 +33808,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -33147,10 +33829,40 @@
           "file": "ruby.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/ruby.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.ruby-lang.org/images/header-ruby-logo.svg",
+          "url": "https://www.ruby-lang.org/en/about/logo/",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.ruby-lang.org/en/about/logo/",
+          "pageTitle": "The Ruby Logo",
+          "file": "https://www.ruby-lang.org/images/header-ruby-logo.svg",
+          "fileLabel": "header-ruby-logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "conditions": "Logo Ruby Copyright © 2006 Yukihiro Matsumoto, sous licence Creative Commons Attribution-ShareAlike 2.5 ; attribution et partage à l'identique.",
+          "termsQuote": "The Ruby logo is Copyright © 2006, Yukihiro Matsumoto. It is licensed under the terms of the Creative Commons Attribution-ShareAlike 2.5 License agreement.",
+          "transformation": "none",
+          "sha256": "128ab0befae77abb5b74f6082b9b9185a0d99558d04c98b1e56de1fa65c28ce6",
+          "bytes": 3504,
+          "notes": "SVG du logo Ruby (gemme) servi par ruby-lang.org ; le Ruby Logo Kit officiel ne contient que PNG/JPG/PDF/AI/SWF/XAR, pas de SVG."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ruby-on-rails",
@@ -33324,7 +34036,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -33344,10 +34057,40 @@
           "file": "rust.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rust.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.rust-lang.org/static/images/rust-logo-blk.svg",
+          "url": "https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://foundation.rust-lang.org/policies/logo-policy-and-media-guide/",
+          "pageTitle": "Rust Language Trademark Policy",
+          "file": "https://www.rust-lang.org/static/images/rust-logo-blk.svg",
+          "fileLabel": "rust-logo-blk.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Logo Rust sous CC BY 4.0 (attribution) et soumis à la politique de marque Rust ; ne pas suggérer d'affiliation officielle.",
+          "termsQuote": "The Rust and Cargo logos (bitmap and vector) are owned by the Rust Foundation and distributed under the terms of the Creative Commons Attribution license (CC-BY).",
+          "transformation": "none",
+          "sha256": "6d6e0fd29e2015bec5ca9bdbdc11ede1e84fb792c560599b58e564346825a229",
+          "bytes": 2396,
+          "notes": "Logo Rust (engrenage + R) noir, servi par rust-lang.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "safari",
@@ -35269,7 +36012,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -35289,10 +36033,40 @@
           "file": "spring.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/spring.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://spring.io/img/spring.svg",
+          "url": "https://spring.io/trademarks",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://spring.io/trademarks",
+          "pageTitle": "Spring Trademark Guidelines",
+          "file": "https://spring.io/img/spring.svg",
+          "fileLabel": "spring.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://spring.io/trademarks",
+          "conditions": "Marque Spring de Broadcom ; les logos Spring sont réservés à Broadcom, à utiliser non modifiés ; attribution requise.",
+          "termsQuote": "Use of any Spring Marks logo is reserved solely for use by Broadcom in its unaltered form.",
+          "transformation": "none",
+          "sha256": "a8978d28bc1ea903f65195f1bc95d5d1b8dd3c45291bb0732a617740b9226d79",
+          "bytes": 703,
+          "notes": "Icône Spring officielle (feuille), servie par spring.io."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "sqlite",
@@ -36798,7 +37572,12 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-square",
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -36824,10 +37603,127 @@
           "file": "svelte.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/svelte.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-square": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logo-square.svg",
+          "url": "https://github.com/sveltejs/branding",
+          "license": "other"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logo.svg",
+          "url": "https://github.com/sveltejs/branding",
+          "license": "other"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-horizontal.svg",
+          "url": "https://github.com/sveltejs/branding",
+          "license": "other"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-vertical.svg",
+          "url": "https://github.com/sveltejs/branding",
+          "license": "other"
+        },
+        "official-wordmark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logotype.svg",
+          "url": "https://github.com/sveltejs/branding",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-square",
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon-square": {
+          "origin": "official-github",
+          "page": "https://github.com/sveltejs/branding",
+          "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logo-square.svg",
+          "fileLabel": "svelte-logo-square.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+          "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+          "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+          "transformation": "none",
+          "sha256": "740aa09f2715f54d14c9750ecc19083e1e2482383b801ed88fcd29a63346edd1",
+          "bytes": 1402,
+          "notes": "Icône carrée/applicative officielle Svelte (sveltejs/branding)."
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/sveltejs/branding",
+          "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logo.svg",
+          "fileLabel": "svelte-logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+          "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+          "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+          "transformation": "none",
+          "sha256": "87df40b8fbb4afb4d720b517c369f7e5f23fb818efc62ad581cb734765c54e1a",
+          "bytes": 1892,
+          "notes": "Icône Svelte officielle (sveltejs/branding)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/sveltejs/branding",
+          "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-horizontal.svg",
+          "fileLabel": "svelte-horizontal.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+          "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+          "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+          "transformation": "none",
+          "sha256": "2f80e62267519162b32bab58a636e1525665cd4731abe822726d21f739899ac5",
+          "bytes": 3548,
+          "notes": "Lockup horizontal officiel Svelte (sveltejs/branding)."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-github",
+          "page": "https://github.com/sveltejs/branding",
+          "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-vertical.svg",
+          "fileLabel": "svelte-vertical.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+          "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+          "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+          "transformation": "none",
+          "sha256": "76c10f3c9c5585808e0fa469cb05c54f8c3c29e765fe9a36c6e850bca8904506",
+          "bytes": 3595,
+          "notes": "Lockup vertical officiel Svelte (sveltejs/branding)."
+        },
+        "official-wordmark": {
+          "origin": "official-github",
+          "page": "https://github.com/sveltejs/branding",
+          "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+          "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logotype.svg",
+          "fileLabel": "svelte-logotype.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+          "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+          "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+          "transformation": "none",
+          "sha256": "a52b63c7a9cbd52c25b8b138e9706bc178ae8c97f86aa1b473daf4e9593ca069",
+          "bytes": 1759,
+          "notes": "Wordmark Svelte officiel (sveltejs/branding)."
+        }
+      }
     },
     {
       "slug": "sveltekit",
@@ -36993,7 +37889,9 @@
       "guidelines": "https://developer.apple.com/swift/resources/",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -37007,10 +37905,62 @@
           "file": "swift.svg",
           "url": "https://developer.apple.com/swift/resources/",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/images/swift-logo.svg",
+          "url": "https://developer.apple.com/swift/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.swift.org/assets/images/swift.svg",
+          "url": "https://www.swift.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/",
+          "pageTitle": "Swift - Apple Developer",
+          "file": "https://developer.apple.com/swift/images/swift-logo.svg",
+          "fileLabel": "swift-logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.swift.org/legal/license.html",
+          "conditions": "Swift et le logo Swift sont des marques d'Apple Inc. ; usage pour désigner Swift sans modification ni suggestion d'affiliation.",
+          "termsQuote": "Swift and the Swift logo are trademarks of Apple Inc.",
+          "transformation": "none",
+          "sha256": "02dec46e53c6ab1675fe4a79851da8a15234108bdf17ad88cc08fc25602e9e82",
+          "bytes": 2022,
+          "notes": "Icône Swift officielle (oiseau) servie par developer.apple.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.swift.org/",
+          "pageTitle": "Swift Programming Language",
+          "file": "https://www.swift.org/assets/images/swift.svg",
+          "fileLabel": "swift.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.swift.org/legal/license.html",
+          "conditions": "Swift et le logo Swift sont des marques d'Apple Inc. ; usage pour désigner Swift sans modification ni suggestion d'affiliation.",
+          "termsQuote": "Swift and the Swift logo are trademarks of Apple Inc.",
+          "transformation": "none",
+          "sha256": "254abf7ea9b9ac621e7bbdec5d76758d8444c2c2e8b2ca8824eda778969e4c82",
+          "bytes": 3145,
+          "notes": "Lockup horizontal officiel Swift (oiseau + « swift ») servi par swift.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "swr",
@@ -40504,7 +41454,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -40524,10 +41476,61 @@
           "file": "visual-studio-code.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/visual-studio-code.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip#visual-studio-code-icons/vscode-alt.svg",
+          "url": "https://code.visualstudio.com/brand",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip#visual-studio-code-icons/vscode.svg",
+          "url": "https://code.visualstudio.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://code.visualstudio.com/brand",
+          "pageTitle": "Visual Studio Code and VS Code icons and names usage guidelines",
+          "file": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip#visual-studio-code-icons/vscode-alt.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://code.visualstudio.com/brand",
+          "conditions": "Icônes VS Code officielles ; ne pas modifier, ne pas les utiliser comme lockup du nom, usage pour désigner Visual Studio Code uniquement.",
+          "termsQuote": "Visual Studio Code, VS Code, and the Visual Studio Code icon are trademarks of Microsoft Corporation. All rights reserved.",
+          "transformation": "none",
+          "sha256": "4ef4077d35718ae78184902b3b763281c97b0ff46f2b5a36c10c5c5189ed027f",
+          "bytes": 5242,
+          "notes": "Pack d'icônes officiel VS Code (code.visualstudio.com/assets/branding). Extrait de visual-studio-code-icons.zip (visual-studio-code-icons/vscode-alt.svg), fichier conservé tel quel."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://code.visualstudio.com/brand",
+          "pageTitle": "Visual Studio Code and VS Code icons and names usage guidelines",
+          "file": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip#visual-studio-code-icons/vscode.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://code.visualstudio.com/brand",
+          "conditions": "Icônes VS Code officielles ; ne pas modifier, ne pas les utiliser comme lockup du nom, usage pour désigner Visual Studio Code uniquement.",
+          "termsQuote": "Visual Studio Code, VS Code, and the Visual Studio Code icon are trademarks of Microsoft Corporation. All rights reserved.",
+          "transformation": "none",
+          "sha256": "74ad401c6487a0dc5af1f6b2935556ab2d3553ae45effc7e1697b4d117d046b6",
+          "bytes": 4451,
+          "notes": "Pack d'icônes officiel VS Code (code.visualstudio.com/assets/branding). Extrait de visual-studio-code-icons.zip (visual-studio-code-icons/vscode.svg), fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "vue",
@@ -40542,7 +41545,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -40562,10 +41568,86 @@
           "file": "vue.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/vue.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/vuejs/art/master/white-on-dark-logo.svg",
+          "url": "https://github.com/vuejs/art",
+          "license": "other"
+        },
+        "official-icon-mono": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/vuejs/art/master/logo-monochrome.svg",
+          "url": "https://github.com/vuejs/art",
+          "license": "other"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/vuejs/art/master/logo.svg",
+          "url": "https://github.com/vuejs/art",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/vuejs/art",
+          "pageTitle": "vuejs/art — Vue.js artworks",
+          "file": "https://raw.githubusercontent.com/vuejs/art/master/white-on-dark-logo.svg",
+          "fileLabel": "white-on-dark-logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/vuejs/art/blob/master/README.md",
+          "conditions": "Artwork Vue.js sous CC BY-NC-SA 4.0 avec conditions additionnelles ; usage autorisé pour projets open source/non commerciaux et intégration documentée.",
+          "termsQuote": "Vue.js artworks are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, with the following extra conditions",
+          "transformation": "none",
+          "sha256": "76e1e76530ae988e58b542d6d120b40cad048420e2d47e5787c0204c47b8e8e5",
+          "bytes": 574,
+          "notes": "Logo Vue.js blanc officiel pour fond sombre (vuejs/art)."
+        },
+        "official-icon-mono": {
+          "origin": "official-github",
+          "page": "https://github.com/vuejs/art",
+          "pageTitle": "vuejs/art — Vue.js artworks",
+          "file": "https://raw.githubusercontent.com/vuejs/art/master/logo-monochrome.svg",
+          "fileLabel": "logo-monochrome.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/vuejs/art/blob/master/README.md",
+          "conditions": "Artwork Vue.js sous CC BY-NC-SA 4.0 avec conditions additionnelles ; usage autorisé pour projets open source/non commerciaux et intégration documentée.",
+          "termsQuote": "Vue.js artworks are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, with the following extra conditions",
+          "transformation": "none",
+          "sha256": "b43ade160a90347e307954dfc5cb493674724039c49e9a34b2dec534e4968397",
+          "bytes": 1155,
+          "notes": "Version monochrome officielle du logo Vue.js (vuejs/art)."
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/vuejs/art",
+          "pageTitle": "vuejs/art — Vue.js artworks",
+          "file": "https://raw.githubusercontent.com/vuejs/art/master/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://github.com/vuejs/art/blob/master/README.md",
+          "conditions": "Artwork Vue.js sous CC BY-NC-SA 4.0 avec conditions additionnelles ; usage autorisé pour projets open source/non commerciaux et intégration documentée, pas comme produit commercial.",
+          "termsQuote": "Vue.js artworks are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, with the following extra conditions",
+          "transformation": "none",
+          "sha256": "2367ae20c4a1fe95fea9b03def3b11097bcebaf60ebb744eb96667990599153a",
+          "bytes": 261,
+          "notes": "Logo Vue.js officiel (V) du dépôt officiel vuejs/art, fichier conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "vuetifyjs",

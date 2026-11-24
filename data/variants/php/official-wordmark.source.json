@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "PHP",
+  "origin": "official-site",
+  "page": "https://www.php.net/download-logos.php",
+  "pageTitle": "PHP: Download Logos",
+  "file": "https://www.php.net/images/logos/new-php-logo.svg",
+  "fileLabel": "new-php-logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "conditions": "Logo PHP officiel de Colin Viebrock, publié sous Creative Commons Attribution-ShareAlike 4.0 ; attribution et partage à l'identique requis.",
+  "termsQuote": "The author Colin Viebrock released the PHP logo as Creative Commons Attribution-Share Alike 4.0 International, feel free to reuse, do not forget the terms of use",
+  "transformation": "none",
+  "sha256": "2132ce6951ad588f001d6e17d7b8d6389de2f64d659c5eeb2615551ade79a9aa",
+  "bytes": 10316,
+  "notes": "Logo PHP officiel (ovale « php ») servi directement par php.net, fichier conservé tel quel."
+}

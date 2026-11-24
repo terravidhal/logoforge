@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "php",
+  "checked": [
+    {
+      "page": "https://www.php.net/download-logos.php",
+      "date": "2026-11-24",
+      "result": "La page logos fournit le logo PHP (wordmark) en SVG et une icône seulement en PNG ; aucun lockup horizontal/vertical.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "PHP n'expose qu'un wordmark SVG et une icône PNG au 2026-11-24."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Postman",
+  "origin": "official-site",
+  "page": "https://www.postman.com/company/press-media/",
+  "pageTitle": "Postman — Press and Media",
+  "file": "https://voyager.postman.com/logo/postman-logo-orange-stacked.svg",
+  "fileLabel": "postman-logo-orange-stacked.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.postman.com/legal/logo-usage/",
+  "conditions": "Logos Postman officiels ; ne pas modifier, déformer, recolorer ni altérer ; usage soumis à autorisation.",
+  "termsQuote": "The Postman logo represents our brand across all of our communications. Please do not edit, change, distort, recolor, or alter our logo in any way.",
+  "transformation": "none",
+  "sha256": "8a302c9e0017376d3b1a873652c73c281cc09c9ee0a2ef92785aee5d2d92d537",
+  "bytes": 7231,
+  "notes": "Lockup vertical (stacked) officiel Postman, CDN officiel voyager.postman.com."
+}

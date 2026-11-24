@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "java",
+  "checked": [
+    {
+      "page": "https://dev.java/",
+      "date": "2026-11-24",
+      "result": "Le site officiel de Java n'expose qu'un PNG (java-logo-vector.png) ; aucun SVG de marque téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.oracle.com/java/technologies/",
+      "date": "2026-11-24",
+      "result": "Page officielle Java (Oracle) ; logos fournis en PNG/PDF, aucun SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel du logo Java publié au 2026-11-24 ; réessayer si Oracle publie un kit vectoriel."
+}

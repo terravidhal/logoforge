@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Astro",
+  "origin": "official-site",
+  "page": "https://astro.build/press",
+  "pageTitle": "Astro Press Resources",
+  "file": "https://astro.build/assets/press/astro-icon-dark.svg",
+  "fileLabel": "astro-icon-dark.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://astro.build/press",
+  "conditions": "Logo Astro officiel ; ne pas modifier ni changer les couleurs, usage pour désigner Astro sans suggérer d'approbation.",
+  "termsQuote": "Don’t modify the Astro logo or change its colors",
+  "transformation": "none",
+  "sha256": "00939d022ca137ae549d7a1210180be1149ca3701aa126c147a1fabc5a399ec4",
+  "bytes": 1298,
+  "notes": "Logomark Astro officiel pour fond clair (astro.build/press)."
+}

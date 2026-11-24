@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "go",
+  "checked": [
+    {
+      "page": "https://go.dev/brand",
+      "date": "2026-11-24",
+      "result": "Le logo Go est un mot-symbole (Go) ; le kit ne fournit ni icône séparée ni lockups horizontal/vertical distincts.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Go n'expose qu'un mot-symbole officiel au 2026-11-24 ; aucune icône isolée ni lockup."
+}

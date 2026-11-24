@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Vue.js",
+  "origin": "official-github",
+  "page": "https://github.com/vuejs/art",
+  "pageTitle": "vuejs/art — Vue.js artworks",
+  "file": "https://raw.githubusercontent.com/vuejs/art/master/white-on-dark-logo.svg",
+  "fileLabel": "white-on-dark-logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://github.com/vuejs/art/blob/master/README.md",
+  "conditions": "Artwork Vue.js sous CC BY-NC-SA 4.0 avec conditions additionnelles ; usage autorisé pour projets open source/non commerciaux et intégration documentée.",
+  "termsQuote": "Vue.js artworks are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, with the following extra conditions",
+  "transformation": "none",
+  "sha256": "76e1e76530ae988e58b542d6d120b40cad048420e2d47e5787c0204c47b8e8e5",
+  "bytes": 574,
+  "notes": "Logo Vue.js blanc officiel pour fond sombre (vuejs/art)."
+}

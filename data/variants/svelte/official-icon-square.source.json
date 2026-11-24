@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-square",
+  "brand": "Svelte",
+  "origin": "official-github",
+  "page": "https://github.com/sveltejs/branding",
+  "pageTitle": "sveltejs/branding — Svelte Branding Guidelines",
+  "file": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logo-square.svg",
+  "fileLabel": "svelte-logo-square.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://github.com/sveltejs/branding/blob/master/README.md",
+  "conditions": "Logos Svelte officiels du dépôt sveltejs/branding ; usage loyal, sans suggérer de parrainage ni d'approbation.",
+  "termsQuote": "Usage of the Svelte logo must not give the impression or implication that the Svelte project (or any contributor to the project) is sponsoring or endorsing any other project, service, product or organization.",
+  "transformation": "none",
+  "sha256": "740aa09f2715f54d14c9750ecc19083e1e2482383b801ed88fcd29a63346edd1",
+  "bytes": 1402,
+  "notes": "Icône carrée/applicative officielle Svelte (sveltejs/branding)."
+}
