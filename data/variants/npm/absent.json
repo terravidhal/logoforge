@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "npm",
+  "checked": [
+    {
+      "page": "https://github.com/npm/logos",
+      "date": "2026-11-24",
+      "result": "Le dépôt fournit l'icône carrée et le lockup horizontal ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark npm non publiés dans npm/logos au 2026-11-24."
+}

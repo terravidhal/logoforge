@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "npm",
+  "origin": "official-github",
+  "page": "https://github.com/npm/logos",
+  "pageTitle": "npm/logos — official logos for npm, Inc",
+  "file": "https://raw.githubusercontent.com/npm/logos/master/npm%20square/n.svg",
+  "fileLabel": "npm square/n.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.npmjs.com/policies/trademark",
+  "conditions": "Logos npm officiels ; usage selon la politique de marque npm, sans suggérer d'affiliation ni modifier les couleurs.",
+  "termsQuote": "Use of these assets is governed by npm, Inc.’s trademark policy, tldr of which is: don’t pretend you work for npm, Inc., or pretend your project is sanctioned by npm, Inc.",
+  "transformation": "none",
+  "sha256": "2f39719d596d7141fccd4f66ad61b0396e9b358bddaba78fa4747ce559e458cf",
+  "bytes": 287,
+  "notes": "Icône npm carrée officielle (npm/logos)."
+}

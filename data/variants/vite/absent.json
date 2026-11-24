@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vite",
+  "checked": [
+    {
+      "page": "https://vite.dev/",
+      "date": "2026-11-24",
+      "result": "vite.dev fournit le logo (icône) en SVG ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône Vite est publiée en SVG au 2026-11-24."
+}

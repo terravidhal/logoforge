@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Deno",
+  "origin": "official-site",
+  "page": "https://deno.com/",
+  "pageTitle": "Deno — The next-generation JavaScript runtime",
+  "file": "https://deno.com/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/denoland/deno/blob/main/LICENSE.md",
+  "conditions": "Logo Deno officiel, projet sous licence MIT ; usage pour désigner Deno sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "a5cfe0f55496ac3ccb2ad8413757304371316f14344324507ea2aee5533b2a37",
+  "bytes": 3862,
+  "notes": "Icône Deno officielle servie par deno.com."
+}

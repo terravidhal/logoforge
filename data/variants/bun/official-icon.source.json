@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bun",
+  "origin": "official-site",
+  "page": "https://bun.sh/",
+  "pageTitle": "Bun — A fast all-in-one JavaScript runtime",
+  "file": "https://bun.sh/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/oven-sh/bun/blob/main/LICENSE.md",
+  "conditions": "Logo Bun officiel, projet sous licence MIT ; usage pour désigner Bun sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "6395a2d7c1700c4397d0f0bf0ad466b6d01787dc22ad0a17cb0e1d45c31463a8",
+  "bytes": 3940,
+  "notes": "Icône Bun officielle servie par bun.sh."
+}

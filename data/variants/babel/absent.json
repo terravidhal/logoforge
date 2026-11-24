@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "babel",
+  "checked": [
+    {
+      "page": "https://babeljs.io/",
+      "date": "2026-11-24",
+      "result": "babeljs.io fournit le wordmark Babel (lettrage stylisé) ; aucune icône seule, ni lockup horizontal, ni lockup vertical.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Seul le wordmark Babel est publié en SVG au 2026-11-24."
+}

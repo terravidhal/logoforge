@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "yarn",
+  "checked": [
+    {
+      "page": "https://yarnpkg.com/",
+      "date": "2026-11-24",
+      "result": "Le site fournit l'icône (favicon) et un lockup horizontal inline ; aucun lockup vertical ni wordmark seul en fichier SVG.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Yarn non publiés comme fichiers SVG au 2026-11-24."
+}

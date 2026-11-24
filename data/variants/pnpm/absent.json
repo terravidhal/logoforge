@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pnpm",
+  "checked": [
+    {
+      "page": "https://pnpm.io/",
+      "date": "2026-11-24",
+      "result": "Le seul SVG officiel servi (pnpm.io/img/pnpm.svg) contient une référence url() externe et est rejeté par le pipeline ; aucun autre SVG officiel trouvé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/pnpm/pnpm",
+      "date": "2026-11-24",
+      "result": "Aucun fichier de logo SVG exposé dans le dépôt officiel pnpm/pnpm.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG pnpm exploitable (sans référence externe) au 2026-11-24."
+}

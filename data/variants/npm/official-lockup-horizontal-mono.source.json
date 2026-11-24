@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "npm",
+  "origin": "official-github",
+  "page": "https://github.com/npm/logos",
+  "pageTitle": "npm/logos — official logos for npm, Inc",
+  "file": "https://raw.githubusercontent.com/npm/logos/master/npm%20logo/npm-logo-black.svg",
+  "fileLabel": "npm logo/npm-logo-black.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.npmjs.com/policies/trademark",
+  "conditions": "Logos npm officiels ; usage selon la politique de marque npm, sans suggérer d'affiliation ni modifier les couleurs.",
+  "termsQuote": "Use of these assets is governed by npm, Inc.’s trademark policy, tldr of which is: don’t pretend you work for npm, Inc., or pretend your project is sanctioned by npm, Inc.",
+  "transformation": "none",
+  "sha256": "847b92b289131097faf97e556d4a546c21fb96f0b85f57b8c9ac78106f49d07d",
+  "bytes": 474,
+  "notes": "Lockup horizontal npm monochrome (noir) officiel."
+}

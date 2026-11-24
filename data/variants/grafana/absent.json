@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "grafana",
+  "checked": [
+    {
+      "page": "https://grafana.com/trademark-policy/",
+      "date": "2026-11-24",
+      "result": "grafana.com et le dépôt officiel fournissent l'icône (grafana_icon.svg) ; aucun lockup horizontal/vertical ni wordmark seul accessible en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône Grafana est publiée en SVG au 2026-11-24."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "webpack",
+  "origin": "official-github",
+  "page": "https://github.com/webpack/webpack.js.org",
+  "pageTitle": "webpack.js.org — official website assets",
+  "file": "https://raw.githubusercontent.com/webpack/webpack.js.org/main/src/assets/logo-on-dark-bg.svg",
+  "fileLabel": "logo-on-dark-bg.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/webpack/webpack.js.org/blob/main/LICENSE",
+  "conditions": "Logo webpack officiel ; projet sous licence MIT, usage pour désigner webpack sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "25ac4d7821ddc81399c114e6e25ed40359e44845e531b285855453669643dc45",
+  "bytes": 2260,
+  "notes": "Logo webpack officiel pour fond sombre."
+}

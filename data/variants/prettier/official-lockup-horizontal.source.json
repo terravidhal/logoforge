@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Prettier",
+  "origin": "official-github",
+  "page": "https://github.com/prettier/prettier",
+  "pageTitle": "prettier/prettier — official website artwork",
+  "file": "https://raw.githubusercontent.com/prettier/prettier/main/website/static/prettier-centered-logo-static.svg",
+  "fileLabel": "prettier-centered-logo-static.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/prettier/prettier/blob/main/LICENSE",
+  "conditions": "Logo Prettier officiel, projet sous licence MIT ; usage pour désigner Prettier sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "bb989005c9f2edd8a7b5b07efca7a8fe0591aec2e6aeecfe56e37c322a6b7ffc",
+  "bytes": 6315,
+  "notes": "Logo Prettier officiel centré (symbole + nom), dépôt officiel prettier/prettier."
+}

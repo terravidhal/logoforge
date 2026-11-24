@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Storybook",
+  "origin": "official-github",
+  "page": "https://github.com/storybookjs/brand",
+  "pageTitle": "storybookjs/brand — Storybook brand assets",
+  "file": "https://raw.githubusercontent.com/storybookjs/brand/main/icon/icon-storybook-inverse.svg",
+  "fileLabel": "icon-storybook-inverse.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/storybookjs/brand/blob/main/LICENSE",
+  "conditions": "Assets de marque Storybook officiels, dépôt sous licence MIT ; usage pour désigner Storybook sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "2d9f2006fce18ab124edbe5b311dd7882f18abd0df21010c1ce94b3a1bfa47d8",
+  "bytes": 2071,
+  "notes": "Icône Storybook inversée officielle pour fond sombre."
+}

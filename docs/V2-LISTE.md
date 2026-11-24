@@ -150,42 +150,52 @@ si le kit les propose.
 | 62 | JetBrains (`jetbrains`) | Editors & IDEs | https://www.jetbrains.com/company/brand/ | icône, logos produits | ✓ H — icon/V/WM absents |
 | 63 | IntelliJ IDEA (`intellij-idea`) | Editors & IDEs | https://www.jetbrains.com/company/brand/ | icône, WM | ✓ icon — H/V/WM absents |
 | 64 | Postman (`postman`) | Developer tools | https://www.postman.com/company/press-media/ | icône, WM | ✓ H, V — icon/WM absents |
-| 65 | npm (`npm`) | Developer tools | https://www.npmjs.com/ (+ dépôt `npm/cli`) | icône, WM | (lot 4) |
-| 66 | Yarn (`yarn`) | Developer tools | https://yarnpkg.com/ (+ dépôt `yarnpkg`) | icône, WM | (lot 4) |
-| 67 | pnpm (`pnpm`) | Developer tools | https://pnpm.io/ (+ dépôt `pnpm/pnpm`) | icône, WM | (lot 4) |
-| 68 | Bun (`bun`) | Runtimes | https://bun.sh/ (+ dépôt `oven-sh/bun`) | icône, WM | (lot 4) |
-| 69 | Deno (`deno`) | Runtimes | https://deno.com/ (+ dépôt `denoland`) | icône, WM | (lot 4) |
-| 70 | Chrome (`chrome`) | Browsers | https://www.google.com/chrome/ (+ brand Google) | icône, WM | (lot 4) |
+| 65 | npm (`npm`) | Developer tools | https://www.npmjs.com/ (+ dépôt `npm/logos`) | icône, WM | ✓ icon, H, H-mono — V/WM absents |
+| 66 | Yarn (`yarn`) | Developer tools | https://yarnpkg.com/ (+ dépôt `yarnpkg/berry`) | icône, WM | ✓ icon, H (inline) — V/WM absents |
+| 67 | pnpm (`pnpm`) | Developer tools | https://pnpm.io/ (+ dépôt `pnpm/pnpm`) | icône, WM | absent (SVG officiel rejeté : url() externe) |
+| 68 | Bun (`bun`) | Runtimes | https://bun.sh/ (+ dépôt `oven-sh/bun`) | icône, WM | ✓ icon — H/V/WM absents |
+| 69 | Deno (`deno`) | Runtimes | https://deno.com/ (+ dépôt `denoland`) | icône, WM | ✓ icon — H/V/WM absents |
+| 70 | Chrome (`chrome`) | Browsers | https://www.google.com/chrome/ (+ brand Google) | icône, WM | ✓ icon — H/V/WM absents |
 
 ## 9. Palier 8 — Build, tests et qualité (71–80)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 71 | webpack (`webpack`) | Build tools | https://webpack.js.org/ (+ dépôt `webpack/webpack`) | icône, WM |
-| 72 | Vite (`vite`) | Build tools | https://vite.dev/ (+ dépôt `vitejs/artwork`) | icône, WM |
-| 73 | Babel (`babel`) | Build tools | https://babeljs.io/ (+ dépôt `babel/babel`) | icône, WM |
-| 74 | ESLint (`eslint`) | Developer tools | https://eslint.org/ (+ dépôt `eslint/eslint`) | icône, WM |
-| 75 | Prettier (`prettier`) | Developer tools | https://prettier.io/ (+ dépôt `prettier/prettier`) | icône, WM |
-| 76 | Jest (`jest`) | Testing | https://jestjs.io/ (+ dépôt `jestjs/jest`) | icône, WM |
-| 77 | Playwright (`playwright`) | Testing | https://playwright.dev/ (+ dépôt `microsoft/playwright`) | icône, WM |
-| 78 | Cypress (`cypress`) | Testing | https://www.cypress.io/ (+ dépôt `cypress-io/cypress`) | icône, WM |
-| 79 | Storybook (`storybook`) | Testing | https://storybook.js.org/ (+ dépôt `storybookjs/storybook`) | icône, WM |
-| 80 | Sentry (`sentry`) | Monitoring | https://sentry.io/ (+ dépôt `getsentry`) | icône, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 4, 24/11) |
+|---:|---|---|---|---|---|
+| 71 | webpack (`webpack`) | Build tools | https://webpack.js.org/ (+ dépôt `webpack/webpack.js.org`) | icône, WM | ✓ icon, H, H-dark — V/WM absents |
+| 72 | Vite (`vite`) | Build tools | https://vite.dev/ (+ dépôt `vitejs/vite`) | icône, WM | ✓ icon — H/V/WM absents |
+| 73 | Babel (`babel`) | Build tools | https://babeljs.io/ (+ dépôt `babel/babel`) | icône, WM | ✓ WM — icon/H/V absents |
+| 74 | ESLint (`eslint`) | Developer tools | https://eslint.org/ (+ dépôt `eslint/eslint`) | icône, WM | ✓ H, H-dark — icon/V/WM absents |
+| 75 | Prettier (`prettier`) | Developer tools | https://prettier.io/ (+ dépôt `prettier/prettier`) | icône, WM | ✓ H — icon/V/WM absents |
+| 76 | Jest (`jest`) | Testing | https://jestjs.io/ (+ dépôt `jestjs/jest`) | icône, WM | ✓ icon — H/V/WM absents |
+| 77 | Playwright (`playwright`) | Testing | https://playwright.dev/ (+ dépôt `microsoft/playwright`) | icône, WM | ✓ icon — H/V/WM absents |
+| 78 | Cypress (`cypress`) | Testing | https://www.cypress.io/press-kit (+ dépôt `cypress-io/cypress`) | icône, WM | ✓ icon, H — V/WM absents |
+| 79 | Storybook (`storybook`) | Testing | https://storybook.js.org/ (+ dépôt `storybookjs/brand`) | icône, WM | ✓ icon (+mono/dark), H (+dark) — V/WM absents |
+| 80 | Sentry (`sentry`) | Monitoring | https://sentry.io/branding/ (+ dépôt `getsentry`) | icône, WM | ✓ icon — H/V/WM absents |
 
 ## 10. Palier 9 — Observabilité, DevOps, OS et mobile (81–90)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 81 | Datadog (`datadog`) | Monitoring | https://www.datadoghq.com/ (brand) | icône, WM |
-| 82 | Grafana (`grafana`) | Monitoring | https://grafana.com/trademark-policy/ | icône, WM |
-| 83 | Prometheus (`prometheus`) | Monitoring | https://prometheus.io/ (CNCF artwork) | icône, WM |
-| 84 | Terraform (`terraform`) | DevOps | https://www.hashicorp.com/brand | icône, WM |
-| 85 | Jenkins (`jenkins`) | DevOps | https://www.jenkins.io/artwork/ | icône, WM |
-| 86 | NGINX (`nginx`) | DevOps | https://www.nginx.com/ (+ brand F5) | icône, WM |
-| 87 | Linux (`linux`) | OS & hardware | https://www.linuxfoundation.org/press (+ Linux mark) | icône, WM |
-| 88 | Ubuntu (`ubuntu`) | OS & hardware | https://design.ubuntu.com/brand/ubuntu-logo/ | icône, H, V, WM |
-| 89 | Android (`android`) | OS & hardware | https://developer.android.com/distribute/marketing-tools/brand-guidelines | icône, WM |
-| 90 | iOS (`ios`) | OS & hardware | https://developer.apple.com/app-store/marketing/guidelines/ | icône, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 4, 24/11) |
+|---:|---|---|---|---|---|
+| 81 | Datadog (`datadog`) | Monitoring | https://www.datadoghq.com/about/resources/ (brand) | icône, WM | ✓ icon, H, V (+dark) — WM absent |
+| 82 | Grafana (`grafana`) | Monitoring | https://grafana.com/trademark-policy/ | icône, WM | ✓ icon — H/V/WM absents |
+| 83 | Prometheus (`prometheus`) | Monitoring | https://prometheus.io/ (CNCF artwork) | icône, WM | ✓ icon, H — V/WM absents |
+| 84 | Terraform (`terraform`) | DevOps | https://www.hashicorp.com/brand | icône, WM | absent (kit JS / 429, aucun SVG unitaire) |
+| 85 | Jenkins (`jenkins`) | DevOps | https://www.jenkins.io/artwork/ | icône, WM | (lot 5) |
+| 86 | NGINX (`nginx`) | DevOps | https://www.nginx.com/ (+ brand F5) | icône, WM | (lot 5) |
+| 87 | Linux (`linux`) | OS & hardware | https://www.linuxfoundation.org/press (+ Linux mark) | icône, WM | (lot 5) |
+| 88 | Ubuntu (`ubuntu`) | OS & hardware | https://design.ubuntu.com/brand/ubuntu-logo/ | icône, H, V, WM | (lot 5) |
+| 89 | Android (`android`) | OS & hardware | https://developer.android.com/distribute/marketing-tools/brand-guidelines | icône, WM | (lot 5) |
+| 90 | iOS (`ios`) | OS & hardware | https://developer.apple.com/app-store/marketing/guidelines/ | icône, WM | (lot 5) |
+
+> **Lot 4 terminé (2026-11-24)** — les 20 logos suivants (65–84) sont traités. npm (icône +
+> lockup H couleur/noir), Yarn (icône + lockup H inline), Bun, Deno, Chrome, webpack (icône + H
+> clair/sombre), Vite, Babel (wordmark), ESLint (H clair/sombre), Prettier, Jest, Playwright,
+> Cypress (icône + H), Storybook (icônes + H, variantes inverse/mono), Sentry (glyphe), Datadog
+> (icône + H + V, clair/sombre via `Logo_Assets.zip`), Grafana et Prometheus (icône + H) sont
+> sourcés depuis les domaines ou dépôts officiels. pnpm reste `absent` : le seul SVG servi par
+> pnpm.io contient une référence `url()` externe et est rejeté par le pipeline. Terraform reste
+> `absent` : kit HashiCorp non directement téléchargeable (page 429, aucun SVG unitaire dans le
+> dépôt `hashicorp/terraform`). `npm run import` et `npm run check` sont verts.
 
 ## 11. Palier 10 — Média, social et paiements (91–100)
 

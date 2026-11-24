@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "prometheus",
+  "checked": [
+    {
+      "page": "https://prometheus.io/",
+      "date": "2026-11-24",
+      "result": "Le dépôt cncf/artwork fournit l'icône et le lockup horizontal ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Prometheus non publiés dans cncf/artwork au 2026-11-24."
+}

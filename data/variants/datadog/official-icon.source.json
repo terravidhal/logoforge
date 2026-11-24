@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Datadog",
+  "origin": "official-site",
+  "page": "https://www.datadoghq.com/about/resources/",
+  "pageTitle": "Datadog — Logos & Press Kit",
+  "file": "https://corp.dd-static.net/zip/Logo_Assets.zip#Logo Assets/DD Vector Logos/Icon/SVG/dd_icon_rgb.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.datadoghq.com/about/resources/",
+  "conditions": "Bits doit toujours être blanc ; deux variantes selon le fond ; ne pas inverser les couleurs ni modifier le logo.",
+  "termsQuote": "Bits should always be white. We have two variants of the logo that you can use, depending on the background color.",
+  "transformation": "none",
+  "sha256": "6152f2da16af0e769dc44d62613eb4129af93796d9ca7dba2d50b4f12d274d90",
+  "bytes": 4095,
+  "notes": "Kit logo officiel Datadog (Logo_Assets.zip, 18,7 Mo). Extrait de Logo_Assets.zip (Logo Assets/DD Vector Logos/Icon/SVG/dd_icon_rgb.svg), fichier conservé tel quel."
+}

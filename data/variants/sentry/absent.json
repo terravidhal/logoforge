@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sentry",
+  "checked": [
+    {
+      "page": "https://sentry.io/branding/",
+      "date": "2026-11-24",
+      "result": "La page branding génère les variantes côté client ; seul le glyphe SVG est disponible comme fichier ; aucun lockup vertical ni wordmark téléchargeable.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seul le glyphe Sentry est disponible comme fichier SVG au 2026-11-24."
+}

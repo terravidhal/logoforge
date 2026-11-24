@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Yarn",
+  "origin": "official-site",
+  "page": "https://yarnpkg.com/",
+  "pageTitle": "Yarn — Home page",
+  "file": "https://yarnpkg.com/img/yarn-favicon.svg",
+  "fileLabel": "yarn-favicon.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://yarnpkg.com/",
+  "conditions": "Logo Yarn officiel ; usage pour désigner Yarn sans suggérer d'affiliation.",
+  "termsQuote": "Copyright © 2026 Yarn Contributors, Inc.",
+  "transformation": "none",
+  "sha256": "2dd2aa230223252264522450e035654d21fb8ad0217e471d9449db7b97ac0570",
+  "bytes": 4676,
+  "notes": "Icône Yarn officielle (favicon SVG) servie par yarnpkg.com."
+}

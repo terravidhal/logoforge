@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "datadog",
+  "checked": [
+    {
+      "page": "https://www.datadoghq.com/about/resources/",
+      "date": "2026-11-24",
+      "result": "Le kit fournit l'icône et les lockups horizontal/vertical ; aucun wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Le wordmark seul Datadog n'est pas fourni dans Logo_Assets.zip au 2026-11-24."
+}

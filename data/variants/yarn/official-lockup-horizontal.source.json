@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Yarn",
+  "origin": "official-site",
+  "page": "https://yarnpkg.com/",
+  "pageTitle": "Yarn — Home page",
+  "file": "https://yarnpkg.com/",
+  "fileLabel": "logo SVG inline de l'en-tête",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://yarnpkg.com/",
+  "conditions": "Logo Yarn officiel ; usage pour désigner Yarn sans suggérer d'affiliation.",
+  "termsQuote": "Copyright © 2026 Yarn Contributors, Inc.",
+  "transformation": "none",
+  "sha256": "60b8a4b7c115d160b2dbab02a9f3d79b42b9bb10b7c214c7d868b0110abe0e9d",
+  "bytes": 4864,
+  "notes": "Lockup horizontal Yarn officiel, SVG embarqué (base64) dans l'en-tête de yarnpkg.com ; aucun fichier SVG séparé n'est exposé."
+}

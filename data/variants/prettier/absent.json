@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "prettier",
+  "checked": [
+    {
+      "page": "https://github.com/prettier/prettier",
+      "date": "2026-11-24",
+      "result": "Le dépôt fournit un logo centré (symbole + nom) ; aucune icône seule, ni lockup vertical, ni wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seul le logo horizontal Prettier est publié en SVG au 2026-11-24."
+}

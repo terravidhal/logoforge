@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Babel",
+  "origin": "official-site",
+  "page": "https://babeljs.io/",
+  "pageTitle": "Babel — The compiler for next generation JavaScript",
+  "file": "https://babeljs.io/img/babel.svg",
+  "fileLabel": "babel.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/babel/babel/blob/main/LICENSE",
+  "conditions": "Logo Babel officiel, projet sous licence MIT ; usage pour désigner Babel sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "0de180b24d9df64bf0233174648b8354e13889934d3178228c239231edee29c6",
+  "bytes": 32694,
+  "notes": "Wordmark Babel officiel (lettrage stylisé), servi par babeljs.io."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Vite",
+  "origin": "official-site",
+  "page": "https://vite.dev/",
+  "pageTitle": "Vite — Next Generation Frontend Tooling",
+  "file": "https://vite.dev/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/vitejs/vite/blob/main/LICENSE",
+  "conditions": "Logo Vite officiel, projet sous licence MIT ; usage pour désigner Vite sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "4494223d51e62bc6d14fb2399d12de4dae54740c6977ea66b7b6e914913d9367",
+  "bytes": 10966,
+  "notes": "Icône Vite officielle servie par vite.dev."
+}

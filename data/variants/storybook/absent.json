@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "storybook",
+  "checked": [
+    {
+      "page": "https://github.com/storybookjs/brand",
+      "date": "2026-11-24",
+      "result": "Le dépôt fournit les icônes (dont inverse/mono) et les logos horizontaux ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Storybook non publiés dans storybookjs/brand au 2026-11-24."
+}

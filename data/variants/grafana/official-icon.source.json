@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Grafana",
+  "origin": "official-github",
+  "page": "https://github.com/grafana/grafana",
+  "pageTitle": "grafana/grafana — official repository artwork",
+  "file": "https://raw.githubusercontent.com/grafana/grafana/main/public/img/grafana_icon.svg",
+  "fileLabel": "grafana_icon.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://grafana.com/trademark-policy/",
+  "conditions": "Marque Grafana Labs ; ne pas altérer le logo, ajouter/retirer des mots ni changer les couleurs ou proportions.",
+  "termsQuote": "Do not alter the Grafana Labs Marks, including modifying any logo or design, adding or deleting any words, or changing any color or proportions.",
+  "transformation": "none",
+  "sha256": "50806d5a65779e79f746398570e0fc322d5de55e19f0be87a275963f0947bb5e",
+  "bytes": 5690,
+  "notes": "Icône Grafana officielle du dépôt grafana/grafana."
+}

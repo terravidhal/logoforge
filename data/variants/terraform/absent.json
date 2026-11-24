@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "terraform",
+  "checked": [
+    {
+      "page": "https://www.hashicorp.com/en/brand/hcp-product-logos",
+      "date": "2026-11-24",
+      "result": "Kit de marque HashiCorp servi par un composant JS ; la page a répondu HTTP 429 depuis ce réseau, aucun SVG unitaire direct exposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/hashicorp/terraform",
+      "date": "2026-11-24",
+      "result": "Le dépôt officiel hashicorp/terraform ne contient pas de fichier de logo exploitable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://developer.hashicorp.com/terraform",
+      "date": "2026-11-24",
+      "result": "Le site développeur n'expose que le favicon HashiCorp (/favicon.svg) ; aucun SVG du logo Terraform.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "SVG Terraform non récupéré au 2026-11-24 (kit de marque non directement téléchargeable, page 429) ; réessayer lors d'un accès au kit HashiCorp."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Prometheus",
+  "origin": "official-github",
+  "page": "https://prometheus.io/",
+  "pageTitle": "Prometheus — Monitoring system & time series database",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg",
+  "fileLabel": "prometheus-icon-color.svg",
+  "retrieved": "2026-11-24",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/prometheus/prometheus/blob/main/LICENSE",
+  "conditions": "Logo Prometheus officiel (artwork CNCF) ; projet sous licence Apache 2.0, usage pour désigner Prometheus sans suggérer d'affiliation.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "a96d48cc7f1c91de940dacbf30581850fd2c0ed4afaf1b0b94fb86eb1d0aef6e",
+  "bytes": 1389,
+  "notes": "Icône Prometheus officielle du dépôt cncf/artwork."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Prometheus",
+  "origin": "official-github",
+  "page": "https://prometheus.io/",
+  "pageTitle": "Prometheus — Monitoring system & time series database",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/horizontal/color/prometheus-horizontal-color.svg",
+  "fileLabel": "prometheus-horizontal-color.svg",
+  "retrieved": "2026-11-24",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/prometheus/prometheus/blob/main/LICENSE",
+  "conditions": "Logo Prometheus officiel (artwork CNCF) ; projet sous licence Apache 2.0, usage pour désigner Prometheus sans suggérer d'affiliation.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "a0ff76d664ebeef1e1a0e18f7ffd60747470ad6a201dd39ab1a830c818979736",
+  "bytes": 9052,
+  "notes": "Lockup horizontal Prometheus officiel du dépôt cncf/artwork."
+}

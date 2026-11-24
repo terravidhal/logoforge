@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "chrome",
+  "checked": [
+    {
+      "page": "https://www.google.com/chrome/",
+      "date": "2026-11-24",
+      "result": "La page Chrome fournit l'icône SVG ; aucun lockup horizontal/vertical ni wordmark téléchargeable.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône Chrome est publiée en SVG au 2026-11-24."
+}

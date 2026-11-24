@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Datadog",
+  "origin": "official-site",
+  "page": "https://www.datadoghq.com/about/resources/",
+  "pageTitle": "Datadog — Logos & Press Kit",
+  "file": "https://corp.dd-static.net/zip/Logo_Assets.zip#Logo Assets/DD Vector Logos/Horizontal/SVG/dd_logo_h_rgb.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.datadoghq.com/about/resources/",
+  "conditions": "Bits doit toujours être blanc ; deux variantes selon le fond ; ne pas inverser les couleurs ni modifier le logo.",
+  "termsQuote": "Bits should always be white. We have two variants of the logo that you can use, depending on the background color.",
+  "transformation": "none",
+  "sha256": "86f018f9bc6ddbada587434f25d9c1433e2db9ba5c847432cefbce21697c65f5",
+  "bytes": 5657,
+  "notes": "Kit logo officiel Datadog (Logo_Assets.zip, 18,7 Mo). Extrait de Logo_Assets.zip (Logo Assets/DD Vector Logos/Horizontal/SVG/dd_logo_h_rgb.svg), fichier conservé tel quel."
+}

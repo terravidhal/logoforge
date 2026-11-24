@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "bun",
+  "checked": [
+    {
+      "page": "https://bun.sh/",
+      "date": "2026-11-24",
+      "result": "Le site fournit le logo (icône) en SVG ; aucun lockup horizontal/vertical ni wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône Bun est publiée en SVG au 2026-11-24."
+}

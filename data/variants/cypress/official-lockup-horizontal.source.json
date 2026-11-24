@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Cypress",
+  "origin": "official-site",
+  "page": "https://www.cypress.io/press-kit",
+  "pageTitle": "Cypress — Press kit",
+  "file": "https://www.cypress.io/images/layouts/cypress-logo.svg",
+  "fileLabel": "cypress-logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/cypress-io/cypress/blob/develop/LICENSE",
+  "conditions": "Logo Cypress officiel, projet sous licence MIT ; usage pour désigner Cypress sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "4febd661780094914a7209b4e41475f913b25c0f10fa9ed5668cd9747835cbe1",
+  "bytes": 5934,
+  "notes": "Lockup horizontal Cypress officiel servi par cypress.io."
+}

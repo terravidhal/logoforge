@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Playwright",
+  "origin": "official-site",
+  "page": "https://playwright.dev/",
+  "pageTitle": "Playwright — Fast and reliable end-to-end testing",
+  "file": "https://playwright.dev/img/playwright-logo.svg",
+  "fileLabel": "playwright-logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/microsoft/playwright/blob/main/LICENSE",
+  "conditions": "Logo Playwright officiel, projet sous licence Apache 2.0 ; usage pour désigner Playwright sans suggérer d'affiliation.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9",
+  "bytes": 5033,
+  "notes": "Icône Playwright officielle servie par playwright.dev."
+}

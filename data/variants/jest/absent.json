@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "jest",
+  "checked": [
+    {
+      "page": "https://jestjs.io/",
+      "date": "2026-11-24",
+      "result": "jestjs.io fournit l'icône en SVG ; aucun lockup horizontal/vertical ni wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône Jest est publiée en SVG au 2026-11-24."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Sentry",
+  "origin": "official-github",
+  "page": "https://sentry.io/branding/",
+  "pageTitle": "Get the Sentry Logo",
+  "file": "https://raw.githubusercontent.com/getsentry/sentry-docs/master/src/logos/sentry-logo-dark.svg",
+  "fileLabel": "sentry-logo-dark.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://sentry.io/branding/",
+  "conditions": "Logo Sentry officiel ; Sentry est une marque déposée de Functional Software, Inc., usage pour désigner Sentry sans modification.",
+  "termsQuote": "© 2026 • Sentry is a registered Trademark of Functional Software, Inc.",
+  "transformation": "none",
+  "sha256": "f76e5761a0f2b5100e31d1a992e1b8aad516de5a28ca8f841bbee56125126a85",
+  "bytes": 2093,
+  "notes": "Glyphe Sentry officiel (dépôt getsentry/sentry-docs) ; la page sentry.io/branding génère les autres variantes côté client."
+}

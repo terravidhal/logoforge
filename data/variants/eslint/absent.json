@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "eslint",
+  "checked": [
+    {
+      "page": "https://github.com/eslint/eslint",
+      "date": "2026-11-24",
+      "result": "Le dépôt fournit le logo horizontal couleur/blanc ; aucune icône seule, ni lockup vertical, ni wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seul le lockup horizontal ESLint est publié en SVG au 2026-11-24."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cypress",
+  "checked": [
+    {
+      "page": "https://www.cypress.io/press-kit",
+      "date": "2026-11-24",
+      "result": "Le press kit fournit l'icône (favicon) et le lockup horizontal ; aucun lockup vertical ni wordmark seul en SVG.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark Cypress non publiés en SVG au 2026-11-24."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Storybook",
+  "origin": "official-github",
+  "page": "https://github.com/storybookjs/brand",
+  "pageTitle": "storybookjs/brand — Storybook brand assets",
+  "file": "https://raw.githubusercontent.com/storybookjs/brand/main/icon/icon-storybook-monochrome.svg",
+  "fileLabel": "icon-storybook-monochrome.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/storybookjs/brand/blob/main/LICENSE",
+  "conditions": "Assets de marque Storybook officiels, dépôt sous licence MIT ; usage pour désigner Storybook sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "47a447805c7022882265edf0b6bb01309bba22bfac0f03740df1268410f7d3cc",
+  "bytes": 3309,
+  "notes": "Icône Storybook monochrome officielle."
+}

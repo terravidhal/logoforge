@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "ESLint",
+  "origin": "official-github",
+  "page": "https://github.com/eslint/eslint",
+  "pageTitle": "eslint/eslint — official documentation artwork",
+  "file": "https://raw.githubusercontent.com/eslint/eslint/main/docs/src/assets/images/logo/eslint-logo-color.svg",
+  "fileLabel": "eslint-logo-color.svg",
+  "retrieved": "2026-11-24",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/eslint/eslint/blob/main/LICENSE",
+  "conditions": "Logo ESLint officiel, projet sous licence MIT ; usage pour désigner ESLint sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "4e7a86a03497b311599251436f4374f128ee28b73b2b086bf64ea3e4e6097bd6",
+  "bytes": 2354,
+  "notes": "Lockup horizontal ESLint officiel (couleur), dépôt officiel eslint/eslint."
+}

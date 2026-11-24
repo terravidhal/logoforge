@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Chrome",
+  "origin": "official-site",
+  "page": "https://www.google.com/chrome/",
+  "pageTitle": "Google Chrome",
+  "file": "https://www.google.com/chrome/static/images/chrome-logo.svg",
+  "fileLabel": "chrome-logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Logo Google Chrome officiel ; marque de Google LLC, usage pour désigner Chrome sans modification ni suggestion d'affiliation.",
+  "termsQuote": "Google and the Google logo are registered trademarks of Google LLC.",
+  "transformation": "none",
+  "sha256": "2bb1a2c9b9ae4d36f62ea53811554636cf3c5b74d9845e1dbacca0ce62dc7880",
+  "bytes": 1429,
+  "notes": "Icône Chrome officielle servie par google.com/chrome."
+}

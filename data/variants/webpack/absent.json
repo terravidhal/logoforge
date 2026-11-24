@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "webpack",
+  "checked": [
+    {
+      "page": "https://github.com/webpack/webpack.js.org",
+      "date": "2026-11-24",
+      "result": "Le site officiel fournit l'icône et les logos horizontaux clair/sombre ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup vertical et wordmark webpack non publiés en SVG au 2026-11-24."
+}
