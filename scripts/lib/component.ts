@@ -25,10 +25,14 @@ function suffixIds(svg: string, suffix: string) {
 }
 
 async function toJsx(svg: string, name: string) {
-  // Editor-only style declarations (Inkscape, …) are not valid CSS properties
-  // and would reach JSX as camel-cased props TypeScript rejects.
+  // Editor-only namespaces (Inkscape, Sodipodi, …) are not valid JSX: foreign
+  // attributes and elements would reach the component and TypeScript rejects
+  // them. Strip them before SVGR runs; the source file stays untouched.
   const clean = svg
     .replace(/<title>[\s\S]*?<\/title>/g, "")
+    .replace(/<\/?(?:inkscape|sodipodi):[^>]*>/gi, "")
+    .replace(/\s(?:inkscape|sodipodi):[\w-]+\s*=\s*"[^"]*"/g, "")
+    .replace(/\sxmlns:(?:inkscape|sodipodi)\s*=\s*"[^"]*"/g, "")
     .replace(/-inkscape-[a-z-]+\s*:\s*[^;"]+;?/gi, "");
   const code = await transform(
     clean,
