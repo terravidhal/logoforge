@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "youtube",
+  "checked": [
+    {
+      "page": "https://www.youtube.com/howyoutubeworks/resources/brand-resources/",
+      "date": "2026-11-24",
+      "result": "La page brand resources ne expose aucun lien .svg (formats raster/ZIP uniquement).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel YouTube téléchargeable publiquement."
+}

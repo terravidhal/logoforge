@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-inverse",
+  "brand": "Shopify",
+  "origin": "official-site",
+  "page": "https://www.shopify.com/brand-assets",
+  "pageTitle": "Shopify — Using our brand",
+  "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-inverted-primary-logo-bdc6ddd67862d9bb1f8c559e1bb50dd233112ac57b29cac2edcf17ed2e1fe6fa.svg",
+  "fileLabel": "Inverted Primary Shopify logo",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+  "conditions": "Logo principal inversé (wordmark blanc) pour fonds sombres ou chargés ; usage autorisé par écrit uniquement, sans modification.",
+  "termsQuote": "This version features a white wordmark for greater legibility on dark or busy backgrounds.",
+  "transformation": "none",
+  "sha256": "bdc6ddd67862d9bb1f8c559e1bb50dd233112ac57b29cac2edcf17ed2e1fe6fa",
+  "bytes": 3003,
+  "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+}

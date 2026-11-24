@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Shopify",
+  "origin": "official-site",
+  "page": "https://www.shopify.com/brand-assets",
+  "pageTitle": "Shopify — Using our brand",
+  "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-monotone-black-6bded589fa6172f888c4b4f6ae1eca654e865dbb93271f7e2b94a563749aeb40.svg",
+  "fileLabel": "Monotone black logo",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+  "conditions": "Logo monotone noir officiel, pour impression une couleur ou fonds à faible contraste ; usage autorisé par écrit, sans modification.",
+  "termsQuote": "When our primary or full-color logos aren't an option, use the monotone logo that provides the most contrast.",
+  "transformation": "none",
+  "sha256": "6bded589fa6172f888c4b4f6ae1eca654e865dbb93271f7e2b94a563749aeb40",
+  "bytes": 2810,
+  "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+}

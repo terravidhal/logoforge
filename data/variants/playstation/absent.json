@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "playstation",
+  "checked": [
+    {
+      "page": "https://www.playstation.com/en-us/legal/",
+      "date": "2026-11-24",
+      "result": "Aucun kit public de lockups ou wordmark SVG ; seule l'icône des formes PlayStation est servie en SVG par le site.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône disponible ; wordmark et lockups absents."
+}

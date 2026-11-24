@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "adobe-photoshop",
+  "checked": [
+    {
+      "page": "https://www.adobe.com/legal/permissions.html",
+      "date": "2026-11-24",
+      "result": "Adobe publie l'icône produit en SVG sur son domaine ; les wordmarks et lockups renvoient aux guidelines ou au media kit, sans SVG unitaire public.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône officielle disponible ; wordmark et lockups absents."
+}

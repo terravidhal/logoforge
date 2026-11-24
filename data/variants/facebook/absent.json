@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "facebook",
+  "checked": [
+    {
+      "page": "https://about.meta.com/brand/resources/facebook/",
+      "date": "2026-11-24",
+      "result": "Page 404 ; le Brand Resource Center Meta ne propose pas d'URL SVG publique pour le logo Facebook.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel Facebook accessible au 2026-11-24."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Spotify",
+  "origin": "official-site",
+  "page": "https://developer.spotify.com/documentation/design",
+  "pageTitle": "Spotify — Design & Branding Guidelines",
+  "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+  "fileLabel": "Full_Logo_Green_RGB.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://developer.spotify.com/terms",
+  "conditions": "Logo complet officiel Spotify (icône + wordmark), forme à utiliser par défaut ; ne pas modifier ni dissocier le wordmark de l'icône.",
+  "termsQuote": "Our full logo is the combination of our logo icon and the wordmark.",
+  "transformation": "none",
+  "sha256": "6e01367cde4cb752b11fd9250becc4a579d1f40bdddaaf23522f27aaa5cf8d70",
+  "bytes": 4522,
+  "notes": "Extrait du ZIP officiel 2024-spotify-full-logo.zip (5,5 Mo), fichier Full_Logo_Green_RGB.svg."
+}

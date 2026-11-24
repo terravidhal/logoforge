@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Ansible",
+  "origin": "official-site",
+  "page": "https://www.ansible.com/",
+  "pageTitle": "Ansible",
+  "file": "https://www.redhat.com/rhdc/managed-files/ansible-core.svg",
+  "fileLabel": "ansible-core.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.redhat.com/en/about/company-details/trademarks",
+  "conditions": "Icône Ansible Core officielle, marque de Red Hat. Usage descriptif selon les trademark guidelines Red Hat, sans modification.",
+  "termsQuote": "Red Hat, the Red Hat logo, Ansible and the Ansible logo are trademarks or registered trademarks of Red Hat, Inc. or its subsidiaries in the United States and other countries.",
+  "transformation": "none",
+  "sha256": "9061465e7f505a09a1c27b7cd42ffda8299c349215ecd3b6e1273adcc568d37f",
+  "bytes": 1492,
+  "notes": "SVG officiel servi par redhat.com (managed-files), référencé depuis ansible.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Ubuntu",
+  "origin": "official-site",
+  "page": "https://design.ubuntu.com/brand/ubuntu-logo/",
+  "pageTitle": "Canonical and Ubuntu — brand assets",
+  "file": "https://assets.ubuntu.com/v1/ff6a9a38-ubuntu-logo-2022.svg",
+  "fileLabel": "ubuntu-logo-2022.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.ubuntu.com/legal",
+  "conditions": "Logo officiel Ubuntu (Circle of Friends + nom) ; Ubuntu et Canonical sont des marques déposées de Canonical Ltd. Utilisation selon les guidelines de marque, sans modification.",
+  "termsQuote": "© 2023 Canonical Ltd. Ubuntu and Canonical are registered trademarks of Canonical Ltd.",
+  "transformation": "none",
+  "sha256": "64d6ddcce4bb4495b01b16b7be3bd4219a058034c73f2f849787325513ef1b3d",
+  "bytes": 5515,
+  "notes": "Fichier SVG officiel de la page brand Ubuntu, servi par le CDN assets.ubuntu.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-inverse",
+  "brand": "Spotify",
+  "origin": "official-site",
+  "page": "https://developer.spotify.com/documentation/design",
+  "pageTitle": "Spotify — Design & Branding Guidelines",
+  "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+  "fileLabel": "Full_Logo_White_RGB.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://developer.spotify.com/terms",
+  "conditions": "Logo complet Spotify blanc officiel, pour fonds sombres ; aucune modification.",
+  "termsQuote": "The black logo should be used on light colored backgrounds. The white logo should be used on dark colored backgrounds.",
+  "transformation": "none",
+  "sha256": "31cdfcdd58d3533a32d287267a1c404f376749b1fc4da99e4baa2233684f053c",
+  "bytes": 4519,
+  "notes": "Extrait du ZIP officiel 2024-spotify-full-logo.zip, fichier Full_Logo_White_RGB.svg."
+}

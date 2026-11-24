@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Adobe Photoshop",
+  "origin": "official-site",
+  "page": "https://www.adobe.com/legal/permissions.html",
+  "pageTitle": "Adobe — Copyright, trademark and permissions",
+  "file": "https://www.adobe.com/content/dam/cc/icons/photoshop.svg",
+  "fileLabel": "photoshop.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.adobe.com/legal/permissions.html",
+  "conditions": "Icône produit Adobe Photoshop, marque d'Adobe. Suivre les guidelines d'utilisation des icônes et logos Adobe ; aucune modification.",
+  "termsQuote": "Understand the guidelines for using materials such as images, screenshots, and text that are copyrighted by Adobe, and materials such as logos, marks, and icons that are trademarked by Adobe.",
+  "transformation": "metadata-strip",
+  "sha256": "ddb8b55f21c3957e7f486c4f0d6bfecb7cf6de3e1a388795d560befd1a3476b0",
+  "bytes": 1470,
+  "notes": "Icône SVG officielle servie par adobe.com (content/dam/cc/icons). Fins de ligne CRLF normalisées en LF (nettoyage sûr)."
+}

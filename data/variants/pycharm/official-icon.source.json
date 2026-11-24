@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PyCharm",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm_icon.svg",
+  "fileLabel": "PyCharm_icon.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Icône produit PyCharm officielle. Toute utilisation doit renvoyer à jetbrains.com, avec l'attribution de marque fournie ; les logos ne peuvent être altérés hors mise à l'échelle proportionnelle.",
+  "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+  "transformation": "none",
+  "sha256": "9ffd475c5139293ac050ea01edeea1e48b0412840e30c54a9238039465a03275",
+  "bytes": 3184,
+  "notes": "SVG officiel servi par resources.jetbrains.com."
+}

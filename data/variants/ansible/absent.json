@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ansible",
+  "checked": [
+    {
+      "page": "https://www.ansible.com/",
+      "date": "2026-11-24",
+      "result": "Ansible.com renvoie aux fichiers Red Hat : icône ansible-core et wordmark blanc ; pas de lockup vertical ni de wordmark couleur seul.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône et wordmark blanc disponibles ; lockups absent et wordmark couleur non publié."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "NGINX",
+  "origin": "official-site",
+  "page": "https://nginx.org/",
+  "pageTitle": "NGINX — site officiel",
+  "file": "https://nginx.org/img/nginx_logo_dark.svg",
+  "fileLabel": "nginx_logo_dark.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.f5.com/company/policies/trademarks",
+  "conditions": "Variante officielle pour fond sombre du logotype NGINX, marque déposée de F5, Inc. ; usage descriptif sans modification.",
+  "termsQuote": "No right, license or permission is granted to use F5's trademarks except as may be provided explicitly by F5, Inc.",
+  "transformation": "none",
+  "sha256": "e70d6b3a9463854c2cae793a2db84ebda97e604800dec4c3d6765ae864cf5407",
+  "bytes": 10634,
+  "notes": "SVG vectoriel du lockup officiel NGINX pour fonds sombres, servi directement par nginx.org (même mention « Sponsored by F5 »)."
+}

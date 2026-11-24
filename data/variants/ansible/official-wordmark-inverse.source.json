@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-inverse",
+  "brand": "Ansible",
+  "origin": "official-site",
+  "page": "https://www.ansible.com/",
+  "pageTitle": "Ansible",
+  "file": "https://www.redhat.com/rhdc/managed-files/ansible-logo_white.svg",
+  "fileLabel": "ansible-logo_white.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.redhat.com/en/about/company-details/trademarks",
+  "conditions": "Wordmark Ansible blanc officiel pour fonds sombres ; marque de Red Hat, usage descriptif sans modification.",
+  "termsQuote": "Red Hat, the Red Hat logo, Ansible and the Ansible logo are trademarks or registered trademarks of Red Hat, Inc. or its subsidiaries in the United States and other countries.",
+  "transformation": "none",
+  "sha256": "26df1b63997dd82b02d4fcd46334acc1252882cccdd42b953db72b090b7ae137",
+  "bytes": 2363,
+  "notes": "SVG officiel servi par redhat.com (managed-files), référencé depuis ansible.com."
+}

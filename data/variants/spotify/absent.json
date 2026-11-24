@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "spotify",
+  "checked": [
+    {
+      "page": "https://developer.spotify.com/documentation/design",
+      "date": "2026-11-24",
+      "result": "Les kits 2024 fournissent l'icône et le logo complet horizontal ; le wordmark ne doit jamais exister sans l'icône et aucun lockup vertical n'est proposé.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône et lockup horizontal disponibles (couleur, noir, blanc) ; lockup vertical et wordmark seul absents par choix de la marque."
+}

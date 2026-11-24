@@ -113,7 +113,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "adobe-after-effects",
@@ -280,7 +286,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -300,10 +307,40 @@
           "file": "adobe-photoshop.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/adobe-photoshop.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.adobe.com/content/dam/cc/icons/photoshop.svg",
+          "url": "https://www.adobe.com/legal/permissions.html",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.adobe.com/legal/permissions.html",
+          "pageTitle": "Adobe — Copyright, trademark and permissions",
+          "file": "https://www.adobe.com/content/dam/cc/icons/photoshop.svg",
+          "fileLabel": "photoshop.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.adobe.com/legal/permissions.html",
+          "conditions": "Icône produit Adobe Photoshop, marque d'Adobe. Suivre les guidelines d'utilisation des icônes et logos Adobe ; aucune modification.",
+          "termsQuote": "Understand the guidelines for using materials such as images, screenshots, and text that are copyrighted by Adobe, and materials such as logos, marks, and icons that are trademarked by Adobe.",
+          "transformation": "metadata-strip",
+          "sha256": "ddb8b55f21c3957e7f486c4f0d6bfecb7cf6de3e1a388795d560befd1a3476b0",
+          "bytes": 1470,
+          "notes": "Icône SVG officielle servie par adobe.com (content/dam/cc/icons). Fins de ligne CRLF normalisées en LF (nettoyage sûr)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "adobe-premiere",
@@ -1157,7 +1194,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -1189,10 +1227,40 @@
           "file": "android.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/android.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://developer.android.com/static/images/brand/android-head_flat.svg",
+          "url": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "pageTitle": "Android brand guidelines",
+          "file": "https://developer.android.com/static/images/brand/android-head_flat.svg",
+          "fileLabel": "android-head_flat.svg",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "conditions": "Robot Android sous licence Creative Commons Attribution 3.0 ; l'attribution exacte fournie par Google doit accompagner toute reproduction ou modification. Le wordmark Android n'est pas utilisable sans accord écrit.",
+          "termsQuote": "\"The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.\"",
+          "transformation": "none",
+          "sha256": "5f05dae657da9f31e5d4a09b7976f39881617f6b3e4d4562d9ee16295d250bdb",
+          "bytes": 1544,
+          "notes": "SVG officiel du robot Android (version plate) proposé en téléchargement direct sur developer.android.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "android-studio",
@@ -1385,7 +1453,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-wordmark-inverse"
       ],
       "sources": {
         "icon": {
@@ -1405,10 +1475,63 @@
           "file": "ansible.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/ansible.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.redhat.com/rhdc/managed-files/ansible-core.svg",
+          "url": "https://www.ansible.com/",
+          "license": "trademark"
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "file": "https://www.redhat.com/rhdc/managed-files/ansible-logo_white.svg",
+          "url": "https://www.ansible.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark-inverse"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.ansible.com/",
+          "pageTitle": "Ansible",
+          "file": "https://www.redhat.com/rhdc/managed-files/ansible-core.svg",
+          "fileLabel": "ansible-core.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.redhat.com/en/about/company-details/trademarks",
+          "conditions": "Icône Ansible Core officielle, marque de Red Hat. Usage descriptif selon les trademark guidelines Red Hat, sans modification.",
+          "termsQuote": "Red Hat, the Red Hat logo, Ansible and the Ansible logo are trademarks or registered trademarks of Red Hat, Inc. or its subsidiaries in the United States and other countries.",
+          "transformation": "none",
+          "sha256": "9061465e7f505a09a1c27b7cd42ffda8299c349215ecd3b6e1273adcc568d37f",
+          "bytes": 1492,
+          "notes": "SVG officiel servi par redhat.com (managed-files), référencé depuis ansible.com."
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://www.ansible.com/",
+          "pageTitle": "Ansible",
+          "file": "https://www.redhat.com/rhdc/managed-files/ansible-logo_white.svg",
+          "fileLabel": "ansible-logo_white.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.redhat.com/en/about/company-details/trademarks",
+          "conditions": "Wordmark Ansible blanc officiel pour fonds sombres ; marque de Red Hat, usage descriptif sans modification.",
+          "termsQuote": "Red Hat, the Red Hat logo, Ansible and the Ansible logo are trademarks or registered trademarks of Red Hat, Inc. or its subsidiaries in the United States and other countries.",
+          "transformation": "none",
+          "sha256": "26df1b63997dd82b02d4fcd46334acc1252882cccdd42b953db72b090b7ae137",
+          "bytes": 2363,
+          "notes": "SVG officiel servi par redhat.com (managed-files), référencé depuis ansible.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ant-design",
@@ -4697,7 +4820,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "blueprint",
@@ -9682,7 +9811,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -9702,10 +9833,62 @@
           "file": "debian.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/debian.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.debian.org/logos/openlogo-nd.svg",
+          "url": "https://www.debian.org/logos/",
+          "license": "other"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://www.debian.org/logos/openlogo.svg",
+          "url": "https://www.debian.org/logos/",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.debian.org/logos/",
+          "pageTitle": "Debian logos",
+          "file": "https://www.debian.org/logos/openlogo-nd.svg",
+          "fileLabel": "Debian Open Use Logo without \"Debian\" label",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://www.gnu.org/copyleft/lgpl.html",
+          "conditions": "Logo Open Use Debian (swirl sans libellé) sous LGPL v3+ ou CC BY-SA 3.0 ; lier l'image à debian.org est apprécié.",
+          "termsQuote": "The Debian Open Use Logo(s) are Copyright (c) 1999 Software in the Public Interest, Inc., and are released under the terms of the GNU Lesser General Public License, version 3 or any later version, or, at your option, of the Creative Commons Attribution-ShareAlike 3.0 Unported License.",
+          "transformation": "metadata-strip",
+          "sha256": "e6e1dd9f5480d8f518e5be18de764f0159736e2e51aa7296660b76dadf06f46b",
+          "bytes": 6777,
+          "notes": "SVG officiel de la page Debian logos, variante sans « Debian ». Fins de ligne CRLF normalisées en LF (nettoyage sûr)."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://www.debian.org/logos/",
+          "pageTitle": "Debian logos",
+          "file": "https://www.debian.org/logos/openlogo.svg",
+          "fileLabel": "Debian Open Use Logo with \"Debian\" label",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://www.gnu.org/copyleft/lgpl.html",
+          "conditions": "Logo Open Use Debian avec libellé « Debian » (swirl au-dessus du nom) sous LGPL v3+ ou CC BY-SA 3.0.",
+          "termsQuote": "The Debian Open Use Logo comes in two flavors, with and without “Debian” label.",
+          "transformation": "none",
+          "sha256": "4ca833ad1228fb3c5619616671bc6f7526e3d21be98fc8aebc8ae1eac2903696",
+          "bytes": 9919,
+          "notes": "SVG officiel de la page Debian logos, lockup vertical swirl + « Debian »."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "decap-cms",
@@ -10093,7 +10276,11 @@
       "guidelines": "https://www.digitalocean.com/press/",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-inverse",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -10107,10 +10294,108 @@
           "file": "digitalocean.svg",
           "url": "https://www.digitalocean.com/press/",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "url": "https://www.digitalocean.com/press/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "url": "https://www.digitalocean.com/press/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-inverse": {
+          "origin": "official-site",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "url": "https://www.digitalocean.com/press/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "url": "https://www.digitalocean.com/press/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-inverse",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://www.digitalocean.com/press/brand",
+          "pageTitle": "DigitalOcean — Brand",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "fileLabel": "DigitalOcean-Logos/Logos-RGB/Horizontal/svg/logo-horizontal-white-RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.digitalocean.com/legal/trademark-usage-guidelines",
+          "conditions": "Logo horizontal DigitalOcean blanc officiel pour fonds sombres ; fichiers fournis uniquement, sans modification.",
+          "termsQuote": "Use the provided files only — no re-tracing, no re-coloring outside the approved variants, no rotation or effects, no proportion changes and reference the guidelines included for proper logo use.",
+          "transformation": "none",
+          "sha256": "e1850328d42bd60b301282afbcc6ab5a05109a4eefc6ec26e81891804566f8ed",
+          "bytes": 4741,
+          "notes": "Extrait du ZIP officiel DO Logo Assets.zip, fichier RGB horizontal blanc."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.digitalocean.com/press/brand",
+          "pageTitle": "DigitalOcean — Brand",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "fileLabel": "DigitalOcean-Logos/Logos-RGB/Horizontal/svg/logo-horizontal-black-RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.digitalocean.com/legal/trademark-usage-guidelines",
+          "conditions": "Logo DigitalOcean officiel (icône + wordmark). Utiliser uniquement les fichiers fournis, sans re-tracé, recoloration hors variantes approuvées, rotation, effet ni changement de proportions.",
+          "termsQuote": "Use the provided files only — no re-tracing, no re-coloring outside the approved variants, no rotation or effects, no proportion changes and reference the guidelines included for proper logo use.",
+          "transformation": "none",
+          "sha256": "f46c7f2bd019a4cf4d35635fa1dca94ff27b3ce10f1cc6090b63ae80c495c955",
+          "bytes": 4513,
+          "notes": "Extrait du ZIP officiel DO Logo Assets.zip (275 Ko) téléchargé depuis digitalocean.com/press/brand ; fichier RGB horizontal noir."
+        },
+        "official-lockup-vertical-inverse": {
+          "origin": "official-site",
+          "page": "https://www.digitalocean.com/press/brand",
+          "pageTitle": "DigitalOcean — Brand",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "fileLabel": "DigitalOcean-Logos/Logos-RGB/Stacked/svg/logo-stacked-white-RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.digitalocean.com/legal/trademark-usage-guidelines",
+          "conditions": "Lockup vertical DigitalOcean blanc officiel pour fonds sombres ; fichiers fournis uniquement, sans modification.",
+          "termsQuote": "Use the provided files only — no re-tracing, no re-coloring outside the approved variants, no rotation or effects, no proportion changes and reference the guidelines included for proper logo use.",
+          "transformation": "none",
+          "sha256": "6ecaf2c91226cc43eddbb9117fdba4539092d871ad0ca5cc25ff7babebd50c81",
+          "bytes": 5075,
+          "notes": "Extrait du ZIP officiel DO Logo Assets.zip, fichier RGB stacked blanc."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://www.digitalocean.com/press/brand",
+          "pageTitle": "DigitalOcean — Brand",
+          "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+          "fileLabel": "DigitalOcean-Logos/Logos-RGB/Stacked/svg/logo-stacked-black-RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.digitalocean.com/legal/trademark-usage-guidelines",
+          "conditions": "Lockup vertical DigitalOcean officiel (icône au-dessus du wordmark). Fichiers fournis uniquement, sans modification.",
+          "termsQuote": "Use the provided files only — no re-tracing, no re-coloring outside the approved variants, no rotation or effects, no proportion changes and reference the guidelines included for proper logo use.",
+          "transformation": "none",
+          "sha256": "ab28d6d7132bd04e53439c8d4b820765e05122ab855b10c8712466872aa52c82",
+          "bytes": 4855,
+          "notes": "Extrait du ZIP officiel DO Logo Assets.zip, fichier RGB stacked noir."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "dinersclub",
@@ -12152,7 +12437,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "erlang",
@@ -12719,7 +13010,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "faker",
@@ -13873,7 +14170,10 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-inverse",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -13887,10 +14187,85 @@
           "file": "framer.svg",
           "url": "https://framer.com",
           "license": "CC0-1.0"
+        },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://framerusercontent.com/images/FwGRzdHhlF5dVX3w3adwXRyFz7U.svg",
+          "url": "https://www.framer.com/brand/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://framerusercontent.com/images/s8byoJvwTkn7Gm2jKWNdTPv9F8Q.svg",
+          "url": "https://www.framer.com/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://framerusercontent.com/images/dVpT3X2jfKMoj2h0OfcGhqTqs.svg",
+          "url": "https://www.framer.com/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-inverse",
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://www.framer.com/brand/",
+          "pageTitle": "Framer: Brand and trademark guidelines",
+          "file": "https://framerusercontent.com/images/FwGRzdHhlF5dVX3w3adwXRyFz7U.svg",
+          "fileLabel": "Logo Icon (white)",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.framer.com/brand/",
+          "conditions": "Icône Framer blanche officielle, pour fonds sombres ; aucune modification.",
+          "termsQuote": "Never rotate or skew the logo.",
+          "transformation": "none",
+          "sha256": "fc5052487e0181a2b15d665d28661a519421a4cd04142394545041998012be8b",
+          "bytes": 173,
+          "notes": "SVG officiel de la page brand Framer."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.framer.com/brand/",
+          "pageTitle": "Framer: Brand and trademark guidelines",
+          "file": "https://framerusercontent.com/images/s8byoJvwTkn7Gm2jKWNdTPv9F8Q.svg",
+          "fileLabel": "Logo Icon (black)",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.framer.com/brand/",
+          "conditions": "Icône Framer noire officielle. Ne pas déformer, recolorer ni utiliser comme lettre F avec le wordmark.",
+          "termsQuote": "Never use the Framer icon as the letter F with the wordmark.",
+          "transformation": "none",
+          "sha256": "74fbf408ba4cdb9d0a14daba2151e653d0a9967565ed646babd97553f3171f51",
+          "bytes": 161,
+          "notes": "SVG officiel de la page brand Framer."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.framer.com/brand/",
+          "pageTitle": "Framer: Brand and trademark guidelines",
+          "file": "https://framerusercontent.com/images/dVpT3X2jfKMoj2h0OfcGhqTqs.svg",
+          "fileLabel": "Framer logo wordmark",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.framer.com/brand/",
+          "conditions": "Lockup Framer officiel (icône + wordmark). Ne pas contourner, déformer, faire pivoter, coloriser ni recomposer le logo ; respecter les règles de contraste.",
+          "termsQuote": "Never outline the logo. Never rotate or skew the logo. Never use colored logos. Never use other typefaces. Never apply color to the logo.",
+          "transformation": "none",
+          "sha256": "caa87bab60adee44dcc8db0182aee471b480f679a9e91e9cc70f0b959d22eaab",
+          "bytes": 2449,
+          "notes": "SVG officiel de la page brand Framer, servi par framerusercontent.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "freebsd",
@@ -15049,7 +15424,14 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -15081,10 +15463,176 @@
           "file": "godot.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/godot.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://godotengine.org/assets/press/icon_monochrome_dark.svg",
+          "url": "https://godotengine.org/press/",
+          "license": "other"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://godotengine.org/assets/press/icon_monochrome_light.svg",
+          "url": "https://godotengine.org/press/",
+          "license": "other"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://godotengine.org/assets/press/icon_color.svg",
+          "url": "https://godotengine.org/press/",
+          "license": "other"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://godotengine.org/assets/press/logo_large_color_dark.svg",
+          "url": "https://godotengine.org/press/",
+          "license": "other"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://godotengine.org/assets/press/logo_large_color_light.svg",
+          "url": "https://godotengine.org/press/",
+          "license": "other"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://godotengine.org/assets/press/logo_vertical_color_dark.svg",
+          "url": "https://godotengine.org/press/",
+          "license": "other"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://godotengine.org/assets/press/logo_vertical_color_light.svg",
+          "url": "https://godotengine.org/press/",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://godotengine.org/press/",
+          "pageTitle": "Godot Engine — Press Kit",
+          "file": "https://godotengine.org/assets/press/icon_monochrome_dark.svg",
+          "fileLabel": "Godot Engine icon — monochrome (dark backgrounds)",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Icône Godot monochrome officielle pour fonds sombres ; CC BY 4.0, sans déformation.",
+          "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+          "transformation": "none",
+          "sha256": "c8d56eb5825284f957ac356bae06ab66a737ceb1323c96afc2fe9996b1e72adb",
+          "bytes": 3180,
+          "notes": "SVG officiel du press kit Godot (icône monochrome, fond sombre)."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://godotengine.org/press/",
+          "pageTitle": "Godot Engine — Press Kit",
+          "file": "https://godotengine.org/assets/press/icon_monochrome_light.svg",
+          "fileLabel": "Godot Engine icon — monochrome (light backgrounds)",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Icône Godot monochrome officielle pour fonds clairs ; CC BY 4.0, sans déformation.",
+          "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+          "transformation": "none",
+          "sha256": "3f412a38ea3ee3388f99657d0f5bc36a325e19f4679e9cc5263de3894e5c3290",
+          "bytes": 3176,
+          "notes": "SVG officiel du press kit Godot (icône monochrome, fond clair)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://godotengine.org/press/",
+          "pageTitle": "Godot Engine — Press Kit",
+          "file": "https://godotengine.org/assets/press/icon_color.svg",
+          "fileLabel": "Godot Engine icon — colored",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Icône Godot couleur officielle ; CC BY 4.0, utilisation pour représenter Godot uniquement, sans déformation.",
+          "termsQuote": "Only use the logo and icon to represent Godot, not your own project.",
+          "transformation": "none",
+          "sha256": "7e2f17cf43a151e26736468544023ced8c07210c57b9d238264a1f1b28af9868",
+          "bytes": 3581,
+          "notes": "SVG officiel du press kit Godot (icône couleur)."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://godotengine.org/press/",
+          "pageTitle": "Godot Engine — Press Kit",
+          "file": "https://godotengine.org/assets/press/logo_large_color_dark.svg",
+          "fileLabel": "Large horizontal logo — colored (dark backgrounds)",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Lockup horizontal Godot officiel pour fonds sombres ; CC BY 4.0, sans déformation ni endossement implicite.",
+          "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+          "transformation": "none",
+          "sha256": "b0b607f821ef1b3dc4990111786dcaac0252048f270a722a5c558f2dcd89fead",
+          "bytes": 12972,
+          "notes": "SVG officiel du press kit Godot (grand lockup horizontal, fond sombre)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://godotengine.org/press/",
+          "pageTitle": "Godot Engine — Press Kit",
+          "file": "https://godotengine.org/assets/press/logo_large_color_light.svg",
+          "fileLabel": "Large horizontal logo — colored (light backgrounds)",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Logos Godot sous Creative Commons Attribution 4.0 International ; utilisation pour représenter Godot uniquement, sans suggérer d'endossement, et sans déformer.",
+          "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+          "transformation": "none",
+          "sha256": "3971f2540498c2603e958d9bd897f56b30e89b68821ad4496ffc87632552f855",
+          "bytes": 12978,
+          "notes": "SVG officiel du press kit Godot (grand lockup horizontal, fond clair)."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://godotengine.org/press/",
+          "pageTitle": "Godot Engine — Press Kit",
+          "file": "https://godotengine.org/assets/press/logo_vertical_color_dark.svg",
+          "fileLabel": "Vertical logo — colored (dark backgrounds)",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Lockup vertical Godot officiel pour fonds sombres ; CC BY 4.0, sans déformation.",
+          "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+          "transformation": "none",
+          "sha256": "ee3ad00f81734d76fc5b323cb9f9d167959975f86fc0c9106832d9be4cacc5ff",
+          "bytes": 13567,
+          "notes": "SVG officiel du press kit Godot (lockup vertical, fond sombre)."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://godotengine.org/press/",
+          "pageTitle": "Godot Engine — Press Kit",
+          "file": "https://godotengine.org/assets/press/logo_vertical_color_light.svg",
+          "fileLabel": "Vertical logo — colored (light backgrounds)",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "conditions": "Lockup vertical Godot officiel pour fonds clairs ; CC BY 4.0, sans déformation.",
+          "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+          "transformation": "none",
+          "sha256": "7ca5e0c2b5417acd3e0ebf32bceaac0bd37b13ec43b473638fd908ee4c24a680",
+          "bytes": 13573,
+          "notes": "SVG officiel du press kit Godot (lockup vertical, fond clair)."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "goland",
@@ -18537,7 +19085,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-inverse",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -18569,10 +19119,63 @@
           "file": "instagram.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/instagram.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/10000000_295565596234104_6752419821643487968_n.zip/IG_brand_asset_pack_2023.zip?sdl=1&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fcf380&_nc_ohc=JGU2kIC08TIQ7kNvwHlwSzA&_nc_oc=AdoYLp4OfsyrfY9TAjaTukp8rhanTrSSGBkPlhog7Vp1rBNmCri6CPxwTLbnjWTgYUwkWLHWe3OGvA1KPv6gQLuO&_nc_zt=14&_nc_ht=scontent-fra3-1.xx&_nc_gid=j0GrtdRe9GD0UobhOitn5w&_nc_ss=7c389&oh=00_AQSLDxV1rTY8eqKLjvhNXbdBau1qJT3mdo5SYc_509vTMw&oe=6B0AC087",
+          "url": "https://about.instagram.com/brand",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/10000000_295565596234104_6752419821643487968_n.zip/IG_brand_asset_pack_2023.zip?sdl=1&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fcf380&_nc_ohc=JGU2kIC08TIQ7kNvwHlwSzA&_nc_oc=AdoYLp4OfsyrfY9TAjaTukp8rhanTrSSGBkPlhog7Vp1rBNmCri6CPxwTLbnjWTgYUwkWLHWe3OGvA1KPv6gQLuO&_nc_zt=14&_nc_ht=scontent-fra3-1.xx&_nc_gid=M8XaHihv90sgNPytlCxelg&_nc_ss=7c389&oh=00_AQQr5WcwjcAaK66Dojh0FHQHQPCPZE3qvH3lSUxhuneZqQ&oe=6B0AC087",
+          "url": "https://about.instagram.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-inverse",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://about.instagram.com/brand",
+          "pageTitle": "Instagram brand assets and guidelines",
+          "file": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/10000000_295565596234104_6752419821643487968_n.zip/IG_brand_asset_pack_2023.zip?sdl=1&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fcf380&_nc_ohc=JGU2kIC08TIQ7kNvwHlwSzA&_nc_oc=AdoYLp4OfsyrfY9TAjaTukp8rhanTrSSGBkPlhog7Vp1rBNmCri6CPxwTLbnjWTgYUwkWLHWe3OGvA1KPv6gQLuO&_nc_zt=14&_nc_ht=scontent-fra3-1.xx&_nc_gid=j0GrtdRe9GD0UobhOitn5w&_nc_ss=7c389&oh=00_AQSLDxV1rTY8eqKLjvhNXbdBau1qJT3mdo5SYc_509vTMw&oe=6B0AC087",
+          "fileLabel": "01 Static Glyph/02 White Glyph/Instagram_Glyph_White.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://about.instagram.com/brand",
+          "conditions": "Glyphe Instagram blanc officiel, pour fonds sombres ; usage selon les guidelines Meta, sans modification.",
+          "termsQuote": "Meta's trademarks are owned by Meta and may only be used as provided in these guidelines or with Meta's permission.",
+          "transformation": "none",
+          "sha256": "3347813e9e8f082cdf48495818bd370ccff94b687efb8aa1c8a7b36cfcfb8291",
+          "bytes": 1819,
+          "notes": "Extrait du pack officiel IG_brand_asset_pack_2023.zip, fichier 01 Static Glyph/02 White Glyph/Instagram_Glyph_White.svg."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://about.instagram.com/brand",
+          "pageTitle": "Instagram brand assets and guidelines",
+          "file": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/10000000_295565596234104_6752419821643487968_n.zip/IG_brand_asset_pack_2023.zip?sdl=1&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fcf380&_nc_ohc=JGU2kIC08TIQ7kNvwHlwSzA&_nc_oc=AdoYLp4OfsyrfY9TAjaTukp8rhanTrSSGBkPlhog7Vp1rBNmCri6CPxwTLbnjWTgYUwkWLHWe3OGvA1KPv6gQLuO&_nc_zt=14&_nc_ht=scontent-fra3-1.xx&_nc_gid=M8XaHihv90sgNPytlCxelg&_nc_ss=7c389&oh=00_AQQr5WcwjcAaK66Dojh0FHQHQPCPZE3qvH3lSUxhuneZqQ&oe=6B0AC087",
+          "fileLabel": "01 Static Glyph/03 Black Glyph/Instagram_Glyph_Black.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://about.instagram.com/brand",
+          "conditions": "Glyphe Instagram officiel ; seuls les assets du Brand Resource Center doivent être utilisés, sans modification ni suggestion d'affiliation. Les marques Meta ne peuvent être utilisées que selon ces guidelines ou avec autorisation.",
+          "termsQuote": "Meta's trademarks are owned by Meta and may only be used as provided in these guidelines or with Meta's permission.",
+          "transformation": "none",
+          "sha256": "a036f8197b3856b02d1e236e08dd1b50a4ed68cb148686beb274eabf29794d51",
+          "bytes": 1759,
+          "notes": "Extrait du pack officiel IG_brand_asset_pack_2023.zip (34,6 Mo) téléchargé depuis about.instagram.com/brand ; le glyphe couleur pèse 10,9 Mo, la variante noire vectorielle est retenue."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "instatus",
@@ -18993,7 +19596,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "istio",
@@ -19298,7 +19907,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -19318,10 +19928,40 @@
           "file": "jenkins.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/jenkins.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.jenkins.io/images/logos/jenkins/jenkins.svg",
+          "url": "https://www.jenkins.io/artwork/",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jenkins.io/artwork/",
+          "pageTitle": "Jenkins — Artwork",
+          "file": "https://www.jenkins.io/images/logos/jenkins/jenkins.svg",
+          "fileLabel": "Jenkins logo, SVG format",
+          "retrieved": "2026-11-24",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "conditions": "Œuvre sous Creative Commons Attribution-ShareAlike 3.0 Unported ; attribution au projet Jenkins avec lien vers https://jenkins.io/ obligatoire pour tout affichage du logo ou d'une œuvre dérivée. La marque reste soumise aux règles de la page Press.",
+          "termsQuote": "These images are also available in various sizes and SVG formats online, or as a zip file. These are licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License. Under the terms of this license, you must include an attribution to the Jenkins project, with a link (https://jenkins.io/), if you display these logos or derivatives thereof.",
+          "transformation": "none",
+          "sha256": "5afd00080797a0568f7305696775e53a2d1fb88c59c054ebc554b3d284b5d230",
+          "bytes": 29809,
+          "notes": "Fichier SVG vectoriel servi directement par jenkins.io (page Artwork, section Jenkins)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "jest",
@@ -22137,7 +22777,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "linkerd",
@@ -22251,7 +22897,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "linux-mint",
@@ -23498,7 +24150,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -23518,10 +24171,40 @@
           "file": "mastercard.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/mastercard.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.mastercard.com/content/dam/brandcenter/assets/images/logos/mclogo-for-footer.svg",
+          "url": "https://www.mastercard.com/brandcenter",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.mastercard.com/brandcenter",
+          "pageTitle": "Mastercard Brand Center",
+          "file": "https://www.mastercard.com/content/dam/brandcenter/assets/images/logos/mclogo-for-footer.svg",
+          "fileLabel": "mclogo-for-footer.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.mastercard.com/brandcenter",
+          "conditions": "Symbole Mastercard officiel (deux cercles). Marque déposée ; télécharger les artwork via le Brand Center et respecter les branding requirements.",
+          "termsQuote": "Access downloadable logo artwork, brand guidelines, and useful information.",
+          "transformation": "none",
+          "sha256": "7b7680e1046397b225672aab6ee00a6efc57296e728d9be899824b676b2b3624",
+          "bytes": 2279,
+          "notes": "Symbole SVG officiel du Brand Center Mastercard (logo de pied de page)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "mastodon",
@@ -26288,7 +26971,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "netlify",
@@ -26512,7 +27201,9 @@
       "guidelines": "https://www.nginx.com/press/",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -26526,10 +27217,63 @@
           "file": "nginx.svg",
           "url": "https://www.nginx.com/press/",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://nginx.org/img/nginx_logo_dark.svg",
+          "url": "https://nginx.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://nginx.org/img/nginx_logo.svg",
+          "url": "https://nginx.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://nginx.org/",
+          "pageTitle": "NGINX — site officiel",
+          "file": "https://nginx.org/img/nginx_logo_dark.svg",
+          "fileLabel": "nginx_logo_dark.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.f5.com/company/policies/trademarks",
+          "conditions": "Variante officielle pour fond sombre du logotype NGINX, marque déposée de F5, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "No right, license or permission is granted to use F5's trademarks except as may be provided explicitly by F5, Inc.",
+          "transformation": "none",
+          "sha256": "e70d6b3a9463854c2cae793a2db84ebda97e604800dec4c3d6765ae864cf5407",
+          "bytes": 10634,
+          "notes": "SVG vectoriel du lockup officiel NGINX pour fonds sombres, servi directement par nginx.org (même mention « Sponsored by F5 »)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://nginx.org/",
+          "pageTitle": "NGINX — site officiel",
+          "file": "https://nginx.org/img/nginx_logo.svg",
+          "fileLabel": "nginx_logo.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.f5.com/company/policies/trademarks",
+          "conditions": "NGINX est une marque déposée de F5, Inc. Le fichier officiel doit être utilisé sans modification, uniquement pour désigner le produit NGINX ; aucun droit de licence n'est concédé au-delà de cet usage descriptif.",
+          "termsQuote": "No right, license or permission is granted to use F5's trademarks except as may be provided explicitly by F5, Inc.",
+          "transformation": "none",
+          "sha256": "9bd543826050ee506dd234f03fbbe972444bb20d9d4854ba7b0e1cf71ef28f07",
+          "bytes": 10689,
+          "notes": "SVG vectoriel du lockup officiel NGINX (hexagone N + nom + mention « Sponsored by F5 ») servi directement par nginx.org. Aucun fichier officiel séparé pour l'icône ou le wordmark seul."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ngrok",
@@ -29484,7 +30228,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -29504,10 +30250,62 @@
           "file": "paypal.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/paypal.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-mark-color.svg",
+          "url": "https://www.paypal.com/us/home",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg",
+          "url": "https://www.paypal.com/us/home",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.paypal.com/us/home",
+          "pageTitle": "PayPal",
+          "file": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-mark-color.svg",
+          "fileLabel": "paypal-mark-color.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+          "conditions": "Marque et logos PayPal ; ne pas copier, imiter, modifier ni utiliser sans accord écrit. Les fichiers sont servis par le CDN officiel paypalobjects.com.",
+          "termsQuote": "\"PayPal.com,\" \"PayPal,\" and all logos related to the PayPal services are either trademarks or registered trademarks of PayPal or PayPal's licensors. You may not copy, imitate, modify or use them without PayPal's prior written consent.",
+          "transformation": "none",
+          "sha256": "8766a4211434d2c318fbfa412ea9633b385ecf1cab6119f8894019d91ed7e027",
+          "bytes": 709,
+          "notes": "Monogramme SVG servi par paypalobjects.com (CDN officiel PayPal). Aucune page brand-hub publique accessible en 2026-11-24."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.paypal.com/us/home",
+          "pageTitle": "PayPal",
+          "file": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg",
+          "fileLabel": "paypal-wordmark-color.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+          "conditions": "Wordmark PayPal officiel ; ne pas modifier ni utiliser sans accord écrit, hors usage descriptif autorisé.",
+          "termsQuote": "\"PayPal.com,\" \"PayPal,\" and all logos related to the PayPal services are either trademarks or registered trademarks of PayPal or PayPal's licensors. You may not copy, imitate, modify or use them without PayPal's prior written consent.",
+          "transformation": "none",
+          "sha256": "f766ba6d9471acc787c0808b8c30f38494d12b287ccfb2ff610fd617cfa2a432",
+          "bytes": 2291,
+          "notes": "Wordmark SVG servi par paypalobjects.com (CDN officiel PayPal)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "paystack",
@@ -30352,7 +31150,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -30366,10 +31165,40 @@
           "file": "playstation.svg",
           "url": "https://www.playstation.com/en-us/",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.playstation.com/content/dam/global_pdc/default/default-icon-playstation-shapes-stacked.svg",
+          "url": "https://www.playstation.com/en-us/legal/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.playstation.com/en-us/legal/",
+          "pageTitle": "PlayStation — Legal",
+          "file": "https://www.playstation.com/content/dam/global_pdc/default/default-icon-playstation-shapes-stacked.svg",
+          "fileLabel": "PlayStation shapes icon (stacked)",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.playstation.com/en-us/legal/",
+          "conditions": "Icône officielle des formes PlayStation ; marques de Sony Interactive Entertainment. Usage descriptif sans modification, sans suggérer d'affiliation.",
+          "termsQuote": "\"PlayStation\", \"PS5\", \"PS4\", \"PS3\", \"PS2\", \"PSP\", \"PS Vita\" and \"PlayStation Shapes Logo\" are registered trademarks or trademarks of Sony Interactive Entertainment Inc.",
+          "transformation": "none",
+          "sha256": "43fc2bfc585bb03db1e9a8791cb5320a2a7ad8f5e0ff3b6e424e1de369859432",
+          "bytes": 2075,
+          "notes": "SVG officiel servi par playstation.com (icône shapes stacked du design kit)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "playwright",
@@ -31864,7 +32693,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -31884,10 +32715,62 @@
           "file": "pycharm.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/pycharm.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm_icon.svg",
+          "fileLabel": "PyCharm_icon.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône produit PyCharm officielle. Toute utilisation doit renvoyer à jetbrains.com, avec l'attribution de marque fournie ; les logos ne peuvent être altérés hors mise à l'échelle proportionnelle.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "9ffd475c5139293ac050ea01edeea1e48b0412840e30c54a9238039465a03275",
+          "bytes": 3184,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm.svg",
+          "fileLabel": "PyCharm.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Lockup PyCharm officiel (icône + nom). Lien vers jetbrains.com et attribution obligatoires ; pas d'altération hors redimensionnement proportionnel.",
+          "termsQuote": "You may not alter the Logos in any way except for pixel dimensions, which must always be in the same proportions as the original image provided via the Website.",
+          "transformation": "none",
+          "sha256": "5539796f98dea10e7531783cd80516891666bea930bb91ffc2181cc6f30f56e2",
+          "bytes": 9409,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "pydantic",
@@ -34182,7 +35065,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "rocket-chat",
@@ -35591,7 +36480,13 @@
       "guidelines": "https://www.shopify.com/brand-assets",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-inverse",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -35605,10 +36500,154 @@
           "file": "shopify.svg",
           "url": "https://www.shopify.com/brand-assets",
           "license": "CC0-1.0"
+        },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-monotone-white-7624c6bd631b29ccc947e40d10b4705ee512bc9ec31c7aceb56d9617a04be936.svg",
+          "url": "https://www.shopify.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-monotone-black-a43d9aa7b726041c93ee4b66bb51d474c36fc756e68339f6e548bcfefecec1e9.svg",
+          "url": "https://www.shopify.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-full-color-66166b2e55d67988b56b4bd28b63c271e2b9713358cb723070a92bde17ad7d63.svg",
+          "url": "https://www.shopify.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-inverted-primary-logo-bdc6ddd67862d9bb1f8c559e1bb50dd233112ac57b29cac2edcf17ed2e1fe6fa.svg",
+          "url": "https://www.shopify.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-monotone-black-6bded589fa6172f888c4b4f6ae1eca654e865dbb93271f7e2b94a563749aeb40.svg",
+          "url": "https://www.shopify.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-primary-logo-456baa801ee66a0a435671082365958316831c9960c480451dd0330bcdae304f.svg",
+          "url": "https://www.shopify.com/brand-assets",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-inverse",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://www.shopify.com/brand-assets",
+          "pageTitle": "Shopify — Using our brand",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-monotone-white-7624c6bd631b29ccc947e40d10b4705ee512bc9ec31c7aceb56d9617a04be936.svg",
+          "fileLabel": "White shopping bag",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+          "conditions": "Brandmark monotone blanc officiel, pour fonds sombres ; usage autorisé par écrit.",
+          "termsQuote": "Use the monotone logo that provides the most contrast.",
+          "transformation": "none",
+          "sha256": "7624c6bd631b29ccc947e40d10b4705ee512bc9ec31c7aceb56d9617a04be936",
+          "bytes": 1409,
+          "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://www.shopify.com/brand-assets",
+          "pageTitle": "Shopify — Using our brand",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-monotone-black-a43d9aa7b726041c93ee4b66bb51d474c36fc756e68339f6e548bcfefecec1e9.svg",
+          "fileLabel": "Black shopping bag",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+          "conditions": "Brandmark monotone noir officiel ; usage autorisé par écrit, sans modification.",
+          "termsQuote": "The monotone logos have a gap in The Shopping Bag.",
+          "transformation": "none",
+          "sha256": "a43d9aa7b726041c93ee4b66bb51d474c36fc756e68339f6e548bcfefecec1e9",
+          "bytes": 1407,
+          "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.shopify.com/brand-assets",
+          "pageTitle": "Shopify — Using our brand",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-full-color-66166b2e55d67988b56b4bd28b63c271e2b9713358cb723070a92bde17ad7d63.svg",
+          "fileLabel": "Green shopping bag",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+          "conditions": "Brandmark The Shopping Bag en couleur, utilisable seul lorsque le wordmark serait illisible ou l'espace très limité ; usage autorisé par écrit.",
+          "termsQuote": "There are a few circumstances where our brandmark, The Shopping Bag, can represent the brand on its own without the wordmark.",
+          "transformation": "none",
+          "sha256": "66166b2e55d67988b56b4bd28b63c271e2b9713358cb723070a92bde17ad7d63",
+          "bytes": 1618,
+          "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://www.shopify.com/brand-assets",
+          "pageTitle": "Shopify — Using our brand",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-inverted-primary-logo-bdc6ddd67862d9bb1f8c559e1bb50dd233112ac57b29cac2edcf17ed2e1fe6fa.svg",
+          "fileLabel": "Inverted Primary Shopify logo",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+          "conditions": "Logo principal inversé (wordmark blanc) pour fonds sombres ou chargés ; usage autorisé par écrit uniquement, sans modification.",
+          "termsQuote": "This version features a white wordmark for greater legibility on dark or busy backgrounds.",
+          "transformation": "none",
+          "sha256": "bdc6ddd67862d9bb1f8c559e1bb50dd233112ac57b29cac2edcf17ed2e1fe6fa",
+          "bytes": 3003,
+          "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://www.shopify.com/brand-assets",
+          "pageTitle": "Shopify — Using our brand",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-monotone-black-6bded589fa6172f888c4b4f6ae1eca654e865dbb93271f7e2b94a563749aeb40.svg",
+          "fileLabel": "Monotone black logo",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+          "conditions": "Logo monotone noir officiel, pour impression une couleur ou fonds à faible contraste ; usage autorisé par écrit, sans modification.",
+          "termsQuote": "When our primary or full-color logos aren't an option, use the monotone logo that provides the most contrast.",
+          "transformation": "none",
+          "sha256": "6bded589fa6172f888c4b4f6ae1eca654e865dbb93271f7e2b94a563749aeb40",
+          "bytes": 2810,
+          "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.shopify.com/brand-assets",
+          "pageTitle": "Shopify — Using our brand",
+          "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-primary-logo-456baa801ee66a0a435671082365958316831c9960c480451dd0330bcdae304f.svg",
+          "fileLabel": "Primary Shopify logo",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+          "conditions": "Logo principal Shopify (Shopping Bag + wordmark). L'usage des assets doit être expressément autorisé par écrit, sans suggérer de parrainage ; les assets restent la propriété exclusive de Shopify.",
+          "termsQuote": "Use of our brand assets must be expressly authorized in writing.",
+          "transformation": "none",
+          "sha256": "456baa801ee66a0a435671082365958316831c9960c480451dd0330bcdae304f",
+          "bytes": 3005,
+          "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "signal",
@@ -36612,7 +37651,13 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon-inverse",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -36632,10 +37677,154 @@
           "file": "spotify.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/spotify.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+          "url": "https://developer.spotify.com/documentation/design",
+          "license": "trademark"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+          "url": "https://developer.spotify.com/documentation/design",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+          "url": "https://developer.spotify.com/documentation/design",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+          "url": "https://developer.spotify.com/documentation/design",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+          "url": "https://developer.spotify.com/documentation/design",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+          "url": "https://developer.spotify.com/documentation/design",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-inverse",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://developer.spotify.com/documentation/design",
+          "pageTitle": "Spotify — Design & Branding Guidelines",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+          "fileLabel": "Primary_Logo_White_RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://developer.spotify.com/terms",
+          "conditions": "Variante blanche officielle de l'icône Spotify, pour fonds sombres ; aucune modification autorisée.",
+          "termsQuote": "It's important that the appearance of the logo remains consistent. The logo should not be misinterpreted, modified, or added to. Its orientation, color, and composition should remain as indicated in this document — there are no exceptions.",
+          "transformation": "none",
+          "sha256": "8929d148f54cede78f0f36ce90df815e5ea5e5559e7faeccad3669302ef2daa1",
+          "bytes": 1252,
+          "notes": "Extrait du ZIP officiel 2024-spotify-logo-icon.zip, fichier Primary_Logo_White_RGB.svg."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://developer.spotify.com/documentation/design",
+          "pageTitle": "Spotify — Design & Branding Guidelines",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+          "fileLabel": "Primary_Logo_Black_RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://developer.spotify.com/terms",
+          "conditions": "Variante monochrome noire officielle de l'icône Spotify, pour fonds clairs ; aucune modification autorisée.",
+          "termsQuote": "It's important that the appearance of the logo remains consistent. The logo should not be misinterpreted, modified, or added to. Its orientation, color, and composition should remain as indicated in this document — there are no exceptions.",
+          "transformation": "none",
+          "sha256": "5595afea0e6f009b1dd8529511204d0fd5ca035e49c85409d1697063b3c27a05",
+          "bytes": 1242,
+          "notes": "Extrait du ZIP officiel 2024-spotify-logo-icon.zip, fichier Primary_Logo_Black_RGB.svg."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://developer.spotify.com/documentation/design",
+          "pageTitle": "Spotify — Design & Branding Guidelines",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+          "fileLabel": "Primary_Logo_Green_RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://developer.spotify.com/terms",
+          "conditions": "Logo Spotify officiel ; ne pas modifier, déformer ni recolorer. Le logo complet (icône + wordmark) est la forme à privilégier, l'icône seule réservée aux espaces restreints.",
+          "termsQuote": "It's important that the appearance of the logo remains consistent. The logo should not be misinterpreted, modified, or added to. Its orientation, color, and composition should remain as indicated in this document — there are no exceptions.",
+          "transformation": "none",
+          "sha256": "ead72f82725038389cca09f439fdb7807640e122500c934f2500c7036bf40dbb",
+          "bytes": 1255,
+          "notes": "Extrait du ZIP officiel 2024-spotify-logo-icon.zip (3,9 Mo), fichier Primary_Logo_Green_RGB.svg conservé tel quel."
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://developer.spotify.com/documentation/design",
+          "pageTitle": "Spotify — Design & Branding Guidelines",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+          "fileLabel": "Full_Logo_White_RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://developer.spotify.com/terms",
+          "conditions": "Logo complet Spotify blanc officiel, pour fonds sombres ; aucune modification.",
+          "termsQuote": "The black logo should be used on light colored backgrounds. The white logo should be used on dark colored backgrounds.",
+          "transformation": "none",
+          "sha256": "31cdfcdd58d3533a32d287267a1c404f376749b1fc4da99e4baa2233684f053c",
+          "bytes": 4519,
+          "notes": "Extrait du ZIP officiel 2024-spotify-full-logo.zip, fichier Full_Logo_White_RGB.svg."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://developer.spotify.com/documentation/design",
+          "pageTitle": "Spotify — Design & Branding Guidelines",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+          "fileLabel": "Full_Logo_Black_RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://developer.spotify.com/terms",
+          "conditions": "Logo complet Spotify en noir officiel, pour fonds clairs ; aucune modification.",
+          "termsQuote": "The black logo should be used on light colored backgrounds. The white logo should be used on dark colored backgrounds.",
+          "transformation": "none",
+          "sha256": "b91219c14405166e3667deb7f250df4b939a8a5dbc8460ee9525a75672ba9ec5",
+          "bytes": 4509,
+          "notes": "Extrait du ZIP officiel 2024-spotify-full-logo.zip, fichier Full_Logo_Black_RGB.svg."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://developer.spotify.com/documentation/design",
+          "pageTitle": "Spotify — Design & Branding Guidelines",
+          "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+          "fileLabel": "Full_Logo_Green_RGB.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://developer.spotify.com/terms",
+          "conditions": "Logo complet officiel Spotify (icône + wordmark), forme à utiliser par défaut ; ne pas modifier ni dissocier le wordmark de l'icône.",
+          "termsQuote": "Our full logo is the combination of our logo icon and the wordmark.",
+          "transformation": "none",
+          "sha256": "6e01367cde4cb752b11fd9250becc4a579d1f40bdddaaf23522f27aaa5cf8d70",
+          "bytes": 4522,
+          "notes": "Extrait du ZIP officiel 2024-spotify-full-logo.zip (5,5 Mo), fichier Full_Logo_Green_RGB.svg."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "spree",
@@ -37105,7 +38294,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "steam-deck",
@@ -40531,7 +41726,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "twitch",
@@ -40871,7 +42072,9 @@
       "guidelines": "https://design.ubuntu.com/brand",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-inverse",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -40885,10 +42088,63 @@
           "file": "ubuntu.svg",
           "url": "https://design.ubuntu.com/resources",
           "license": "CC0-1.0"
+        },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://assets.ubuntu.com/v1/82818827-CoF_white.svg",
+          "url": "https://design.ubuntu.com/brand/ubuntu-logo/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://assets.ubuntu.com/v1/ff6a9a38-ubuntu-logo-2022.svg",
+          "url": "https://design.ubuntu.com/brand/ubuntu-logo/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-inverse",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://design.ubuntu.com/brand/ubuntu-logo/",
+          "pageTitle": "Canonical and Ubuntu — brand assets",
+          "file": "https://assets.ubuntu.com/v1/82818827-CoF_white.svg",
+          "fileLabel": "CoF_white.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.ubuntu.com/legal",
+          "conditions": "Circle of Friends officiel en blanc, pour fond sombre. Marque déposée de Canonical Ltd. ; usage selon les guidelines.",
+          "termsQuote": "© 2023 Canonical Ltd. Ubuntu and Canonical are registered trademarks of Canonical Ltd.",
+          "transformation": "none",
+          "sha256": "cd2ccc7b80b63c763630b7f7c1a91aaa03f1be434a36f697e967c30f7e73e8f5",
+          "bytes": 861,
+          "notes": "Icône Circle of Friends blanche utilisée dans l'en-tête de design.ubuntu.com ; pas de déclinaison couleur servant d'icône seule sur la page."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://design.ubuntu.com/brand/ubuntu-logo/",
+          "pageTitle": "Canonical and Ubuntu — brand assets",
+          "file": "https://assets.ubuntu.com/v1/ff6a9a38-ubuntu-logo-2022.svg",
+          "fileLabel": "ubuntu-logo-2022.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.ubuntu.com/legal",
+          "conditions": "Logo officiel Ubuntu (Circle of Friends + nom) ; Ubuntu et Canonical sont des marques déposées de Canonical Ltd. Utilisation selon les guidelines de marque, sans modification.",
+          "termsQuote": "© 2023 Canonical Ltd. Ubuntu and Canonical are registered trademarks of Canonical Ltd.",
+          "transformation": "none",
+          "sha256": "64d6ddcce4bb4495b01b16b7be3bd4219a058034c73f2f849787325513ef1b3d",
+          "bytes": 5515,
+          "notes": "Fichier SVG officiel de la page brand Ubuntu, servi par le CDN assets.ubuntu.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "udacity",
@@ -41065,7 +42321,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -41085,10 +42343,63 @@
           "file": "unity.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/unity.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://unity.com/icon-dark.svg",
+          "url": "https://unity.com/legal/trademarks",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://unity.com/icon.svg",
+          "url": "https://unity.com/legal/trademarks",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://unity.com/legal/trademarks",
+          "pageTitle": "Unity Trademarks",
+          "file": "https://unity.com/icon-dark.svg",
+          "fileLabel": "Unity icon (dark)",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://unity.com/legal/trademarks",
+          "conditions": "Variante blanche de l'icône Unity pour fonds sombres ; marque déposée, ne pas modifier.",
+          "termsQuote": "Unity, the Unity logo, and all related names, logos, product and service names, designs, and slogans are registered trademarks of Unity Technologies or its subsidiaries.",
+          "transformation": "none",
+          "sha256": "577c7b3028ce5363f3d43a5995aefbada8b45c4fedd5c57a418d4979bc5bde9d",
+          "bytes": 580,
+          "notes": "Icône SVG officielle pour fond sombre servie par unity.com."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://unity.com/legal/trademarks",
+          "pageTitle": "Unity Trademarks",
+          "file": "https://unity.com/icon.svg",
+          "fileLabel": "Unity icon",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://unity.com/legal/trademarks",
+          "conditions": "Logo Unity, marque déposée de Unity Technologies. Attributions requises lors de l'usage ; ne pas modifier le logo.",
+          "termsQuote": "Unity, the Unity logo, and all related names, logos, product and service names, designs, and slogans are registered trademarks of Unity Technologies or its subsidiaries.",
+          "transformation": "none",
+          "sha256": "6db4294047b7654ce6885bfe4d7b31b4d0a3848fc7d72fef348b2dbf637373de",
+          "bytes": 645,
+          "notes": "Icône SVG officielle servie par unity.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "unjs",
@@ -41204,7 +42515,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "unsplash",
@@ -41936,7 +43253,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "visual-studio",
@@ -42947,7 +44270,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "webgl",
@@ -43254,7 +44583,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -43274,10 +44605,62 @@
           "file": "webstorm.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/webstorm.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/WebStorm_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/WebStorm.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/WebStorm_icon.svg",
+          "fileLabel": "WebStorm_icon.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône produit WebStorm officielle. Lien vers jetbrains.com et attribution obligatoires ; pas d'altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "122e91c48164cad32675a66a2d064c1c4b258343c7c711239f8a3b0bb7a4fac8",
+          "bytes": 3134,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/WebStorm.svg",
+          "fileLabel": "WebStorm.svg",
+          "retrieved": "2026-11-24",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Lockup WebStorm officiel. Lien vers jetbrains.com et attribution obligatoires ; pas d'altération hors redimensionnement proportionnel.",
+          "termsQuote": "You may not alter the Logos in any way except for pixel dimensions, which must always be in the same proportions as the original image provided via the Website.",
+          "transformation": "none",
+          "sha256": "dcf37a1e794a3b12fe7b42dbb2389f7d35cc07ec753de3433631d55da620a43a",
+          "bytes": 10007,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "wechat",
@@ -43620,7 +45003,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "workos",
@@ -43736,7 +45125,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "xai",
@@ -44323,7 +45718,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "youtubemusic",

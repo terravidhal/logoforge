@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "visa",
+  "checked": [
+    {
+      "page": "https://globalclient.visa.com/brand-mark",
+      "date": "2026-11-24",
+      "result": "Les fichiers Visa Brand Mark (PNG, SVG, EPS, AI) sont servis après remplissage d'un formulaire ; aucun téléchargement direct.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://corporate.visa.com/en/about-visa/brand.html",
+      "date": "2026-11-24",
+      "result": "La page confirme des assets SVG mais renvoie vers le portail globalclient.visa.com protégé par formulaire.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "SVG non téléchargeable sans formulaire ; absent (aucun formulaire rempli)."
+}

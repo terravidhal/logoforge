@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mastercard",
+  "origin": "official-site",
+  "page": "https://www.mastercard.com/brandcenter",
+  "pageTitle": "Mastercard Brand Center",
+  "file": "https://www.mastercard.com/content/dam/brandcenter/assets/images/logos/mclogo-for-footer.svg",
+  "fileLabel": "mclogo-for-footer.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.mastercard.com/brandcenter",
+  "conditions": "Symbole Mastercard officiel (deux cercles). Marque déposée ; télécharger les artwork via le Brand Center et respecter les branding requirements.",
+  "termsQuote": "Access downloadable logo artwork, brand guidelines, and useful information.",
+  "transformation": "none",
+  "sha256": "7b7680e1046397b225672aab6ee00a6efc57296e728d9be899824b676b2b3624",
+  "bytes": 2279,
+  "notes": "Symbole SVG officiel du Brand Center Mastercard (logo de pied de page)."
+}

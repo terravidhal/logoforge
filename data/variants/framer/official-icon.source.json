@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Framer",
+  "origin": "official-site",
+  "page": "https://www.framer.com/brand/",
+  "pageTitle": "Framer: Brand and trademark guidelines",
+  "file": "https://framerusercontent.com/images/s8byoJvwTkn7Gm2jKWNdTPv9F8Q.svg",
+  "fileLabel": "Logo Icon (black)",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.framer.com/brand/",
+  "conditions": "Icône Framer noire officielle. Ne pas déformer, recolorer ni utiliser comme lettre F avec le wordmark.",
+  "termsQuote": "Never use the Framer icon as the letter F with the wordmark.",
+  "transformation": "none",
+  "sha256": "74fbf408ba4cdb9d0a14daba2151e653d0a9967565ed646babd97553f3171f51",
+  "bytes": 161,
+  "notes": "SVG officiel de la page brand Framer."
+}

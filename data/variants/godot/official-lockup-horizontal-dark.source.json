@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Godot Engine",
+  "origin": "official-site",
+  "page": "https://godotengine.org/press/",
+  "pageTitle": "Godot Engine — Press Kit",
+  "file": "https://godotengine.org/assets/press/logo_large_color_dark.svg",
+  "fileLabel": "Large horizontal logo — colored (dark backgrounds)",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Lockup horizontal Godot officiel pour fonds sombres ; CC BY 4.0, sans déformation ni endossement implicite.",
+  "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+  "transformation": "none",
+  "sha256": "b0b607f821ef1b3dc4990111786dcaac0252048f270a722a5c558f2dcd89fead",
+  "bytes": 12972,
+  "notes": "SVG officiel du press kit Godot (grand lockup horizontal, fond sombre)."
+}

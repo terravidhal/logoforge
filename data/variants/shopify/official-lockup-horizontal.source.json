@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Shopify",
+  "origin": "official-site",
+  "page": "https://www.shopify.com/brand-assets",
+  "pageTitle": "Shopify — Using our brand",
+  "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-primary-logo-456baa801ee66a0a435671082365958316831c9960c480451dd0330bcdae304f.svg",
+  "fileLabel": "Primary Shopify logo",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+  "conditions": "Logo principal Shopify (Shopping Bag + wordmark). L'usage des assets doit être expressément autorisé par écrit, sans suggérer de parrainage ; les assets restent la propriété exclusive de Shopify.",
+  "termsQuote": "Use of our brand assets must be expressly authorized in writing.",
+  "transformation": "none",
+  "sha256": "456baa801ee66a0a435671082365958316831c9960c480451dd0330bcdae304f",
+  "bytes": 3005,
+  "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "PyCharm",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm.svg",
+  "fileLabel": "PyCharm.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Lockup PyCharm officiel (icône + nom). Lien vers jetbrains.com et attribution obligatoires ; pas d'altération hors redimensionnement proportionnel.",
+  "termsQuote": "You may not alter the Logos in any way except for pixel dimensions, which must always be in the same proportions as the original image provided via the Website.",
+  "transformation": "none",
+  "sha256": "5539796f98dea10e7531783cd80516891666bea930bb91ffc2181cc6f30f56e2",
+  "bytes": 9409,
+  "notes": "SVG officiel servi par resources.jetbrains.com."
+}

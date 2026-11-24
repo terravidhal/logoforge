@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "roblox",
+  "checked": [
+    {
+      "page": "https://www.roblox.com/",
+      "date": "2026-11-24",
+      "result": "Aucun lien .svg de logo de marque sur la page ; seuls des assets d'interface.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel Roblox publié sur le site ; absent."
+}

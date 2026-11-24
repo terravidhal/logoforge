@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "webstorm",
+  "checked": [
+    {
+      "page": "https://www.jetbrains.com/company/brand/",
+      "date": "2026-11-24",
+      "result": "La page JetBrains fournit l'icône et le lockup horizontal WebStorm ; pas de lockup vertical ni de wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône et lockup horizontal disponibles ; lockup vertical et wordmark absents."
+}

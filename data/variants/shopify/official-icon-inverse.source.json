@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-inverse",
+  "brand": "Shopify",
+  "origin": "official-site",
+  "page": "https://www.shopify.com/brand-assets",
+  "pageTitle": "Shopify — Using our brand",
+  "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-monotone-white-7624c6bd631b29ccc947e40d10b4705ee512bc9ec31c7aceb56d9617a04be936.svg",
+  "fileLabel": "White shopping bag",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+  "conditions": "Brandmark monotone blanc officiel, pour fonds sombres ; usage autorisé par écrit.",
+  "termsQuote": "Use the monotone logo that provides the most contrast.",
+  "transformation": "none",
+  "sha256": "7624c6bd631b29ccc947e40d10b4705ee512bc9ec31c7aceb56d9617a04be936",
+  "bytes": 1409,
+  "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+}

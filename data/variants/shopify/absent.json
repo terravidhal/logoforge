@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "shopify",
+  "checked": [
+    {
+      "page": "https://www.shopify.com/brand-assets",
+      "date": "2026-11-24",
+      "result": "La page fournit logo principal, variante inversée, monotones et The Shopping Bag ; le wordmark seul est explicitement proscrit et aucun lockup vertical n'est publié.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockups horizontaux et brandmark disponibles ; lockup vertical et wordmark absent (wordmark interdit seul)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Spotify",
+  "origin": "official-site",
+  "page": "https://developer.spotify.com/documentation/design",
+  "pageTitle": "Spotify — Design & Branding Guidelines",
+  "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+  "fileLabel": "Primary_Logo_Green_RGB.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://developer.spotify.com/terms",
+  "conditions": "Logo Spotify officiel ; ne pas modifier, déformer ni recolorer. Le logo complet (icône + wordmark) est la forme à privilégier, l'icône seule réservée aux espaces restreints.",
+  "termsQuote": "It's important that the appearance of the logo remains consistent. The logo should not be misinterpreted, modified, or added to. Its orientation, color, and composition should remain as indicated in this document — there are no exceptions.",
+  "transformation": "none",
+  "sha256": "ead72f82725038389cca09f439fdb7807640e122500c934f2500c7036bf40dbb",
+  "bytes": 1255,
+  "notes": "Extrait du ZIP officiel 2024-spotify-logo-icon.zip (3,9 Mo), fichier Primary_Logo_Green_RGB.svg conservé tel quel."
+}

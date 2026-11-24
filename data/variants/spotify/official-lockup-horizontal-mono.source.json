@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Spotify",
+  "origin": "official-site",
+  "page": "https://developer.spotify.com/documentation/design",
+  "pageTitle": "Spotify — Design & Branding Guidelines",
+  "file": "https://developer.spotify.com/images/guidelines/design/2024-spotify-full-logo.zip",
+  "fileLabel": "Full_Logo_Black_RGB.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://developer.spotify.com/terms",
+  "conditions": "Logo complet Spotify en noir officiel, pour fonds clairs ; aucune modification.",
+  "termsQuote": "The black logo should be used on light colored backgrounds. The white logo should be used on dark colored backgrounds.",
+  "transformation": "none",
+  "sha256": "b91219c14405166e3667deb7f250df4b939a8a5dbc8460ee9525a75672ba9ec5",
+  "bytes": 4509,
+  "notes": "Extrait du ZIP officiel 2024-spotify-full-logo.zip, fichier Full_Logo_Black_RGB.svg."
+}

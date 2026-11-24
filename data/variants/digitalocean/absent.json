@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "digitalocean",
+  "checked": [
+    {
+      "page": "https://www.digitalocean.com/press/brand",
+      "date": "2026-11-24",
+      "result": "Le Logo Suite (DO Logo Assets.zip) fournit les lockups horizontal et vertical en noir et blanc ; pas d'icône seule ni de wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockups horizontal et vertical disponibles ; icône et wordmark absents."
+}

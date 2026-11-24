@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ios",
+  "checked": [
+    {
+      "page": "https://developer.apple.com/app-store/marketing/guidelines/",
+      "date": "2026-11-24",
+      "result": "La page marketing propose des badges App Store et le logo Apple (apple-logo.svg), mais aucun logo/wordmark « iOS ».",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Apple ne publie pas de logo iOS en SVG ; absent."
+}

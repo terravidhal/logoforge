@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "webflow",
+  "checked": [
+    {
+      "page": "https://webflow.com/brand",
+      "date": "2026-11-24",
+      "result": "Page 404 ; aucun kit de marque officiel accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://webflow.com/brand-assets",
+      "date": "2026-11-24",
+      "result": "Page 404 ; seul un SVG de logo blanc est servi par le CDN, sans page de kit officielle pour le contexte et les conditions.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucune page de kit officielle accessible ; absent."
+}

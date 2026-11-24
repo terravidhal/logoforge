@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "jenkins",
+  "checked": [
+    {
+      "page": "https://www.jenkins.io/artwork/",
+      "date": "2026-11-24",
+      "result": "Page Artwork : seule l'icône Jenkins (jenkins.svg) est officielle ; les autres visuels sont des variantes communautaires « fun ». Aucun lockup horizontal/vertical ni wordmark officiel.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://get.jenkins.io/art/",
+      "date": "2026-11-24",
+      "result": "Répertoire officiel de téléchargement : uniquement un PDF de charte (jenkins_colors.pdf), aucun SVG de lockup ou de wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône officielle est publiée en SVG au 2026-11-24 ; les versions lockup et wordmark restent absentes."
+}

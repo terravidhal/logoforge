@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "blender",
+  "checked": [
+    {
+      "page": "https://www.blender.org/about/logo",
+      "date": "2026-11-24",
+      "result": "Le seul SVG publié (blender-logos.svg) est une planche multi-logos et la source d'icône est une planche multi-tailles ; aucun fichier SVG unitaire par version.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://archive.blender.org/www/blenderorg/blender-foundation/logo/index.html",
+      "date": "2026-11-24",
+      "result": "L'archive officielle ne propose que blender-logos.svg et blender_icon_source.svg, tous deux des planches, plus des PNG/EPS/blend.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG unitaire (icône seule, lockup, wordmark) publié au 2026-11-24 ; absent pour éviter toute recomposition."
+}

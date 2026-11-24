@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "netflix",
+  "checked": [
+    {
+      "page": "https://brand.netflix.com/",
+      "date": "2026-11-24",
+      "result": "Le site brand Netflix est une application JavaScript sans lien SVG public ; les assets nécessitent le portail de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG téléchargeable publiquement au 2026-11-24."
+}

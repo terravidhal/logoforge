@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "unity",
+  "checked": [
+    {
+      "page": "https://unity.com/legal/trademarks",
+      "date": "2026-11-24",
+      "result": "La page trademarks ne propose aucun fichier SVG de lockup ou de wordmark ; seules les icônes du site (icon.svg, icon-dark.svg) sont disponibles.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône disponible ; wordmark et lockups absents."
+}

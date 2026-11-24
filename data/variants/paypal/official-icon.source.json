@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PayPal",
+  "origin": "official-site",
+  "page": "https://www.paypal.com/us/home",
+  "pageTitle": "PayPal",
+  "file": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-mark-color.svg",
+  "fileLabel": "paypal-mark-color.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+  "conditions": "Marque et logos PayPal ; ne pas copier, imiter, modifier ni utiliser sans accord écrit. Les fichiers sont servis par le CDN officiel paypalobjects.com.",
+  "termsQuote": "\"PayPal.com,\" \"PayPal,\" and all logos related to the PayPal services are either trademarks or registered trademarks of PayPal or PayPal's licensors. You may not copy, imitate, modify or use them without PayPal's prior written consent.",
+  "transformation": "none",
+  "sha256": "8766a4211434d2c318fbfa412ea9633b385ecf1cab6119f8894019d91ed7e027",
+  "bytes": 709,
+  "notes": "Monogramme SVG servi par paypalobjects.com (CDN officiel PayPal). Aucune page brand-hub publique accessible en 2026-11-24."
+}

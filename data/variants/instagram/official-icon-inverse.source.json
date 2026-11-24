@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-inverse",
+  "brand": "Instagram",
+  "origin": "official-site",
+  "page": "https://about.instagram.com/brand",
+  "pageTitle": "Instagram brand assets and guidelines",
+  "file": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/10000000_295565596234104_6752419821643487968_n.zip/IG_brand_asset_pack_2023.zip?sdl=1&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fcf380&_nc_ohc=JGU2kIC08TIQ7kNvwHlwSzA&_nc_oc=AdoYLp4OfsyrfY9TAjaTukp8rhanTrSSGBkPlhog7Vp1rBNmCri6CPxwTLbnjWTgYUwkWLHWe3OGvA1KPv6gQLuO&_nc_zt=14&_nc_ht=scontent-fra3-1.xx&_nc_gid=j0GrtdRe9GD0UobhOitn5w&_nc_ss=7c389&oh=00_AQSLDxV1rTY8eqKLjvhNXbdBau1qJT3mdo5SYc_509vTMw&oe=6B0AC087",
+  "fileLabel": "01 Static Glyph/02 White Glyph/Instagram_Glyph_White.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://about.instagram.com/brand",
+  "conditions": "Glyphe Instagram blanc officiel, pour fonds sombres ; usage selon les guidelines Meta, sans modification.",
+  "termsQuote": "Meta's trademarks are owned by Meta and may only be used as provided in these guidelines or with Meta's permission.",
+  "transformation": "none",
+  "sha256": "3347813e9e8f082cdf48495818bd370ccff94b687efb8aa1c8a7b36cfcfb8291",
+  "bytes": 1819,
+  "notes": "Extrait du pack officiel IG_brand_asset_pack_2023.zip, fichier 01 Static Glyph/02 White Glyph/Instagram_Glyph_White.svg."
+}

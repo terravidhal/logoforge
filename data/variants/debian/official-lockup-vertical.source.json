@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Debian",
+  "origin": "official-site",
+  "page": "https://www.debian.org/logos/",
+  "pageTitle": "Debian logos",
+  "file": "https://www.debian.org/logos/openlogo.svg",
+  "fileLabel": "Debian Open Use Logo with \"Debian\" label",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://www.gnu.org/copyleft/lgpl.html",
+  "conditions": "Logo Open Use Debian avec libellé « Debian » (swirl au-dessus du nom) sous LGPL v3+ ou CC BY-SA 3.0.",
+  "termsQuote": "The Debian Open Use Logo comes in two flavors, with and without “Debian” label.",
+  "transformation": "none",
+  "sha256": "4ca833ad1228fb3c5619616671bc6f7526e3d21be98fc8aebc8ae1eac2903696",
+  "bytes": 9919,
+  "notes": "SVG officiel de la page Debian logos, lockup vertical swirl + « Debian »."
+}

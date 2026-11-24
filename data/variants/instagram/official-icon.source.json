@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Instagram",
+  "origin": "official-site",
+  "page": "https://about.instagram.com/brand",
+  "pageTitle": "Instagram brand assets and guidelines",
+  "file": "https://scontent-fra3-1.xx.fbcdn.net/v/t39.8562-6/10000000_295565596234104_6752419821643487968_n.zip/IG_brand_asset_pack_2023.zip?sdl=1&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fcf380&_nc_ohc=JGU2kIC08TIQ7kNvwHlwSzA&_nc_oc=AdoYLp4OfsyrfY9TAjaTukp8rhanTrSSGBkPlhog7Vp1rBNmCri6CPxwTLbnjWTgYUwkWLHWe3OGvA1KPv6gQLuO&_nc_zt=14&_nc_ht=scontent-fra3-1.xx&_nc_gid=M8XaHihv90sgNPytlCxelg&_nc_ss=7c389&oh=00_AQQr5WcwjcAaK66Dojh0FHQHQPCPZE3qvH3lSUxhuneZqQ&oe=6B0AC087",
+  "fileLabel": "01 Static Glyph/03 Black Glyph/Instagram_Glyph_Black.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://about.instagram.com/brand",
+  "conditions": "Glyphe Instagram officiel ; seuls les assets du Brand Resource Center doivent être utilisés, sans modification ni suggestion d'affiliation. Les marques Meta ne peuvent être utilisées que selon ces guidelines ou avec autorisation.",
+  "termsQuote": "Meta's trademarks are owned by Meta and may only be used as provided in these guidelines or with Meta's permission.",
+  "transformation": "none",
+  "sha256": "a036f8197b3856b02d1e236e08dd1b50a4ed68cb148686beb274eabf29794d51",
+  "bytes": 1759,
+  "notes": "Extrait du pack officiel IG_brand_asset_pack_2023.zip (34,6 Mo) téléchargé depuis about.instagram.com/brand ; le glyphe couleur pèse 10,9 Mo, la variante noire vectorielle est retenue."
+}

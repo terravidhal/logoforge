@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Unity",
+  "origin": "official-site",
+  "page": "https://unity.com/legal/trademarks",
+  "pageTitle": "Unity Trademarks",
+  "file": "https://unity.com/icon-dark.svg",
+  "fileLabel": "Unity icon (dark)",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://unity.com/legal/trademarks",
+  "conditions": "Variante blanche de l'icône Unity pour fonds sombres ; marque déposée, ne pas modifier.",
+  "termsQuote": "Unity, the Unity logo, and all related names, logos, product and service names, designs, and slogans are registered trademarks of Unity Technologies or its subsidiaries.",
+  "transformation": "none",
+  "sha256": "577c7b3028ce5363f3d43a5995aefbada8b45c4fedd5c57a418d4979bc5bde9d",
+  "bytes": 580,
+  "notes": "Icône SVG officielle pour fond sombre servie par unity.com."
+}

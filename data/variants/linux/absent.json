@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "linux",
+  "checked": [
+    {
+      "page": "https://www.kernel.org/",
+      "date": "2026-11-24",
+      "result": "Aucun logo Linux/Tux en SVG ; le site ne propose que les logos de partenaires (ex. Servers.com).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://lmi.linuxfoundation.org/",
+      "date": "2026-11-24",
+      "result": "Linux Mark Institute : page de politique de marque, aucun fichier SVG du logo Linux.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.linuxfoundation.org/brand-guidelines",
+      "date": "2026-11-24",
+      "result": "Les SVG proposés sont ceux de la Linux Foundation (horizontal, stacked, knockout), pas le logo Linux/Tux.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun logo Linux officiel en SVG publié au 2026-11-24."
+}

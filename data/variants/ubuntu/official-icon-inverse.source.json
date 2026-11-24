@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-inverse",
+  "brand": "Ubuntu",
+  "origin": "official-site",
+  "page": "https://design.ubuntu.com/brand/ubuntu-logo/",
+  "pageTitle": "Canonical and Ubuntu — brand assets",
+  "file": "https://assets.ubuntu.com/v1/82818827-CoF_white.svg",
+  "fileLabel": "CoF_white.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.ubuntu.com/legal",
+  "conditions": "Circle of Friends officiel en blanc, pour fond sombre. Marque déposée de Canonical Ltd. ; usage selon les guidelines.",
+  "termsQuote": "© 2023 Canonical Ltd. Ubuntu and Canonical are registered trademarks of Canonical Ltd.",
+  "transformation": "none",
+  "sha256": "cd2ccc7b80b63c763630b7f7c1a91aaa03f1be434a36f697e967c30f7e73e8f5",
+  "bytes": 861,
+  "notes": "Icône Circle of Friends blanche utilisée dans l'en-tête de design.ubuntu.com ; pas de déclinaison couleur servant d'icône seule sur la page."
+}

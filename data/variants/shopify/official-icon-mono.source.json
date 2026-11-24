@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Shopify",
+  "origin": "official-site",
+  "page": "https://www.shopify.com/brand-assets",
+  "pageTitle": "Shopify — Using our brand",
+  "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-monotone-black-a43d9aa7b726041c93ee4b66bb51d474c36fc756e68339f6e548bcfefecec1e9.svg",
+  "fileLabel": "Black shopping bag",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+  "conditions": "Brandmark monotone noir officiel ; usage autorisé par écrit, sans modification.",
+  "termsQuote": "The monotone logos have a gap in The Shopping Bag.",
+  "transformation": "none",
+  "sha256": "a43d9aa7b726041c93ee4b66bb51d474c36fc756e68339f6e548bcfefecec1e9",
+  "bytes": 1407,
+  "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+}

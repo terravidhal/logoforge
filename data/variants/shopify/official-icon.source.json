@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Shopify",
+  "origin": "official-site",
+  "page": "https://www.shopify.com/brand-assets",
+  "pageTitle": "Shopify — Using our brand",
+  "file": "https://shopify-assets.shopifycdn.com/shopifycloud/brochure/assets/brand-assets/shopify-logo-shopping-bag-full-color-66166b2e55d67988b56b4bd28b63c271e2b9713358cb723070a92bde17ad7d63.svg",
+  "fileLabel": "Green shopping bag",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.shopify.com/brand-assets#TrademarkGuidelines",
+  "conditions": "Brandmark The Shopping Bag en couleur, utilisable seul lorsque le wordmark serait illisible ou l'espace très limité ; usage autorisé par écrit.",
+  "termsQuote": "There are a few circumstances where our brandmark, The Shopping Bag, can represent the brand on its own without the wordmark.",
+  "transformation": "none",
+  "sha256": "66166b2e55d67988b56b4bd28b63c271e2b9713358cb723070a92bde17ad7d63",
+  "bytes": 1618,
+  "notes": "Fichier SVG officiel de la page Using our brand de Shopify."
+}

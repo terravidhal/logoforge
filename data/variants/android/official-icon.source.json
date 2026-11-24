@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Android",
+  "origin": "official-site",
+  "page": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+  "pageTitle": "Android brand guidelines",
+  "file": "https://developer.android.com/static/images/brand/android-head_flat.svg",
+  "fileLabel": "android-head_flat.svg",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "conditions": "Robot Android sous licence Creative Commons Attribution 3.0 ; l'attribution exacte fournie par Google doit accompagner toute reproduction ou modification. Le wordmark Android n'est pas utilisable sans accord écrit.",
+  "termsQuote": "\"The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.\"",
+  "transformation": "none",
+  "sha256": "5f05dae657da9f31e5d4a09b7976f39881617f6b3e4d4562d9ee16295d250bdb",
+  "bytes": 1544,
+  "notes": "SVG officiel du robot Android (version plate) proposé en téléchargement direct sur developer.android.com."
+}

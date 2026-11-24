@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "PayPal",
+  "origin": "official-site",
+  "page": "https://www.paypal.com/us/home",
+  "pageTitle": "PayPal",
+  "file": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg",
+  "fileLabel": "paypal-wordmark-color.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+  "conditions": "Wordmark PayPal officiel ; ne pas modifier ni utiliser sans accord écrit, hors usage descriptif autorisé.",
+  "termsQuote": "\"PayPal.com,\" \"PayPal,\" and all logos related to the PayPal services are either trademarks or registered trademarks of PayPal or PayPal's licensors. You may not copy, imitate, modify or use them without PayPal's prior written consent.",
+  "transformation": "none",
+  "sha256": "f766ba6d9471acc787c0808b8c30f38494d12b287ccfb2ff610fd617cfa2a432",
+  "bytes": 2291,
+  "notes": "Wordmark SVG servi par paypalobjects.com (CDN officiel PayPal)."
+}

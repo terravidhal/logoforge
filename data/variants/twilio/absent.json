@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "twilio",
+  "checked": [
+    {
+      "page": "https://www.twilio.com/brand",
+      "date": "2026-11-24",
+      "result": "La page brand ne expose aucun lien .svg ; la bibliothèque de marque Twilio exige des permissions.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel Twilio téléchargeable publiquement ; absent."
+}

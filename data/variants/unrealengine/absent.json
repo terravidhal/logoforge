@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "unrealengine",
+  "checked": [
+    {
+      "page": "https://www.unrealengine.com/en-US/branding-guidelines",
+      "date": "2026-11-24",
+      "result": "La page branding guidelines renvoie une erreur 403 depuis l'environnement ; aucun SVG public n'a pu être vérifié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel Unreal Engine accessible ; absent."
+}

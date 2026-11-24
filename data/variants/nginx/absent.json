@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nginx",
+  "checked": [
+    {
+      "page": "https://nginx.org/",
+      "date": "2026-11-24",
+      "result": "Le site officiel ne fournit que le lockup NGINX (hexagone N + nom + mention « Sponsored by F5 », clair/sombre) ; aucun fichier d'icône seule ni de wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockups horizontaux disponibles ; l'icône seule et le wordmark isolé ne sont pas publiés en SVG."
+}

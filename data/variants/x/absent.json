@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "x",
+  "checked": [
+    {
+      "page": "https://about.x.com/en/who-we-are/brand-toolkit",
+      "date": "2026-11-24",
+      "result": "Le brand toolkit renvoie une erreur 403 depuis l'environnement ; aucun fichier SVG public n'a pu être vérifié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel X accessible ; absent."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Jenkins",
+  "origin": "official-site",
+  "page": "https://www.jenkins.io/artwork/",
+  "pageTitle": "Jenkins — Artwork",
+  "file": "https://www.jenkins.io/images/logos/jenkins/jenkins.svg",
+  "fileLabel": "Jenkins logo, SVG format",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "conditions": "Œuvre sous Creative Commons Attribution-ShareAlike 3.0 Unported ; attribution au projet Jenkins avec lien vers https://jenkins.io/ obligatoire pour tout affichage du logo ou d'une œuvre dérivée. La marque reste soumise aux règles de la page Press.",
+  "termsQuote": "These images are also available in various sizes and SVG formats online, or as a zip file. These are licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License. Under the terms of this license, you must include an attribution to the Jenkins project, with a link (https://jenkins.io/), if you display these logos or derivatives thereof.",
+  "transformation": "none",
+  "sha256": "5afd00080797a0568f7305696775e53a2d1fb88c59c054ebc554b3d284b5d230",
+  "bytes": 29809,
+  "notes": "Fichier SVG vectoriel servi directement par jenkins.io (page Artwork, section Jenkins)."
+}

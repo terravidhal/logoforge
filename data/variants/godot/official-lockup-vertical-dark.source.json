@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "Godot Engine",
+  "origin": "official-site",
+  "page": "https://godotengine.org/press/",
+  "pageTitle": "Godot Engine — Press Kit",
+  "file": "https://godotengine.org/assets/press/logo_vertical_color_dark.svg",
+  "fileLabel": "Vertical logo — colored (dark backgrounds)",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Lockup vertical Godot officiel pour fonds sombres ; CC BY 4.0, sans déformation.",
+  "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+  "transformation": "none",
+  "sha256": "ee3ad00f81734d76fc5b323cb9f9d167959975f86fc0c9106832d9be4cacc5ff",
+  "bytes": 13567,
+  "notes": "SVG officiel du press kit Godot (lockup vertical, fond sombre)."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "adobe",
+  "checked": [
+    {
+      "page": "https://www.adobe.com/legal/permissions.html",
+      "date": "2026-11-24",
+      "result": "La page permissions ne fournit qu'une base de données PDF des marques Adobe ; pas de logo corporate SVG téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG du logo corporate Adobe ; absent."
+}

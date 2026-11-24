@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Debian",
+  "origin": "official-site",
+  "page": "https://www.debian.org/logos/",
+  "pageTitle": "Debian logos",
+  "file": "https://www.debian.org/logos/openlogo-nd.svg",
+  "fileLabel": "Debian Open Use Logo without \"Debian\" label",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://www.gnu.org/copyleft/lgpl.html",
+  "conditions": "Logo Open Use Debian (swirl sans libellé) sous LGPL v3+ ou CC BY-SA 3.0 ; lier l'image à debian.org est apprécié.",
+  "termsQuote": "The Debian Open Use Logo(s) are Copyright (c) 1999 Software in the Public Interest, Inc., and are released under the terms of the GNU Lesser General Public License, version 3 or any later version, or, at your option, of the Creative Commons Attribution-ShareAlike 3.0 Unported License.",
+  "transformation": "metadata-strip",
+  "sha256": "e6e1dd9f5480d8f518e5be18de764f0159736e2e51aa7296660b76dadf06f46b",
+  "bytes": 6777,
+  "notes": "SVG officiel de la page Debian logos, variante sans « Debian ». Fins de ligne CRLF normalisées en LF (nettoyage sûr)."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mastercard",
+  "checked": [
+    {
+      "page": "https://www.mastercard.com/brandcenter",
+      "date": "2026-11-24",
+      "result": "Le Brand Center public expose le symbole (mclogo-for-footer.svg) ; les artwork de wordmark/lockup passent par l'interface de téléchargement, sans URL SVG directe.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Symbole disponible en SVG ; wordmark et lockups non téléchargeables directement."
+}

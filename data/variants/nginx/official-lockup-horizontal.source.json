@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "NGINX",
+  "origin": "official-site",
+  "page": "https://nginx.org/",
+  "pageTitle": "NGINX — site officiel",
+  "file": "https://nginx.org/img/nginx_logo.svg",
+  "fileLabel": "nginx_logo.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.f5.com/company/policies/trademarks",
+  "conditions": "NGINX est une marque déposée de F5, Inc. Le fichier officiel doit être utilisé sans modification, uniquement pour désigner le produit NGINX ; aucun droit de licence n'est concédé au-delà de cet usage descriptif.",
+  "termsQuote": "No right, license or permission is granted to use F5's trademarks except as may be provided explicitly by F5, Inc.",
+  "transformation": "none",
+  "sha256": "9bd543826050ee506dd234f03fbbe972444bb20d9d4854ba7b0e1cf71ef28f07",
+  "bytes": 10689,
+  "notes": "SVG vectoriel du lockup officiel NGINX (hexagone N + nom + mention « Sponsored by F5 ») servi directement par nginx.org. Aucun fichier officiel séparé pour l'icône ou le wordmark seul."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Framer",
+  "origin": "official-site",
+  "page": "https://www.framer.com/brand/",
+  "pageTitle": "Framer: Brand and trademark guidelines",
+  "file": "https://framerusercontent.com/images/dVpT3X2jfKMoj2h0OfcGhqTqs.svg",
+  "fileLabel": "Framer logo wordmark",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.framer.com/brand/",
+  "conditions": "Lockup Framer officiel (icône + wordmark). Ne pas contourner, déformer, faire pivoter, coloriser ni recomposer le logo ; respecter les règles de contraste.",
+  "termsQuote": "Never outline the logo. Never rotate or skew the logo. Never use colored logos. Never use other typefaces. Never apply color to the logo.",
+  "transformation": "none",
+  "sha256": "caa87bab60adee44dcc8db0182aee471b480f679a9e91e9cc70f0b959d22eaab",
+  "bytes": 2449,
+  "notes": "SVG officiel de la page brand Framer, servi par framerusercontent.com."
+}

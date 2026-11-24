@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PlayStation",
+  "origin": "official-site",
+  "page": "https://www.playstation.com/en-us/legal/",
+  "pageTitle": "PlayStation — Legal",
+  "file": "https://www.playstation.com/content/dam/global_pdc/default/default-icon-playstation-shapes-stacked.svg",
+  "fileLabel": "PlayStation shapes icon (stacked)",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.playstation.com/en-us/legal/",
+  "conditions": "Icône officielle des formes PlayStation ; marques de Sony Interactive Entertainment. Usage descriptif sans modification, sans suggérer d'affiliation.",
+  "termsQuote": "\"PlayStation\", \"PS5\", \"PS4\", \"PS3\", \"PS2\", \"PSP\", \"PS Vita\" and \"PlayStation Shapes Logo\" are registered trademarks or trademarks of Sony Interactive Entertainment Inc.",
+  "transformation": "none",
+  "sha256": "43fc2bfc585bb03db1e9a8791cb5320a2a7ad8f5e0ff3b6e424e1de369859432",
+  "bytes": 2075,
+  "notes": "SVG officiel servi par playstation.com (icône shapes stacked du design kit)."
+}

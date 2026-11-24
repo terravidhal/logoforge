@@ -180,12 +180,12 @@ si le kit les propose.
 | 82 | Grafana (`grafana`) | Monitoring | https://grafana.com/trademark-policy/ | icône, WM | ✓ icon — H/V/WM absents |
 | 83 | Prometheus (`prometheus`) | Monitoring | https://prometheus.io/ (CNCF artwork) | icône, WM | ✓ icon, H — V/WM absents |
 | 84 | Terraform (`terraform`) | DevOps | https://www.hashicorp.com/brand | icône, WM | absent (kit JS / 429, aucun SVG unitaire) |
-| 85 | Jenkins (`jenkins`) | DevOps | https://www.jenkins.io/artwork/ | icône, WM | (lot 5) |
-| 86 | NGINX (`nginx`) | DevOps | https://www.nginx.com/ (+ brand F5) | icône, WM | (lot 5) |
-| 87 | Linux (`linux`) | OS & hardware | https://www.linuxfoundation.org/press (+ Linux mark) | icône, WM | (lot 5) |
-| 88 | Ubuntu (`ubuntu`) | OS & hardware | https://design.ubuntu.com/brand/ubuntu-logo/ | icône, H, V, WM | (lot 5) |
-| 89 | Android (`android`) | OS & hardware | https://developer.android.com/distribute/marketing-tools/brand-guidelines | icône, WM | (lot 5) |
-| 90 | iOS (`ios`) | OS & hardware | https://developer.apple.com/app-store/marketing/guidelines/ | icône, WM | (lot 5) |
+| 85 | Jenkins (`jenkins`) | DevOps | https://www.jenkins.io/artwork/ | icône, WM | ✓ icon — H/V/WM absents |
+| 86 | NGINX (`nginx`) | DevOps | https://www.nginx.com/ (+ brand F5) | icône, WM | ✓ lockup H, H-dark — icon/V/WM absents |
+| 87 | Linux (`linux`) | OS & hardware | https://www.linuxfoundation.org/press (+ Linux mark) | icône, WM | absent (kernel.org, LMI, LF brand guidelines) |
+| 88 | Ubuntu (`ubuntu`) | OS & hardware | https://design.ubuntu.com/brand/ubuntu-logo/ | icône, H, V, WM | ✓ lockup H, icon-inverse — icon/V/WM absents |
+| 89 | Android (`android`) | OS & hardware | https://developer.android.com/distribute/marketing-tools/brand-guidelines | icône, WM | ✓ icon — H/V/WM absents (wordmark interdit) |
+| 90 | iOS (`ios`) | OS & hardware | https://developer.apple.com/app-store/marketing/guidelines/ | icône, WM | absent (badges Apple/PNG uniquement) |
 
 > **Lot 4 terminé (2026-11-24)** — les 20 logos suivants (65–84) sont traités. npm (icône +
 > lockup H couleur/noir), Yarn (icône + lockup H inline), Bun, Deno, Chrome, webpack (icône + H
@@ -199,18 +199,29 @@ si le kit les propose.
 
 ## 11. Palier 10 — Média, social et paiements (91–100)
 
-| # | Logo (slug) | Famille | Kit officiel probable | À chercher |
-|---:|---|---|---|---|
-| 91 | Spotify (`spotify`) | Media & music | https://developer.spotify.com/documentation/design | icône, WM |
-| 92 | Netflix (`netflix`) | Media & music | https://brand.netflix.com/ | icône, WM |
-| 93 | YouTube (`youtube`) | Media & music | https://www.youtube.com/howyoutubeworks/policies/brand-guidelines/ | icône, WM |
-| 94 | Instagram (`instagram`) | Social | https://about.instagram.com/brand | icône, WM |
-| 95 | Facebook (`facebook`) | Social | https://about.meta.com/brand/resources/facebook/ | icône, WM |
-| 96 | X (`x`) | Social | https://about.x.com/en/who-we-are/brand-toolkit | icône, WM |
-| 97 | LinkedIn (`linkedin`) | Social | https://brand.linkedin.com/ | icône, WM |
-| 98 | PayPal (`paypal`) | Payments | https://www.paypal.com/us/webapps/mpp/brand-hub | icône, H, WM |
-| 99 | Visa (`visa`) | Payments | https://usa.visa.com/legal/visa-logo.html | icône, H, WM |
-| 100 | Mastercard (`mastercard`) | Payments | https://www.mastercard.com/brandcenter | icône, H, V, WM |
+| # | Logo (slug) | Famille | Kit officiel probable | À chercher | Statut V2 (lot 5, 24/11) |
+|---:|---|---|---|---|---|
+| 91 | Spotify (`spotify`) | Media & music | https://developer.spotify.com/documentation/design | icône, WM | ✓ icon (+mono/inverse), lockup H (+mono/inverse) — V/WM absents |
+| 92 | Netflix (`netflix`) | Media & music | https://brand.netflix.com/ | icône, WM | absent (portail JS, aucun SVG public) |
+| 93 | YouTube (`youtube`) | Media & music | https://www.youtube.com/howyoutubeworks/policies/brand-guidelines/ | icône, WM | absent (aucun SVG téléchargeable) |
+| 94 | Instagram (`instagram`) | Social | https://about.instagram.com/brand | icône, WM | ✓ icon (+inverse) — H/V/WM absents |
+| 95 | Facebook (`facebook`) | Social | https://about.meta.com/brand/resources/facebook/ | icône, WM | absent (page 404 / portail Meta) |
+| 96 | X (`x`) | Social | https://about.x.com/en/who-we-are/brand-toolkit | icône, WM | absent (toolkit 403, aucun SVG public vérifié) |
+| 97 | LinkedIn (`linkedin`) | Social | https://brand.linkedin.com/ | icône, WM | absent (archives officielles sans SVG) |
+| 98 | PayPal (`paypal`) | Payments | https://www.paypal.com/us/webapps/mpp/brand-hub | icône, H, WM | ✓ icon, wordmark — H/V absents |
+| 99 | Visa (`visa`) | Payments | https://usa.visa.com/legal/visa-logo.html | icône, H, WM | absent (SVG derrière un formulaire) |
+| 100 | Mastercard (`mastercard`) | Payments | https://www.mastercard.com/brandcenter | icône, H, V, WM | ✓ icon — H/V/WM absents |
+
+> **Lot 5 terminé (2026-11-24)** — les 16 logos restants du top 100 (85–100) ont un dossier
+> `data/variants/`. Sourcés depuis les domaines officiels : Jenkins (icône SVG, CC BY-SA),
+> NGINX (lockup horizontal clair/sombre depuis nginx.org), Ubuntu (lockup + Circle of Friends
+> blanc), Android (robot plat, CC BY 3.0), Spotify (icône et logo complet, couleur/noir/blanc,
+> extraits des ZIP officiels), Instagram (glyphes noir/blanc du pack 2023), PayPal (monogramme
+> et wordmark du CDN `paypalobjects.com`), Mastercard (symbole du Brand Center). Sont `absent` :
+> Linux (kernel.org/LMI/LF ne publient pas le logo Linux), iOS (Apple : badges PNG), Netflix
+> (portail JS), YouTube (aucun SVG), Facebook (page 404), X (toolkit 403), LinkedIn (archives
+> sans SVG) et Visa (SVG derrière formulaire). Chaque dossier a ses `source.json`/`absent.json` ;
+> 50 fichiers SVG ont été ajoutés, rendus en PNG via Playwright (218/218 rendus officiels OK).
 
 ---
 
@@ -219,28 +230,34 @@ si le kit les propose.
 Si un logo du top 100 n'a aucun kit officiel exploitable (uniquement PNG/EPS), il peut être
 remplacé par un de ces logos, également très demandés :
 
-| # | Logo (slug) | Kit officiel probable |
-|---:|---|---|
-| 101 | Shopify (`shopify`) | https://www.shopify.com/brand-assets |
-| 102 | WordPress (`wordpress`) | https://wordpress.org/about/logos/ |
-| 103 | Webflow (`webflow`) | https://webflow.com/ (brand) |
-| 104 | Framer (`framer`) | https://www.framer.com/ (brand) |
-| 105 | Adobe (`adobe`) | https://www.adobe.com/legal/permissions.html |
-| 106 | Adobe Photoshop (`adobe-photoshop`) | https://www.adobe.com/legal/permissions.html |
-| 107 | Blender (`blender`) | https://www.blender.org/about/logo/ |
-| 108 | Unity (`unity`) | https://unity.com/legal/branding-guidelines |
-| 109 | Unreal Engine (`unrealengine`) | https://www.unrealengine.com/en-US/branding-guidelines |
-| 110 | Godot (`godot`) | https://godotengine.org/ (brand/licence) |
-| 111 | Steam (`steam`) | https://partner.steamgames.com/ (brand Valve) |
-| 112 | PlayStation (`playstation`) | https://www.playstation.com/ (brand Sony) |
-| 113 | Epic Games (`epicgames`) | https://www.epicgames.com/ (brand) |
-| 114 | Roblox (`roblox`) | https://www.roblox.com/ (brand) |
-| 115 | Debian (`debian`) | https://www.debian.org/logos/ |
-| 116 | Ansible (`ansible`) | https://www.ansible.com/ (brand Red Hat) |
-| 117 | PyCharm (`pycharm`) | https://www.jetbrains.com/company/brand/ |
-| 118 | WebStorm (`webstorm`) | https://www.jetbrains.com/company/brand/ |
-| 119 | DigitalOcean (`digitalocean`) | https://www.digitalocean.com/ (brand/trademark) |
-| 120 | Twilio (`twilio`) | https://www.twilio.com/brand |
+| # | Logo (slug) | Kit officiel probable | Statut V2 (lot 5, 24/11) |
+|---:|---|---|---|
+| 101 | Shopify (`shopify`) | https://www.shopify.com/brand-assets | ✓ lockup H (+inverse/mono), icon (+mono/inverse) — V/WM absents |
+| 102 | WordPress (`wordpress`) | https://wordpress.org/about/logos/ | absent (AI/PDF uniquement) |
+| 103 | Webflow (`webflow`) | https://webflow.com/ (brand) | absent (pages brand 404) |
+| 104 | Framer (`framer`) | https://www.framer.com/ (brand) | ✓ lockup H, icon (+inverse) — V/WM absents |
+| 105 | Adobe (`adobe`) | https://www.adobe.com/legal/permissions.html | absent (PDF uniquement) |
+| 106 | Adobe Photoshop (`adobe-photoshop`) | https://www.adobe.com/legal/permissions.html | ✓ icon — H/V/WM absents |
+| 107 | Blender (`blender`) | https://www.blender.org/about/logo/ | absent (seulement des planches multi-logos) |
+| 108 | Unity (`unity`) | https://unity.com/legal/branding-guidelines | ✓ icon (+dark) — H/V/WM absents |
+| 109 | Unreal Engine (`unrealengine`) | https://www.unrealengine.com/en-US/branding-guidelines | absent (403, aucun SVG vérifié) |
+| 110 | Godot (`godot`) | https://godotengine.org/ (brand/licence) | ✓ icon (+mono/dark), H (+dark), V (+dark) — WM absent |
+| 111 | Steam (`steam`) | https://partner.steamgames.com/ (brand Valve) | absent (icônes UI seulement) |
+| 112 | PlayStation (`playstation`) | https://www.playstation.com/ (brand Sony) | ✓ icon — H/V/WM absents |
+| 113 | Epic Games (`epicgames`) | https://www.epicgames.com/ (brand) | absent (403) |
+| 114 | Roblox (`roblox`) | https://www.roblox.com/ (brand) | absent (aucun SVG de marque) |
+| 115 | Debian (`debian`) | https://www.debian.org/logos/ | ✓ icon, V — H/WM absents |
+| 116 | Ansible (`ansible`) | https://www.ansible.com/ (brand Red Hat) | ✓ icon, wordmark-inverse — H/V/WM absents |
+| 117 | PyCharm (`pycharm`) | https://www.jetbrains.com/company/brand/ | ✓ icon, H — V/WM absents |
+| 118 | WebStorm (`webstorm`) | https://www.jetbrains.com/company/brand/ | ✓ icon, H — V/WM absents |
+| 119 | DigitalOcean (`digitalocean`) | https://www.digitalocean.com/ (brand/trademark) | ✓ lockup H (+inverse), V (+inverse) — icon/WM absents |
+| 120 | Twilio (`twilio`) | https://www.twilio.com/brand | absent (bibliothèque sous permissions) |
+
+> **Remplaçants traités (2026-11-24)** — les 20 slugs 101–120 ont désormais un dossier
+> `data/variants/` : 11 avec fichiers officiels (Shopify, Framer, Adobe Photoshop, Unity, Godot,
+> PlayStation, Debian, Ansible, PyCharm, WebStorm, DigitalOcean) et 9 `absent` documentés. Sources : domaine officiel de chaque marque, ZIP officiels extraits pour Shopify
+> et DigitalOcean, `resources.jetbrains.com` pour PyCharm/WebStorm. Blender reste `absent` :
+> le seul SVG publié est une planche multi-logos, et le découper reviendrait à recomposer.
 
 ---
 

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "WebStorm",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/WebStorm.svg",
+  "fileLabel": "WebStorm.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Lockup WebStorm officiel. Lien vers jetbrains.com et attribution obligatoires ; pas d'altération hors redimensionnement proportionnel.",
+  "termsQuote": "You may not alter the Logos in any way except for pixel dimensions, which must always be in the same proportions as the original image provided via the Website.",
+  "transformation": "none",
+  "sha256": "dcf37a1e794a3b12fe7b42dbb2389f7d35cc07ec753de3433631d55da620a43a",
+  "bytes": 10007,
+  "notes": "SVG officiel servi par resources.jetbrains.com."
+}

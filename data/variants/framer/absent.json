@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "framer",
+  "checked": [
+    {
+      "page": "https://www.framer.com/brand/",
+      "date": "2026-11-24",
+      "result": "La page brand fournit l'icône (noir/blanc) et le lockup horizontal ; pas de lockup vertical ni de wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône et lockup horizontal disponibles ; lockup vertical et wordmark absents."
+}

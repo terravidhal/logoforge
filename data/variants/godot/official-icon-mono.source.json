@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Godot Engine",
+  "origin": "official-site",
+  "page": "https://godotengine.org/press/",
+  "pageTitle": "Godot Engine — Press Kit",
+  "file": "https://godotengine.org/assets/press/icon_monochrome_light.svg",
+  "fileLabel": "Godot Engine icon — monochrome (light backgrounds)",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Icône Godot monochrome officielle pour fonds clairs ; CC BY 4.0, sans déformation.",
+  "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+  "transformation": "none",
+  "sha256": "3f412a38ea3ee3388f99657d0f5bc36a325e19f4679e9cc5263de3894e5c3290",
+  "bytes": 3176,
+  "notes": "SVG officiel du press kit Godot (icône monochrome, fond clair)."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ubuntu",
+  "checked": [
+    {
+      "page": "https://design.ubuntu.com/brand/ubuntu-logo/",
+      "date": "2026-11-24",
+      "result": "Assets proposés : lockup horizontal couleur (ubuntu-logo-2022.svg) et Circle of Friends blanc ; pas d'icône couleur seule, pas de lockup vertical ni de wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Lockup horizontal et icône blanche disponibles ; les autres versions canoniques ne sont pas publiées en SVG."
+}

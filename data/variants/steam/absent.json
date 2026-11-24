@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "steam",
+  "checked": [
+    {
+      "page": "https://partner.steamgames.com/",
+      "date": "2026-11-24",
+      "result": "Le site partner ne propose que des icônes d'interface (SVG) ; aucun logo de marque Steam en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG du logo Steam ; absent."
+}

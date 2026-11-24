@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "epicgames",
+  "checked": [
+    {
+      "page": "https://www.epicgames.com/",
+      "date": "2026-11-24",
+      "result": "Le site renvoie une erreur 403 depuis l'environnement ; aucun SVG public n'a pu être vérifié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel Epic Games accessible ; absent."
+}

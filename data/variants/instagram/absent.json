@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "instagram",
+  "checked": [
+    {
+      "page": "https://about.instagram.com/brand",
+      "date": "2026-11-24",
+      "result": "Le pack officiel IG_brand_asset_pack_2023.zip ne contient que les glyphes statiques (couleur, noir, blanc) en SVG ; aucun wordmark ni lockup SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Glyphes officiels disponibles ; les versions avec texte ne sont pas fournies en SVG."
+}

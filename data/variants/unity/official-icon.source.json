@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Unity",
+  "origin": "official-site",
+  "page": "https://unity.com/legal/trademarks",
+  "pageTitle": "Unity Trademarks",
+  "file": "https://unity.com/icon.svg",
+  "fileLabel": "Unity icon",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://unity.com/legal/trademarks",
+  "conditions": "Logo Unity, marque déposée de Unity Technologies. Attributions requises lors de l'usage ; ne pas modifier le logo.",
+  "termsQuote": "Unity, the Unity logo, and all related names, logos, product and service names, designs, and slogans are registered trademarks of Unity Technologies or its subsidiaries.",
+  "transformation": "none",
+  "sha256": "6db4294047b7654ce6885bfe4d7b31b4d0a3848fc7d72fef348b2dbf637373de",
+  "bytes": 645,
+  "notes": "Icône SVG officielle servie par unity.com."
+}

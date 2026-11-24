@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-inverse",
+  "brand": "DigitalOcean",
+  "origin": "official-site",
+  "page": "https://www.digitalocean.com/press/brand",
+  "pageTitle": "DigitalOcean — Brand",
+  "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+  "fileLabel": "DigitalOcean-Logos/Logos-RGB/Stacked/svg/logo-stacked-white-RGB.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.digitalocean.com/legal/trademark-usage-guidelines",
+  "conditions": "Lockup vertical DigitalOcean blanc officiel pour fonds sombres ; fichiers fournis uniquement, sans modification.",
+  "termsQuote": "Use the provided files only — no re-tracing, no re-coloring outside the approved variants, no rotation or effects, no proportion changes and reference the guidelines included for proper logo use.",
+  "transformation": "none",
+  "sha256": "6ecaf2c91226cc43eddbb9117fdba4539092d871ad0ca5cc25ff7babebd50c81",
+  "bytes": 5075,
+  "notes": "Extrait du ZIP officiel DO Logo Assets.zip, fichier RGB stacked blanc."
+}

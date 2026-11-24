@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Godot Engine",
+  "origin": "official-site",
+  "page": "https://godotengine.org/press/",
+  "pageTitle": "Godot Engine — Press Kit",
+  "file": "https://godotengine.org/assets/press/logo_large_color_light.svg",
+  "fileLabel": "Large horizontal logo — colored (light backgrounds)",
+  "retrieved": "2026-11-24",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Logos Godot sous Creative Commons Attribution 4.0 International ; utilisation pour représenter Godot uniquement, sans suggérer d'endossement, et sans déformer.",
+  "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+  "transformation": "none",
+  "sha256": "3971f2540498c2603e958d9bd897f56b30e89b68821ad4496ffc87632552f855",
+  "bytes": 12978,
+  "notes": "SVG officiel du press kit Godot (grand lockup horizontal, fond clair)."
+}

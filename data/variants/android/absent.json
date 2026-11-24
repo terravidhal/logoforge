@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "android",
+  "checked": [
+    {
+      "page": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+      "date": "2026-11-24",
+      "result": "Le kit ne publie que le robot Android (android-head_flat.svg, android-head_3D.svg). Le wordmark Android et les lockups sont expressément interdits sans accord écrit de Google.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Seule l'icône du robot est autorisée en SVG ; wordmark et lockups ne sont pas publiés."
+}

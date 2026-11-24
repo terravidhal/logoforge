@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "debian",
+  "checked": [
+    {
+      "page": "https://www.debian.org/logos/",
+      "date": "2026-11-24",
+      "result": "La page fournit le swirl Open Use avec et sans libellé (SVG) ; pas de lockup horizontal ni de wordmark seul.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-wordmark"
+  ],
+  "conclusion": "Icône et lockup vertical disponibles ; lockup horizontal et wordmark absents."
+}

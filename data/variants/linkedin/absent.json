@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "linkedin",
+  "checked": [
+    {
+      "page": "https://brand.linkedin.com/downloads",
+      "date": "2026-11-24",
+      "result": "Les archives officielles linkedin-logo.zip et in-logo.zip ont été inspectées : elles ne contiennent aucun fichier SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "LinkedIn ne publie pas ses logos en SVG dans ses archives officielles ; absent."
+}

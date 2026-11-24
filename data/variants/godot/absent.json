@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "godot",
+  "checked": [
+    {
+      "page": "https://godotengine.org/press/",
+      "date": "2026-11-24",
+      "result": "Le press kit fournit les lockups horizontal et vertical et les icônes ; aucun fichier wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Icône et lockups disponibles ; wordmark seul absent."
+}

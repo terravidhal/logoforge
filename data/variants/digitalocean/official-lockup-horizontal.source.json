@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "DigitalOcean",
+  "origin": "official-site",
+  "page": "https://www.digitalocean.com/press/brand",
+  "pageTitle": "DigitalOcean — Brand",
+  "file": "https://web-platforms.sfo2.cdn.digitaloceanspaces.com/DO%20Logo%20Assets.zip",
+  "fileLabel": "DigitalOcean-Logos/Logos-RGB/Horizontal/svg/logo-horizontal-black-RGB.svg",
+  "retrieved": "2026-11-24",
+  "license": "trademark",
+  "licenseUrl": "https://www.digitalocean.com/legal/trademark-usage-guidelines",
+  "conditions": "Logo DigitalOcean officiel (icône + wordmark). Utiliser uniquement les fichiers fournis, sans re-tracé, recoloration hors variantes approuvées, rotation, effet ni changement de proportions.",
+  "termsQuote": "Use the provided files only — no re-tracing, no re-coloring outside the approved variants, no rotation or effects, no proportion changes and reference the guidelines included for proper logo use.",
+  "transformation": "none",
+  "sha256": "f46c7f2bd019a4cf4d35635fa1dca94ff27b3ce10f1cc6090b63ae80c495c955",
+  "bytes": 4513,
+  "notes": "Extrait du ZIP officiel DO Logo Assets.zip (275 Ko) téléchargé depuis digitalocean.com/press/brand ; fichier RGB horizontal noir."
+}
