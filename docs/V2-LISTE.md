@@ -223,6 +223,14 @@ si le kit les propose.
 > sans SVG) et Visa (SVG derrière formulaire). Chaque dossier a ses `source.json`/`absent.json` ;
 > 50 fichiers SVG ont été ajoutés, rendus en PNG via Playwright (218/218 rendus officiels OK).
 
+> **Vérification du 24/11/2026 (reprise)** — Contrôle sur disque de `data/variants/` :
+> **100/100 slugs du top 100 ont un dossier**, dont **82 avec au moins un SVG officiel** et
+> **18 avec seulement un `absent.json`** (Apple, AWS, Google Gemini, JavaScript, Meta, Microsoft,
+> MySQL, Java, pnpm, Terraform, Linux, iOS, Netflix, YouTube, Facebook, X, LinkedIn, Visa).
+> Les 20 remplaçants (101–120) ont aussi tous un dossier (11 avec fichiers, 9 `absent`).
+> Il n'y a donc **aucun logo sans dossier** : la mention « 56 logos sans dossier » du rapport
+> initial est périmée. Aucun nouveau fichier n'a été inventé ; les `absent` restent la règle.
+
 ---
 
 ## 12. Remplaçants (101–120)
