@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "o2switch",
+  "checked": [
+    {
+      "page": "https://www.o2switch.fr/",
+      "result": "Le site officiel ne publie pas de logo de marque SVG ; les SVG servis sont des illustrations et icônes d'interface.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo de marque SVG publié sur le site officiel."
+}

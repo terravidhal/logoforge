@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Raycast",
+  "origin": "official-site",
+  "page": "https://www.raycast.com/press",
+  "pageTitle": "Raycast Press & Media Kit",
+  "file": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-wordmark-light.svg",
+  "fileLabel": "raycast-wordmark-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.raycast.com/press",
+  "conditions": "Wordmark Raycast du press kit officiel ; version light pour fond clair.",
+  "termsQuote": "Use the wordmark when the Raycast name should appear alongside the logo.",
+  "transformation": "none",
+  "sha256": "41b14a91d49aaa96c80b5cc122f26988719b8684a1923dd9e901e3e224c758e7",
+  "bytes": 3417,
+  "notes": "Wordmark Raycast light (fond clair)."
+}

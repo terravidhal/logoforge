@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Codeberg",
+  "origin": "official-site",
+  "page": "https://codeberg.org/Codeberg/Design",
+  "pageTitle": "Codeberg/Design — serve design as-is",
+  "file": "https://codeberg.org/Codeberg/Design/raw/branch/main/logo/horizontal/svg/codeberg-logo_horizontal_white.svg",
+  "fileLabel": "https://codeberg.org/Codeberg/Design/raw/branch/main/logo/horizontal/svg/codeberg-logo_horizontal_white.svg",
+  "retrieved": "2026-12-02",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://codeberg.org/Codeberg/Design/src/branch/main/LICENSE",
+  "conditions": "Ressources de design Codeberg publiées sous CC0 ; la charte demande de ne pas déformer, teinter ou mal placer le logo.",
+  "termsQuote": "To the extent possible under law, the contributors of this repository waived all copyright and related or neighboring rights to the Codeberg design resources in this repository unless otherwise noted, according to the Creative Commons CC0 license.",
+  "transformation": "none",
+  "sha256": "6a10b91be593304d7d06ae348c9475bc453c98265179352c312205964621a39d",
+  "bytes": 9501,
+  "notes": "Lockup horizontal blanc officiel (kit Design)."
+}

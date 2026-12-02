@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Raycast",
+  "origin": "official-site",
+  "page": "https://www.raycast.com/press",
+  "pageTitle": "Raycast Press & Media Kit",
+  "file": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-logo-dark.svg",
+  "fileLabel": "raycast-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.raycast.com/press",
+  "conditions": "Logos Raycast du press kit officiel ; le logo dark est réservé aux fonds sombres.",
+  "termsQuote": "The dark logo is used exclusively on dark backgrounds, and the light logo is used exclusively on light backgrounds.",
+  "transformation": "none",
+  "sha256": "4c2d5420937bf52a2e1013cc2fa3ecf7b5bd84d7d66dae8dbbc6d70a721f385b",
+  "bytes": 936,
+  "notes": "Icône Raycast dark (fond sombre)."
+}

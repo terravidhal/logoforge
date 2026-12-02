@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mercurial",
+  "origin": "official-site",
+  "page": "https://www.mercurial-scm.org/",
+  "pageTitle": "Mercurial SCM",
+  "file": "https://www.mercurial-scm.org/_static/logo-droplets.svg",
+  "fileLabel": "logo-droplets.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.mercurial-scm.org/",
+  "conditions": "Logo Mercurial publié par le site officiel ; ne pas modifier.",
+  "termsQuote": "Mercurial SCM",
+  "transformation": "none",
+  "sha256": "0421e79499495f5868c34ab4e055653eba4f2a90e37c58db814d54fd25327681",
+  "bytes": 4511,
+  "notes": "Icône « droplets » officielle Mercurial."
+}

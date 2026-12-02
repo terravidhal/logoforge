@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "StopLight",
+  "origin": "official-site",
+  "page": "https://stoplight.io/",
+  "pageTitle": "OpenAPI Design & Documentation Management Tool | Stoplight",
+  "file": "https://cdn.prod.website-files.com/6320e912264435aca2ab0351/63d99315deb7896ae663ecd7_Stoplight%20Logo.svg",
+  "fileLabel": "Stoplight Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://stoplight.io/",
+  "conditions": "Logo Stoplight publié par le site officiel ; ne pas modifier.",
+  "termsQuote": "OpenAPI Design & Documentation Management Tool | Stoplight",
+  "transformation": "none",
+  "sha256": "befb63b8e8f4713c706f44528d6d1827b3fc865ad424c573a29308bb5e992a84",
+  "bytes": 4575,
+  "notes": "Icône Stoplight officielle (55×70)."
+}

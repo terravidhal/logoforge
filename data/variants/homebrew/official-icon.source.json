@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Homebrew",
+  "origin": "official-site",
+  "page": "https://brew.sh",
+  "pageTitle": "Homebrew: The Package Manager for Everywhere",
+  "file": "https://brew.sh/assets/img/homebrew.svg",
+  "fileLabel": "homebrew.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://brew.sh",
+  "conditions": "Logo Homebrew publié par le site officiel ; ne pas modifier.",
+  "termsQuote": "The Package Manager for Everywhere.",
+  "transformation": "none",
+  "sha256": "bba1a571d233ebbbf1f27bb282b5f1146d3d2a347f17d8b8f6ce189d0f671449",
+  "bytes": 2952,
+  "notes": "Icône officielle Homebrew (chope)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Bitbucket",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos/",
+  "pageTitle": "Logos - Atlassian Design",
+  "file": "https://atlassian.design/assets/0bd40ac0c75d/logos/bitbucket_app.zip#Bitbucket/SVG/Bitbucket_logo_center_light.svg",
+  "fileLabel": "Bitbucket/SVG/Bitbucket_logo_center_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://atlassian.design/foundations/logos/",
+  "conditions": "Logos Bitbucket officiels extraits des kits Atlassian Design ; usage conforme aux règles de marque Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "f0d12b0f147294de3fa37776e893076b9b7559e54502e1323c0f5636021ddc3e",
+  "bytes": 4152,
+  "notes": "Lockup centré/vertical officiel pour fond clair."
+}

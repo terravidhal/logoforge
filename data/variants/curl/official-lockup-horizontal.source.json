@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "curl",
+  "origin": "official-site",
+  "page": "https://curl.se/logo/",
+  "pageTitle": "curl logo",
+  "file": "https://curl.se/logo/curl-logo.svg",
+  "fileLabel": "curl-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://curl.se/logo/",
+  "conditions": "Logo officiel curl publié par curl.se ; ne pas modifier.",
+  "termsQuote": "Official logo This is the official curl logo.",
+  "transformation": "none",
+  "sha256": "8390c0110984566c127c85546411cb38b9cefc614afc682ac54a9e2331ca3e43",
+  "bytes": 1444,
+  "notes": "Lockup horizontal officiel curl."
+}

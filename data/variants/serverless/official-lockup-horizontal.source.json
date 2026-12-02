@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Serverless",
+  "origin": "official-site",
+  "page": "https://www.serverless.com/",
+  "pageTitle": "Serverless Framework",
+  "file": "https://assets.serverless-extras.com/website/images/7233ec43-93ef-4fa1-8c5a-b6afb1d6714d.svg",
+  "fileLabel": "7233ec43-93ef-4fa1-8c5a-b6afb1d6714d.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.serverless.com/",
+  "conditions": "Marque Serverless Framework ; visuel officiel du site, ne pas modifier.",
+  "termsQuote": "Serverless Framework - Build Serverless Applications on AWS",
+  "transformation": "none",
+  "sha256": "34ea606b7b72770db1d6f9aa604a52dec6c5718f3506227805b36b889f547d28",
+  "bytes": 12326,
+  "notes": "Lockup horizontal « logo-framework-dark » (encre foncée, fond clair)."
+}

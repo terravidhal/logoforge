@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "curl",
+  "origin": "official-site",
+  "page": "https://curl.se/logo/",
+  "pageTitle": "curl logo",
+  "file": "https://curl.se/logo/curl-white-symbol.svg",
+  "fileLabel": "curl-white-symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://curl.se/logo/",
+  "conditions": "Logo officiel curl publié par curl.se ; ne pas modifier.",
+  "termsQuote": "Official logo This is the official curl logo.",
+  "transformation": "none",
+  "sha256": "27426a35cddc564f4843b096da6757c69874e1de551ff0fa3f15e92b050994b1",
+  "bytes": 473,
+  "notes": "Symbole curl blanc officiel pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Codeberg",
+  "origin": "official-site",
+  "page": "https://codeberg.org/Codeberg/Design",
+  "pageTitle": "Codeberg/Design — serve design as-is",
+  "file": "https://codeberg.org/Codeberg/Design/raw/branch/main/logo/vertical/svg/codeberg-logo_vertical_blue.svg",
+  "fileLabel": "https://codeberg.org/Codeberg/Design/raw/branch/main/logo/vertical/svg/codeberg-logo_vertical_blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://codeberg.org/Codeberg/Design/src/branch/main/LICENSE",
+  "conditions": "Ressources de design Codeberg publiées sous CC0 ; la charte demande de ne pas déformer, teinter ou mal placer le logo.",
+  "termsQuote": "To the extent possible under law, the contributors of this repository waived all copyright and related or neighboring rights to the Codeberg design resources in this repository unless otherwise noted, according to the Creative Commons CC0 license.",
+  "transformation": "none",
+  "sha256": "c4bc197a0ffbd8f6d77ee84d78d5d9ad4fbaf19b1b836b2faee2d3cfe0f0415e",
+  "bytes": 10416,
+  "notes": "Lockup vertical bleu officiel (kit Design)."
+}

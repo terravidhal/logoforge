@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "SST",
+  "origin": "official-site",
+  "page": "https://sst.dev",
+  "pageTitle": "SST",
+  "file": "https://sst.dev/_astro/logo-light.BYAt7w5s.svg",
+  "fileLabel": "logo-light.BYAt7w5s.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/sst/sst/blob/master/LICENSE",
+  "conditions": "Logo SST servi par sst.dev ; le code du projet est sous MIT, le logo reste une marque de SST.",
+  "termsQuote": "MIT License Copyright (c) 2024 SST",
+  "transformation": "none",
+  "sha256": "3f0f41155e9377df469f924c8d41b3460f80f6c80187d66cf24771e74439dc93",
+  "bytes": 9168,
+  "notes": "Lockup horizontal encre foncée (#303055) pour fond clair."
+}

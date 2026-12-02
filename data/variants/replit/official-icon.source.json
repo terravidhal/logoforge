@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Replit",
+  "origin": "official-site",
+  "page": "https://replit.com/brand",
+  "pageTitle": "Replit Brand Guidelines, Logos & Assets | Replit",
+  "file": "https://replit-brand.replit.app/api/static/brand-assets/logos/svg/replit-symbol.svg",
+  "fileLabel": "replit-symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://replit.com/brand",
+  "conditions": "Logos Replit publiés par la page Brand officielle ; ne pas modifier.",
+  "termsQuote": "The Replit logo signals a shift from code to natural conversation.",
+  "transformation": "none",
+  "sha256": "161fa3c69fdaae7a019d286af72c1cbb04fd54bd3301799583db2384e1d1813e",
+  "bytes": 2209,
+  "notes": "Symbole Replit officiel."
+}

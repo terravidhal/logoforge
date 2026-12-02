@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "contabo",
+  "checked": [
+    {
+      "page": "https://www.contabo.com/",
+      "result": "HTTP 403 (protection du site) ; aucun fichier SVG accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://contabo.com/en/company/",
+      "result": "HTTP 403 (protection du site) ; aucune page presse ou brand avec SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : site bloqué (403), aucun fichier officiel récupérable."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Glitch",
+  "origin": "official-site",
+  "page": "https://glitch.com/",
+  "pageTitle": "Glitch Blog",
+  "file": "https://glitch.com/",
+  "fileLabel": "inline <svg> from glitch.com",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://glitch.com/",
+  "conditions": "Wordmark Glitch publié inline sur le site officiel ; extraction à l'identique sans redessin.",
+  "termsQuote": "The official blog for glitch.com",
+  "transformation": "symbol-extraction",
+  "sha256": "13968bfdd97ad969a9e4d728c31b354b5d6fcd097eaa0d713cba6acdadd203c6",
+  "bytes": 9224,
+  "notes": "SVG inline officiel extrait tel quel de glitch.com (wordmark monochrome)."
+}

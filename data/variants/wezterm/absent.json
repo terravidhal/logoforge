@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "wezterm",
+  "checked": [
+    {
+      "page": "https://github.com/wez/wezterm",
+      "result": "Le dépôt officiel ne contient qu'une icône SVG ; aucun lockup ni wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : une icône officielle seulement."
+}

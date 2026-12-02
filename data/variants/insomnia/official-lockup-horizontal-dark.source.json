@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Insomnia",
+  "origin": "official-site",
+  "page": "https://insomnia.rest/",
+  "pageTitle": "The Collaborative API Development Platform - Insomnia",
+  "file": "https://insomnia.rest/images/insomnia-logo.svg",
+  "fileLabel": "insomnia-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://insomnia.rest/",
+  "conditions": "Logo Insomnia publié par le site officiel ; ne pas modifier.",
+  "termsQuote": "Leading Open Source API Development Platform for HTTP, REST, GraphQL, gRPC, SOAP, and WebSockets",
+  "transformation": "none",
+  "sha256": "22223023325eb43327fe8fbe09c741a46fb242a9c5d6d1f19209b9553216b7c4",
+  "bytes": 4373,
+  "notes": "Lockup horizontal pour fond sombre."
+}

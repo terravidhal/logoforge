@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "OpenAPI",
+  "origin": "official-github",
+  "page": "https://github.com/OAI/OpenAPI-Style-Guide",
+  "pageTitle": "OAI/OpenAPI-Style-Guide — OpenAPI Initiative graphics",
+  "file": "https://raw.githubusercontent.com/OAI/OpenAPI-Style-Guide/master/graphics/vector/OpenAPI_Logo_White.svg",
+  "fileLabel": "graphics/vector/OpenAPI_Logo_White.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/OAI/OpenAPI-Style-Guide/blob/main/LICENSE",
+  "conditions": "Fichiers SVG du dépôt officiel OAI/OpenAPI-Style-Guide, sous licence Apache-2.0 ; le logo OpenAPI Initiative reste une marque de l'OAI.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "74ffe07c13e885a234c390d39c0c2edfa7aa9575d3f21f4c3e9a1bf004f5c84e",
+  "bytes": 14971,
+  "notes": "Lockup horizontal blanc officiel pour fond sombre."
+}

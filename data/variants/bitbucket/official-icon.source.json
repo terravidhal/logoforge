@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bitbucket",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos/",
+  "pageTitle": "Logos - Atlassian Design",
+  "file": "https://atlassian.design/assets/0bd40ac0c75d/logos/bitbucket_app.zip#Bitbucket/SVG/Bitbucket_icon.svg",
+  "fileLabel": "Bitbucket/SVG/Bitbucket_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://atlassian.design/foundations/logos/",
+  "conditions": "Logos Bitbucket officiels extraits des kits Atlassian Design ; usage conforme aux règles de marque Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "601f47304b4fc5348b50346cd8c66c4fa94ddf833a131913925bb6a8f3b38b60",
+  "bytes": 892,
+  "notes": "Icône officielle Bitbucket extraite du kit Atlassian Design."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Fly",
+  "origin": "official-site",
+  "page": "https://docs.fly.io/about/brand",
+  "pageTitle": "Using Our Brand - Fly.io",
+  "file": "https://docs.fly.io/images/brand/brandmark.svg",
+  "fileLabel": "brandmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://fly.io/docs/about/brand/",
+  "conditions": "Logos Fly.io publiés pour usage sous accord de marque ; ne pas modifier.",
+  "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+  "transformation": "none",
+  "sha256": "2537036348d617f5b81c564f35276a85321d80ccd7d169acb7ea041fd260a674",
+  "bytes": 6647,
+  "notes": "Brandmark couleur officiel."
+}

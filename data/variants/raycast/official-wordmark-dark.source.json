@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Raycast",
+  "origin": "official-site",
+  "page": "https://www.raycast.com/press",
+  "pageTitle": "Raycast Press & Media Kit",
+  "file": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-wordmark-dark.svg",
+  "fileLabel": "raycast-wordmark-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.raycast.com/press",
+  "conditions": "Wordmark Raycast du press kit officiel ; version dark pour fond sombre.",
+  "termsQuote": "Use the wordmark when the Raycast name should appear alongside the logo.",
+  "transformation": "none",
+  "sha256": "9cde1177a84e58e066d3dc232d84eff58c9c42719248bba7e736c6e225d3e916",
+  "bytes": 3400,
+  "notes": "Wordmark Raycast dark (fond sombre)."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nvm",
+  "checked": [
+    {
+      "page": "https://github.com/nvm-sh/nvm",
+      "result": "Le dépôt officiel ne contient aucun SVG de logo ; nvm.sh renvoie au README GitHub.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo de marque SVG officiel."
+}

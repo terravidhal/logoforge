@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Warp",
+  "origin": "official-site",
+  "page": "https://www.warp.dev/brand",
+  "pageTitle": "Warp design system",
+  "file": "https://www.warp.dev/img/logos/warp-pixel-icon.svg",
+  "fileLabel": "warp-pixel-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.warp.dev/",
+  "conditions": "Icône Warp publiée par le site officiel ; ne pas modifier.",
+  "termsQuote": "Build your software factory on Warp: factories as code, any model or harness, with evals, benchmarks, and self-improvement built in.",
+  "transformation": "none",
+  "sha256": "cbf3e7d8bffb3133e323e09f85906e6be4ccda285b490ab366d174c7ce291848",
+  "bytes": 4443,
+  "notes": "Icône pixel officielle Warp."
+}

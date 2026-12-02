@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Ghostty",
+  "origin": "official-site",
+  "page": "https://ghostty.org/",
+  "pageTitle": "Ghostty",
+  "file": "https://ghostty.org/_next/static/media/ghostty-wordmark.815bf882.svg",
+  "fileLabel": "ghostty-wordmark.815bf882.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ghostty.org/",
+  "conditions": "Wordmark Ghostty publié par le site officiel ; ne pas modifier.",
+  "termsQuote": "Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+  "transformation": "none",
+  "sha256": "3c64acffbba67cea3e4698c44834ff3fe15369078c46471395ced702bbbf418f",
+  "bytes": 5180,
+  "notes": "Wordmark officiel Ghostty ; aucune icône SVG publiée."
+}

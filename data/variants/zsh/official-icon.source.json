@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "zsh",
+  "origin": "official-site",
+  "page": "https://www.zsh.org/",
+  "pageTitle": "Zsh",
+  "file": "https://www.zsh.org/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.zsh.org/",
+  "conditions": "Favicon/logo zsh publié par le site officiel ; ne pas modifier.",
+  "termsQuote": "Zsh",
+  "transformation": "none",
+  "sha256": "9282718e8c1b781466d466bd81bb6e57bb1a5fcc362e7ba813d9b114d3df6add",
+  "bytes": 676,
+  "notes": "Icône officielle zsh servie comme favicon SVG ; aucune page brand dédiée."
+}

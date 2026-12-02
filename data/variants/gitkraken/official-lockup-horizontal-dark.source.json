@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "GitKraken",
+  "origin": "official-site",
+  "page": "https://www.gitkraken.com/media/press-releases",
+  "pageTitle": "GitKraken Press | See Press Releases for GitKraken",
+  "file": "https://www.gitkraken.com/wp-content/uploads/2025/09/gitkraken.zip#gitkraken/SVG/gitkraken-standard-logo.svg",
+  "fileLabel": "gitkraken/SVG/gitkraken-standard-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.gitkraken.com/media/press-releases",
+  "conditions": "Logos GitKraken extraits du kit presse officiel ; ne pas modifier.",
+  "termsQuote": "View GitKraken press releases for big announcements related to the company and our legendary Git tools",
+  "transformation": "none",
+  "sha256": "ed13392c709ea6b6adb7d97e12ce46af02bdf223b17d0847ea1d1ffa1ce91f5e",
+  "bytes": 9366,
+  "notes": "Lockup horizontal GitKraken blanc officiel pour fond sombre."
+}

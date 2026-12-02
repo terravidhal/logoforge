@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "curl",
+  "origin": "official-site",
+  "page": "https://curl.se/logo/",
+  "pageTitle": "curl logo",
+  "file": "https://curl.se/logo/curl-symbol.svg",
+  "fileLabel": "curl-symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://curl.se/logo/",
+  "conditions": "Logo officiel curl publié par curl.se ; ne pas modifier.",
+  "termsQuote": "Official logo This is the official curl logo.",
+  "transformation": "none",
+  "sha256": "e1686432a1d35991f4a48b8a4ccaaa9d5a009c9ad116b2accd4e0e5b0389d417",
+  "bytes": 509,
+  "notes": "Symbole curl officiel (encre #093754)."
+}

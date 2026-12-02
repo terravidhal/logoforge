@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "codeberg",
+  "checked": [
+    {
+      "page": "https://codeberg.org/Codeberg/Design",
+      "result": "Le kit officiel contient icône, lockups horizontal et vertical en bleu/blanc ; aucun wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône et lockups officiels ; wordmark absent."
+}

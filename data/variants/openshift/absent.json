@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "openshift",
+  "checked": [
+    {
+      "page": "https://www.openshift.com/",
+      "result": "La page officielle propose des lockups produit Red Hat (Container Platform, Kubernetes Engine, Virtualization) mais pas de marque OpenShift seule, ni de lockup vertical ou wordmark isolé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://www.redhat.com/en/about/brand/standards/product-logos",
+      "result": "La charte produit Red Hat décrit les règles et renvoie au portail de marque Adobe ; aucun fichier OpenShift unitaire supplémentaire n'y est téléchargeable directement.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : seul le lockup produit horizontal OpenShift est publiquement téléchargeable ; le reste est absent ou derrière le portail de marque."
+}

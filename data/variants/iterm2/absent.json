@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "iterm2",
+  "checked": [
+    {
+      "page": "https://iterm2.com/",
+      "result": "La page officielle n'expose qu'un logo JPG raster ; le dépôt gnachman/iTerm2 ne contient pas de SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo de marque SVG officiel."
+}

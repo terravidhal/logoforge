@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "gitkraken",
+  "checked": [
+    {
+      "page": "https://www.gitkraken.com/media/press-releases",
+      "result": "Le kit presse officiel publie icônes et lockup horizontal (monochrome/blanc) ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône et lockup horizontal officiels ; vertical et wordmark absents."
+}

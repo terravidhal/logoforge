@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "OpenShift",
+  "origin": "official-site",
+  "page": "https://www.openshift.com/",
+  "pageTitle": "Red Hat OpenShift",
+  "file": "https://www.redhat.com/rhdc/managed-files/Logo-Red_Hat-OpenShift_Container_Platform-A-Standard-RGB_0.svg",
+  "fileLabel": "Logo-Red_Hat-OpenShift_Container_Platform-A-Standard-RGB_0.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.redhat.com/en/about/brand/standards/product-logos",
+  "conditions": "Logo produit Red Hat OpenShift publié par Red Hat ; suivre les règles de la charte produit Red Hat, ne pas modifier le lockup.",
+  "termsQuote": "Use these guidelines for details on how and when to incorporate Red Hat product logos into messaging and visuals.",
+  "transformation": "none",
+  "sha256": "80c671afeffb04c774ed65d368cebbc2879cf888095f02bf86af1637e6f9e345",
+  "bytes": 16599,
+  "notes": "Lockup horizontal Red Hat + OpenShift Container Platform servi par redhat.com depuis la page officielle openshift.com."
+}

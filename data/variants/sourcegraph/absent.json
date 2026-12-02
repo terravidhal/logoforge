@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sourcegraph",
+  "checked": [
+    {
+      "page": "https://github.com/sourcegraph/handbook/tree/main/content/departments/product/design/brand_guidelines/logo",
+      "result": "Les versions officielles comprennent logomarks, wordmark et lockups horizontaux ; aucun lockup vertical.",
+      "covers": [
+        "official-lockup-vertical"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône, wordmark et lockups horizontaux officiels ; vertical absent."
+}

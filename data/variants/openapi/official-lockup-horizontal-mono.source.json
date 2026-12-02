@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "OpenAPI",
+  "origin": "official-github",
+  "page": "https://github.com/OAI/OpenAPI-Style-Guide",
+  "pageTitle": "OAI/OpenAPI-Style-Guide — OpenAPI Initiative graphics",
+  "file": "https://raw.githubusercontent.com/OAI/OpenAPI-Style-Guide/master/graphics/vector/OpenAPI_Logo_Black.svg",
+  "fileLabel": "graphics/vector/OpenAPI_Logo_Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/OAI/OpenAPI-Style-Guide/blob/main/LICENSE",
+  "conditions": "Fichiers SVG du dépôt officiel OAI/OpenAPI-Style-Guide, sous licence Apache-2.0 ; le logo OpenAPI Initiative reste une marque de l'OAI.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "7eb34aff851c9ed25dca694c3469d0c05572a628fb9b4dcff28598276813a8b3",
+  "bytes": 15098,
+  "notes": "Lockup horizontal noir officiel."
+}

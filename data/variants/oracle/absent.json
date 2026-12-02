@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "oracle",
+  "checked": [
+    {
+      "page": "https://www.oracle.com/news/resources/",
+      "result": "La page média officielle ne propose qu'un ZIP contenant un PNG (« Oracle logo.png »), pas de SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://www.oracle.com/legal/logos/",
+      "result": "Les logos Oracle sont réservés aux programmes sous licence ; la page renvoie à un PDF de charte et au portail de marque nécessitant un compte Oracle, sans SVG public.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG public ; le ZIP média ne contient qu'un PNG."
+}

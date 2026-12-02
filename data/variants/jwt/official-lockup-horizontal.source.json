@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "JWT",
+  "origin": "official-site",
+  "page": "https://jwt.io/",
+  "pageTitle": "JSON Web Tokens - jwt.io",
+  "file": "https://jwt.io/",
+  "fileLabel": "inline <svg> from jwt.io",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://jwt.io/",
+  "conditions": "Logo JWT publié inline par jwt.io ; extraction à l'identique sans redessin.",
+  "termsQuote": "JSON Web Tokens - jwt.io",
+  "transformation": "symbol-extraction",
+  "sha256": "dbc940aa9074d7ebb567ed954fe5eba9bdc3063cc4effaece755cdbe012c3926",
+  "bytes": 5531,
+  "notes": "SVG inline officiel extrait tel quel de la page jwt.io (titre « Right-click or long-press for logo options »)."
+}

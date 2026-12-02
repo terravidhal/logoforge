@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "codesandbox",
+  "checked": [
+    {
+      "page": "https://github.com/codesandbox/codesandbox-client",
+      "result": "Le dépôt officiel publie une icône SVG ; le reste du kit est raster et aucune version wordmark/lockup SVG n'a été trouvée.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : une icône officielle seulement."
+}

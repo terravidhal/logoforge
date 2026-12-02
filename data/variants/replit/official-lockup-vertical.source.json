@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Replit",
+  "origin": "official-site",
+  "page": "https://replit.com/brand",
+  "pageTitle": "Replit Brand Guidelines, Logos & Assets | Replit",
+  "file": "https://replit-brand.replit.app/api/static/brand-assets/logos/svg/replit-stacked.svg",
+  "fileLabel": "replit-stacked.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://replit.com/brand",
+  "conditions": "Logos Replit publiés par la page Brand officielle ; ne pas modifier.",
+  "termsQuote": "The Replit logo signals a shift from code to natural conversation.",
+  "transformation": "none",
+  "sha256": "cf4508759023656726ea1842b166cfea2e94bbce3cd1e7093eb5b0720c657b8e",
+  "bytes": 7550,
+  "notes": "Lockup vertical (stacked) Replit officiel."
+}

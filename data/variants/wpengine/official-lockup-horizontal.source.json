@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "wpengine",
+  "origin": "official-site",
+  "page": "https://wpengine.com/brand-assets/",
+  "pageTitle": "Brand Guidelines & Assets | WP Engine",
+  "file": "https://wpengine.com/wp-content/uploads/2026/02/WPEngine-Brand-Logos.zip#WPEngine Logos/Horizontal (Primary)/svg/WPEngine-Logo-Horizontal-Navy.svg",
+  "fileLabel": "WPEngine Logos/Horizontal (Primary)/svg/WPEngine-Logo-Horizontal-Navy.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wpengine.com/brand-assets/",
+  "conditions": "Logos officiels WP Engine extraits du ZIP de la page Brand Assets ; ne pas modifier.",
+  "termsQuote": "Access WP Engine's brand style guide, including logo files, color palette, visual identity and voice guidelines.",
+  "transformation": "none",
+  "sha256": "33fbf8667438326d77e9a2c9112acbc182464c1e032fc5c3ccf9c3bce7b67f33",
+  "bytes": 12607,
+  "notes": "Lockup horizontal Navy officiel extrait du ZIP."
+}

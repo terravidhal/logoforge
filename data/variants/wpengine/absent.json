@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "wpengine",
+  "checked": [
+    {
+      "page": "https://wpengine.com/brand-assets/",
+      "result": "La page officielle fournit un ZIP avec logomark, lockups horizontaux et verticaux ; aucun wordmark séparé.",
+      "covers": [
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône, lockups horizontal et vertical (couleur/blanc) ; wordmark seul absent."
+}

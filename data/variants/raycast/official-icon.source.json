@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Raycast",
+  "origin": "official-site",
+  "page": "https://www.raycast.com/press",
+  "pageTitle": "Raycast Press & Media Kit",
+  "file": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-logo-light.svg",
+  "fileLabel": "raycast-logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.raycast.com/press",
+  "conditions": "Logos Raycast du press kit officiel ; le logo light est réservé aux fonds clairs.",
+  "termsQuote": "Use the logo whenever you're referring to Raycast.",
+  "transformation": "none",
+  "sha256": "f99ceade9d6166e8c37bf134a5cf09aaa41aa6d7aad8bae8f03414efdbe17290",
+  "bytes": 980,
+  "notes": "Icône Raycast light (fond clair)."
+}

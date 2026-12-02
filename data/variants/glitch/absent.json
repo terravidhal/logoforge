@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "glitch",
+  "checked": [
+    {
+      "page": "https://glitch.com/",
+      "result": "Le site officiel ne publie que ce SVG de wordmark (pinned tab) et des favicons raster ; pas d'icône ni de lockup.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : un wordmark officiel seulement."
+}

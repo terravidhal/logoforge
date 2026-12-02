@@ -258,3 +258,132 @@ Canoniques : **icon** = icône seule, **lockup-horizontal**, **lockup-vertical**
 | 113 | `keycdn` | KeyCDN | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | www.keycdn.com |
 | 114 | `alibaba-cloud` | Alibaba Cloud | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.alibabacloud.com |
 
+## Lot 3 (#115–171) — IBM à JWT
+
+> Vérifications du 2026-12-02. Même règle de provenance : uniquement des fichiers publiés
+> sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP officiels ouverts ;
+> SVG inline officiels extraits sans redessin. Aucun PDF de guidelines n'a été découpé.
+
+### Bilan
+
+- **57 logos** traités, **43 marques** avec au moins un fichier officiel, **14 marques** sans
+  aucune version (documentées dans `absent.json`).
+- **102 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/variants/` : **187 → 230** marques avec ≥ 1 version officielle,
+  **464 → 566** fichiers officiels.
+- Les variantes de ton (`-dark`, `-mono`, `-inverse`) restent des extras et ne comptent pas
+  comme canoniques manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 115 | `ibm` | IBM | 1 | WM | icon, H, V | ibm.com/design/language (8-bar) |
+| 116 | `oracle` | Oracle | 0 | — | icon, H, V, WM | oracle.com/news/resources + oracle.com/legal/logos |
+| 117 | `openshift` | OpenShift | 1 | H | icon, V, WM | openshift.com + redhat.com (lockup produit) |
+| 118 | `openstack` | openstack | 3 | icon, H, V | WM | openstack.org/brand + openinfra.dev/brand/logos |
+| 119 | `vmware` | VMware | 0 | — | icon, H, V, WM | vmware.com + PDF guidelines Broadcom |
+| 120 | `serverless` | Serverless | 2 | icon, H | V, WM | serverless.com (assets officiels) |
+| 121 | `sst` | SST | 2 | H, H-dark | icon, V, WM | sst.dev |
+| 122 | `surge` | Surge | 1 | icon | H, V, WM | surge.sh |
+| 123 | `caddy` | Caddy | 2 | H, H-dark | icon, V, WM | caddyserver.com |
+| 124 | `appwrite` | appwrite | 3 | icon, WM, WM-dark | H, V | appwrite.io/assets |
+| 125 | `godaddy` | GoDaddy | 2 | WM, WM-dark | icon, H, V | aboutus.godaddy.net (media resources) |
+| 126 | `namecheap` | Namecheap | 0 | — | icon, H, V, WM | namecheap.com/brand-assets (403) |
+| 127 | `hostinger` | Hostinger | 0 | — | icon, H, V, WM | hostinger.com/brand-guidelines + affiliates/assets |
+| 128 | `hostgator` | HostGator | 0 | — | icon, H, V, WM | hostgator.com/brand-assets (403) |
+| 129 | `dreamhost` | DreamHost | 1 | H-dark | icon, H, V, WM | dreamhost.com/press |
+| 130 | `contabo` | Contabo | 0 | — | icon, H, V, WM | contabo.com (403) |
+| 131 | `coolify` | Coolify | 2 | icon, icon-mono | H, V, WM | github.com/coollabsio/coolify |
+| 132 | `dokploy` | Dokploy | 2 | icon, icon-dark | H, V, WM | github.com/Dokploy/dokploy |
+| 133 | `wpengine` | wpengine | 6 | icon, icon-dark, H, H-dark, V, V-dark | WM | wpengine.com/brand-assets (ZIP) |
+| 134 | `o2switch` | o2switch | 0 | — | icon, H, V, WM | o2switch.fr |
+| 135 | `rackspace` | Rackspace | 2 | icon, H | V, WM | rackspace.com |
+| 136 | `fly` | Fly | 6 | icon, icon-dark, H, H-dark, V, V-dark | WM | docs.fly.io/about/brand |
+| 137 | `bash` | Bash | 0 | — | icon, H, V, WM | gnu.org/software/bash |
+| 138 | `curl` | curl | 3 | icon, icon-dark, H | V, WM | curl.se/logo |
+| 139 | `bitbucket` | Bitbucket | 5 | icon, H, H-dark, V, V-dark | WM | atlassian.design/foundations/logos (ZIP) |
+| 140 | `gitea` | Gitea | 2 | icon, icon-mono | H, V, WM | github.com/go-gitea/gitea |
+| 141 | `codeberg` | Codeberg | 6 | icon, icon-dark, H, H-dark, V, V-dark | WM | codeberg.org/Codeberg/Design |
+| 142 | `sourcegraph` | Sourcegraph | 6 | icon, icon-mono, icon-dark, WM, H, H-dark | V | github.com/sourcegraph/handbook |
+| 143 | `github-copilot` | GitHub Copilot | 4 | icon, icon-dark, H, H-dark | V, WM | brand.github.com (ZIP) |
+| 144 | `gitkraken` | GitKraken | 4 | icon, icon-dark, H, H-dark | V, WM | gitkraken.com/media/press-releases (ZIP) |
+| 145 | `sourcetree` | sourcetree | 1 | H | icon, V, WM | sourcetreeapp.com |
+| 146 | `mercurial` | Mercurial | 1 | icon | H, V, WM | mercurial-scm.org |
+| 147 | `subversion` | Subversion | 1 | WM | icon, H, V | subversion.apache.org/logo |
+| 148 | `homebrew` | Homebrew | 1 | icon | H, V, WM | brew.sh |
+| 149 | `nvm` | nvm | 0 | — | icon, H, V, WM | github.com/nvm-sh/nvm |
+| 150 | `zsh` | zsh | 1 | icon | H, V, WM | zsh.org (favicon SVG) |
+| 151 | `tmux` | tmux | 3 | icon, H, H-mono | V, WM | github.com/tmux/tmux |
+| 152 | `iterm2` | iTerm2 | 0 | — | icon, H, V, WM | iterm2.com + github.com/gnachman/iTerm2 |
+| 153 | `warp` | Warp | 1 | icon | H, V, WM | warp.dev |
+| 154 | `wezterm` | WezTerm | 1 | icon | H, V, WM | github.com/wez/wezterm |
+| 155 | `ghostty` | Ghostty | 1 | WM | icon, H, V | ghostty.org |
+| 156 | `raycast` | Raycast | 4 | icon, icon-dark, WM, WM-dark | H, V | raycast.com/press |
+| 157 | `replit` | Replit | 3 | icon, WM, V | H | replit.com/brand |
+| 158 | `codesandbox` | codesandbox | 1 | icon | H, V, WM | github.com/codesandbox/codesandbox-client |
+| 159 | `stackblitz` | StackBlitz | 3 | icon, H, H-mono | V, WM | stackblitz.com |
+| 160 | `codepen` | Codepen | 0 | — | icon, H, V, WM | codepen.io (403) |
+| 161 | `jsfiddle` | JSFiddle | 0 | — | icon, H, V, WM | jsfiddle.net |
+| 162 | `glitch` | Glitch | 1 | WM | icon, H, V | glitch.com (SVG inline) |
+| 163 | `insomnia` | Insomnia | 2 | H, H-dark | icon, V, WM | insomnia.rest |
+| 164 | `hoppscotch` | Hoppscotch | 1 | icon | H, V, WM | github.com/hoppscotch/hoppscotch |
+| 165 | `httpie` | HTTPie | 1 | WM | icon, H, V | github.com/httpie/httpie |
+| 166 | `bruno` | Bruno | 0 | — | icon, H, V, WM | usebruno.com (PNG seulement) |
+| 167 | `apidog` | Apidog | 0 | — | icon, H, V, WM | apidog.com/brand + assets.apidog.com |
+| 168 | `swagger` | Swagger | 1 | H-dark | icon, H, V, WM | github.com/swagger-api/swagger-ui |
+| 169 | `openapi` | OpenAPI | 5 | H, H-mono, H-dark, V, V-dark | icon, WM | github.com/OAI/OpenAPI-Style-Guide |
+| 170 | `stoplight` | StopLight | 2 | icon, H-dark | H, V, WM | stoplight.io |
+| 171 | `jwt` | JWT | 1 | H | icon, V, WM | jwt.io (SVG inline) |
+
+### Ce que ce lot a réellement ajouté
+
+- **Kits ZIP officiels ouverts** : WP Engine (`WPEngine-Brand-Logos.zip`), Bitbucket
+  (`bitbucket_app.zip` + attribution), GitHub Copilot (`GitHub_Logos.zip`), GitKraken
+  (`gitkraken.zip`). Les fichiers SVG vectoriels ont été extraits tels quels.
+- **SVG inline officiels extraits** : JWT (`jwt.io`) et Glitch (`glitch.com`), via
+  `transformation: "symbol-extraction"`, sans redessin.
+- **Dépôts GitHub officiels** : Coolify, Dokploy, Gitea, Sourcegraph, tmux, WezTerm,
+  Hoppscotch, HTTPie, Swagger UI, OpenAPI Style Guide, CodeSandbox.
+- **Pages brand / sites officiels** : IBM, OpenShift, OpenStack/OpenInfra, Serverless, SST,
+  Surge, Caddy, Appwrite, GoDaddy, DreamHost, Rackspace, Fly.io, curl, Codeberg, Sourcetree,
+  Mercurial, Subversion, Homebrew, zsh, Warp, Ghostty, Raycast, Replit, StackBlitz, Insomnia,
+  Stoplight, Apache/Red Hat et Atlassian.
+- **Aucune conversion PDF/EPS/AI** dans ce lot : les PDF Oracle et VMware sont des guides de
+  marque, pas des fichiers logo isolés ; ils n'ont pas été découpés.
+
+### Marques sans aucune version officielle (14)
+
+| Logo | Raison |
+|---|---|
+| oracle | ZIP média = PNG seulement ; charte PDF et portail sous compte Oracle, aucun SVG public. |
+| vmware | Aucun SVG public ; guidelines PDF et fichiers réservés aux partenaires. |
+| namecheap | Pages brand bloquées (HTTP 403). |
+| hostinger | Visuels raster et portail d'assets sans URL SVG directe. |
+| hostgator | Site et page brand bloqués (HTTP 403). |
+| contabo | Site bloqué (HTTP 403). |
+| o2switch | Aucun logo de marque SVG sur le site officiel. |
+| bash | Aucun logo de marque SVG sur la page GNU Bash. |
+| nvm | Aucun SVG dans le dépôt officiel ; nvm.sh renvoie au README. |
+| iterm2 | Logo JPG raster seulement ; aucun SVG de marque dans le dépôt. |
+| codepen | Pages officielles bloquées (HTTP 403). |
+| jsfiddle | Favicons PNG et SVG d'illustration, pas de logo de marque SVG. |
+| bruno | Logo PNG seulement sur le site officiel. |
+| apidog | Favicon ICO et répertoire d'assets bloqué (HTTP 403). |
+
+## Vérifications du Lot 3
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | 1 032 logos · **3 802 fichiers** · 1 032 composants · 0 exclu · 6 à revoir |
+| `npm run check` (dans `logos-data/`) | **Vert** — 1 032 logos, 3 802 fichiers |
+| `npx vitest run` (dans `site/`) | **15 fichiers, 97 tests — tous verts** |
+
+Les 102 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
+aucun code du site n'a été modifié.
+

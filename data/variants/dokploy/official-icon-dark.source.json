@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Dokploy",
+  "origin": "official-github",
+  "page": "https://github.com/Dokploy/dokploy",
+  "pageTitle": "Dokploy/dokploy — Deploy your applications with ease",
+  "file": "https://raw.githubusercontent.com/Dokploy/dokploy/main/apps/dokploy/public/icon-dark.svg",
+  "fileLabel": "apps/dokploy/public/icon-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/Dokploy/dokploy",
+  "conditions": "Fichiers SVG du dépôt officiel Dokploy/dokploy ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Open-source self-hostable Platform as a Service (PaaS) that simplifies the deployment and management of applications and databases",
+  "transformation": "none",
+  "sha256": "28338d3a6e685b37236d2d19ce575986f07ba149d99ea6cab90e448be5bfc0a5",
+  "bytes": 5169,
+  "notes": "Icône Dokploy pour fond sombre."
+}

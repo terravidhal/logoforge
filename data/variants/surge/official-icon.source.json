@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Surge",
+  "origin": "official-site",
+  "page": "https://surge.sh",
+  "pageTitle": "Surge · Publish to the web in one command",
+  "file": "https://surge.sh/images/logos/svg/surge-logo.svg",
+  "fileLabel": "surge-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://surge.sh/",
+  "conditions": "Logo Surge publié par surge.sh ; ne pas modifier.",
+  "termsQuote": "Static web publishing from the command line. One command puts a directory on a global network with HTTPS, at a surge.sh domain or your own.",
+  "transformation": "none",
+  "sha256": "d571f89c3a205c6fb4eb43584b76b2ef24d709684824e864e9f45f48f9dd8cb6",
+  "bytes": 6584,
+  "notes": "Icône carrée officielle Surge."
+}

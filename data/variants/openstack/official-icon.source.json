@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "openstack",
+  "origin": "official-site",
+  "page": "https://openinfra.dev/brand/logos",
+  "pageTitle": "OpenInfra Foundation Logos",
+  "file": "https://object-storage-ca-ymq-1.vexxhost.net/swift/v1/6e4619c416ff4bd19e1c087f27a43eea/www-images-prod/openstack-logo/2016R/OpenStack-Logo-Mark.svg",
+  "fileLabel": "OpenStack-Logo-Mark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.openstack.org/brand/",
+  "conditions": "Marque OpenStack ; le wordmark et les logos sont des marques de l'Open Infrastructure Foundation, usage encadré par la charte.",
+  "termsQuote": "The OpenStack word mark and the OpenStack logos are trademarks of the OpenStack Foundation d/b/a Open Infrastructure Foundation.",
+  "transformation": "none",
+  "sha256": "6cb72c01d77f4df5093e5fce09901bc5e92ecde651f4ee253820e06d0e3c48ed",
+  "bytes": 1316,
+  "notes": "Marque OpenStack (Mark) servie par le CDN officiel lié depuis openinfra.dev."
+}

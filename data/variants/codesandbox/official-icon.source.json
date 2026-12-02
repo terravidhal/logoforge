@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "codesandbox",
+  "origin": "official-github",
+  "page": "https://github.com/codesandbox/codesandbox-client",
+  "pageTitle": "codesandbox/codesandbox-client",
+  "file": "https://raw.githubusercontent.com/codesandbox/codesandbox-client/master/packages/app/public/codesandbox.svg",
+  "fileLabel": "packages/app/public/codesandbox.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/codesandbox/codesandbox-client/blob/main/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel codesandbox/codesandbox-client (GPLv3/Apache-2.0 selon les paquets) ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "CodeSandbox is licensed under GPLv3, except for `packages/common` and `packages/sandpack-core` and `packages/app/src/sandbox`, which are licensed under the Apache License, Version 2.0.",
+  "transformation": "none",
+  "sha256": "fbfabb889d007af832fbfa3317bbcd8ab9edb8fb607a561f618cedf159ca1860",
+  "bytes": 248,
+  "notes": "Icône CodeSandbox officielle."
+}

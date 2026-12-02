@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Fly",
+  "origin": "official-site",
+  "page": "https://docs.fly.io/about/brand",
+  "pageTitle": "Using Our Brand - Fly.io",
+  "file": "https://docs.fly.io/images/brand/logo-portrait.svg",
+  "fileLabel": "logo-portrait.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://fly.io/docs/about/brand/",
+  "conditions": "Logos Fly.io publiés pour usage sous accord de marque ; ne pas modifier.",
+  "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+  "transformation": "none",
+  "sha256": "cbcc84a0ea47ae7da9ddae34e9972fc9dc3bd799b578615f6be1fee87ba874c9",
+  "bytes": 9648,
+  "notes": "Lockup vertical (portrait) couleur officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Rackspace",
+  "origin": "official-site",
+  "page": "https://www.rackspace.com/",
+  "pageTitle": "Home - Rackspace",
+  "file": "https://www.rackspace.com/wp-content/uploads/2026/10/Rackspace_Logo_Black.svg",
+  "fileLabel": "Rackspace_Logo_Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.rackspace.com/",
+  "conditions": "Marque Rackspace ; fichiers officiels du site, ne pas modifier.",
+  "termsQuote": "Home | Where Enterprise AI goes to production. Rackspace builds, operates and innovates AI solutions so customers can move AI into production faster",
+  "transformation": "none",
+  "sha256": "0fe749880facd40c8e67eee174919710343e54ba2a754e8dcbde6a5d3140b10b",
+  "bytes": 4788,
+  "notes": "Lockup horizontal Rackspace noir officiel."
+}

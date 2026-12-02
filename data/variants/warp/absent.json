@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "warp",
+  "checked": [
+    {
+      "page": "https://www.warp.dev/brand",
+      "result": "Le design system officiel ne publie pas de fichier SVG de lockup ou wordmark ; seule l'icône pixel est disponible en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : une icône officielle seulement."
+}

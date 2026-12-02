@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "appwrite",
+  "origin": "official-site",
+  "page": "https://appwrite.io/assets",
+  "pageTitle": "Assets · Appwrite",
+  "file": "https://appwrite.io/assets/logomark/logo.svg",
+  "fileLabel": "logomark/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://appwrite.io/assets",
+  "conditions": "Marque Appwrite ; la page demande de ne pas altérer le logo et de préférer un fond neutre.",
+  "termsQuote": "Refrain from altering our logo and preferably use our logo on a neutral background.",
+  "transformation": "none",
+  "sha256": "31a57ebc6b2ff265442e83bfb53f194ddab4a6104acbed7cdabc6d412af3f58f",
+  "bytes": 986,
+  "notes": "Logomark officiel Appwrite."
+}

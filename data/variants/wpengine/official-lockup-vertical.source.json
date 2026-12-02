@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "wpengine",
+  "origin": "official-site",
+  "page": "https://wpengine.com/brand-assets/",
+  "pageTitle": "Brand Guidelines & Assets | WP Engine",
+  "file": "https://wpengine.com/wp-content/uploads/2026/02/WPEngine-Brand-Logos.zip#WPEngine Logos/Stacked/svg/WPEngine-Logo-Stacked-Navy.svg",
+  "fileLabel": "WPEngine Logos/Stacked/svg/WPEngine-Logo-Stacked-Navy.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wpengine.com/brand-assets/",
+  "conditions": "Logos officiels WP Engine extraits du ZIP de la page Brand Assets ; ne pas modifier.",
+  "termsQuote": "Access WP Engine's brand style guide, including logo files, color palette, visual identity and voice guidelines.",
+  "transformation": "none",
+  "sha256": "270de353fff946ff6cb10f00aa6ddcce2a7118a75ca7aa2a920d2ce8eaed084b",
+  "bytes": 12405,
+  "notes": "Lockup vertical (Stacked) Navy officiel extrait du ZIP."
+}

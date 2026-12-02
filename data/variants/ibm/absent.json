@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ibm",
+  "checked": [
+    {
+      "page": "https://www.ibm.com/design/language/ibm-logos/8-bar",
+      "result": "La page IBM publie le logotype 8-bar (positif et négatif) mais pas d'icône seule ni de lockup horizontal ou vertical distinct.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : IBM ne publie que le logotype 8-bar ; les variantes icône et lockups distincts sont absentes."
+}

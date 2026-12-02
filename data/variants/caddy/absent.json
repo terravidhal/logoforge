@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "caddy",
+  "checked": [
+    {
+      "page": "https://caddyserver.com",
+      "result": "Le site officiel publie les lockups horizontaux clair et sombre ; l'icône seule, le vertical et le wordmark ne sont pas proposés comme fichiers séparés.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : deux lockups horizontaux officiels ; le reste absent."
+}

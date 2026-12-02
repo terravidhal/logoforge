@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "tmux",
+  "origin": "official-github",
+  "page": "https://github.com/tmux/tmux",
+  "pageTitle": "tmux/tmux — tmux source code",
+  "file": "https://raw.githubusercontent.com/tmux/tmux/master/logo/tmux-logo.svg",
+  "fileLabel": "logo/tmux-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/tmux/tmux/blob/master/COPYING",
+  "conditions": "Fichiers SVG du dépôt officiel tmux/tmux, sous licence ISC ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission to use, copy, modify, and distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.",
+  "transformation": "none",
+  "sha256": "dd189259aa39453ab5b63df54233ed7bf7a31608726fe9f7133ffb7b249b0283",
+  "bytes": 4560,
+  "notes": "Lockup horizontal tmux officiel couleur."
+}

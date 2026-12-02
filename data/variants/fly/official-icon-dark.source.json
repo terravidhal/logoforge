@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Fly",
+  "origin": "official-site",
+  "page": "https://docs.fly.io/about/brand",
+  "pageTitle": "Using Our Brand - Fly.io",
+  "file": "https://docs.fly.io/images/brand/brandmark-inverted.svg",
+  "fileLabel": "brandmark-inverted.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://fly.io/docs/about/brand/",
+  "conditions": "Logos Fly.io publiés pour usage sous accord de marque ; ne pas modifier.",
+  "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+  "transformation": "none",
+  "sha256": "f5c4a4d2b689004fe247b9747eb340e833bc36c2f989379a105e20edb6861b8a",
+  "bytes": 4240,
+  "notes": "Brandmark inversé officiel."
+}

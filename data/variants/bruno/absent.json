@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "bruno",
+  "checked": [
+    {
+      "page": "https://www.usebruno.com/brand",
+      "result": "HTTP 404 ; aucune page brand.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://www.usebruno.com/",
+      "result": "Le site officiel ne propose que /bruno-logo.png (raster) et un fond SVG décoratif ; aucun logo de marque SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : logo raster seulement, aucun SVG de marque."
+}

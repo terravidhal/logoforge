@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "openstack",
+  "checked": [
+    {
+      "page": "https://openinfra.dev/brand/logos",
+      "result": "La page officielle publie les versions icône, horizontale et verticale ; aucun wordmark seul n'est proposé.",
+      "covers": [
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône, lockup horizontal et lockup vertical officiels ; wordmark seul absent."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "godaddy",
+  "checked": [
+    {
+      "page": "https://aboutus.godaddy.net/newsroom/media-resources/default.aspx",
+      "result": "La page média officielle expose des visuels et des wordmarks noir/blanc, mais pas de fichier SVG pour l'icône GO ni de lockup horizontal/vertical distinct.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : wordmarks noir et blanc officiels ; icône et lockups absents."
+}

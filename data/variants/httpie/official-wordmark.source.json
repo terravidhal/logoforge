@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "HTTPie",
+  "origin": "official-github",
+  "page": "https://github.com/httpie/httpie",
+  "pageTitle": "httpie/httpie — HTTPie CLI",
+  "file": "https://raw.githubusercontent.com/httpie/httpie/master/docs/httpie-logo.svg",
+  "fileLabel": "docs/httpie-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/httpie/httpie/blob/master/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel httpie/httpie (licence BSD-3-Clause) ; HTTPie est une marque de HTTPie, Inc.",
+  "termsQuote": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+  "transformation": "none",
+  "sha256": "e26c1e1fa792f9d4657b2331932cc63bebdd93b873253c95cd9a15c98bbab6c0",
+  "bytes": 3008,
+  "notes": "Wordmark HTTPie officiel du dépôt."
+}

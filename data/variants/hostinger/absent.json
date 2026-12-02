@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "hostinger",
+  "checked": [
+    {
+      "page": "https://www.hostinger.com/brand-guidelines",
+      "result": "La page officielle n'expose que des visuels raster et renvoie à un portail d'assets externe, sans URL SVG directe.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://www.hostinger.com/affiliates/assets",
+      "result": "La page d'assets affiliés ne fournit qu'un lien vers un portail (dash.app) et des bannières, sans fichier SVG direct.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG direct publié sur les pages officielles accessibles."
+}

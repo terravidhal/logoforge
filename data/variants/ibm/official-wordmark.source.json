@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "IBM",
+  "origin": "official-site",
+  "page": "https://www.ibm.com/design/language/ibm-logos/8-bar",
+  "pageTitle": "IBM Design Language – 8-Bar",
+  "file": "https://www.ibm.com/design/language/2285fa814297ab5eb0ffa21d2ee009db/ibm.svg",
+  "fileLabel": "ibm.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.ibm.com/design/language/ibm-logos/8-bar",
+  "conditions": "Logo IBM 8-bar officiel ; la marque est un actif corporate soumis à des exigences légales, ne pas modifier le tracé.",
+  "termsQuote": "The IBM logo is a major corporate asset with specific legal requirements.",
+  "transformation": "none",
+  "sha256": "e04c17b10b3407363a56270f043d65040ef6c2e1e3ddb6fdb4d44450d09b8c45",
+  "bytes": 6609,
+  "notes": "Fichier SVG direct de la page IBM Design Language ; 8-bar positif en encre noire."
+}

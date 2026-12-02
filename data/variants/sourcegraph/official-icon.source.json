@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Sourcegraph",
+  "origin": "official-github",
+  "page": "https://github.com/sourcegraph/handbook/tree/main/content/departments/product/design/brand_guidelines/logo",
+  "pageTitle": "Sourcegraph brand guidelines — logo versions",
+  "file": "https://raw.githubusercontent.com/sourcegraph/handbook/main/content/departments/product/design/brand_guidelines/logo/versions/Sourcegraph_Logomark_Color.svg",
+  "fileLabel": "content/departments/product/design/brand_guidelines/logo/versions/Sourcegraph_Logomark_Color.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/sourcegraph/handbook/blob/main/LICENSE",
+  "conditions": "Fichiers SVG du dépôt officiel sourcegraph/handbook (brand guidelines), sous licence Apache-2.0 ; le logo Sourcegraph reste une marque de Sourcegraph.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "33b38a0e665b879a9aa9d5bcc1d1cc9a0c49149679268ed8574a4aecc4c62601",
+  "bytes": 1045,
+  "notes": "Logomark couleur officiel."
+}

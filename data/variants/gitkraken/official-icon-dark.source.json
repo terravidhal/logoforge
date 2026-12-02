@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "GitKraken",
+  "origin": "official-site",
+  "page": "https://www.gitkraken.com/media/press-releases",
+  "pageTitle": "GitKraken Press | See Press Releases for GitKraken",
+  "file": "https://www.gitkraken.com/wp-content/uploads/2025/09/gitkraken.zip#gitkraken/SVG/gitkraken-icon-hifi.svg",
+  "fileLabel": "gitkraken/SVG/gitkraken-icon-hifi.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.gitkraken.com/media/press-releases",
+  "conditions": "Logos GitKraken extraits du kit presse officiel ; ne pas modifier.",
+  "termsQuote": "View GitKraken press releases for big announcements related to the company and our legendary Git tools",
+  "transformation": "none",
+  "sha256": "9dedd2b23cdf86fc60a6981cf8be62e5b63076da10fb16eb467fdcd4fe018063",
+  "bytes": 5036,
+  "notes": "Icône GitKraken blanche officielle pour fond sombre."
+}

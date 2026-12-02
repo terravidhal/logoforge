@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "sourcetree",
+  "origin": "official-site",
+  "page": "https://www.sourcetreeapp.com/",
+  "pageTitle": "Sourcetree",
+  "file": "https://wac-cdn.atlassian.com/dam/jcr:f32681c1-355d-4806-b29c-319b0c6ecb06/Sourcetree-blue.svg",
+  "fileLabel": "Sourcetree-blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://atlassian.design/foundations/logos/",
+  "conditions": "Logo Sourcetree publié par le site officiel Atlassian ; usage conforme aux règles de marque Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "2f201fc311bc02148b321354a9771d069b7db056ae48792657a92491b96f50d3",
+  "bytes": 3641,
+  "notes": "Lockup horizontal bleu officiel Sourcetree."
+}

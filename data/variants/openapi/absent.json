@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "openapi",
+  "checked": [
+    {
+      "page": "https://github.com/OAI/OpenAPI-Style-Guide",
+      "result": "Le dépôt officiel publie les lockups horizontal et vertical (couleur/noir/blanc) ; aucun icon seul ni wordmark isolé.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : lockups horizontal et vertical officiels ; icône et wordmark absents."
+}

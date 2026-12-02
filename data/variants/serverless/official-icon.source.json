@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Serverless",
+  "origin": "official-site",
+  "page": "https://www.serverless.com/",
+  "pageTitle": "Serverless Framework",
+  "file": "https://assets.serverless-extras.com/website/images/0484f021-835c-4823-a405-143d1651e1e4.svg",
+  "fileLabel": "0484f021-835c-4823-a405-143d1651e1e4.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.serverless.com/",
+  "conditions": "Marque Serverless Framework ; visuels officiels publiés par serverless.com, ne pas modifier.",
+  "termsQuote": "Serverless Framework - Build Serverless Applications on AWS",
+  "transformation": "none",
+  "sha256": "5b49144b92dcc925427f0bbc7fd9af51866b6ba3eb9d99c00702ea23135920e2",
+  "bytes": 1137,
+  "notes": "Icône Serverless (65×65) servie par le CDN officiel du site."
+}

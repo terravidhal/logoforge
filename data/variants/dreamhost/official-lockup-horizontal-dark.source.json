@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "DreamHost",
+  "origin": "official-site",
+  "page": "https://www.dreamhost.com/press/",
+  "pageTitle": "Press Releases - DreamHost",
+  "file": "https://www.dreamhost.com/images/svgs/dh/dh-logo.white.svg",
+  "fileLabel": "dh-logo.white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.dreamhost.com/legal/",
+  "conditions": "Logo DreamHost blanc publié par la page presse officielle ; ne pas modifier.",
+  "termsQuote": "Official press releases and media resources from DreamHost.",
+  "transformation": "none",
+  "sha256": "c5d5644af6f9ecf3cb3c070d802fe7cc31dc754b233c6559397021a39415d2f2",
+  "bytes": 6800,
+  "notes": "Lockup horizontal blanc pour fond sombre ; aucune version noire SVG n'est publiée."
+}

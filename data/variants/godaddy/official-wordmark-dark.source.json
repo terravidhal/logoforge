@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "GoDaddy",
+  "origin": "official-site",
+  "page": "https://aboutus.godaddy.net/newsroom/media-resources/default.aspx",
+  "pageTitle": "GoDaddy Inc. - Newsroom - Media Resources",
+  "file": "https://s23.q4cdn.com/406380394/files/design/2020/final/Desktop_White.svg",
+  "fileLabel": "Desktop_White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.godaddy.com/en-au/legal/agreements/brand-guidelines-and-permissions",
+  "conditions": "Marque GoDaddy ; utiliser le symbole ® et ne pas altérer le wordmark.",
+  "termsQuote": "When you are using a GoDaddy trademark, be sure to include the ® symbol the first time that you use the mark in a document",
+  "transformation": "none",
+  "sha256": "445bc85b4085ff9c3e40c699e4123b08370a01b1550c3d10915d5637985f6772",
+  "bytes": 13329,
+  "notes": "Wordmark GoDaddy blanc, servi par le CDN officiel du newsroom."
+}

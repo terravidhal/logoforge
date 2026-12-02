@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Coolify",
+  "origin": "official-github",
+  "page": "https://github.com/coollabsio/coolify",
+  "pageTitle": "coollabsio/coolify",
+  "file": "https://raw.githubusercontent.com/coollabsio/coolify/main/public/coolify-logo.svg",
+  "fileLabel": "public/coolify-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/coollabsio/coolify/blob/main/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel coollabsio/coolify, sous licence Apache-2.0 ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "0b6df9fbb7dd046ce8c15ac7052e152ccc6bacb030e46c61c3139e929d746090",
+  "bytes": 298,
+  "notes": "Marque Coolify, icône carrée officielle."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "WezTerm",
+  "origin": "official-github",
+  "page": "https://github.com/wez/wezterm",
+  "pageTitle": "wez/wezterm — Wez's Terminal Emulator",
+  "file": "https://raw.githubusercontent.com/wez/wezterm/main/assets/icon/wezterm-icon.svg",
+  "fileLabel": "assets/icon/wezterm-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/wez/wezterm/blob/main/LICENSE.md",
+  "conditions": "Fichier SVG du dépôt officiel wez/wezterm, sous licence MIT ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License Copyright (c) 2018-Present Wez Furlong",
+  "transformation": "none",
+  "sha256": "69e9c1bc42eb9a876c2e2474c0bb0aa56a8b86b0883e168bfba16fa16fe85e1b",
+  "bytes": 8675,
+  "notes": "Icône officielle WezTerm."
+}

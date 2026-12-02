@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Swagger",
+  "origin": "official-github",
+  "page": "https://github.com/swagger-api/swagger-ui",
+  "pageTitle": "swagger-api/swagger-ui",
+  "file": "https://raw.githubusercontent.com/swagger-api/swagger-ui/master/src/standalone/plugins/top-bar/assets/logo_small.svg",
+  "fileLabel": "src/standalone/plugins/top-bar/assets/logo_small.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/swagger-api/swagger-ui/blob/main/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel swagger-api/swagger-ui, sous licence Apache-2.0 ; Swagger est une marque de SmartBear Software.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "692881516b5727543e5d0e2afe602c1659d1b50d7af857219c33d12913167520",
+  "bytes": 15622,
+  "notes": "Logo Swagger du dépôt officiel swagger-ui, version claire pour fond sombre."
+}

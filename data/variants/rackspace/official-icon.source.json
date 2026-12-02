@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Rackspace",
+  "origin": "official-site",
+  "page": "https://www.rackspace.com/",
+  "pageTitle": "Home - Rackspace",
+  "file": "https://www.rackspace.com/wp-content/uploads/2026/10/Rackspace-Monogram-Red.svg",
+  "fileLabel": "Rackspace-Monogram-Red.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.rackspace.com/",
+  "conditions": "Marque Rackspace ; fichiers officiels du site, ne pas modifier.",
+  "termsQuote": "Home | Where Enterprise AI goes to production. Rackspace builds, operates and innovates AI solutions so customers can move AI into production faster",
+  "transformation": "none",
+  "sha256": "7b70cbfc257d3e0deddd52938c61ee23204e0b2f875ce47c2399301d9ffb0b52",
+  "bytes": 780,
+  "notes": "Monogramme Rackspace rouge officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "StopLight",
+  "origin": "official-site",
+  "page": "https://stoplight.io/",
+  "pageTitle": "OpenAPI Design & Documentation Management Tool | Stoplight",
+  "file": "https://cdn.prod.website-files.com/6320e912264435aca2ab0351/64e3b752b85041d8632ea08c_Stoplight%20SmartBear%20Logo_Light.svg",
+  "fileLabel": "Stoplight SmartBear Logo_Light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://stoplight.io/",
+  "conditions": "Logo Stoplight/SmartBear publié par le site officiel ; ne pas modifier.",
+  "termsQuote": "OpenAPI Design & Documentation Management Tool | Stoplight",
+  "transformation": "none",
+  "sha256": "ac2c014ddf4a4344335fb17f20902b49877b3ceaea07862ae50b5f443e406c77",
+  "bytes": 13843,
+  "notes": "Lockup horizontal clair (blanc) officiel pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Subversion",
+  "origin": "official-site",
+  "page": "https://subversion.apache.org/logo/",
+  "pageTitle": "Index of /logo — Apache Subversion",
+  "file": "https://subversion.apache.org/logo/subversion_logo.svg",
+  "fileLabel": "subversion_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://subversion.apache.org/",
+  "conditions": "Subversion et le logo Apache Subversion sont des marques déposées de The Apache Software Foundation ; ne pas modifier.",
+  "termsQuote": "Subversion and the Apache Subversion logo are registered trademarks of The Apache Software Foundation.",
+  "transformation": "none",
+  "sha256": "f150b3979c366e5ae0dd5213ad65837842143a3619e634f026593e859b40286b",
+  "bytes": 24151,
+  "notes": "Logo officiel Apache Subversion (wordmark)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Fly",
+  "origin": "official-site",
+  "page": "https://docs.fly.io/about/brand",
+  "pageTitle": "Using Our Brand - Fly.io",
+  "file": "https://docs.fly.io/images/brand/logo-landscape-inverted.svg",
+  "fileLabel": "logo-landscape-inverted.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://fly.io/docs/about/brand/",
+  "conditions": "Logos Fly.io publiés pour usage sous accord de marque ; ne pas modifier.",
+  "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+  "transformation": "none",
+  "sha256": "00685418ae41169ab69f829603651ce928eb170d7c2298d5cb9cffa5af4a02fd",
+  "bytes": 7619,
+  "notes": "Lockup horizontal inversé officiel."
+}

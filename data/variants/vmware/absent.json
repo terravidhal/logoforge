@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vmware",
+  "checked": [
+    {
+      "page": "https://www.vmware.com/",
+      "result": "Le site officiel ne publie aucun SVG du logo VMware (uniquement favicons et aperçus raster).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://news-editor.broadcom.com/wp-content/uploads/2021/09/vmware-logo-guidelines.pdf",
+      "result": "Le PDF officiel de guidelines décrit le logo mais renvoie les fichiers aux partenaires via Partner Connect / Brand Central ; aucun SVG public.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : guidelines publiques mais aucun fichier SVG téléchargeable publiquement."
+}

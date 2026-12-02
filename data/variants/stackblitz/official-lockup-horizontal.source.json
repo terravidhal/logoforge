@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "StackBlitz",
+  "origin": "official-site",
+  "page": "https://stackblitz.com/",
+  "pageTitle": "StackBlitz | Instant Dev Environments | Click. Code. Done.",
+  "file": "https://stackblitz.com/_astro/stackblitz-logo-color.C8-mRlxl_ZM8j2i.svg",
+  "fileLabel": "stackblitz-logo-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://stackblitz.com/",
+  "conditions": "Visuels StackBlitz publiés par le site officiel ; ne pas modifier.",
+  "termsQuote": "StackBlitz is the collaborative browser-based IDE for web developers.",
+  "transformation": "none",
+  "sha256": "154519d004aa0492def4350fb69dab5af67fb4764e3d2997304dcddc3e9a23b0",
+  "bytes": 5505,
+  "notes": "Lockup horizontal couleur officiel."
+}

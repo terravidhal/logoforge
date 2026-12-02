@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "openstack",
+  "origin": "official-site",
+  "page": "https://openinfra.dev/brand/logos",
+  "pageTitle": "OpenInfra Foundation Logos",
+  "file": "https://openinfra.dev/img/brand/oshorizontal/svg/openstack.svg",
+  "fileLabel": "openstack.svg (horizontal)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.openstack.org/brand/",
+  "conditions": "Lockup horizontal officiel OpenStack ; usage conforme à la charte OpenStack.",
+  "termsQuote": "The OpenStack word mark and the OpenStack logos are trademarks of the OpenStack Foundation d/b/a Open Infrastructure Foundation.",
+  "transformation": "none",
+  "sha256": "4dc9e31e717aac94666315a06bc533da234744245e08cbcac6b27f89ad22287b",
+  "bytes": 9568,
+  "notes": "Lockup horizontal officiel servi directement par openinfra.dev."
+}

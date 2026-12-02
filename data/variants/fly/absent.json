@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "fly",
+  "checked": [
+    {
+      "page": "https://docs.fly.io/about/brand",
+      "result": "La page officielle publie icon, lockups horizontal et vertical en couleur/inversé, mais pas de wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône et lockups officiels ; wordmark seul absent."
+}

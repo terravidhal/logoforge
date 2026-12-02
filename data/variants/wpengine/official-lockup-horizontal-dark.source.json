@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "wpengine",
+  "origin": "official-site",
+  "page": "https://wpengine.com/brand-assets/",
+  "pageTitle": "Brand Guidelines & Assets | WP Engine",
+  "file": "https://wpengine.com/wp-content/uploads/2026/02/WPEngine-Brand-Logos.zip#WPEngine Logos/Horizontal (Primary)/svg/WPEngine-Logo-Horizontal-White.svg",
+  "fileLabel": "WPEngine Logos/Horizontal (Primary)/svg/WPEngine-Logo-Horizontal-White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wpengine.com/brand-assets/",
+  "conditions": "Logos officiels WP Engine extraits du ZIP de la page Brand Assets ; ne pas modifier.",
+  "termsQuote": "Access WP Engine's brand style guide, including logo files, color palette, visual identity and voice guidelines.",
+  "transformation": "none",
+  "sha256": "adcf018f98c88c49ee98153338ab2c9b72d4f850ce8a7a148259ea1eb8bd254f",
+  "bytes": 12567,
+  "notes": "Lockup horizontal White officiel extrait du ZIP."
+}

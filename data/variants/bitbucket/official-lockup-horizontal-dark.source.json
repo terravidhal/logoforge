@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Bitbucket",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos/",
+  "pageTitle": "Logos - Atlassian Design",
+  "file": "https://atlassian.design/assets/0bd40ac0c75d/logos/bitbucket_app.zip#Bitbucket/SVG/Bitbucket_logo_dark.svg",
+  "fileLabel": "Bitbucket/SVG/Bitbucket_logo_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://atlassian.design/foundations/logos/",
+  "conditions": "Logos Bitbucket officiels extraits des kits Atlassian Design ; usage conforme aux règles de marque Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "48a794f08cde1ca85a925061f75a66ea8f7bfab76a374d74b1d0caadc5e14d7f",
+  "bytes": 4033,
+  "notes": "Lockup horizontal officiel pour fond sombre."
+}

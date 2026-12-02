@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Gitea",
+  "origin": "official-github",
+  "page": "https://github.com/go-gitea/gitea",
+  "pageTitle": "go-gitea/gitea — Git with a cup of tea",
+  "file": "https://raw.githubusercontent.com/go-gitea/gitea/main/public/assets/img/gitea.svg",
+  "fileLabel": "public/assets/img/gitea.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/go-gitea/gitea/blob/main/LICENSE",
+  "conditions": "Fichiers SVG du dépôt officiel go-gitea/gitea, sous licence MIT ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction",
+  "transformation": "none",
+  "sha256": "ad861e06c5004644a50f28f0fe8a5027733d4f184c1509f3fdd749fefac57084",
+  "bytes": 2119,
+  "notes": "Icône Gitea couleur officielle (vert)."
+}

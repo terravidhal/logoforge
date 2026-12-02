@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "bash",
+  "checked": [
+    {
+      "page": "https://www.gnu.org/software/bash/",
+      "result": "La page officielle du projet GNU Bash ne publie aucun logo de marque SVG ; seuls les logos GNU/FSF sont liés.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo de marque Bash SVG officiel."
+}

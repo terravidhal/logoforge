@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "replit",
+  "checked": [
+    {
+      "page": "https://replit.com/brand",
+      "result": "La page Brand officielle publie symbole, wordmark et lockup vertical ; aucun lockup horizontal distinct.",
+      "covers": [
+        "official-lockup-horizontal"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône, wordmark et vertical officiels ; horizontal absent."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Caddy",
+  "origin": "official-site",
+  "page": "https://caddyserver.com",
+  "pageTitle": "Caddy - The Ultimate Server with Automatic HTTPS",
+  "file": "https://caddyserver.com/resources/images/logo-light.svg",
+  "fileLabel": "logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/caddyserver/caddy/blob/master/LICENSE",
+  "conditions": "Logo Caddy publié par caddyserver.com ; le code Caddy est sous Apache-2.0, le logo reste une marque.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "7cb6f7b34b040f11c04974cc67ab89abc6860ab4bf556903ce21c1e65b66cd21",
+  "bytes": 14355,
+  "notes": "Lockup horizontal pour fond clair."
+}

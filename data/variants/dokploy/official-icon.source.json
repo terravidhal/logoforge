@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Dokploy",
+  "origin": "official-github",
+  "page": "https://github.com/Dokploy/dokploy",
+  "pageTitle": "Dokploy/dokploy — Deploy your applications with ease",
+  "file": "https://raw.githubusercontent.com/Dokploy/dokploy/main/apps/dokploy/public/logo.svg",
+  "fileLabel": "apps/dokploy/public/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/Dokploy/dokploy",
+  "conditions": "Fichiers SVG du dépôt officiel Dokploy/dokploy ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Open-source self-hostable Platform as a Service (PaaS) that simplifies the deployment and management of applications and databases",
+  "transformation": "none",
+  "sha256": "f3aac257d4a08b24c9abfc45aea825be0d33c50902a622e12177660be09aac50",
+  "bytes": 4719,
+  "notes": "Marque Dokploy, icône officielle."
+}

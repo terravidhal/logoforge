@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "hostgator",
+  "checked": [
+    {
+      "page": "https://www.hostgator.com/brand-assets",
+      "result": "HTTP 403 (protection du site) ; aucun fichier SVG accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://www.hostgator.com/",
+      "result": "HTTP 403 (protection du site) ; seuls des favicons sont listés, aucune page brand accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : site et page brand bloqués (403), aucun fichier officiel récupérable."
+}

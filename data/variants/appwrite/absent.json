@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "appwrite",
+  "checked": [
+    {
+      "page": "https://appwrite.io/assets",
+      "result": "La page officielle publie logomark et logotypes, plus un co-branding qui embarque une image raster écartée ; aucun lockup horizontal ou vertical unitaire.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône et wordmarks officiels ; lockups absents."
+}

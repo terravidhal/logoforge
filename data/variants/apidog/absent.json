@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "apidog",
+  "checked": [
+    {
+      "page": "https://apidog.com/brand",
+      "result": "La page ne contient pas de logo de marque exploitable ; seuls un favicon ICO et des visuels de site sont servis.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "page": "https://assets.apidog.com/static/logo/",
+      "result": "HTTP 403 sur le répertoire d'assets ; aucun fichier SVG listé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo de marque SVG officiel accessible."
+}

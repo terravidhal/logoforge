@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "OpenAPI",
+  "origin": "official-github",
+  "page": "https://github.com/OAI/OpenAPI-Style-Guide",
+  "pageTitle": "OAI/OpenAPI-Style-Guide — OpenAPI Initiative graphics",
+  "file": "https://raw.githubusercontent.com/OAI/OpenAPI-Style-Guide/master/graphics/vector/OpenAPI_Logo_Stacked_White.svg",
+  "fileLabel": "graphics/vector/OpenAPI_Logo_Stacked_White.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/OAI/OpenAPI-Style-Guide/blob/main/LICENSE",
+  "conditions": "Fichiers SVG du dépôt officiel OAI/OpenAPI-Style-Guide, sous licence Apache-2.0 ; le logo OpenAPI Initiative reste une marque de l'OAI.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "77354089d243c98a527e029e8c71a53e8659649d496378165bcf329eee634e2b",
+  "bytes": 15061,
+  "notes": "Lockup vertical blanc officiel."
+}

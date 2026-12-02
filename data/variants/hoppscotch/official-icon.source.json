@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Hoppscotch",
+  "origin": "official-github",
+  "page": "https://github.com/hoppscotch/hoppscotch",
+  "pageTitle": "hoppscotch/hoppscotch",
+  "file": "https://raw.githubusercontent.com/hoppscotch/hoppscotch/main/packages/hoppscotch-common/assets/icons/logo.svg",
+  "fileLabel": "packages/hoppscotch-common/assets/icons/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel hoppscotch/hoppscotch, sous licence MIT ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License Copyright (c) 2022",
+  "transformation": "none",
+  "sha256": "be0c04123bab76f7882b53b8262a1ac170c5496c1475bc05ff84d40d50cbb440",
+  "bytes": 2703,
+  "notes": "Icône Hoppscotch officielle."
+}

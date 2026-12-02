@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "httpie",
+  "checked": [
+    {
+      "page": "https://github.com/httpie/httpie",
+      "result": "Le dépôt officiel ne contient que le wordmark SVG ; le site ne publie pas d'icône vectorielle.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : un wordmark officiel seulement."
+}

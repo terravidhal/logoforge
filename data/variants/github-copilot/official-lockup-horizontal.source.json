@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "GitHub Copilot",
+  "origin": "official-site",
+  "page": "https://brand.github.com/foundations/logo",
+  "pageTitle": "Logo - Brand Toolkit",
+  "file": "https://brand.github.com/GitHub_Logos.zip#GitHub Logos/SVG/Copilot_Lockup_Black.svg",
+  "fileLabel": "GitHub Logos/SVG/Copilot_Lockup_Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://brand.github.com/foundations/logo",
+  "conditions": "Logos Copilot officiels du Brand Toolkit GitHub ; usage conforme à la charte de marque GitHub.",
+  "termsQuote": "Our logo represents our brand and helps people recognize us at a glance. As a key part of our identity, it should be used consistently.",
+  "transformation": "none",
+  "sha256": "142206aa573889e8f292397124021120ffcefcb17b45099f78dee86f681e1838",
+  "bytes": 7372,
+  "notes": "Lockup horizontal Copilot noir officiel."
+}

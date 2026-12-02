@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dreamhost",
+  "checked": [
+    {
+      "page": "https://www.dreamhost.com/press/",
+      "result": "La page presse officielle ne publie qu'un logo horizontal blanc en SVG ; pas d'icône, de version noire SVG, de vertical ni de wordmark.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "date": "2026-12-02"
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : seul un lockup horizontal sombre existe en SVG."
+}
