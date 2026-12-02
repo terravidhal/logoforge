@@ -28551,7 +28551,9 @@
           "url": "https://github.com/odoo/odoo/blob/master/addons/web/static/img/odoo_logo.svg",
           "license": "trademark"
         }
-      }
+      },
+      "officialVariants": [],
+      "officialSources": {}
     },
     {
       "slug": "okta",
@@ -31101,7 +31103,9 @@
           "url": "https://planfix.com/logotype/",
           "license": "trademark"
         }
-      }
+      },
+      "officialVariants": [],
+      "officialSources": {}
     },
     {
       "slug": "plasmic",
