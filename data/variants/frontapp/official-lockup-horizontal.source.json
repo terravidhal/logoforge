@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Front",
+  "origin": "official-site",
+  "page": "https://front.com/about#front-media-assets",
+  "pageTitle": "About Front — media assets",
+  "file": "https://front.com/assets/pages/about/Front-Logos.zip",
+  "fileLabel": "Full lockup/Front-Logo-Primary_2C.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://front.com/about#front-media-assets",
+  "conditions": "Fichier SVG extrait du kit officiel Front-Logos.zip ; utiliser sans modification.",
+  "termsQuote": "Front Media Assets",
+  "transformation": "none",
+  "sha256": "3551a9f636bc528ebbd1dee46df3a186d751575507c7b7ba2b6200fba6802c08",
+  "bytes": 3569,
+  "notes": "Extrait du ZIP officiel Front-Logos.zip."
+}

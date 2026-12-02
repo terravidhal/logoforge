@@ -1502,3 +1502,123 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 | `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
 
 Les 68 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n'a été modifié.
+
+## Lot 13 — #685–741 — Pipedream à Adobe InDesign
+
+> Vérifié le 2026-12-02. Une ligne par logo ; les variantes de ton (`-dark`, `-mono`, `-inverse`) sont des extras. Même règle de provenance : fichiers publiés par la marque sur son domaine officiel ou son dépôt GitHub officiel, ZIP officiels ouverts, SVG inline officiels extraits sans redessin. Aucune vectorisation d'image, aucune recomposition.
+
+### Bilan
+
+- **57 logos** traités.
+- **44 marques** ont reçu au moins un fichier officiel ; **13 marques** restent sans aucune version et sont documentées dans `absent.json`.
+- **92 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/logos.json` avant/après `npm run logos:import` : **633 → 677** marques avec ≥ 1 version officielle, **1297 → 1389** fichiers officiels. Détail des canoniques : icône 455 → 488 (+33), lockup horizontal 318 → 339 (+21), lockup vertical 69 → 70 (+1), wordmark 86 → 93 (+7) ; les extras passent de 369 à 399 (+30).
+- Les variantes de ton restent des extras et ne comptent pas comme canoniques manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical, **WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 685 | `pipedream` | Pipedream | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 686 | `logseq` | Logseq | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 687 | `outline` | Outline | 1 | icon | H, V, WM | getoutline.com |
+| 688 | `anytype` | Anytype | 2 | H, H-dark | icon, V, WM | github.com/anyproto/anytype-ts |
+| 689 | `appflowy` | AppFlowy | 3 | icon, H, H-dark | V, WM | github.com/AppFlowy-IO/AppFlowy |
+| 690 | `affine` | AFFiNE | 1 | icon | H, V, WM | github.com/toeverything/AFFiNE |
+| 691 | `taskade` | Taskade | 1 | icon | H, V, WM | taskade.com/press |
+| 692 | `milanote` | Milanote | 6 | icon, icon-dark, H, H-dark, V, V-dark | WM | milanote.com (press kit ZIP) |
+| 693 | `bubble` | Bubble | 1 | icon | H, V, WM | bubble.io/brand |
+| 694 | `collabora` | Collabora Online | 1 | H | icon, V, WM | collabora.com |
+| 695 | `flowable` | Flowable | 4 | icon, icon-dark, H, H-dark | V, WM | flowable.com |
+| 696 | `odoo` | Odoo | 3 | icon, WM, WM-dark | H, V | odoo.com/page/brand-assets + ZIP |
+| 697 | `planfix` | Planfix | 2 | icon, H | V, WM | planfix.com/logotype |
+| 698 | `andela` | Andela | 2 | icon-dark, H-dark | icon, H, V, WM | andela.com |
+| 699 | `yandex-360` | Yandex 360 | 2 | WM, WM-dark | icon, H, V | 360.yandex.com/brand |
+| 700 | `microsoft-onedrive` | Microsoft OneDrive | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 701 | `zoom` | Zoom | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 702 | `telegram` | Telegram | 1 | icon | H, V, WM | telegram.org |
+| 703 | `whatsapp` | WhatsApp | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 704 | `signal` | Signal | 4 | icon, icon-dark, H, H-dark | V, WM | signal.org/brand (ZIP) |
+| 705 | `skype` | Skype | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 706 | `microsoft-teams` | Microsoft Teams | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 707 | `google-meet` | Google Meet | 1 | icon | H, V, WM | workspace.google.com/products/meet |
+| 708 | `googlechat` | Google Chat | 1 | icon | H, V, WM | workspace.google.com/products/chat |
+| 709 | `messenger` | Messenger | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 710 | `matrix` | Matrix | 2 | icon, H | V, WM | matrix.org/branding (ZIP) |
+| 711 | `mattermost` | Mattermost | 4 | icon, icon-dark, H, H-dark | V, WM | github.com/mattermost/mattermost |
+| 712 | `rocket-chat` | Rocket.Chat | 3 | icon, H, H-dark | V, WM | github.com/RocketChat/Rocket.Chat |
+| 713 | `zulip` | Zulip | 2 | icon, H-dark | H, V, WM | github.com/zulip/zulip |
+| 714 | `intercom` | Intercom | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 715 | `zendesk` | Zendesk | 1 | icon | H, V, WM | zendesk.com (CDN favicon) |
+| 716 | `helpscout` | Help Scout | 4 | icon, icon-dark, H, H-dark | V, WM | helpscout.com/brand (ZIP) |
+| 717 | `frontapp` | Front | 3 | icon, H, H-dark | V, WM | front.com/about (ZIP) |
+| 718 | `drift` | Drift | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 719 | `mailchimp` | Mailchimp | 2 | icon, WM | H, V | mailchimp.com/brand (CDN Intuit) |
+| 720 | `sendgrid` | SendGrid | 1 | H | icon, V, WM | login.sendgrid.com (CDN officiel) |
+| 721 | `mailgun` | Mailgun | 1 | H | icon, V, WM | mailgun.com |
+| 722 | `mailjet` | Mailjet | 1 | H | icon, V, WM | mailjet.com |
+| 723 | `resend` | Resend | 4 | icon, icon-dark, WM, WM-dark | H, V | resend.com/brand (ZIP) |
+| 724 | `brevo` | Brevo | 1 | icon | H, V, WM | brevo.com |
+| 725 | `customerio` | Customer.io | 1 | icon | H, V, WM | brand.customer.io |
+| 726 | `loops` | Loops | 1 | H | icon, V, WM | loops.so (SVG inline) |
+| 727 | `onesignal` | OneSignal | 2 | icon, H-dark | H, V, WM | onesignal.com/media |
+| 728 | `pusher` | Pusher | 1 | H | icon, V, WM | pusher.com |
+| 729 | `sparkpost` | SparkPost | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 730 | `webrtc` | WebRTC | 1 | H | icon, V, WM | webrtc.org |
+| 731 | `discourse` | Discourse | 5 | icon, icon-dark, H, WM, WM-dark | V | discourse.org/brand (ZIP) |
+| 732 | `protonmail` | Proton Mail | 6 | icon, icon-dark, H, H-dark, WM, WM-dark | V | proton.me/media (CDN) |
+| 733 | `airtel` | Airtel | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 734 | `mtn` | MTN | 1 | WM | icon, H, V | mtn.com |
+| 735 | `orange` | Orange | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 736 | `sketch` | Sketch | 4 | icon, icon-dark, H, H-dark | V, WM | sketch.com/about-us (ZIP) |
+| 737 | `adobe-xd` | Adobe Xd | 1 | icon | H, V, WM | adobe.com (assets produit) |
+| 738 | `adobe-illustrator` | Adobe Illustrator | 1 | icon | H, V, WM | adobe.com (assets produit) |
+| 739 | `adobe-after-effects` | Adobe After Effects | 1 | icon | H, V, WM | adobe.com (assets produit) |
+| 740 | `adobe-premiere` | Adobe Premiere | 1 | icon | H, V, WM | adobe.com (assets produit) |
+| 741 | `adobe-indesign` | Adobe InDesign | 1 | icon | H, V, WM | adobe.com (assets produit) |
+
+### Ce que ce lot a réellement ajouté
+
+- **Kits ZIP officiels ouverts** : Milanote (`Milanote-Presskit-2025.zip`), Signal (`Signal Logo.zip`), Matrix (`matrix-icons.zip`, `matrix-logos.zip`), Odoo (`Odoo-icons.zip`), Help Scout (`HelpScout-Logos.zip`), Front (`Front-Logos.zip`), Resend (`resend-brand-assets.zip`), Discourse (`Discourse-Brand-Kit.zip`) et Sketch (`complete-media-kit.zip`). Les SVG vectoriels ont été extraits tels quels.
+- **SVG inline officiel extrait** : Loops — lockup horizontal repris tel quel du SVG inline de `loops.so` (`symbol-extraction`), sans redessin.
+- **Dépôts GitHub officiels** : Anytype (`anyproto/anytype-ts`), AppFlowy (`AppFlowy-IO/AppFlowy`), AFFiNE (`toeverything/AFFiNE`), Mattermost (`mattermost/mattermost`), Rocket.Chat (`RocketChat/Rocket.Chat`) et Zulip (`zulip/zulip`).
+- **Pages brand / assets officiels** : Outline, Taskade (kit presse), Bubble, Collabora, Flowable, Planfix, Andela, Yandex 360 (kit Brand), Telegram, Google Meet et Google Chat (gstatic), Zendesk, Mailchimp (CDN Intuit), SendGrid, Mailgun, Mailjet, Brevo, Customer.io, OneSignal, Pusher, WebRTC, Proton Mail, MTN, Adobe XD/Illustrator/After Effects/Premiere/InDesign (assets produit Adobe).
+- **Aucune conversion PDF/EPS/AI** dans ce lot : les SVG directs ou extraits de ZIP étaient disponibles. Aucune vectorisation d'image et aucune recomposition icône + texte.
+- **Fichiers écartés par le pipeline** : le favicon Pipedream (image raster embarquée et href externe) et les lockups Taskade (mascotte raster embarquée) ont été rejetés ; Pipedream reste `absent`, Taskade ne conserve que son icône officielle. Le logo long Collabora contient un `foreignObject`/données Illustrator et n'a pas été utilisé ; le lockup court officiel a été retenu.
+- **Ajustement de métadonnée** : pour Google Chat, seul le SVG officiel 192×192 est publié sans `viewBox`; le `viewBox="0 0 192 192"` a été ajouté à partir de ses dimensions intrinsèques, sans modifier le tracé (`metadata-strip`).
+
+### Marques sans aucune version officielle (13)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| `pipedream` | Seul `favicon.svg` est publié ; il embarque une image raster et un href externe, rejetés par le pipeline. |
+| `logseq` | Site et dépôt officiels sans SVG (PNG uniquement) ; `asset.logseq.com/static/img/logo.svg` répond HTTP 403. |
+| `microsoft-onedrive` | Pages Microsoft 365/OneDrive sans lien SVG ; visuels raster uniquement. |
+| `zoom` | Media kit sans SVG ; Brand Center Frontify inaccessible (HTTP 403) ; logo servi en PNG. |
+| `whatsapp` | Pages WhatsApp/Meta Brand Resources en HTTP 400/404, aucun SVG accessible. |
+| `skype` | Le domaine Skype redirige vers Teams ; aucun SVG Skype publié. |
+| `microsoft-teams` | Pages Microsoft Teams sans SVG ; seul un PNG/ICO officiel est servi, chemins `.svg` en 404. |
+| `messenger` | Page Messenger et Meta Brand Resources sans SVG accessible. |
+| `intercom` | Pages Brand et Brand Resources en 404 ; aucun fichier SVG de logo lié. |
+| `drift` | Domaine redirigé vers Salesloft ; aucun SVG Drift publié, le logo Salesloft n'est pas réattribué. |
+| `sparkpost` | Domaine redirigé vers Bird ; aucun SVG SparkPost publié, le logo Bird n'est pas réattribué. |
+| `airtel` | Page brand avec `airtel-logo_opt.png` uniquement ; aucun SVG. |
+| `orange` | Médiathèque et pages corporate avec visuels raster/PDF ; `logo.svg` testé en 404. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou recomposé.
+
+### Vérifications du Lot 13
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | `1032 logos · 4625 fichiers · 1032 composants · 0 exclu · 6 à revoir` |
+| `npm run check` (dans `logos-data/`) | **Vert** — `1032 logos, 4625 files — all checks passed` |
+| `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
+
+Les 92 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n'a été modifié.

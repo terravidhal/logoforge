@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Front",
+  "origin": "official-site",
+  "page": "https://front.com/about#front-media-assets",
+  "pageTitle": "About Front — media assets",
+  "file": "https://front.com/assets/pages/about/Front-Logos.zip",
+  "fileLabel": "Mark/Front-Mark-Primary.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://front.com/about#front-media-assets",
+  "conditions": "Fichier SVG extrait du kit officiel Front-Logos.zip ; utiliser sans modification.",
+  "termsQuote": "Front Media Assets",
+  "transformation": "none",
+  "sha256": "486376439e5f74dd562a2b7e35f302b40479ec0512a4d5ca1e54ca6d6d03599f",
+  "bytes": 426,
+  "notes": "Extrait du ZIP officiel Front-Logos.zip."
+}

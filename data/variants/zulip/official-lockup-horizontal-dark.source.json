@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Zulip",
+  "origin": "official-github",
+  "page": "https://github.com/zulip/zulip",
+  "pageTitle": "zulip/zulip",
+  "file": "https://raw.githubusercontent.com/zulip/zulip/main/docs/images/zulip-logo.svg",
+  "fileLabel": "docs/images/zulip-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/zulip/zulip/blob/main/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel zulip/zulip ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Apache License Version 2.0, January 2004",
+  "transformation": "none",
+  "sha256": "295402fd885c79d0c57b72c603390ab1fc85fd1e909bd60201173dceced119b3",
+  "bytes": 1357,
+  "notes": "Lockup horizontal Zulip blanc du dépôt officiel."
+}

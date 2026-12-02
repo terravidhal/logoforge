@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Loops",
+  "origin": "official-site",
+  "page": "https://loops.so/",
+  "pageTitle": "Loops — Email for modern SaaS",
+  "file": "https://loops.so/#logo",
+  "fileLabel": "inline logo",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://loops.so/",
+  "conditions": "Logo officiel extrait du SVG inline de loops.so ; utiliser sans modification.",
+  "termsQuote": "Loops",
+  "transformation": "symbol-extraction",
+  "sha256": "bd8d1143157d8058818d32cb3dc732399090454f5eb3a5a59f300273cc5e85bd",
+  "bytes": 2487,
+  "notes": "Lockup horizontal Loops extrait tel quel du SVG inline de loops.so."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "OneSignal",
+  "origin": "official-site",
+  "page": "https://onesignal.com/media",
+  "pageTitle": "OneSignal — Customer messaging platform",
+  "file": "https://media.onesignal.com/cms/Website%20Layout/logo-white.svg",
+  "fileLabel": "logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://onesignal.com/",
+  "conditions": "Logo officiel servi par le CMS de onesignal.com ; utiliser sans modification.",
+  "termsQuote": "OneSignal",
+  "transformation": "none",
+  "sha256": "cea8206ebf79098a2041c44ec1882937d9e84643b223bf942625a0844da90a39",
+  "bytes": 5829,
+  "notes": "Lockup horizontal OneSignal blanc pour fond sombre."
+}

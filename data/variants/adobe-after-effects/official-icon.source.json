@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Adobe After Effects",
+  "origin": "official-site",
+  "page": "https://www.adobe.com/creativecloud/business/enterprise/features.html",
+  "pageTitle": "Features | Adobe Creative Cloud for enterprise",
+  "file": "https://main--da-cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/after-effects-64.svg",
+  "fileLabel": "after-effects-64.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.adobe.com/legal/permissions/icons-web-logos.html",
+  "conditions": "Icône produit Adobe officielle servie par l'infrastructure Adobe Experience Manager ; suivre les permissions Adobe et ne pas modifier l'icône.",
+  "termsQuote": "An Adobe product icon (or logo or signature) is a design or image that is associated with and identifies a specific Adobe product or service.",
+  "transformation": "none",
+  "sha256": "d9ef2742c21ec7e48e2461a92f884e88b3917909283d9745809226a327a1fd53",
+  "bytes": 1239,
+  "notes": "Icône produit Adobe servie par les assets officiels Adobe."
+}

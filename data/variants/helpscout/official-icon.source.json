@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Help Scout",
+  "origin": "official-site",
+  "page": "https://www.helpscout.com/brand/",
+  "pageTitle": "Help Scout Brand Guidelines",
+  "file": "https://2760806.fs1.hubspotusercontent-na1.net/hubfs/2760806/Brand%20Guidelines/HelpScout-Logos.zip",
+  "fileLabel": "HelpScout-Logos/Mark/Default/HelpScout-Mark-OnLight.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.helpscout.com/brand/",
+  "conditions": "Fichier SVG extrait du kit officiel Help Scout Logos.zip ; utiliser sans modification.",
+  "termsQuote": "Help Scout Brand Guidelines",
+  "transformation": "none",
+  "sha256": "9a2efc95b8f6fa987bd27725115f91e468d50d24ec4a2aa2d75e0fc86c3629f6",
+  "bytes": 595,
+  "notes": "Extrait du ZIP officiel Help Scout HelpScout-Logos.zip."
+}

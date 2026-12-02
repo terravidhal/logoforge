@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Mattermost",
+  "origin": "official-github",
+  "page": "https://github.com/mattermost/mattermost",
+  "pageTitle": "mattermost/mattermost",
+  "file": "https://raw.githubusercontent.com/mattermost/mattermost/master/docs/site/static/img/brand/logo-horizontal-white.svg",
+  "fileLabel": "docs/site/static/img/brand/logo-horizontal-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/mattermost/mattermost/blob/master/LICENSE.txt",
+  "conditions": "Fichier SVG du dépôt officiel mattermost/mattermost ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Mattermost Licensing",
+  "transformation": "none",
+  "sha256": "584167addb827816b2bfc5a9ea5dfed3103b5b33c8cdba82b5789d71c3cfb6de",
+  "bytes": 7255,
+  "notes": "Fichier de marque Mattermost du dépôt officiel."
+}

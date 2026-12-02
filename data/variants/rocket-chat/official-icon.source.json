@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Rocket.Chat",
+  "origin": "official-github",
+  "page": "https://github.com/RocketChat/Rocket.Chat",
+  "pageTitle": "RocketChat/Rocket.Chat",
+  "file": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat/develop/apps/meteor/public/images/logo/icon.svg",
+  "fileLabel": "apps/meteor/public/images/logo/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel RocketChat/Rocket.Chat ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright (c) 2015-2022 Rocket.Chat Technologies Corp.",
+  "transformation": "none",
+  "sha256": "189d1b2ef423265d7762f57af5886771cb5670ca2cad5f1aa22e02720e23e236",
+  "bytes": 2171,
+  "notes": "Icône Rocket.Chat du dépôt officiel."
+}

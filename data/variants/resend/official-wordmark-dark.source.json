@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Resend",
+  "origin": "official-site",
+  "page": "https://resend.com/brand",
+  "pageTitle": "Brand kit · Resend",
+  "file": "https://cdn.resend.com/brand/resend-brand-assets.zip",
+  "fileLabel": "resend-brand-assets/resend-wordmark-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://resend.com/brand",
+  "conditions": "Fichier SVG extrait du kit officiel Resend ; utiliser sans modification.",
+  "termsQuote": "Guidelines and assets for presenting the Resend brand consistently.",
+  "transformation": "none",
+  "sha256": "35736dbdda2b953091ce3d48b43ebe178cd5874596b0cd54b6ea38283b38422a",
+  "bytes": 2844,
+  "notes": "Extrait du ZIP officiel resend-brand-assets.zip."
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "skype",
+  "checked": [
+    {
+      "page": "https://www.skype.com/en/",
+      "date": "2026-12-02",
+      "result": "Le domaine Skype redirige vers Teams et ne publie plus de fichier SVG du logo Skype.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "date": "2026-12-02",
+      "result": "La page Microsoft Teams ne propose que des visuels raster, aucun SVG Skype.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Skype n'a plus de page officielle avec logo SVG ; aucun fichier n'est inventé."
+}

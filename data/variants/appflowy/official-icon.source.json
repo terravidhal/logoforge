@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "AppFlowy",
+  "origin": "official-github",
+  "page": "https://github.com/AppFlowy-IO/AppFlowy",
+  "pageTitle": "AppFlowy-IO/AppFlowy",
+  "file": "https://raw.githubusercontent.com/AppFlowy-IO/AppFlowy/main/frontend/appflowy_flutter/assets/images/flowy_logo.svg",
+  "fileLabel": "frontend/appflowy_flutter/assets/images/flowy_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/AppFlowy-IO/AppFlowy/blob/main/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel AppFlowy-IO/AppFlowy ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "transformation": "none",
+  "sha256": "efa7e1099409e706d8048d38965cee60e8afbb3936752a72a51b6ec4247fc6d4",
+  "bytes": 2665,
+  "notes": "Icône AppFlowy (marque colorée) du dépôt officiel."
+}

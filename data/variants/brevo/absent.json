@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "brevo",
+  "checked": [
+    {
+      "page": "https://www.brevo.com/",
+      "date": "2026-12-02",
+      "result": "Kit officiel vérifié : fichiers présents (official-icon) ; les variantes canoniques non listées ne sont pas publiées dans ce kit.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : brevo ne publie pas les variantes canoniques manquantes (official-lockup-horizontal, official-lockup-vertical, official-wordmark) dans les fichiers officiels consultés ; aucun fichier n'est recomposé."
+}

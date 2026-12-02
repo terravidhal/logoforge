@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Flowable",
+  "origin": "official-site",
+  "page": "https://www.flowable.com/",
+  "pageTitle": "Flowable — Intelligent automation platform",
+  "file": "https://images.ctfassets.net/chja9v5uur3u/5CzgxharudYbrtVvSdWvm8/1cbb4e3a917d8a462245665adba0bec7/flowable-favicon-white.svg",
+  "fileLabel": "flowable-favicon-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.flowable.com/",
+  "conditions": "Favicon officiel Flowable servi par le CMS de flowable.com ; utiliser sans modification.",
+  "termsQuote": "Flowable",
+  "transformation": "none",
+  "sha256": "3cbd9e18720cdcf04b2271a39bec929db9140b36b5389040f17a16658aaabbea",
+  "bytes": 926,
+  "notes": "Icône Flowable blanche officielle."
+}

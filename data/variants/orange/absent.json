@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "orange",
+  "checked": [
+    {
+      "page": "https://www.orange.com/en/media-library-home",
+      "date": "2026-12-02",
+      "result": "La médiathèque Orange ne propose que des visuels raster et des PDF ; aucun SVG de logo accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.orange.com/themes/theme_boosted/Small_Logo_RGB.png",
+      "date": "2026-12-02",
+      "result": "Le seul logo corporate servi directement est un PNG ; le chemin logo.svg testé renvoie 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Orange ne publie pas de SVG de logo accessible sur son site ; aucun fichier n'est inventé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "SendGrid",
+  "origin": "official-site",
+  "page": "https://login.sendgrid.com/",
+  "pageTitle": "Twilio SendGrid login",
+  "file": "https://uiux-assets.sendgrid.com/logo/sg-twilio-logo-2025.svg",
+  "fileLabel": "sg-twilio-logo-2025.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://sendgrid.com/",
+  "conditions": "Logo officiel Twilio SendGrid servi par le CDN sendgrid.com ; utiliser sans modification.",
+  "termsQuote": "Twilio SendGrid",
+  "transformation": "none",
+  "sha256": "49b7f1ea605cec6ffdc32397f6985d48a18dda5d8259613f5485355e071cb0a9",
+  "bytes": 5941,
+  "notes": "Lockup horizontal Twilio SendGrid servi par uiux-assets.sendgrid.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Mailgun",
+  "origin": "official-site",
+  "page": "https://www.mailgun.com/",
+  "pageTitle": "Mailgun — Transactional Email API Service For Developers",
+  "file": "https://www.mailgun.com/wp-content/themes/simpletexting-theme-blank/assets/images/logo-mailgun-sinch.svg",
+  "fileLabel": "logo-mailgun-sinch.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.mailgun.com/",
+  "conditions": "Logo officiel servi par mailgun.com ; utiliser sans modification.",
+  "termsQuote": "Mailgun",
+  "transformation": "none",
+  "sha256": "8b0e63d9e9545cbc16ee336f7b6277639f96ef4ab373503603e67b8ab45689c0",
+  "bytes": 7341,
+  "notes": "Lockup horizontal Mailgun (Sinch) servi par mailgun.com."
+}

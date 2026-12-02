@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Discourse",
+  "origin": "official-site",
+  "page": "https://www.discourse.org/brand",
+  "pageTitle": "Discourse Brand Kit",
+  "file": "https://www.discourse.org/a/img/brand-kit/Discourse-Brand-Kit.zip",
+  "fileLabel": "logos/discourse-icon-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.discourse.org/brand",
+  "conditions": "Fichier SVG extrait du kit officiel Discourse Brand Kit ; utiliser sans modification.",
+  "termsQuote": "Download the official Discourse logos, screenshots, and templates. Everything you need to represent the Discourse brand.",
+  "transformation": "none",
+  "sha256": "2ea8c2467649be7164f5e0957cd3bd818691b338db2ee7982b374d621668bc14",
+  "bytes": 2308,
+  "notes": "Extrait du ZIP officiel Discourse-Brand-Kit.zip."
+}

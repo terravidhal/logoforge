@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Sketch",
+  "origin": "official-site",
+  "page": "https://www.sketch.com/about-us/",
+  "pageTitle": "About Sketch — media kit",
+  "file": "https://cdn.sketch.com/assets/pages/about-us/complete-media-kit.zip",
+  "fileLabel": "Sketch Media Kit/Logos/Sketch Symbol/Symbol-on-Dark-Transparent.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.sketch.com/about-us/",
+  "conditions": "Fichier SVG extrait du media kit officiel Sketch ; utiliser sans modification.",
+  "termsQuote": "Complete media kit",
+  "transformation": "none",
+  "sha256": "314861c148902da657ce323b4ed206b01d1802709c84579efb8d82c602007d9b",
+  "bytes": 2801,
+  "notes": "Extrait du ZIP officiel complete-media-kit.zip."
+}

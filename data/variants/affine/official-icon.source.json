@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "AFFiNE",
+  "origin": "official-github",
+  "page": "https://github.com/toeverything/AFFiNE",
+  "pageTitle": "toeverything/AFFiNE",
+  "file": "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/blocksuite/playground/public/logo.svg",
+  "fileLabel": "blocksuite/playground/public/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/toeverything/AFFiNE/blob/canary/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel toeverything/AFFiNE ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright (c) 2022-present TOEVERYTHING PTE. LTD. and its affiliates.",
+  "transformation": "none",
+  "sha256": "e8b307867ad5d8bfd28506ae490e2869ccfd8c3baee93347387a23b44f06c634",
+  "bytes": 608,
+  "notes": "Icône AFFiNE (marque noire) du dépôt officiel."
+}

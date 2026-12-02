@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Rocket.Chat",
+  "origin": "official-site",
+  "page": "https://rocket.chat/company/press-kit",
+  "pageTitle": "Rocket.Chat Press kit | Logos, company description and key facts",
+  "file": "https://rocket.chat/img/rc-logo-horizontal-white.svg",
+  "fileLabel": "img/rc-logo-horizontal-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rocket.chat/company/press-kit",
+  "conditions": "Logo officiel du press kit Rocket.Chat ; utiliser sans modification.",
+  "termsQuote": "Official logos, our company description and key facts in one place, ready to download.",
+  "transformation": "none",
+  "sha256": "0d5b6ba69767c4cbbcfa186c1442619a9f04062e9100af8b7b88a5e5869e40e5",
+  "bytes": 7342,
+  "notes": "Lockup horizontal Rocket.Chat blanc pour fond sombre."
+}

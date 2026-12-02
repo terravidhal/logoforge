@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Meet",
+  "origin": "official-site",
+  "page": "https://workspace.google.com/products/meet/",
+  "pageTitle": "Google Meet — Google Workspace",
+  "file": "https://www.gstatic.com/images/branding/productlogos/meet_2026/v2/web/192px.svg",
+  "fileLabel": "meet_2026/v2/web/192px.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Icône produit Google Meet servie par gstatic.com ; suivre les permissions de marque Google et ne pas modifier l'icône.",
+  "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+  "transformation": "none",
+  "sha256": "ae2e86aa009fd7e1952082bff7d4fa9eca8f45ff46d0298800d53c5d6bdcb3b4",
+  "bytes": 1762,
+  "notes": "Icône produit Google Meet 2026 servie par gstatic.com."
+}

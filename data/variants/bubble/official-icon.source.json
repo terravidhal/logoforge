@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bubble",
+  "origin": "official-site",
+  "page": "https://bubble.io/brand",
+  "pageTitle": "Bubble Brand Guidelines",
+  "file": "https://meta-q.cdn.bubble.io/f1756386552835x162920220128838430/Logo%20%281%29.svg",
+  "fileLabel": "Logo (1).svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bubble.io/brand",
+  "conditions": "Logo officiel publié sur la page Brand de Bubble ; ne pas modifier.",
+  "termsQuote": "Learn how to use and show the Bubble brand. Bubble is a point-and-click programming tool, entirely without code.",
+  "transformation": "none",
+  "sha256": "7b298436503207c276a4a49a8547d8ce547d8e2f45b24dc6b0e148d27600302b",
+  "bytes": 833,
+  "notes": "Icône Bubble servie par le CDN de bubble.io, liée depuis la page Brand."
+}

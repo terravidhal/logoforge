@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Outline",
+  "origin": "official-site",
+  "page": "https://www.getoutline.com/",
+  "pageTitle": "Outline — Team knowledge base & wiki",
+  "file": "https://www.getoutline.com/images/logo.svg",
+  "fileLabel": "images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.getoutline.com/terms",
+  "conditions": "Logo officiel servi par getoutline.com ; utiliser sans modification.",
+  "termsQuote": "Outline",
+  "transformation": "none",
+  "sha256": "1bf2032d34b7306af09310150e21f3d70bcbf986e074e55bd00535931c126b18",
+  "bytes": 1520,
+  "notes": "Icône Outline (cube) servie directement par getoutline.com."
+}

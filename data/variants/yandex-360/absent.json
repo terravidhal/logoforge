@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "yandex-360",
+  "checked": [
+    {
+      "page": "https://360.yandex.com/brand/",
+      "date": "2026-12-02",
+      "result": "Kit officiel vérifié : fichiers présents (official-wordmark, official-wordmark-dark) ; les variantes canoniques non listées ne sont pas publiées dans ce kit.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : yandex-360 ne publie pas les variantes canoniques manquantes (official-icon, official-lockup-horizontal, official-lockup-vertical) dans les fichiers officiels consultés ; aucun fichier n'est recomposé."
+}

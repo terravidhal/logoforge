@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Taskade",
+  "origin": "official-site",
+  "page": "https://www.taskade.com/press",
+  "pageTitle": "Taskade Press Kit: Brand Assets, Logos & Media",
+  "file": "https://www.taskade.com/static_images/brand/taskade-favicon-2026-10-27.svg",
+  "fileLabel": "static_images/brand/taskade-favicon-2026-10-27.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.taskade.com/press",
+  "conditions": "Fichier du press kit officiel Taskade ; utiliser les logos fournis sans modification.",
+  "termsQuote": "Official Taskade press kit: the 2026 mascot, favicon, app icons, colors, product visuals, press coverage, and how to cite Taskade Genesis.",
+  "transformation": "none",
+  "sha256": "ae7858eb159d7351049a53d4f5c053c6851af9b808ac70dcbbc4f32dd6c89958",
+  "bytes": 5034,
+  "notes": "Icône Taskade 2026 du press kit officiel."
+}

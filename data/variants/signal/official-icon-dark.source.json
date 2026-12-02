@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Signal",
+  "origin": "official-site",
+  "page": "https://signal.org/brand/",
+  "pageTitle": "Signal >> Brand",
+  "file": "https://signal.org/brand/bundles/Signal%20Logo.zip",
+  "fileLabel": "Logo/SVG/Signal-Logo-White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://signal.org/brand/",
+  "conditions": "Fichier SVG extrait du ZIP officiel Signal Logo.zip ; utiliser sans modification.",
+  "termsQuote": "Signal >> Brand",
+  "transformation": "none",
+  "sha256": "d434b1f688ed4c978b413bf7b2f0c6e5e44bac74c12e68529ce2782a977e52fd",
+  "bytes": 3022,
+  "notes": "Extrait du ZIP officiel Signal Logo.zip."
+}

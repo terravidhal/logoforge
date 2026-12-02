@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "logseq",
+  "checked": [
+    {
+      "page": "https://logseq.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne sert que des PNG (logo.png, social-banner PNG) ; aucun fichier SVG de marque n'est lié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://asset.logseq.com/static/img/logo.svg",
+      "date": "2026-12-02",
+      "result": "Le chemin SVG du CDN Logseq répond HTTP 403 (AccessDenied), aucun fichier lisible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/logseq/logseq/tree/master/resources/img",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient que logo.png ; aucun SVG de marque dans resources/img ni icons.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Logseq ne publie son logo qu'en PNG (site et dépôt officiels) ; le seul chemin SVG testé renvoie 403. Aucun fichier n'est inventé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Odoo",
+  "origin": "official-site",
+  "page": "https://www.odoo.com/page/brand-assets",
+  "pageTitle": "Odoo Brand Assets",
+  "file": "https://odoocdn.com/openerp_website/static/src/img/assets/svg/odoo_logo_inverted.svg",
+  "fileLabel": "odoo_logo_inverted.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.odoo.com/page/brand-assets",
+  "conditions": "Logo officiel Odoo servi par Odoo CDN ; utiliser sans modification.",
+  "termsQuote": "Odoo Brand Assets",
+  "transformation": "none",
+  "sha256": "7719786ec0c18af304657786b444c977f3446985eb7baa4fe2865ad377637b91",
+  "bytes": 567,
+  "notes": "Wordmark Odoo inversé pour fond sombre."
+}

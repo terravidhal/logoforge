@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Milanote",
+  "origin": "official-site",
+  "page": "https://milanote.com/",
+  "pageTitle": "Milanote — The visual workspace for creative work",
+  "file": "https://milanote.com/Milanote-Presskit-2025.zip",
+  "fileLabel": "Milanote-Presskit/Logos/SVG/Milanote-Logo-Horizontal-Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://milanote.com/",
+  "conditions": "Fichier SVG extrait du press kit officiel Milanote ; utiliser sans modification, la marque reste la propriété de Milanote.",
+  "termsQuote": "Milanote Presskit 2025",
+  "transformation": "none",
+  "sha256": "a86afd62ea6360d6228caed961f21250cb6ad5bc23c95fd2ed5134c9c01ab10b",
+  "bytes": 5213,
+  "notes": "Extrait du ZIP officiel Milanote-Presskit-2025.zip."
+}

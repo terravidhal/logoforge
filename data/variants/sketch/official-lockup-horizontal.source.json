@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Sketch",
+  "origin": "official-site",
+  "page": "https://www.sketch.com/about-us/",
+  "pageTitle": "About Sketch — media kit",
+  "file": "https://cdn.sketch.com/assets/pages/about-us/complete-media-kit.zip",
+  "fileLabel": "Sketch Media Kit/Logos/Sketch Logo/Logo-on-White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.sketch.com/about-us/",
+  "conditions": "Fichier SVG extrait du media kit officiel Sketch ; utiliser sans modification.",
+  "termsQuote": "Complete media kit",
+  "transformation": "none",
+  "sha256": "df8efbfc6573ff50a4976ce9000fd1682be4dad247ad061b905163b6d6d10339",
+  "bytes": 6389,
+  "notes": "Extrait du ZIP officiel complete-media-kit.zip."
+}

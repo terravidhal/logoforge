@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "microsoft-teams",
+  "checked": [
+    {
+      "page": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "date": "2026-12-02",
+      "result": "La page officielle ne contient aucun SVG de logo ; les visuels sont raster.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://teams.live.com/free?source=skype",
+      "date": "2026-12-02",
+      "result": "Le seul logo Teams servi est Teams_Logo_v2025_80x80.png ; les chemins .svg testés renvoient 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Microsoft ne publie le logo Teams qu'en PNG/ICO sur ses pages officielles ; aucun SVG n'est ajouté."
+}

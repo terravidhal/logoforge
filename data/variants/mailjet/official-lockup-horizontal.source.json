@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Mailjet",
+  "origin": "official-site",
+  "page": "https://www.mailjet.com/",
+  "pageTitle": "Sinch Mailjet — Email platform",
+  "file": "https://www.mailjet.com/wp-content/themes/simpletexting-theme-blank/assets/images/logo-mailjet-sinch.svg",
+  "fileLabel": "logo-mailjet-sinch.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.mailjet.com/",
+  "conditions": "Logo officiel servi par mailjet.com ; utiliser sans modification.",
+  "termsQuote": "Sinch Mailjet",
+  "transformation": "none",
+  "sha256": "519b0826082bfb667b251ee5d2b12a91829285e54389a4d4a071132076540aed",
+  "bytes": 7179,
+  "notes": "Lockup horizontal Sinch Mailjet servi par mailjet.com."
+}

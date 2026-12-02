@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Matrix",
+  "origin": "official-site",
+  "page": "https://matrix.org/branding/",
+  "pageTitle": "Matrix.org — Branding & Assets",
+  "file": "https://matrix.org/branding/logos/matrix-logos.zip",
+  "fileLabel": "matrix logos/matrix-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://matrix.org/branding/",
+  "conditions": "Fichier extrait du kit officiel Matrix (matrix-logos.zip) ; utiliser sans modification.",
+  "termsQuote": "Matrix.org — Branding & Assets",
+  "transformation": "none",
+  "sha256": "6cdd9b3b6d0c713fb6509a876eb47be084c72053d76bddca64f791315826895b",
+  "bytes": 4844,
+  "notes": "Lockup horizontal Matrix extrait du ZIP officiel matrix-logos.zip."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Signal",
+  "origin": "official-site",
+  "page": "https://signal.org/brand/",
+  "pageTitle": "Signal >> Brand",
+  "file": "https://signal.org/brand/bundles/Signal%20Logo.zip",
+  "fileLabel": "Logo and Wordmark/SVG/Signal-Lockup-Ultramarine.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://signal.org/brand/",
+  "conditions": "Fichier SVG extrait du ZIP officiel Signal Logo.zip ; utiliser sans modification.",
+  "termsQuote": "Signal >> Brand",
+  "transformation": "none",
+  "sha256": "4be0b1cf764394098faed44af4445f7bc7830f1df1a0c4b7f7233fbd763232cb",
+  "bytes": 5065,
+  "notes": "Extrait du ZIP officiel Signal Logo.zip."
+}

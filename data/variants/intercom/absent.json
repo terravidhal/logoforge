@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "intercom",
+  "checked": [
+    {
+      "page": "https://www.intercom.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne lie aucun fichier SVG de logo de marque ; le logo est rendu par l'interface.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.intercom.com/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand répond HTTP 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.intercom.com/brand-resources",
+      "date": "2026-12-02",
+      "result": "La page Brand Resources répond HTTP 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Intercom ne publie pas de fichier SVG de logo accessible sur son domaine ; rien n'est reconstruit."
+}

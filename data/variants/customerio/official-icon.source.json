@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Customer.io",
+  "origin": "official-site",
+  "page": "https://brand.customer.io/",
+  "pageTitle": "Customer.io Brand Guidelines",
+  "file": "https://customer.io/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://brand.customer.io/",
+  "conditions": "Favicon officiel servi par customer.io, lié depuis les guidelines de marque.",
+  "termsQuote": "Your one stop shop for all things brand.",
+  "transformation": "none",
+  "sha256": "2a6c47a81499a7913657481904f5066c7862a88107b7a6889562160113373f9b",
+  "bytes": 2299,
+  "notes": "Icône Customer.io servie par customer.io."
+}

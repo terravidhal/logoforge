@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Zendesk",
+  "origin": "official-site",
+  "page": "https://www.zendesk.com/",
+  "pageTitle": "Zendesk — The intelligent heart of customer experience",
+  "file": "https://d1eipm3vz40hy0.cloudfront.net/images/logos/favicons/zendesk-icon.svg",
+  "fileLabel": "zendesk-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.zendesk.com/",
+  "conditions": "Favicon officiel Zendesk servi par le CDN de zendesk.com ; utiliser sans modification.",
+  "termsQuote": "Zendesk",
+  "transformation": "none",
+  "sha256": "e8a769e596a357d82328b16093425b1094312fc6ec0aabbc803642a0d3debca5",
+  "bytes": 443,
+  "notes": "Icône Zendesk servie par le CDN officiel."
+}

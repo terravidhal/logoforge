@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Matrix",
+  "origin": "official-site",
+  "page": "https://matrix.org/branding/",
+  "pageTitle": "Matrix.org — Branding & Assets",
+  "file": "https://matrix.org/branding/icons/matrix-icons.zip",
+  "fileLabel": "matrix icons/matrix-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://matrix.org/branding/",
+  "conditions": "Fichier extrait du kit officiel Matrix (matrix-icons.zip) ; utiliser sans modification.",
+  "termsQuote": "Matrix.org — Branding & Assets",
+  "transformation": "none",
+  "sha256": "da629334d908b713ebbbb218053dfb9f6747ec05657277a40a87b3d7b3695019",
+  "bytes": 1234,
+  "notes": "Icône Matrix extraite du ZIP officiel matrix-icons.zip."
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "airtel",
+  "checked": [
+    {
+      "page": "https://www.airtel.in/brand",
+      "date": "2026-12-02",
+      "result": "La page brand Airtel ne publie que airtel-logo_opt.png ; aucun SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.airtel.in/",
+      "date": "2026-12-02",
+      "result": "La page d'accueil ne lie aucun fichier SVG de logo Airtel.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Airtel ne publie son logo qu'en PNG sur ses pages officielles ; aucun SVG n'est créé."
+}

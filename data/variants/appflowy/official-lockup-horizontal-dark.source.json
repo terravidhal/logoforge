@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "AppFlowy",
+  "origin": "official-github",
+  "page": "https://github.com/AppFlowy-IO/AppFlowy",
+  "pageTitle": "AppFlowy-IO/AppFlowy",
+  "file": "https://raw.githubusercontent.com/AppFlowy-IO/AppFlowy/main/doc/imgs/appflowy-logo-white.svg",
+  "fileLabel": "doc/imgs/appflowy-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/AppFlowy-IO/AppFlowy/blob/main/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel AppFlowy-IO/AppFlowy ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU AFFERO GENERAL PUBLIC LICENSE",
+  "transformation": "none",
+  "sha256": "eba19a9aa4dc138152368a8cbb3cc24e9c88d25c0cb7b59c54e1a47a92496f4e",
+  "bytes": 6007,
+  "notes": "Lockup horizontal AppFlowy (encre claire) du dépôt officiel."
+}

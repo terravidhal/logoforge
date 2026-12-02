@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Help Scout",
+  "origin": "official-site",
+  "page": "https://www.helpscout.com/brand/",
+  "pageTitle": "Help Scout Brand Guidelines",
+  "file": "https://2760806.fs1.hubspotusercontent-na1.net/hubfs/2760806/Brand%20Guidelines/HelpScout-Logos.zip",
+  "fileLabel": "HelpScout-Logos/Full Logo/Secondary/HelpScout-FullLogo-OnDark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.helpscout.com/brand/",
+  "conditions": "Fichier SVG extrait du kit officiel Help Scout Logos.zip ; utiliser sans modification.",
+  "termsQuote": "Help Scout Brand Guidelines",
+  "transformation": "none",
+  "sha256": "557963994e5b65a823cd7d422e904c1ccf760c2d3624456297dec771ba8120d1",
+  "bytes": 3195,
+  "notes": "Extrait du ZIP officiel Help Scout HelpScout-Logos.zip."
+}

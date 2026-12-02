@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pipedream",
+  "checked": [
+    {
+      "page": "https://pipedream.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie que favicon.svg, qui embarque une image raster et un href externe ; le pipeline rejette ce fichier. Aucun autre SVG de marque n'est lié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Pipedream ne publie pas de SVG de logo vectoriel exploitable (le favicon officiel contient une image embarquée) ; rien n'est recomposé."
+}

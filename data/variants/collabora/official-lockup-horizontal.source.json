@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Collabora Online",
+  "origin": "official-site",
+  "page": "https://www.collabora.com/",
+  "pageTitle": "Collabora — Open Source Software Consultants",
+  "file": "https://www.collabora.com/assets/images/core/Collabora_Logo_short.svg",
+  "fileLabel": "assets/images/core/Collabora_Logo_short.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.collabora.com/",
+  "conditions": "Logo officiel servi par collabora.com ; utiliser sans modification.",
+  "termsQuote": "Open source software consultants, software development, open source software consultancy, Linux consulting, Linux specialist, OSS consultant, open source expert, open source consulting.",
+  "transformation": "none",
+  "sha256": "718aa67bc0276f8355834edbbb3c78a4223c49bc7b088d54a81dae313c734055",
+  "bytes": 1562,
+  "notes": "Lockup horizontal court Collabora servi par collabora.com."
+}

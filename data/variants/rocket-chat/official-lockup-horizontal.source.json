@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Rocket.Chat",
+  "origin": "official-github",
+  "page": "https://github.com/RocketChat/Rocket.Chat",
+  "pageTitle": "RocketChat/Rocket.Chat",
+  "file": "https://raw.githubusercontent.com/RocketChat/Rocket.Chat/develop/apps/meteor/public/images/logo/logo.svg",
+  "fileLabel": "apps/meteor/public/images/logo/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/RocketChat/Rocket.Chat/blob/develop/LICENSE",
+  "conditions": "Fichier SVG du dépôt officiel RocketChat/Rocket.Chat ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright (c) 2015-2022 Rocket.Chat Technologies Corp.",
+  "transformation": "none",
+  "sha256": "69667b337f5ffed0170509cb79f50ca48c0dc26626ca08d5f7ae0f73efaa551e",
+  "bytes": 7179,
+  "notes": "Lockup horizontal Rocket.Chat du dépôt officiel."
+}

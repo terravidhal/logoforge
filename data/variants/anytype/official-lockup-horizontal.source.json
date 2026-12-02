@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Anytype",
+  "origin": "official-github",
+  "page": "https://github.com/anyproto/anytype-ts",
+  "pageTitle": "anyproto/anytype-ts",
+  "file": "https://raw.githubusercontent.com/anyproto/anytype-ts/main/src/img/logo/black.svg",
+  "fileLabel": "src/img/logo/black.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/anyproto/anytype-ts/blob/develop/LICENSE.md",
+  "conditions": "Fichier SVG du dépôt officiel anyproto/anytype-ts ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Any Source Available License 1.0",
+  "transformation": "none",
+  "sha256": "c3bcd51482f1ba478aeea4d41844988999ec7c9ef5ca24bea8188798ab3556e7",
+  "bytes": 2703,
+  "notes": "Lockup horizontal Anytype (encre foncée) du dépôt officiel."
+}

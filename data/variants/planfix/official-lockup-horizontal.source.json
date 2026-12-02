@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Planfix",
+  "origin": "official-site",
+  "page": "https://planfix.com/logotype/",
+  "pageTitle": "Planfix logotype",
+  "file": "https://planfix.com/img/v2/mainpage/svgPfLogo.svg",
+  "fileLabel": "svgPfLogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://planfix.com/",
+  "conditions": "Fichier officiel publié par planfix.com ; utiliser sans modification.",
+  "termsQuote": "Planfix logotype",
+  "transformation": "none",
+  "sha256": "70a94bae84c05ccce7459f1f5de4a996889a7b3baa7249d9e88e5e0698a65842",
+  "bytes": 16813,
+  "notes": "Lockup horizontal Planfix servi par planfix.com."
+}

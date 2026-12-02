@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Sketch",
+  "origin": "official-site",
+  "page": "https://www.sketch.com/about-us/",
+  "pageTitle": "About Sketch — media kit",
+  "file": "https://cdn.sketch.com/assets/pages/about-us/complete-media-kit.zip",
+  "fileLabel": "Sketch Media Kit/Logos/Sketch Symbol/Symbol-on-White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.sketch.com/about-us/",
+  "conditions": "Fichier SVG extrait du media kit officiel Sketch ; utiliser sans modification.",
+  "termsQuote": "Complete media kit",
+  "transformation": "none",
+  "sha256": "33a372712dbe0d3a3498b87fd0dda9dd71e7f7a5f22289b278ebbef588a7b01c",
+  "bytes": 2976,
+  "notes": "Extrait du ZIP officiel complete-media-kit.zip."
+}

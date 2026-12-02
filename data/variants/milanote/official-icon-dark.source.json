@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Milanote",
+  "origin": "official-site",
+  "page": "https://milanote.com/",
+  "pageTitle": "Milanote — The visual workspace for creative work",
+  "file": "https://milanote.com/Milanote-Presskit-2025.zip",
+  "fileLabel": "Milanote-Presskit/Logos/SVG/Milanote-Logomark-White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://milanote.com/",
+  "conditions": "Fichier SVG extrait du press kit officiel Milanote ; utiliser sans modification, la marque reste la propriété de Milanote.",
+  "termsQuote": "Milanote Presskit 2025",
+  "transformation": "none",
+  "sha256": "3bc3a28ba28183e7f3950f72089b5ff4e14a030274634223a87809e0f61168eb",
+  "bytes": 1027,
+  "notes": "Extrait du ZIP officiel Milanote-Presskit-2025.zip."
+}

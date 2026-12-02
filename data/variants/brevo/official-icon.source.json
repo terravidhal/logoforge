@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Brevo",
+  "origin": "official-site",
+  "page": "https://www.brevo.com/",
+  "pageTitle": "Brevo — Email marketing and CRM platform",
+  "file": "https://corp-backend.brevo.com/wp-content/uploads/2025/07/Brevo_logo.svg",
+  "fileLabel": "Brevo_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.brevo.com/",
+  "conditions": "Logo officiel servi par brevo.com ; utiliser sans modification.",
+  "termsQuote": "Brevo",
+  "transformation": "none",
+  "sha256": "b6a8f454586580a1d79f86cb10b694f316c6bcc0af6e8b88d813d23d85f81f67",
+  "bytes": 882,
+  "notes": "Icône Brevo officielle (fichier SVG) servie par le CMS de brevo.com."
+}

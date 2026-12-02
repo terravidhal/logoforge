@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Flowable",
+  "origin": "official-site",
+  "page": "https://www.flowable.com/",
+  "pageTitle": "Flowable — Intelligent automation platform",
+  "file": "https://www.flowable.com/assets/svg/brand/logo_white.svg",
+  "fileLabel": "assets/svg/brand/logo_white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.flowable.com/",
+  "conditions": "Lockup officiel servi par flowable.com ; utiliser sans modification.",
+  "termsQuote": "Flowable",
+  "transformation": "none",
+  "sha256": "3a57d4209f1615ef1f84f271c4bc5160602fd41ab8eeba1347d867cb52a3f190",
+  "bytes": 4488,
+  "notes": "Lockup horizontal Flowable sur fond sombre."
+}

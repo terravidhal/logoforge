@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mailchimp",
+  "checked": [
+    {
+      "page": "https://mailchimp.com/brand/",
+      "date": "2026-12-02",
+      "result": "Kit officiel vérifié : fichiers présents (official-icon, official-wordmark) ; les variantes canoniques non listées ne sont pas publiées dans ce kit.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : mailchimp ne publie pas les variantes canoniques manquantes (official-lockup-horizontal, official-lockup-vertical) dans les fichiers officiels consultés ; aucun fichier n'est recomposé."
+}

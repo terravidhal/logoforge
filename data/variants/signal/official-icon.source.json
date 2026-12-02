@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Signal",
+  "origin": "official-site",
+  "page": "https://signal.org/brand/",
+  "pageTitle": "Signal >> Brand",
+  "file": "https://signal.org/brand/bundles/Signal%20Logo.zip",
+  "fileLabel": "Logo/SVG/Signal-Logo-Ultramarine.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://signal.org/brand/",
+  "conditions": "Fichier SVG extrait du ZIP officiel Signal Logo.zip ; utiliser sans modification.",
+  "termsQuote": "Signal >> Brand",
+  "transformation": "none",
+  "sha256": "60c84ad5184f14b9f85a1e7852411762cd0879a45439abd31810f2775f4db9d9",
+  "bytes": 3025,
+  "notes": "Extrait du ZIP officiel Signal Logo.zip."
+}

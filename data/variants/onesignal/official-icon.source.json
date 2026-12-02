@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OneSignal",
+  "origin": "official-site",
+  "page": "https://onesignal.com/media",
+  "pageTitle": "OneSignal — Customer messaging platform",
+  "file": "https://onesignal.com/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://onesignal.com/",
+  "conditions": "Favicon officiel servi par onesignal.com ; utiliser sans modification.",
+  "termsQuote": "OneSignal",
+  "transformation": "none",
+  "sha256": "c9d8349a33bdbe6fd6b03f07cf8ca57824eef3727ab1fd192bca625f72787351",
+  "bytes": 3303,
+  "notes": "Icône OneSignal servie par onesignal.com."
+}

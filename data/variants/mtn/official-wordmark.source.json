@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "MTN",
+  "origin": "official-site",
+  "page": "https://www.mtn.com/",
+  "pageTitle": "MTN — Everywhere you go",
+  "file": "https://www.mtn.com/wp-content/themes/mtn-refresh/public/img/mtn-logo.svg",
+  "fileLabel": "mtn-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.mtn.com/",
+  "conditions": "Logo officiel servi par mtn.com ; utiliser sans modification.",
+  "termsQuote": "MTN",
+  "transformation": "none",
+  "sha256": "1a00dfd52f10538962c4757488138bb3c222205d6a0d843b68dad1656101f5cb",
+  "bytes": 629,
+  "notes": "Wordmark MTN (ovale) servi par mtn.com."
+}

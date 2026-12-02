@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Mattermost",
+  "origin": "official-github",
+  "page": "https://github.com/mattermost/mattermost",
+  "pageTitle": "mattermost/mattermost",
+  "file": "https://raw.githubusercontent.com/mattermost/mattermost/master/docs/site/static/img/brand/logo-horizontal-denim.svg",
+  "fileLabel": "docs/site/static/img/brand/logo-horizontal-denim.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/mattermost/mattermost/blob/master/LICENSE.txt",
+  "conditions": "Fichier SVG du dépôt officiel mattermost/mattermost ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Mattermost Licensing",
+  "transformation": "none",
+  "sha256": "860f6b9e9a337a3f72f4085356b4580d661cd64080d63eb086d95f13895d344d",
+  "bytes": 7171,
+  "notes": "Fichier de marque Mattermost du dépôt officiel."
+}

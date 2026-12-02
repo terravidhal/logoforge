@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Proton Mail",
+  "origin": "official-site",
+  "page": "https://proton.me/media",
+  "pageTitle": "Proton news, press, and media materials",
+  "file": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=image/upload/v1776940263/static/logos/mail/mail-text-b2c-dark.svg",
+  "fileLabel": "mail-text-b2c-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://proton.me/media",
+  "conditions": "Fichier produit officiel Proton Mail servi par le CDN protonweb.com ; utiliser sans modification.",
+  "termsQuote": "Proton news, press, and media materials",
+  "transformation": "none",
+  "sha256": "fe91e3bf3628022ae9cf5bd5c7435688544594364112536c430adcb6a5ffbc2c",
+  "bytes": 2765,
+  "notes": "Wordmark Proton Mail pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Yandex 360",
+  "origin": "official-site",
+  "page": "https://360.yandex.com/brand/",
+  "pageTitle": "Yandex 360 brand",
+  "file": "https://yastatic.net/s3/tuning/static/pages/brand-main/versions/0.0.10/assets/images/logo-ya-360-white.svg",
+  "fileLabel": "logo-ya-360-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://360.yandex.com/brand/",
+  "conditions": "Logo officiel du kit Brand Yandex 360 ; utiliser sans modification.",
+  "termsQuote": "Yandex 360 brand",
+  "transformation": "none",
+  "sha256": "d5e9fedbfc56bc0469a956dc37045e0259a851e1fa31b0ea7bfc1c34424e0fca",
+  "bytes": 4557,
+  "notes": "Wordmark Yandex 360 blanc pour fond sombre."
+}

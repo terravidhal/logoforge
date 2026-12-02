@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Sketch",
+  "origin": "official-site",
+  "page": "https://www.sketch.com/about-us/",
+  "pageTitle": "About Sketch — media kit",
+  "file": "https://cdn.sketch.com/assets/pages/about-us/complete-media-kit.zip",
+  "fileLabel": "Sketch Media Kit/Logos/Sketch Logo/Logo-on-Dark-Transparent.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.sketch.com/about-us/",
+  "conditions": "Fichier SVG extrait du media kit officiel Sketch ; utiliser sans modification.",
+  "termsQuote": "Complete media kit",
+  "transformation": "none",
+  "sha256": "a3aeac42faec4d91c20a0f09993fa724ee9b5eeff2b82d6f94004a10777646ee",
+  "bytes": 6192,
+  "notes": "Extrait du ZIP officiel complete-media-kit.zip."
+}

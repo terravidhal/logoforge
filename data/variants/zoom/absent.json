@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "zoom",
+  "checked": [
+    {
+      "page": "https://www.zoom.com/en/about/media-kit/",
+      "date": "2026-12-02",
+      "result": "Le media kit officiel ne contient pas de fichier SVG de logo ; les liens visibles sont des PNG et des PDF.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://brand.zoom.com/",
+      "date": "2026-12-02",
+      "result": "Le Brand Center Zoom (Frontify) répond HTTP 403 depuis cette vérification ; aucun fichier SVG n'a pu être contrôlé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.zoom.com/",
+      "date": "2026-12-02",
+      "result": "La page d'accueil ne sert pas de SVG de marque ; le logo visible est chargé en PNG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le media kit Zoom n'expose pas de SVG et le Brand Center est inaccessible (403) ; aucune version n'est ajoutée."
+}

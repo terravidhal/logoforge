@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Chat",
+  "origin": "official-site",
+  "page": "https://workspace.google.com/products/chat/",
+  "pageTitle": "Google Chat — Google Workspace",
+  "file": "https://www.gstatic.com/images/branding/productlogos/chat_2026/v2/web/192px.svg",
+  "fileLabel": "chat_2026/v2/web/192px.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Icône produit Google Chat servie par gstatic.com ; suivre les permissions de marque Google et ne pas modifier l'icône.",
+  "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+  "transformation": "metadata-strip",
+  "sha256": "9354abd5fc140e332bcdd0c563827f0bb24cf3db4b28f7a1a3ae28635f77c7d3",
+  "bytes": 1268,
+  "notes": "Icône produit Google Chat 2026 servie par gstatic.com. viewBox ajouté d'après les dimensions intrinsèques 192×192 ; tracé inchangé."
+}

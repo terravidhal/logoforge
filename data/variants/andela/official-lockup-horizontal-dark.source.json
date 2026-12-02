@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Andela",
+  "origin": "official-site",
+  "page": "https://www.andela.com/",
+  "pageTitle": "Andela — The global talent network",
+  "file": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/69b2b87d88b723bf4373d094_andela_logo.svg",
+  "fileLabel": "andela_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.andela.com/",
+  "conditions": "Fichier officiel servi par le site andela.com ; utiliser sans modification.",
+  "termsQuote": "Andela",
+  "transformation": "none",
+  "sha256": "153f73d2f9420fa4eab0292f6e9ddbd5723682a57be00ca1db29a88feddc285b",
+  "bytes": 6177,
+  "notes": "Lockup horizontal Andela blanc pour fond sombre."
+}

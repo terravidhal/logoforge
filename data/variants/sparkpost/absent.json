@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sparkpost",
+  "checked": [
+    {
+      "page": "https://www.sparkpost.com/",
+      "date": "2026-12-02",
+      "result": "Le domaine SparkPost redirige vers bird.com ; aucune page brand SparkPost avec SVG n'est disponible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://bird.com/company/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand Bird publie la marque Bird, pas le logo SparkPost ; aucun SVG SparkPost n'y figure.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : SparkPost a été absorbé par Bird et son logo SVG n'est plus publié ; le logo Bird n'est pas réattribué."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Proton Mail",
+  "origin": "official-site",
+  "page": "https://proton.me/media",
+  "pageTitle": "Proton news, press, and media materials",
+  "file": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=image/upload/v1776940263/static/logos/mail/mail-badge.svg",
+  "fileLabel": "mail-badge.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://proton.me/media",
+  "conditions": "Fichier produit officiel Proton Mail servi par le CDN protonweb.com ; utiliser sans modification.",
+  "termsQuote": "Proton news, press, and media materials",
+  "transformation": "none",
+  "sha256": "a57cd810a02dc8902dce4e718f43b416ca676d736fbc4c46b889be2a420935c7",
+  "bytes": 1566,
+  "notes": "Icône produit Proton Mail (même fichier, valable sur fond sombre)."
+}

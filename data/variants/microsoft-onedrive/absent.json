@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "microsoft-onedrive",
+  "checked": [
+    {
+      "page": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",
+      "date": "2026-12-02",
+      "result": "La page produit Microsoft OneDrive ne contient aucun lien SVG de logo ; les visuels sont raster.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://onedrive.live.com/about/en-us/",
+      "date": "2026-12-02",
+      "result": "La page renvoie vers l'application et ne publie aucun fichier SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Microsoft ne publie pas le logo OneDrive en SVG accessible sur ses pages officielles ; aucun fichier n'est créé."
+}

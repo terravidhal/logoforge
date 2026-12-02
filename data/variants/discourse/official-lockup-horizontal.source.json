@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Discourse",
+  "origin": "official-site",
+  "page": "https://www.discourse.org/brand",
+  "pageTitle": "Discourse Brand Kit",
+  "file": "https://www.discourse.org/a/img/logo.svg",
+  "fileLabel": "a/img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.discourse.org/brand",
+  "conditions": "Logo officiel servi par discourse.org ; utiliser sans modification.",
+  "termsQuote": "Download the official Discourse logos, screenshots, and templates. Everything you need to represent the Discourse brand.",
+  "transformation": "none",
+  "sha256": "ea0b8cadea54982182b28bc605b1f2385cb33364d17ca2c69b55e0e8da86ec42",
+  "bytes": 7401,
+  "notes": "Lockup horizontal Discourse servi par discourse.org."
+}

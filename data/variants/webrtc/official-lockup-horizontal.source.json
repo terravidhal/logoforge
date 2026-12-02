@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "WebRTC",
+  "origin": "official-site",
+  "page": "https://webrtc.org/",
+  "pageTitle": "WebRTC — Real-time communication for the web",
+  "file": "https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/webrtc/images/lockup.svg",
+  "fileLabel": "webrtc/images/lockup.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://webrtc.org/",
+  "conditions": "Lockup officiel servi par webrtc.org ; utiliser sans modification.",
+  "termsQuote": "WebRTC",
+  "transformation": "none",
+  "sha256": "cf776e154cdc4ea7a7e5c127c76a3f03f4f8b8d59c97987a8f57546e8df1243e",
+  "bytes": 6880,
+  "notes": "Lockup horizontal WebRTC servi par la documentation officielle."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Planfix",
+  "origin": "official-site",
+  "page": "https://planfix.com/logotype/",
+  "pageTitle": "Planfix logotype",
+  "file": "https://planfix.com/img/v2/registration/planfix-logo.svg",
+  "fileLabel": "planfix-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://planfix.com/",
+  "conditions": "Fichier officiel publié par planfix.com ; utiliser sans modification.",
+  "termsQuote": "Planfix logotype",
+  "transformation": "none",
+  "sha256": "14d5acb63d8a565c3a2750fe59f79e93aa3b0fc5ddbca78da868aa885a410bba",
+  "bytes": 1643,
+  "notes": "Icône Planfix (marque dégradée) servie par planfix.com."
+}

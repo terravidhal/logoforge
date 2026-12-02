@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "milanote",
+  "checked": [
+    {
+      "page": "https://milanote.com/",
+      "date": "2026-12-02",
+      "result": "Kit officiel vérifié : fichiers présents (official-icon, official-icon-dark, official-lockup-horizontal, official-lockup-horizontal-dark, official-lockup-vertical, official-lockup-vertical-dark) ; les variantes canoniques non listées ne sont pas publiées dans ce kit.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : milanote ne publie pas les variantes canoniques manquantes (official-wordmark) dans les fichiers officiels consultés ; aucun fichier n'est recomposé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mailchimp",
+  "origin": "official-site",
+  "page": "https://mailchimp.com/brand/",
+  "pageTitle": "Mailchimp Brand",
+  "file": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/dotcom/oneintuit2026-logos-mc-dotcom-inapp/iconLeading_mailchimp.svg",
+  "fileLabel": "iconLeading_mailchimp.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mailchimp.com/brand/",
+  "conditions": "Logo officiel Mailchimp servi par le CDN Intuit ; utiliser sans modification.",
+  "termsQuote": "Mailchimp Brand",
+  "transformation": "none",
+  "sha256": "d12bce935ef0340d713569377df89dffc464c6a2dbe5b1c6eb41bc06584633dc",
+  "bytes": 8528,
+  "notes": "Icône Mailchimp officielle (CDN Intuit)."
+}

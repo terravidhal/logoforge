@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Yandex 360",
+  "origin": "official-site",
+  "page": "https://360.yandex.com/brand/",
+  "pageTitle": "Yandex 360 brand",
+  "file": "https://yastatic.net/s3/tuning/static/pages/brand-main/versions/0.0.10/assets/images/logo-ya-360-full.svg",
+  "fileLabel": "logo-ya-360-full.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://360.yandex.com/brand/",
+  "conditions": "Logo officiel du kit Brand Yandex 360 ; utiliser sans modification.",
+  "termsQuote": "Yandex 360 brand",
+  "transformation": "none",
+  "sha256": "ff0756ca6e15fd63e12ee6026205781635e111e7b55e7f06b433a0c5b92d1608",
+  "bytes": 4555,
+  "notes": "Wordmark Yandex 360 officiel servi par yastatic.net."
+}

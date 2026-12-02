@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Resend",
+  "origin": "official-site",
+  "page": "https://resend.com/brand",
+  "pageTitle": "Brand kit · Resend",
+  "file": "https://cdn.resend.com/brand/resend-brand-assets.zip",
+  "fileLabel": "resend-brand-assets/resend-icon-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://resend.com/brand",
+  "conditions": "Fichier SVG extrait du kit officiel Resend ; utiliser sans modification.",
+  "termsQuote": "Guidelines and assets for presenting the Resend brand consistently.",
+  "transformation": "none",
+  "sha256": "7251dba7137e25a4117154bfdaef8333128a9dcc67446912ddcf6d6048573b12",
+  "bytes": 504,
+  "notes": "Extrait du ZIP officiel resend-brand-assets.zip."
+}

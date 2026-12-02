@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Proton Mail",
+  "origin": "official-site",
+  "page": "https://proton.me/media",
+  "pageTitle": "Proton news, press, and media materials",
+  "file": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=image/upload/v1776940263/static/logos/mail/mail-trademark-b2c-dark.svg",
+  "fileLabel": "mail-trademark-b2c-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://proton.me/media",
+  "conditions": "Fichier produit officiel Proton Mail servi par le CDN protonweb.com ; utiliser sans modification.",
+  "termsQuote": "Proton news, press, and media materials",
+  "transformation": "none",
+  "sha256": "1aa965b40cfcf77e3846e56ed4c22fd756c28d3c0abb1a7d318595bcb08c1bc0",
+  "bytes": 4224,
+  "notes": "Lockup horizontal Proton Mail pour fond sombre."
+}

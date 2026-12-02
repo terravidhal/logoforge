@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Mattermost",
+  "origin": "official-github",
+  "page": "https://github.com/mattermost/mattermost",
+  "pageTitle": "mattermost/mattermost",
+  "file": "https://raw.githubusercontent.com/mattermost/mattermost/master/docs/site/static/img/brand/icon-white.svg",
+  "fileLabel": "docs/site/static/img/brand/icon-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/mattermost/mattermost/blob/master/LICENSE.txt",
+  "conditions": "Fichier SVG du dépôt officiel mattermost/mattermost ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Mattermost Licensing",
+  "transformation": "none",
+  "sha256": "175d5a41cb237e11a45e001a3d33f81a2cc474c647709502e3b1639adbf39af7",
+  "bytes": 935,
+  "notes": "Fichier de marque Mattermost du dépôt officiel."
+}

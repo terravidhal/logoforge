@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Andela",
+  "origin": "official-site",
+  "page": "https://www.andela.com/",
+  "pageTitle": "Andela — The global talent network",
+  "file": "https://cdn.prod.website-files.com/68d70d46269e8933e5f35eee/6968e77e11ee5e447502ccff_andela_logo.svg",
+  "fileLabel": "andela_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.andela.com/",
+  "conditions": "Fichier officiel servi par le site andela.com ; utiliser sans modification.",
+  "termsQuote": "Andela",
+  "transformation": "none",
+  "sha256": "7d7ce5cc1db6ec8cf0118ed1dc38b2969f2ac081db3e3b166b2e7632a9692f0a",
+  "bytes": 1283,
+  "notes": "Marque Andela blanche (symbole) pour fond sombre."
+}

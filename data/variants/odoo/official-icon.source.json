@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Odoo",
+  "origin": "official-site",
+  "page": "https://www.odoo.com/page/brand-assets",
+  "pageTitle": "Odoo Brand Assets",
+  "file": "https://download.odoocdn.com/icons/Odoo-icons.zip",
+  "fileLabel": "icon only/svg/base_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.odoo.com/page/brand-assets",
+  "conditions": "Fichier extrait du kit officiel Odoo Odoo-icons.zip ; utiliser sans modification.",
+  "termsQuote": "Odoo Brand Assets",
+  "transformation": "none",
+  "sha256": "5310fcc4cffbdc43bd9caea71ec07788eb42b57924029657611878a4aed64a01",
+  "bytes": 561,
+  "notes": "Icône Odoo extraite du kit officiel Odoo-icons.zip."
+}

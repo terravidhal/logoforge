@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Pusher",
+  "origin": "official-site",
+  "page": "https://pusher.com/",
+  "pageTitle": "Pusher — Leader In Realtime Technologies",
+  "file": "https://pusher.com/static/pusher-logo-0576fd4af5c38706f96f632235f3124a.svg",
+  "fileLabel": "pusher-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://pusher.com/",
+  "conditions": "Logo officiel servi par pusher.com ; utiliser sans modification.",
+  "termsQuote": "Pusher",
+  "transformation": "none",
+  "sha256": "b6c5790e3ba7dca3b94b3b83fd4747dbb5be3641ff5e274bbb5ae4e2e3d697f1",
+  "bytes": 33098,
+  "notes": "Lockup Pusher servi par pusher.com."
+}

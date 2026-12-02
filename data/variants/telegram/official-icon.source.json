@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Telegram",
+  "origin": "official-site",
+  "page": "https://telegram.org/",
+  "pageTitle": "Telegram — a new era of messaging",
+  "file": "https://telegram.org/img/t_logo.svg",
+  "fileLabel": "img/t_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://telegram.org/",
+  "conditions": "Icône officielle servie par telegram.org ; utiliser sans modification.",
+  "termsQuote": "Telegram",
+  "transformation": "none",
+  "sha256": "85059d5e5bf7bda91ebab30664993c49867a26be6b947834aca16c846581766a",
+  "bytes": 1694,
+  "notes": "Icône Telegram officielle."
+}
