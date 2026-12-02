@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-inverse",
+  "brand": "Docker",
+  "origin": "official-site",
+  "page": "https://www.docker.com/company/newsroom/media-resources/",
+  "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+  "file": "https://www.docker.com/company/newsroom/media-resources/",
+  "fileLabel": "Inline SVG #dk-word (logotype), colorway Zero",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+  "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+  "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+  "transformation": "symbol-extraction",
+  "sha256": "f42290d2eeb20fc5b501b4c0ec8bfaf874614b25f4ad954daa9325cf380a95e2",
+  "bytes": 4241,
+  "notes": "Logotype SVG inline #dk-word extrait de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Zero #FFFDFA (colorway officiel « Zero on Ether / Zero on Ink »)."
+}

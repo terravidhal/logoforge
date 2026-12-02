@@ -88,8 +88,8 @@
     },
     "transformation": {
       "type": "string",
-      "enum": ["none", "metadata-strip", "trademark-symbol-removal"],
-      "description": "none = fichier intact ; metadata-strip = nettoyage métadonnées seulement ; trademark-symbol-removal = ®/™ retirés uniquement si le kit l'autorise explicitement."
+      "enum": ["none", "metadata-strip", "trademark-symbol-removal", "vector-conversion", "symbol-extraction"],
+      "description": "none = fichier intact ; metadata-strip = nettoyage métadonnées seulement ; trademark-symbol-removal = ®/™ retirés uniquement si le kit l'autorise explicitement ; vector-conversion = PDF/EPS/AI officiel converti en SVG sans perte (outil noté dans notes) ; symbol-extraction = SVG inline officiel extrait en fichier autonome sans redessin, couleur currentColor résolue vers un colorway publié."
     },
     "sha256": {
       "type": "string",

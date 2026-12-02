@@ -10882,7 +10882,12 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "official-icon"
+        "official-icon-inverse",
+        "official-icon",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal",
+        "official-wordmark-inverse",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -10903,17 +10908,68 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/docker.svg",
           "license": "CC0-1.0"
         },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "url": "https://www.docker.com/company/newsroom/media-resources/",
+          "license": "trademark"
+        },
         "official-icon": {
           "origin": "official-site",
           "file": "https://www.docker.com/app/uploads/brand/logo/docker-mark-ether.svg",
           "url": "https://www.docker.com/company/newsroom/media-resources/",
           "license": "trademark"
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "url": "https://www.docker.com/company/newsroom/media-resources/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "url": "https://www.docker.com/company/newsroom/media-resources/",
+          "license": "trademark"
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "url": "https://www.docker.com/company/newsroom/media-resources/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "url": "https://www.docker.com/company/newsroom/media-resources/",
+          "license": "trademark"
         }
       },
       "officialVariants": [
-        "official-icon"
+        "official-icon-inverse",
+        "official-icon",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal",
+        "official-wordmark-inverse",
+        "official-wordmark"
       ],
       "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://www.docker.com/company/newsroom/media-resources/",
+          "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "fileLabel": "Inline SVG #dk-symbol (symbol), colorway Zero",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+          "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+          "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+          "transformation": "symbol-extraction",
+          "sha256": "2823de0b473e76da3253a8b7e94fcb9a9abc9b08773d3a376037cc88786b077a",
+          "bytes": 472,
+          "notes": "Symbole SVG inline #dk-symbol extrait de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Zero #FFFDFA (colorway officiel « Zero on Ether / Zero on Ink »)."
+        },
         "official-icon": {
           "origin": "official-site",
           "page": "https://www.docker.com/company/newsroom/media-resources/",
@@ -10929,12 +10985,74 @@
           "sha256": "1dc3f65bc4255375fc6c2c6fc7ab6159eb7083b372ff5925d63e0ce28676c7d5",
           "bytes": 490,
           "notes": "Marque Docker (baleine) servie directement par docker.com."
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://www.docker.com/company/newsroom/media-resources/",
+          "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "fileLabel": "Inline SVG #dk-combo (combination mark), colorway Zero",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+          "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+          "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+          "transformation": "symbol-extraction",
+          "sha256": "2d70e9399b1ffca8696085618c4f2fba015ed6580f0373c03d20e2fdce35a83b",
+          "bytes": 4626,
+          "notes": "Combinaison mark SVG inline #dk-combo extraite de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Zero #FFFDFA (colorway officiel « Zero on Ether / Zero on Ink »)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.docker.com/company/newsroom/media-resources/",
+          "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "fileLabel": "Inline SVG #dk-combo (combination mark), colorway Ether",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+          "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+          "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+          "transformation": "symbol-extraction",
+          "sha256": "9a1e0ab81c287090cd47972517005e8fbdbc56d0be83335e08badc2ec605f5a1",
+          "bytes": 4626,
+          "notes": "Combinaison mark SVG inline #dk-combo extraite de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Ether #101010 (colorway officiel « Ether on Base / Canvas / Zero »)."
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://www.docker.com/company/newsroom/media-resources/",
+          "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "fileLabel": "Inline SVG #dk-word (logotype), colorway Zero",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+          "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+          "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+          "transformation": "symbol-extraction",
+          "sha256": "f42290d2eeb20fc5b501b4c0ec8bfaf874614b25f4ad954daa9325cf380a95e2",
+          "bytes": 4241,
+          "notes": "Logotype SVG inline #dk-word extrait de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Zero #FFFDFA (colorway officiel « Zero on Ether / Zero on Ink »)."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.docker.com/company/newsroom/media-resources/",
+          "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+          "file": "https://www.docker.com/company/newsroom/media-resources/",
+          "fileLabel": "Inline SVG #dk-word (logotype), colorway Ether",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+          "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+          "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+          "transformation": "symbol-extraction",
+          "sha256": "623c22a5ffc86f1809a027f5aa80a1ddaaef8f56571d4764a1209a219950bcd4",
+          "bytes": 4241,
+          "notes": "Logotype SVG inline #dk-word extrait de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Ether #101010 (colorway officiel « Ether on Base / Canvas / Zero »)."
         }
       },
       "officialMissing": [
-        "official-lockup-horizontal",
-        "official-lockup-vertical",
-        "official-wordmark"
+        "official-lockup-vertical"
       ]
     },
     {
@@ -28551,7 +28669,9 @@
           "url": "https://github.com/odoo/odoo/blob/master/addons/web/static/img/odoo_logo.svg",
           "license": "trademark"
         }
-      }
+      },
+      "officialVariants": [],
+      "officialSources": {}
     },
     {
       "slug": "okta",
@@ -31101,7 +31221,9 @@
           "url": "https://planfix.com/logotype/",
           "license": "trademark"
         }
-      }
+      },
+      "officialVariants": [],
+      "officialSources": {}
     },
     {
       "slug": "plasmic",

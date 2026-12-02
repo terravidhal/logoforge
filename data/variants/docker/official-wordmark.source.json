@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Docker",
+  "origin": "official-site",
+  "page": "https://www.docker.com/company/newsroom/media-resources/",
+  "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+  "file": "https://www.docker.com/company/newsroom/media-resources/",
+  "fileLabel": "Inline SVG #dk-word (logotype), colorway Ether",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+  "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+  "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+  "transformation": "symbol-extraction",
+  "sha256": "623c22a5ffc86f1809a027f5aa80a1ddaaef8f56571d4764a1209a219950bcd4",
+  "bytes": 4241,
+  "notes": "Logotype SVG inline #dk-word extrait de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Ether #101010 (colorway officiel « Ether on Base / Canvas / Zero »)."
+}

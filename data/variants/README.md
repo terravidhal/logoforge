@@ -18,6 +18,18 @@ Interdits : Wikimedia, seeklogo, worldvectorlogo, brandfetch, SVG Repo, Iconduck
 gilbarbara et tout agrégateur. Jamais de vectorisation d'un PNG, jamais de recomposition
 icône + texte, jamais de recoloration. Pas de SVG officiel = `absent.json`.
 
+Deux conversions sont autorisées, sans redessin :
+
+- un **fichier vectoriel officiel** PDF/EPS/AI peut être converti en SVG sans perte
+  (`inkscape` ou `pdftocairo`) ; `transformation: "vector-conversion"` et l'outil sont notés
+  dans `notes` ;
+- un **SVG inline officiel** publié sur la page brand (par exemple un `<symbol>`) peut être
+  extrait en fichier autonome ; `transformation: "symbol-extraction"`, le tracé reste identique,
+  et une couleur `currentColor` est résolue vers un colorway explicitement publié par la marque.
+
+Le ZIP d'un kit officiel reste la première source à ouvrir ; l'extraction inline n'est qu'un
+repli quand la marque publie le SVG directement dans sa page sans fichier téléchargeable.
+
 ## Ajouter un logo
 
 1. Créer `data/variants/<slug>/` (le slug doit exister dans `data/curation.json`).

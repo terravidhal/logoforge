@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Docker",
+  "origin": "official-site",
+  "page": "https://www.docker.com/company/newsroom/media-resources/",
+  "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+  "file": "https://www.docker.com/company/newsroom/media-resources/",
+  "fileLabel": "Inline SVG #dk-combo (combination mark), colorway Ether",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+  "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+  "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+  "transformation": "symbol-extraction",
+  "sha256": "9a1e0ab81c287090cd47972517005e8fbdbc56d0be83335e08badc2ec605f5a1",
+  "bytes": 4626,
+  "notes": "Combinaison mark SVG inline #dk-combo extraite de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Ether #101010 (colorway officiel « Ether on Base / Canvas / Zero »)."
+}

@@ -4,19 +4,15 @@
   "checked": [
     {
       "page": "https://www.docker.com/company/newsroom/media-resources/",
-      "date": "2026-11-23",
-      "result": "La page brand fournit la marque Docker en SVG (docker-mark-ether.svg) et un kit ; aucun lockup ni wordmark SVG direct.",
+      "date": "2026-12-02",
+      "result": "La page brand publie trois assets (symbol, logotype, combination mark) sous forme de SVG inline, chacun en cinq colorways. Aucun lockup vertical n'y est défini et aucun ZIP n'est lié depuis la page.",
       "covers": [
-        "official-lockup-horizontal",
-        "official-lockup-vertical",
-        "official-wordmark"
+        "official-lockup-vertical"
       ]
     }
   ],
   "missing": [
-    "official-lockup-horizontal",
-    "official-lockup-vertical",
-    "official-wordmark"
+    "official-lockup-vertical"
   ],
-  "conclusion": "Vérifié le 2026-11-23 : seul le mark Docker est publié en SVG direct."
+  "conclusion": "Vérifié le 2026-12-02 : Docker publie le symbol, le logotype et la combination mark (SVG inline, cinq colorways), mais aucun lockup vertical ; rien n'est recomposé."
 }

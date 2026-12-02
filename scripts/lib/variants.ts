@@ -31,7 +31,13 @@ export const OFFICIAL_LICENSES = [
   "other",
 ] as const;
 
-export const OFFICIAL_TRANSFORMS = ["none", "metadata-strip", "trademark-symbol-removal"] as const;
+export const OFFICIAL_TRANSFORMS = [
+  "none",
+  "metadata-strip",
+  "trademark-symbol-removal",
+  "vector-conversion",
+  "symbol-extraction",
+] as const;
 
 export const OFFICIAL_ORIGINS = ["official-site", "official-github"] as const;
 
