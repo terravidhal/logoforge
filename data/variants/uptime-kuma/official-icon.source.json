@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Uptime Kuma",
+  "origin": "official-site",
+  "page": "https://uptime.kuma.pet/",
+  "pageTitle": "Uptime Kuma — official site",
+  "file": "https://uptime.kuma.pet/img/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/louislam/uptime-kuma/blob/master/LICENSE",
+  "conditions": "Icône Uptime Kuma publiée sur le site officiel ; le projet est sous licence MIT et le nom/logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "1f7b4df28ef01c74e334382dab159d96b2ff145ac835b5d2febbbc4166857831",
+  "bytes": 1168,
+  "notes": "Icône officielle identique au fichier public/icon.svg du dépôt louislam/uptime-kuma."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "codex",
+  "checked": [
+    {
+      "page": "https://openai.com/brand/",
+      "date": "2026-12-02",
+      "result": "La page brand OpenAI ne publie aucun logo spécifique à Codex ; seuls les logos OpenAI génériques sont proposés.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun logo Codex distinct publié au 2026-12-02 ; le logo OpenAI n'est pas réattribué à Codex."
+}

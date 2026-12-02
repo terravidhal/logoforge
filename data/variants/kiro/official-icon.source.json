@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Kiro",
+  "origin": "official-site",
+  "page": "https://kiro.dev/",
+  "pageTitle": "Kiro — official site",
+  "file": "https://kiro.dev/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://kiro.dev/",
+  "conditions": "Icône Kiro publiée sur le site officiel ; Kiro est un produit d'Amazon Web Services.",
+  "termsQuote": "© 2026 Amazon Web Services, Inc. or its affiliates. All rights reserved.",
+  "transformation": "none",
+  "sha256": "774cbc1c7ecec8c935a6091595583d7a92fc8289d6f1db3f071c0f50c61c369f",
+  "bytes": 1527,
+  "notes": "Icône Kiro officielle."
+}

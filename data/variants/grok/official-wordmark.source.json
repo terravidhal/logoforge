@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Grok",
+  "origin": "official-site",
+  "page": "https://x.ai/brand",
+  "pageTitle": "xAI — brand (SpaceXAI assets)",
+  "file": "https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip#SpaceXAI_Grok_Assets/Grok_Wordmark_Dark.svg",
+  "fileLabel": "Grok_Wordmark_Dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://spacexsi.com/brand",
+  "conditions": "Wordmark Grok extrait du kit officiel SpaceXAI_Grok_Assets ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 SpaceX Super Intelligence LLC",
+  "transformation": "none",
+  "sha256": "4b7956450ac5e4d15e3c8b5c75e2c179649a11a66e617385bdb642bb23e49a00",
+  "bytes": 1263,
+  "notes": "Fichier extrait du ZIP officiel data.x.ai, encre foncée."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Sysdig",
+  "origin": "official-site",
+  "page": "https://www.sysdig.com/",
+  "pageTitle": "Sysdig — official site",
+  "file": "https://www.sysdig.com/#nav-logo",
+  "fileLabel": "SVG inline nav-logo_vector",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.sysdig.com/terms-of-use",
+  "conditions": "Lockup Sysdig extrait du SVG inline officiel de la navigation ; tracé conservé, colorway noir du site.",
+  "termsQuote": "Copyright 2025 Sysdig, Inc",
+  "transformation": "symbol-extraction",
+  "sha256": "d8825c82ad46ac0bffbb03449c4c4c78d5f1e7a46dcf3044b6cfdb14eacb8720",
+  "bytes": 4130,
+  "notes": "SVG inline nav-logo_vector extrait tel quel, sans redessin."
+}

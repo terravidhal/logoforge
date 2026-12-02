@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "SigNoz",
+  "origin": "official-site",
+  "page": "https://signoz.io/",
+  "pageTitle": "SigNoz — official site",
+  "file": "https://signoz.io/static/favicons/safari-pinned-tab.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/SigNoz/signoz/blob/main/LICENSE",
+  "conditions": "Icône SigNoz (pinned tab) publiée par le site officiel ; projet SigNoz sous licence Apache/MIT selon les fichiers du dépôt.",
+  "termsQuote": "Copyright (c) 2020-present SigNoz Inc.",
+  "transformation": "none",
+  "sha256": "b89b3f320fa5b8ec33050f2c70c3be68a4f86fb661e1cc1e8410ee0dbcc38258",
+  "bytes": 1103,
+  "notes": "Icône monochrome officielle servie par signoz.io."
+}

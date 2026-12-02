@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Airbrake",
+  "origin": "official-site",
+  "page": "https://www.airbrake.io/",
+  "pageTitle": "Airbrake — official site",
+  "file": "https://cdn.prod.website-files.com/627981c6e9ed95388efb41ab/627c25af6d6ff43b784439b2_logo%201.svg",
+  "fileLabel": "logo 1.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.airbrake.io/terms-of-service",
+  "conditions": "Logo Airbrake publié sur le site officiel ; la marque appartient à LogicMonitor.",
+  "termsQuote": "Airbrake - A LogicMonitor Company - © 2024 - All Rights Reserved",
+  "transformation": "none",
+  "sha256": "40f04c0b85866cfd172c908e8c196f9ee7976ecee4b7cfccfc746950758a1a4e",
+  "bytes": 8725,
+  "notes": "Lockup horizontal Airbrake servi par le CDN du site officiel."
+}

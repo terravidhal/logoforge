@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "instatus",
+  "checked": [
+    {
+      "page": "https://instatus.com/",
+      "date": "2026-12-02",
+      "result": "Le fichier icon.svg officiel contient une image raster embarquée et un href externe ; il est rejeté par le pipeline. Aucun autre SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel exploitable au 2026-12-02 ; icon.svg dépend d'une image raster et n'est pas un vectoriel autonome."
+}

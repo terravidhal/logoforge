@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OpenTelemetry",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/opentelemetry/icon/color",
+  "pageTitle": "cncf/artwork — OpenTelemetry icon (color)",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/opentelemetry/icon/color/opentelemetry-icon-color.svg",
+  "fileLabel": "opentelemetry-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage/",
+  "conditions": "Artwork publié par la CNCF sous les directives d'usage des marques de la Linux Foundation ; ne pas modifier le logo.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines.",
+  "transformation": "none",
+  "sha256": "f19d3aa81895ba0d2102df6bbd76371e55664f8f6714c6ed355f971b7b013906",
+  "bytes": 1113,
+  "notes": "Icône OpenTelemetry officielle du dépôt cncf/artwork."
+}

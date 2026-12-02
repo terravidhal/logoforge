@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "kaggle",
+  "checked": [
+    {
+      "page": "https://www.kaggle.com/",
+      "date": "2026-12-02",
+      "result": "La page ne propose aucun SVG de marque ; les chemins de logo testés renvoient une page HTML, pas un SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel publié au 2026-12-02 ; Kaggle n'expose que des PNG."
+}

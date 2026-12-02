@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "v0",
+  "origin": "official-site",
+  "page": "https://v0.app/",
+  "pageTitle": "v0 — official site",
+  "file": "https://v0.app/chat-static/_next/static/immutable/media/logo-v0-light.442nx-e-yl-x_.svg",
+  "fileLabel": "logo-v0-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://v0.app/terms",
+  "conditions": "Wordmark v0 (encre noire) publié sur le site officiel ; v0 est un produit de Vercel.",
+  "termsQuote": "© 2026 Vercel Inc.",
+  "transformation": "none",
+  "sha256": "5fee8c3e565c1a5929172a383b2763a894bc5e2febaa6051812f6a7be2fcf4cf",
+  "bytes": 335,
+  "notes": "Wordmark v0 officiel pour fond clair."
+}

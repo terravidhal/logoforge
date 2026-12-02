@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Moonshot AI",
+  "origin": "official-site",
+  "page": "https://www.moonshot.cn/",
+  "pageTitle": "Moonshot AI — official site",
+  "file": "https://statics.kimi.ai/moonshot-ai/assets/static/moonshot-ai-wordmark.DeMGOuiG.svg",
+  "fileLabel": "moonshot-ai-wordmark.DeMGOuiG.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.moonshot.cn/",
+  "conditions": "Wordmark Moonshot AI publié sur l'infrastructure officielle ; encre blanche prévue pour fond sombre.",
+  "termsQuote": "© 2023–2026 北京月之暗面科技股份有限公司 保留所有权利",
+  "transformation": "none",
+  "sha256": "441f80552221dbb5bac7af7b84265f0fee03655426359cd48d10952c65058c11",
+  "bytes": 5304,
+  "notes": "Wordmark officiel Moonshot AI en encre blanche (suffixe -dark)."
+}

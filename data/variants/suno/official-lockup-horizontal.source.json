@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Suno",
+  "origin": "official-site",
+  "page": "https://suno.com/",
+  "pageTitle": "Suno — official site",
+  "file": "https://suno.com/#suno-logo",
+  "fileLabel": "SVG inline — Suno logo",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://suno.com/terms",
+  "conditions": "Logo Suno extrait du SVG inline officiel aria-label « Suno logo » ; tracé conservé, currentColor résolu en noir.",
+  "termsQuote": "© 2026 Suno, Inc",
+  "transformation": "symbol-extraction",
+  "sha256": "c79b6c332ff7e500b6714f925c7c01700145fff0b5dcb7527ed50dc7932109db",
+  "bytes": 5909,
+  "notes": "SVG inline officiel du site Suno."
+}

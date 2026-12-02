@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "NumPy",
+  "origin": "official-github",
+  "page": "https://github.com/numpy/numpy/tree/main/doc/source/_static",
+  "pageTitle": "numpy/numpy — doc/source/_static",
+  "file": "https://raw.githubusercontent.com/numpy/numpy/main/doc/source/_static/numpylogo.svg",
+  "fileLabel": "numpylogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/numpy/numpy/blob/main/LICENSE.txt",
+  "conditions": "Logotype NumPy du dépôt officiel ; NumPy est un projet communautaire sous licence BSD modifiée.",
+  "termsQuote": "It is released under the liberal terms of the modified BSD license",
+  "transformation": "none",
+  "sha256": "0ce249f2a60081cea379c0dce2482aa4d6db47db6110dc85836595bd05b1016c",
+  "bytes": 7662,
+  "notes": "Logotype NumPy officiel du dépôt numpy/numpy."
+}

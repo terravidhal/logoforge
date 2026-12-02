@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Incident",
+  "origin": "official-site",
+  "page": "https://incident.io/brand",
+  "pageTitle": "Incident — brand resources",
+  "file": "https://incident.io/brand/resources/wordmark-colour-dark.svg",
+  "fileLabel": "wordmark-colour-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://incident.io/brand",
+  "conditions": "Wordmark Incident publié dans le kit de marque officiel ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 Pineapple Technology Ltd",
+  "transformation": "none",
+  "sha256": "e01e1bbe4a8b0dc8a65905207369200ee3ab194264449f5e854f518ba40ff72f",
+  "bytes": 4430,
+  "notes": "Wordmark officiel du kit de marque Incident."
+}

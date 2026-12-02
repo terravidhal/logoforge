@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "PyTorch",
+  "origin": "official-github",
+  "page": "https://github.com/pytorch/pytorch/tree/main/docs/source/_static/img",
+  "pageTitle": "pytorch/pytorch — docs/source/_static/img",
+  "file": "https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-dark.svg",
+  "fileLabel": "pytorch-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://pytorch.org/",
+  "conditions": "Lockup PyTorch du dépôt officiel ; PyTorch est une marque de la PyTorch Foundation (Linux Foundation).",
+  "termsQuote": "The Linux Foundation has registered trademarks and uses trademarks",
+  "transformation": "none",
+  "sha256": "af2d52668f5b4cbe3343e1a46b46cd1a9e782efb7aade9e8d2012dd21d3cf6b4",
+  "bytes": 2080,
+  "notes": "Lockup horizontal PyTorch officiel (orange + texte foncé)."
+}

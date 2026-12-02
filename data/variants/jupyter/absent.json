@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "jupyter",
+  "checked": [
+    {
+      "page": "https://jupyter.org/",
+      "date": "2026-12-02",
+      "result": "Le site fournit l'icône et le lockup ; aucun vertical ni wordmark séparé.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : les versions canoniques manquantes ne sont pas publiées par la marque ; aucun fichier n'a été inventé ni recomposé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-inverse",
+  "brand": "Windsurf",
+  "origin": "official-site",
+  "page": "https://windsurf.com/brand",
+  "pageTitle": "Windsurf — brand",
+  "file": "https://windsurf.com/logo/windsurf-white-symbol.svg",
+  "fileLabel": "windsurf-white-symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://windsurf.com/terms",
+  "conditions": "Symbole Windsurf blanc publié dans la page brand officielle ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 Cognition AI, Inc",
+  "transformation": "none",
+  "sha256": "a924dfcef47fd2427eb9b46146d29be9d6ccc7bfdbe45748aa2cd14a0ccb20d1",
+  "bytes": 1110,
+  "notes": "Symbole Windsurf blanc officiel pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Matplotlib",
+  "origin": "official-site",
+  "page": "https://matplotlib.org/stable/",
+  "pageTitle": "Matplotlib — official site",
+  "file": "https://matplotlib.org/stable/_static/logo_dark.svg",
+  "fileLabel": "logo_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://matplotlib.org/stable/users/project/license.html",
+  "conditions": "Logo Matplotlib clair pour fond sombre, publié sur le site officiel.",
+  "termsQuote": "This LICENSE AGREEMENT is between the Matplotlib Development Team",
+  "transformation": "none",
+  "sha256": "8b20a78c3a4c56fe00834cc7ef4211c6eecd1351554218833187aab1c553e284",
+  "bytes": 127692,
+  "notes": "Lockup Matplotlib pour fond sombre (encre claire)."
+}

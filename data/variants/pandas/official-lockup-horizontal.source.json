@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "pandas",
+  "origin": "official-github",
+  "page": "https://github.com/pandas-dev/pandas/tree/main/web/pandas/static/img",
+  "pageTitle": "pandas-dev/pandas — web/pandas/static/img",
+  "file": "https://raw.githubusercontent.com/pandas-dev/pandas/main/web/pandas/static/img/pandas.svg",
+  "fileLabel": "pandas.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/pandas-dev/pandas/blob/main/LICENSE",
+  "conditions": "Logo pandas du dépôt officiel, projet NumFOCUS sous licence BSD-3-Clause ; le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team",
+  "transformation": "none",
+  "sha256": "e051e12a09137ae61daad54f076739ee9eb211ad1bc7d5d026b93ed0f7a67e84",
+  "bytes": 2623,
+  "notes": "Logo pandas officiel du dépôt pandas-dev/pandas."
+}

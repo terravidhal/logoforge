@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Claude Code",
+  "origin": "official-site",
+  "page": "https://www.anthropic.com/press-kit",
+  "pageTitle": "Anthropic — press kit",
+  "file": "https://assets.claude.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip#Anthropic media resources/Anthropic logos/Claude logos/2 Claude Code logo/SVG/Claude Code logo - Slate.svg",
+  "fileLabel": "Claude Code logo - Slate.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.anthropic.com/press-kit",
+  "conditions": "Logo Claude Code extrait du kit média officiel Anthropic ; la marque appartient à Anthropic.",
+  "termsQuote": "© 2026 Anthropic PBC",
+  "transformation": "none",
+  "sha256": "d8a00c51cd1a31e85f8ca264f89617894d4c2ed9c72e71ccdc00f84bcca7a6a3",
+  "bytes": 7000,
+  "notes": "Fichier extrait du ZIP officiel assets.claude.com, sans modification."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Grok",
+  "origin": "official-site",
+  "page": "https://x.ai/brand",
+  "pageTitle": "xAI — brand (SpaceXAI assets)",
+  "file": "https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip#SpaceXAI_Grok_Assets/Grok_Full_Logomark_Dark.svg",
+  "fileLabel": "Grok_Full_Logomark_Dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://spacexsi.com/brand",
+  "conditions": "Lockup Grok extrait du kit officiel SpaceXAI_Grok_Assets ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 SpaceX Super Intelligence LLC",
+  "transformation": "none",
+  "sha256": "4bbc2db1e787261095bae4ee60b79eef7b1660811eea688728bbbee6dbc4f703",
+  "bytes": 2150,
+  "notes": "Lockup complet Grok extrait du ZIP officiel data.x.ai."
+}

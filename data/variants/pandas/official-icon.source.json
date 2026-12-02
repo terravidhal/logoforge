@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "pandas",
+  "origin": "official-github",
+  "page": "https://github.com/pandas-dev/pandas/tree/main/web/pandas/static/img",
+  "pageTitle": "pandas-dev/pandas — web/pandas/static/img",
+  "file": "https://raw.githubusercontent.com/pandas-dev/pandas/main/web/pandas/static/img/pandas_mark.svg",
+  "fileLabel": "pandas_mark.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/pandas-dev/pandas/blob/main/LICENSE",
+  "conditions": "Marque pandas du dépôt officiel, projet NumFOCUS sous licence BSD-3-Clause ; le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team",
+  "transformation": "none",
+  "sha256": "bbd01903b7c409becea0232da46bac9f257cffeb66ffc3eab30ab20162d24b23",
+  "bytes": 2576,
+  "notes": "Marque pandas (panda) officielle du dépôt pandas-dev/pandas."
+}

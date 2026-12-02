@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Matplotlib",
+  "origin": "official-site",
+  "page": "https://matplotlib.org/stable/",
+  "pageTitle": "Matplotlib — official site",
+  "file": "https://matplotlib.org/stable/_static/logo_light.svg",
+  "fileLabel": "logo_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://matplotlib.org/stable/users/project/license.html",
+  "conditions": "Logo Matplotlib publié sur le site officiel, sous licence PSF/BSD compatible.",
+  "termsQuote": "This LICENSE AGREEMENT is between the Matplotlib Development Team",
+  "transformation": "none",
+  "sha256": "bae2328e984220735e8378f748b0093a73f29a4184ce7b9ca3191927838d1f1e",
+  "bytes": 127493,
+  "notes": "Lockup Matplotlib pour fond clair."
+}

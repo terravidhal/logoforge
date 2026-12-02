@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "n8n",
+  "origin": "official-site",
+  "page": "https://n8n.io/",
+  "pageTitle": "n8n — official site",
+  "file": "https://n8n.io/#wordmark",
+  "fileLabel": "SVG inline — wordmark",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://docs.n8n.io/sustainable-use-license/",
+  "conditions": "Wordmark n8n extrait du SVG inline officiel ; tracé conservé.",
+  "termsQuote": "© 2026 n8n All rights reserved",
+  "transformation": "symbol-extraction",
+  "sha256": "309d04eb344fe59b15f77b4e7f275b8dbd44aa445294c7933fd9c214e9937128",
+  "bytes": 1337,
+  "notes": "Wordmark inline officiel n8n."
+}

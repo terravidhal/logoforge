@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Incident",
+  "origin": "official-site",
+  "page": "https://incident.io/brand",
+  "pageTitle": "Incident — brand resources",
+  "file": "https://incident.io/brand/resources/icon-dark.svg",
+  "fileLabel": "icon-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://incident.io/brand",
+  "conditions": "Logos Incident publiés dans le kit de marque officiel ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 Pineapple Technology Ltd",
+  "transformation": "none",
+  "sha256": "0c7459ba56d90b77748db44ea912a8df05c1ccc500d2cdc48af805c01cb4bfb7",
+  "bytes": 1305,
+  "notes": "Icône officielle du kit de marque Incident."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Cline",
+  "origin": "official-site",
+  "page": "https://cline.bot/",
+  "pageTitle": "Cline — official site",
+  "file": "https://cline.bot/assets/branding/logos/cline-icon-dark.svg",
+  "fileLabel": "cline-icon-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cline.bot/",
+  "conditions": "Icône Cline publiée sur le site officiel ; la marque appartient à Cline Bot Inc.",
+  "termsQuote": "© 2026 Cline Bot Inc",
+  "transformation": "none",
+  "sha256": "a34dcb49437c420e107c986e1e63b721d64843e82238ba0c43786447c92e0589",
+  "bytes": 1171,
+  "notes": "Icône Cline officielle (encre foncée)."
+}

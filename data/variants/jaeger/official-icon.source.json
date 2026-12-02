@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Jaeger",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/jaeger/icon/color",
+  "pageTitle": "cncf/artwork — Jaeger icon (color)",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/jaeger/icon/color/jaeger-icon-color.svg",
+  "fileLabel": "jaeger-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage/",
+  "conditions": "Artwork publié par la CNCF sous les directives d'usage des marques de la Linux Foundation ; ne pas modifier le logo.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines.",
+  "transformation": "none",
+  "sha256": "8a0405c39367a378e9e2626dbd1a5c13a613f9e148cb2360c094ccc50c348ae1",
+  "bytes": 34653,
+  "notes": "Icône Jaeger officielle du dépôt cncf/artwork."
+}

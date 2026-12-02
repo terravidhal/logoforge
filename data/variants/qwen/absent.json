@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "qwen",
+  "checked": [
+    {
+      "page": "https://qwen.ai/",
+      "date": "2026-12-02",
+      "result": "La page ne sert aucun SVG de marque ; /logo.svg renvoie une page HTML.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel du logo Qwen publié au 2026-12-02."
+}

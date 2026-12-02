@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Gradio",
+  "origin": "official-github",
+  "page": "https://github.com/gradio-app/gradio/tree/main/readme_files",
+  "pageTitle": "gradio-app/gradio — readme_files",
+  "file": "https://raw.githubusercontent.com/gradio-app/gradio/main/readme_files/gradio.svg",
+  "fileLabel": "gradio.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/gradio-app/gradio/blob/main/LICENSE",
+  "conditions": "Logo Gradio du dépôt officiel sous licence Apache 2 ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0",
+  "transformation": "none",
+  "sha256": "7794413e82cb1becde5ed871251b82479197d64d1862b47f467276bd3de8c29e",
+  "bytes": 6075,
+  "notes": "Lockup Gradio officiel du dépôt gradio-app/gradio."
+}

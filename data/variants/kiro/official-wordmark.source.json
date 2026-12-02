@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Kiro",
+  "origin": "official-site",
+  "page": "https://kiro.dev/",
+  "pageTitle": "Kiro — official site",
+  "file": "https://kiro.dev/images/kiro-wordmark-light.svg",
+  "fileLabel": "kiro-wordmark-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://kiro.dev/",
+  "conditions": "Wordmark Kiro publié sur le site officiel ; encre foncée pour fond clair.",
+  "termsQuote": "© 2026 Amazon Web Services, Inc. or its affiliates. All rights reserved.",
+  "transformation": "none",
+  "sha256": "c6bedd8a539c85600a334e7da2c942df8d1c957ca086c9a486df105e6a8e585a",
+  "bytes": 2900,
+  "notes": "Wordmark Kiro officiel."
+}

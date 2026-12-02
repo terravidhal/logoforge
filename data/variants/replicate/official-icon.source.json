@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Replicate",
+  "origin": "official-site",
+  "page": "https://replicate.com/",
+  "pageTitle": "Replicate — official site",
+  "file": "https://replicate.com/#glyph",
+  "fileLabel": "SVG inline — Replicate glyph",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://replicate.com/terms",
+  "conditions": "Glyphe Replicate extrait du SVG inline officiel ; tracé conservé, currentColor résolu en noir.",
+  "termsQuote": "We grant you a sublicensable, non-transferable, revocable, fully paid up license to use the foregoing",
+  "transformation": "symbol-extraction",
+  "sha256": "6e47ed0e0418f4aca8dc116afbb28e366d49407db0796138842be3823d622886",
+  "bytes": 488,
+  "notes": "SVG inline officiel titré « Replicate glyph »."
+}

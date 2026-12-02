@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Cachet",
+  "origin": "official-site",
+  "page": "https://cachethq.io/",
+  "pageTitle": "Cachet — official site",
+  "file": "https://cachethq.io/build/assets/logomark-083de090.svg",
+  "fileLabel": "logomark-083de090.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cachethq.io/legal",
+  "conditions": "Logo Cachet publié sur le site officiel ; Cachet est une marque d'Alt Three Services Limited.",
+  "termsQuote": "Cachet is a trademark of Alt Three Services Limited",
+  "transformation": "none",
+  "sha256": "083de090fbf61c9a0737c0cf25a23396eb9bd4f8ff0fee43be57363622ee40ea",
+  "bytes": 6154,
+  "notes": "Lockup Cachet officiel servi par le site cachethq.io."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "midjourney",
+  "checked": [
+    {
+      "page": "https://www.midjourney.com/",
+      "date": "2026-12-02",
+      "result": "La page répond 403 et n'expose aucun SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel accessible au 2026-12-02 (site protégé, réponse 403)."
+}

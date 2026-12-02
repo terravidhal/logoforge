@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "seaborn",
+  "origin": "official-site",
+  "page": "https://seaborn.pydata.org/",
+  "pageTitle": "seaborn — official site",
+  "file": "https://seaborn.pydata.org/_static/logo-wide-lightbg.svg",
+  "fileLabel": "logo-wide-lightbg.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/mwaskom/seaborn/blob/master/LICENSE",
+  "conditions": "Logo seaborn publié sur le site officiel ; projet sous licence BSD-3-Clause, logo marque de son auteur.",
+  "termsQuote": "© Copyright 2012-2024, Michael Waskom",
+  "transformation": "none",
+  "sha256": "f718c51ef99de6a6401a944a9e569f5660178311a1011469f4765286083c2254",
+  "bytes": 277516,
+  "notes": "Lockup large seaborn officiel."
+}

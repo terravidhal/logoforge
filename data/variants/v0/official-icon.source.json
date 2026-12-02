@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "v0",
+  "origin": "official-site",
+  "page": "https://v0.app/",
+  "pageTitle": "v0 — official site",
+  "file": "https://v0.app/assets/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://v0.app/terms",
+  "conditions": "Icône v0 publiée sur le site officiel ; v0 est un produit de Vercel.",
+  "termsQuote": "© 2026 Vercel Inc.",
+  "transformation": "none",
+  "sha256": "263f117c0c69a44d3206a5702105c178ebaa164bca325f3c3973a13bd948f1bf",
+  "bytes": 1304,
+  "notes": "Icône v0 officielle."
+}

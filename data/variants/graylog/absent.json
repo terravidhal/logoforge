@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "graylog",
+  "checked": [
+    {
+      "page": "https://graylog.org/",
+      "date": "2026-12-02",
+      "result": "La page d'accueil sert le logo en plusieurs tracés SVG inline séparés, sans fichier SVG unitaire téléchargeable ; /favicon.svg et /logo.svg répondent 403.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/Graylog2/graylog2-server",
+      "date": "2026-12-02",
+      "result": "Les chemins public/logo.svg, public/images/logo.svg et src/assets/logo.svg testés renvoient 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG unitaire officiel téléchargeable au 2026-12-02 : le logo n'existe qu'en morceaux inline sur graylog.org ; rien n'est recomposé."
+}

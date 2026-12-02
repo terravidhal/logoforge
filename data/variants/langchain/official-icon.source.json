@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "LangChain",
+  "origin": "official-site",
+  "page": "https://www.langchain.com/",
+  "pageTitle": "LangChain — official site",
+  "file": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/698b2b26acc19233c104b1cd_logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/langchain-ai/langchain/blob/master/LICENSE",
+  "conditions": "Symbole LangChain publié sur le site officiel ; le dépôt est sous licence MIT, le logo reste une marque de LangChain.",
+  "termsQuote": "Copyright (c) LangChain, Inc.",
+  "transformation": "none",
+  "sha256": "d25e781b4b1905a7b98b2048f2aa85a01263dcca3eab4f34ba974360a7aa3550",
+  "bytes": 550,
+  "notes": "Icône LangChain officielle servie par le CDN du site."
+}

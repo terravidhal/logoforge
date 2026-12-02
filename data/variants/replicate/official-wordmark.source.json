@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Replicate",
+  "origin": "official-site",
+  "page": "https://replicate.com/",
+  "pageTitle": "Replicate — official site",
+  "file": "https://replicate.com/#wordmark",
+  "fileLabel": "SVG inline — Replicate wordmark",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://replicate.com/terms",
+  "conditions": "Wordmark Replicate extrait du SVG inline officiel ; tracé conservé, currentColor résolu en noir.",
+  "termsQuote": "We grant you a sublicensable, non-transferable, revocable, fully paid up license to use the foregoing",
+  "transformation": "symbol-extraction",
+  "sha256": "7c0e2d48d0650be7e7ae5176bfe64fa48962acf7c52d1bc956dd80cdfb22de07",
+  "bytes": 2397,
+  "notes": "SVG inline officiel titré « Replicate wordmark »."
+}

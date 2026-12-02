@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "LiveKit",
+  "origin": "official-site",
+  "page": "https://livekit.com/",
+  "pageTitle": "LiveKit — official site",
+  "file": "https://livekit.com/images/livekit-safari-pinned-tab.svg",
+  "fileLabel": "livekit-safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://livekit.com/",
+  "conditions": "Icône LiveKit publiée sur le site officiel ; LiveKit et son logo sont des marques de LiveKit.",
+  "termsQuote": "© LiveKit",
+  "transformation": "none",
+  "sha256": "6a94edc3f3745cf8c688b6a6479ff6e9728c6daf94c05f8876e01ed83fab2f7b",
+  "bytes": 443,
+  "notes": "Icône monochrome officielle servie par livekit.com."
+}

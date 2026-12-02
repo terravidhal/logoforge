@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Streamlit",
+  "origin": "official-site",
+  "page": "https://streamlit.io/",
+  "pageTitle": "Streamlit — official site",
+  "file": "https://streamlit.io/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/streamlit/streamlit/blob/develop/LICENSE",
+  "conditions": "Icône Streamlit publiée sur le site officiel ; projet sous licence Apache 2, marque de Snowflake.",
+  "termsQuote": "© 2026 Snowflake Inc",
+  "transformation": "none",
+  "sha256": "57f465328dbed4e4be1b7fd7be96b0fb66842f38fa5d67e98e9c475eb465fb8d",
+  "bytes": 1720,
+  "notes": "Icône Streamlit officielle (favicon)."
+}

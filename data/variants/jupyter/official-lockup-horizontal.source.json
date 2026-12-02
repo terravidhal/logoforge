@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Jupyter",
+  "origin": "official-site",
+  "page": "https://jupyter.org/",
+  "pageTitle": "Jupyter — official site",
+  "file": "https://jupyter.org/assets/jupyter/logo/rectanglelogo-greytext-orangebody-greymoons.svg",
+  "fileLabel": "rectanglelogo-greytext-orangebody-greymoons.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://jupyter.org/about",
+  "conditions": "Lockup Jupyter publié sur le site officiel ; Jupyter et son logo sont des marques déposées.",
+  "termsQuote": "The Jupyter® and Jupyter Logo® trademarks are registered with the U.S. Patent and Trademark Office.",
+  "transformation": "none",
+  "sha256": "f551e2397c6949949e490d7cce7ff609f7cd300c1ea2577fc0cc2a806d9492d3",
+  "bytes": 10070,
+  "notes": "Lockup horizontal rectangle officiel Jupyter."
+}

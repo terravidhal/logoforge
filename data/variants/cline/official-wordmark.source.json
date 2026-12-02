@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Cline",
+  "origin": "official-site",
+  "page": "https://cline.bot/",
+  "pageTitle": "Cline — official site",
+  "file": "https://cline.bot/assets/branding/logos/cline-wordmark-dark.svg",
+  "fileLabel": "cline-wordmark-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cline.bot/",
+  "conditions": "Wordmark Cline publié sur le site officiel ; la marque appartient à Cline Bot Inc.",
+  "termsQuote": "© 2026 Cline Bot Inc",
+  "transformation": "none",
+  "sha256": "ebb155eb1908dc2dad5ef5309851c63082c33ef47d380c48402678b7dcf6893c",
+  "bytes": 3185,
+  "notes": "Wordmark Cline officiel (encre foncée)."
+}

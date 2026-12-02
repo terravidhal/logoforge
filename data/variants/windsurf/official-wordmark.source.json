@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Windsurf",
+  "origin": "official-site",
+  "page": "https://windsurf.com/brand",
+  "pageTitle": "Windsurf — brand",
+  "file": "https://windsurf.com/logo/windsurf-black-wordmark.svg",
+  "fileLabel": "windsurf-black-wordmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://windsurf.com/terms",
+  "conditions": "Wordmark Windsurf publié dans la page brand officielle ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 Cognition AI, Inc",
+  "transformation": "none",
+  "sha256": "d019b8b5b5795844a556de57dce99af6e807d96dcf72158b5274843c09fe87ee",
+  "bytes": 6329,
+  "notes": "Wordmark Windsurf noir officiel."
+}

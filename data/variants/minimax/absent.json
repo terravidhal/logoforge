@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "minimax",
+  "checked": [
+    {
+      "page": "https://www.minimax.io/",
+      "date": "2026-12-02",
+      "result": "La page ne sert que des icônes d'interface ; aucun SVG du logo corporate MiniMax.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun SVG officiel du logo MiniMax publié au 2026-12-02."
+}

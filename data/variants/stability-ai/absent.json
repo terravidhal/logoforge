@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "stability-ai",
+  "checked": [
+    {
+      "page": "https://stability.ai/",
+      "date": "2026-12-02",
+      "result": "La page ne publie que des icônes d'interface et des logos produit (par ex. Stable Audio), aucun logo corporate Stability AI en SVG autonome.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun logo corporate Stability AI en SVG officiel au 2026-12-02 ; les visuels produit ne sont pas réattribués à la marque."
+}

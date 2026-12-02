@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mistral AI",
+  "origin": "official-site",
+  "page": "https://mistral.ai/",
+  "pageTitle": "Mistral AI — official site",
+  "file": "https://mistral.ai/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://legal.mistral.ai/terms/",
+  "conditions": "Icône Mistral AI publiée sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "© 2026 Mistral AI",
+  "transformation": "none",
+  "sha256": "66ceaf186f2075da38e5a3c2e46fc0015936e0cb57692d1f8ae0ba565354874d",
+  "bytes": 717,
+  "notes": "Icône Mistral AI officielle (favicon)."
+}

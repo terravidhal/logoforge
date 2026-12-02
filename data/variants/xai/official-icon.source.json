@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "xAI",
+  "origin": "official-site",
+  "page": "https://x.ai/brand",
+  "pageTitle": "xAI — brand (SpaceXAI assets)",
+  "file": "https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip#SpaceXAI_Grok_Assets/spacexai - symbol - black - transparent.svg",
+  "fileLabel": "spacexai - symbol - black - transparent.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://spacexsi.com/brand",
+  "conditions": "Symbole xAI/SpaceXAI extrait du kit officiel servi par data.x.ai ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 SpaceX Super Intelligence LLC",
+  "transformation": "none",
+  "sha256": "435f412250a243399c6af46c83dbbc720d55e29dc4570fc046d9bec254d998a2",
+  "bytes": 747,
+  "notes": "Symbole officiel sur fond transparent."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sysdig",
+  "checked": [
+    {
+      "page": "https://www.sysdig.com/",
+      "date": "2026-12-02",
+      "result": "La navigation ne fournit que le lockup horizontal ; aucune icône seule, aucun vertical ni wordmark autonome.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : les versions canoniques manquantes ne sont pas publiées par la marque ; aucun fichier n'a été inventé ni recomposé."
+}

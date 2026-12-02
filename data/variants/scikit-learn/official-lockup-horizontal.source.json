@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "scikit-learn",
+  "origin": "official-github",
+  "page": "https://github.com/scikit-learn/scikit-learn/tree/main/doc/logos",
+  "pageTitle": "scikit-learn/scikit-learn — doc/logos",
+  "file": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.svg",
+  "fileLabel": "scikit-learn-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/scikit-learn/scikit-learn/blob/main/LICENSE",
+  "conditions": "Logo scikit-learn du dépôt officiel, sous licence BSD ; le logo et le nom restent des marques de leurs propriétaires.",
+  "termsQuote": "© Copyright 2007 - 2026, scikit-learn developers (BSD License)",
+  "transformation": "none",
+  "sha256": "437d4920428e77c4d48717ea4e6b024cb0b7cb05b11dcfc56e75123d4edebac6",
+  "bytes": 7126,
+  "notes": "Logo scikit-learn sans sous-titre, extrait du fichier officiel du dépôt."
+}

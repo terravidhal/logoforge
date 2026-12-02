@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Perplexity",
+  "origin": "official-site",
+  "page": "https://www.perplexity.ai/",
+  "pageTitle": "Perplexity — official site",
+  "file": "https://www.perplexity.ai/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.perplexity.ai/",
+  "conditions": "Icône Perplexity publiée sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "© 2026 Perplexity AI, Inc.",
+  "transformation": "none",
+  "sha256": "00180a688c194d684a69b247769cdf24a7720712256dbe0f334f97e8a15821e4",
+  "bytes": 2438,
+  "notes": "Icône Perplexity officielle (favicon)."
+}

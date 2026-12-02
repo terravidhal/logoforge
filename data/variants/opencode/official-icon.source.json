@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OpenCode",
+  "origin": "official-site",
+  "page": "https://opencode.ai/",
+  "pageTitle": "OpenCode — official site",
+  "file": "https://opencode.ai/#icon",
+  "fileLabel": "SVG inline — icône",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/sst/opencode/blob/dev/LICENSE",
+  "conditions": "Icône OpenCode extraite du SVG inline officiel du site ; tracé conservé, currentColor résolu en noir.",
+  "termsQuote": "MIT licensed",
+  "transformation": "symbol-extraction",
+  "sha256": "f7ec26f1fc407af32ab2db195f5427cb497cdb7e2471aa738861da2735788093",
+  "bytes": 206,
+  "notes": "SVG inline officiel (data-slot=\"icon\") extrait tel quel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "DeepSeek",
+  "origin": "official-site",
+  "page": "https://www.deepseek.com/",
+  "pageTitle": "DeepSeek — official site",
+  "file": "https://www.deepseek.com/#icon",
+  "fileLabel": "SVG inline — icône",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/deepseek-ai/DeepSeek-V2/blob/main/LICENSE",
+  "conditions": "Icône DeepSeek extraite du SVG inline officiel du site ; currentColor résolu vers le bleu de marque #4d6bfe publié par le logotype.",
+  "termsQuote": "© 2026 杭州深度求索人工智能基础技术研究有限公司 版权所有",
+  "transformation": "symbol-extraction",
+  "sha256": "ff95aba476f130e307848cfa5750d86ab7fe69ef6e042160900facd1dad3ed58",
+  "bytes": 1134,
+  "notes": "SVG inline 2500x2500 officiel ; couleur de marque #4d6bfe."
+}

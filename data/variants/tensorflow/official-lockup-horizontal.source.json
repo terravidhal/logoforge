@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "TensorFlow",
+  "origin": "official-site",
+  "page": "https://www.tensorflow.org/",
+  "pageTitle": "TensorFlow — official site",
+  "file": "https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/tensorflow/images/lockup.svg",
+  "fileLabel": "lockup.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.tensorflow.org/",
+  "conditions": "Lockup TensorFlow servi par l'infrastructure officielle Google ; les marques TensorFlow appartiennent à Google.",
+  "termsQuote": "TensorFlow, the TensorFlow logo and any related marks are trademarks of Google LLC.",
+  "transformation": "none",
+  "sha256": "fc30d69f62efb8cb8b1935cc986be4631e876a3dfdb4a65cb8909def8077b8c5",
+  "bytes": 3457,
+  "notes": "Lockup horizontal officiel utilisé par tensorflow.org."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Lovable",
+  "origin": "official-site",
+  "page": "https://lovable.dev/",
+  "pageTitle": "Lovable — official site",
+  "file": "https://lovable.dev/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lovable.dev/terms",
+  "conditions": "Icône Lovable publiée sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "© 2026 Lovable",
+  "transformation": "none",
+  "sha256": "85ccc869f50ab06a59664b1f629708078f56effc094bc916689da45ab0eb2af1",
+  "bytes": 7276,
+  "notes": "Icône Lovable officielle (favicon)."
+}

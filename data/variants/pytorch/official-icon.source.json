@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PyTorch",
+  "origin": "official-github",
+  "page": "https://github.com/pytorch/pytorch/tree/main/docs/source/_static/img",
+  "pageTitle": "pytorch/pytorch — docs/source/_static/img",
+  "file": "https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-flame.svg",
+  "fileLabel": "pytorch-logo-flame.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://pytorch.org/",
+  "conditions": "Flamme PyTorch du dépôt officiel ; PyTorch est une marque de la PyTorch Foundation (Linux Foundation).",
+  "termsQuote": "The Linux Foundation has registered trademarks and uses trademarks",
+  "transformation": "none",
+  "sha256": "5d95234008041810d197e9491aee4df95a9346d3ea8540d794174eadc746274e",
+  "bytes": 1493,
+  "notes": "Icône flamme PyTorch officielle (colorway orange/violet)."
+}

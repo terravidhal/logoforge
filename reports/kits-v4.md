@@ -1095,3 +1095,147 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 
 Les 61 nouveaux SVG sont déclarés dans `data/logos.json` via `officialVariants` ;
 aucun code du site n'a été modifié.
+
+## Lot 9 (#457–513) — Logstash à n8n
+
+> Date des vérifications : 2026-12-02. Périmètre : les **57 logos du Lot 9** de
+> [`docs/V4-LISTE.md`](../docs/V4-LISTE.md). Aucun `git push`, aucun déploiement, aucune
+> modification du code du site. Provenance inchangée : seulement un fichier publié par la
+> marque sur son domaine officiel ou son dépôt GitHub officiel ; aucun site tiers, aucune
+> vectorisation d'image, aucune recomposition.
+
+### Bilan
+
+| Indicateur | Avant | Après | Δ |
+|---|---:|---:|---:|
+| Logos avec au moins une version officielle | 449 | 495 | **+46** |
+| Fichiers officiels (toutes marques) | 978 | 1 043 | **+65** |
+| dont icône | 420 | 455 | +35 |
+| dont lockup horizontal | 375 | 391 | +16 |
+| dont lockup vertical | 86 | 86 | 0 |
+| dont wordmark | 97 | 111 | +14 |
+| Logos du Lot 9 avec ≥ 1 version | 0 / 57 | **46 / 57** | +46 |
+| Logos du Lot 9 sans aucune version | 57 | **11** | −46 |
+
+Les 57 logos du Lot 9 n'avaient aucun dossier `data/variants/<slug>/` au départ.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. Les variantes de ton (`-dark`, `-inverse`) sont des extras et ne
+comptent pas comme canoniques manquantes. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 457 | `logstash` | Logstash | 1 | icon | H, V, WM | github.com/elastic/integrations |
+| 458 | `jaeger` | Jaeger | 1 | icon | H, V, WM | cncf/artwork |
+| 459 | `opentelemetry` | OpenTelemetry | 1 | icon | H, V, WM | cncf/artwork |
+| 460 | `signoz` | SigNoz | 1 | icon | H, V, WM | signoz.io |
+| 461 | `graylog` | Graylog | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 462 | `zabbix` | Zabbix | 1 | WM | icon, H, V | assets.zabbix.com |
+| 463 | `uptime-kuma` | Uptime Kuma | 1 | icon | H, V, WM | uptime.kuma.pet |
+| 464 | `better-stack` | Better Stack | 1 | icon | H, V, WM | betterstack.com |
+| 465 | `airbrake` | Airbrake | 1 | H | icon, V, WM | airbrake.io |
+| 466 | `appsignal` | AppSignal | 1 | icon | H, V, WM | appsignal.com |
+| 467 | `cachet` | Cachet | 1 | H | icon, V, WM | cachethq.io |
+| 468 | `incident` | Incident | 3 | icon, icon-inverse, WM | H, V | incident.io/brand |
+| 469 | `instatus` | Instatus | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 470 | `lightstep` | Lightstep | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 471 | `sysdig` | Sysdig | 1 | H | icon, V, WM | sysdig.com (SVG inline) |
+| 472 | `tensorflow` | TensorFlow | 1 | H | icon, V, WM | tensorflow.org / gstatic |
+| 473 | `pytorch` | PyTorch | 2 | icon, H | V, WM | github.com/pytorch/pytorch |
+| 474 | `pandas` | pandas | 2 | icon, H | V, WM | github.com/pandas-dev/pandas |
+| 475 | `numpy` | NumPy | 1 | WM | icon, H, V | github.com/numpy/numpy |
+| 476 | `scikit-learn` | scikit-learn | 1 | H | icon, V, WM | github.com/scikit-learn/scikit-learn |
+| 477 | `matplotlib` | Matplotlib | 2 | H, H-dark | icon, V, WM | matplotlib.org |
+| 478 | `seaborn` | seaborn | 1 | H | icon, V, WM | seaborn.pydata.org |
+| 479 | `jupyter` | Jupyter | 2 | icon, H | V, WM | jupyter.org |
+| 480 | `kaggle` | Kaggle | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 481 | `google-colab` | Google Colab | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 482 | `langchain` | LangChain | 1 | icon | H, V, WM | langchain.com |
+| 483 | `ollama` | Ollama | 1 | icon | H, V, WM | github.com/ollama/ollama |
+| 484 | `opencv` | OpenCV | 1 | icon | H, V, WM | opencv.org |
+| 485 | `streamlit` | Streamlit | 1 | icon | H, V, WM | streamlit.io |
+| 486 | `gradio` | Gradio | 1 | H | icon, V, WM | github.com/gradio-app/gradio |
+| 487 | `cursor` | Cursor | 1 | icon | H, V, WM | cursor.com |
+| 488 | `claude-code` | Claude Code | 1 | H | icon, V, WM | anthropic.com/press-kit (ZIP) |
+| 489 | `opencode` | OpenCode | 2 | icon, WM | H, V | opencode.ai (SVG inline) |
+| 490 | `codex` | Codex | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 491 | `deepseek` | DeepSeek | 2 | icon, WM | H, V | deepseek.com (inline) + GitHub |
+| 492 | `mistral` | Mistral AI | 1 | icon | H, V, WM | mistral.ai |
+| 493 | `grok` | Grok | 3 | icon, H, WM | V | data.x.ai (ZIP officiel) |
+| 494 | `perplexity` | perplexity | 1 | icon | H, V, WM | perplexity.ai |
+| 495 | `xai` | xAI | 2 | icon, WM | H, V | data.x.ai (ZIP officiel) |
+| 496 | `midjourney` | Midjourney | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 497 | `elevenlabs` | ElevenLabs | 1 | icon | H, V, WM | elevenlabs.io |
+| 498 | `deepgram` | Deepgram | 1 | icon | H, V, WM | deepgram.com |
+| 499 | `livekit` | LiveKit | 1 | icon | H, V, WM | livekit.com |
+| 500 | `replicate` | Replicate | 2 | icon, WM | H, V | replicate.com (SVG inline) |
+| 501 | `stability-ai` | Stability AI | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 502 | `suno` | Suno | 1 | H | icon, V, WM | suno.com (SVG inline) |
+| 503 | `kimi` | Kimi | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 504 | `moonshot-ai` | Moonshot AI | 1 | WM-dark | icon, H, V, WM | moonshot.cn / statics.kimi.ai |
+| 505 | `qwen` | Qwen | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 506 | `minimax` | MiniMax | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 507 | `kiro` | Kiro | 2 | icon, WM | H, V | kiro.dev |
+| 508 | `windsurf` | Windsurf | 3 | icon, icon-inverse, WM | H, V | windsurf.com/brand |
+| 509 | `cline` | Cline | 2 | icon, WM | H, V | cline.bot |
+| 510 | `bolt` | Bolt | 1 | icon | H, V, WM | bolt.new |
+| 511 | `lovable` | Lovable | 1 | icon | H, V, WM | lovable.dev |
+| 512 | `v0` | v0 | 2 | icon, WM | H, V | v0.app |
+| 513 | `n8n` | n8n | 3 | icon, H, WM | V | n8n.io (SVG inline) |
+
+### Ce que ce lot a réellement ajouté
+
+- **Kits ZIP officiels ouverts** : **Claude Code** — `Claude Code logo - Slate.svg`
+  extrait du kit média Anthropic servi par `assets.claude.com` ; **Grok** et **xAI** —
+  `Grok_Logomark_Dark.svg`, `Grok_Wordmark_Dark.svg`, `Grok_Full_Logomark_Dark.svg` et
+  `spacexai - symbol/wordmark - black - transparent.svg` extraits de
+  `SpaceXAI_Grok_Assets.zip` servi par `data.x.ai`.
+- **SVG inline officiels extraits** : **OpenCode** (icône + wordmark), **DeepSeek**
+  (icône), **Replicate** (glyphe + wordmark), **Suno** (lockup), **Sysdig** (lockup de
+  navigation) et **n8n** (icône + wordmark + lockup), sans redessin ; `currentColor` a été
+  résolu vers l'encre noire (ou le bleu de marque `#4d6bfe` pour DeepSeek).
+- **Dépôts GitHub officiels** : Logstash (`elastic/integrations`), Jaeger et
+  OpenTelemetry (`cncf/artwork`), PyTorch, pandas, NumPy, scikit-learn, Ollama et Gradio.
+- **Pages brand / sites officiels** : Zabbix, Uptime Kuma, Better Stack, Airbrake,
+  AppSignal, Cachet, Incident, TensorFlow, Matplotlib, seaborn, Jupyter, LangChain,
+  OpenCV, Streamlit, Cursor, Mistral AI, Perplexity, ElevenLabs, Deepgram, LiveKit,
+  Moonshot AI, Kiro, Windsurf, Cline, Bolt, Lovable et v0.
+- **Normalisation technique** : les fichiers servis avec `width`/`height` fixes sont
+  nettoyés par SVGO (`removeDimensions`) ; aucun PDF/EPS/AI n'a dû être converti dans ce
+  lot. Aucune vectorisation d'image et aucune recomposition icône + texte.
+
+### Marques sans aucune version officielle (11)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| `graylog` | Le logo n'existe qu'en plusieurs tracés SVG inline séparés sur `graylog.org` ; `/favicon.svg` et `/logo.svg` répondent 403 et les chemins du dépôt renvoient 404. |
+| `instatus` | Le seul `icon.svg` officiel embarque une image raster et un `href` externe ; rejeté par le pipeline. |
+| `lightstep` | `lightstep.com` ne répond plus (timeout) ; aucun SVG de marque vérifiable. |
+| `kaggle` | Le site ne publie que des PNG ; aucun SVG de marque. |
+| `google-colab` | Aucun SVG du logo Colab, seulement des PNG/favicons. |
+| `codex` | La page brand OpenAI ne publie aucun logo distinct pour Codex. |
+| `midjourney` | `midjourney.com` répond 403, aucun SVG accessible. |
+| `stability-ai` | Aucun logo corporate Stability AI en SVG ; seuls des visuels produit existent, non réattribués. |
+| `kimi` | Aucun fichier SVG du logo Kimi publié sur `kimi.com`. |
+| `qwen` | Aucun SVG du logo Qwen publié sur `qwen.ai`. |
+| `minimax` | Aucun SVG du logo corporate MiniMax ; seulement des icônes d'interface. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou
+recomposé.
+
+### Vérifications du Lot 9
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | 1 032 logos · **4 279 fichiers** · 1 032 composants · 0 exclu · 6 à revoir |
+| `npm run check` (dans `logos-data/`) | **Vert** — 1 032 logos, 4 279 fichiers |
+| `npx vitest run` (dans `site/`) | **15 fichiers, 97 tests — tous verts** |
+
+Les 65 nouveaux SVG sont déclarés dans `data/logos.json` via `officialVariants` ;
+aucun code du site n'a été modifié.

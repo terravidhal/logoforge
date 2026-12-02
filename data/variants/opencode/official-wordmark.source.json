@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "OpenCode",
+  "origin": "official-site",
+  "page": "https://opencode.ai/",
+  "pageTitle": "OpenCode — official site",
+  "file": "https://opencode.ai/#wordmark",
+  "fileLabel": "SVG inline — wordmark",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/sst/opencode/blob/dev/LICENSE",
+  "conditions": "Wordmark OpenCode extrait du SVG inline officiel du site ; tracé conservé, attributs de page retirés.",
+  "termsQuote": "MIT licensed",
+  "transformation": "symbol-extraction",
+  "sha256": "35e9473d8437316ab7b1cb045b56280cd9ee5c8d725c6e516caf2101c93d20f7",
+  "bytes": 10874,
+  "notes": "SVG inline officiel aria-label=\"OpenCode wordmark letters\" extrait tel quel."
+}

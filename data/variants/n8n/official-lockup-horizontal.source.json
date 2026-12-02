@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "n8n",
+  "origin": "official-site",
+  "page": "https://n8n.io/",
+  "pageTitle": "n8n — official site",
+  "file": "https://n8n.io/#lockup",
+  "fileLabel": "SVG inline — lockup",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://docs.n8n.io/sustainable-use-license/",
+  "conditions": "Lockup n8n extrait du SVG inline officiel ; tracé conservé, currentColor résolu en noir.",
+  "termsQuote": "© 2026 n8n All rights reserved",
+  "transformation": "symbol-extraction",
+  "sha256": "5a18efab1abbcf8a625f4b776586988153c10cf8e4fc739c7c5ee8a6e5a4ca04",
+  "bytes": 1845,
+  "notes": "Lockup inline officiel n8n (icône + wordmark)."
+}

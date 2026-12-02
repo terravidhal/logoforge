@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "DeepSeek",
+  "origin": "official-github",
+  "page": "https://github.com/deepseek-ai/DeepSeek-V2/tree/main/figures",
+  "pageTitle": "deepseek-ai/DeepSeek-V2 — figures",
+  "file": "https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V2/main/figures/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/deepseek-ai/DeepSeek-V2/blob/main/LICENSE",
+  "conditions": "Logotype DeepSeek du dépôt officiel ; la marque appartient à DeepSeek.",
+  "termsQuote": "© 2026 杭州深度求索人工智能基础技术研究有限公司 版权所有",
+  "transformation": "none",
+  "sha256": "ac13bdc805820c46bf0faf053aa5d31f72b051794abfe1dd72a682f09de2966b",
+  "bytes": 10656,
+  "notes": "Logotype DeepSeek officiel bleu #4d6bfe."
+}

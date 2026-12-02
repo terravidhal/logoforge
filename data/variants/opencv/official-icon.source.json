@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OpenCV",
+  "origin": "official-site",
+  "page": "https://opencv.org/",
+  "pageTitle": "OpenCV — official site",
+  "file": "https://opencv.org/wp-content/uploads/2022/05/logo_b.svg",
+  "fileLabel": "logo_b.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://opencv.org/license/",
+  "conditions": "Logo OpenCV publié sur le site officiel ; OpenCV 4.5+ est sous licence Apache 2.",
+  "termsQuote": "OpenCV 4.5.0 and higher versions are licensed under the Apache 2 License",
+  "transformation": "none",
+  "sha256": "90d783bb7aac016ef1c6448fe153810acfef626c41675021d941c1951aa743fb",
+  "bytes": 47706,
+  "notes": "Icône OpenCV officielle de la médiathèque du site."
+}

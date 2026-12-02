@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Windsurf",
+  "origin": "official-site",
+  "page": "https://windsurf.com/brand",
+  "pageTitle": "Windsurf — brand",
+  "file": "https://windsurf.com/logo/windsurf-black-symbol.svg",
+  "fileLabel": "windsurf-black-symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://windsurf.com/terms",
+  "conditions": "Symbole Windsurf publié dans la page brand officielle ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 Cognition AI, Inc",
+  "transformation": "none",
+  "sha256": "88b57a212b8864e0bf3379b385fc19339a282ca5c43e1b8214538c9edce4a5d1",
+  "bytes": 1112,
+  "notes": "Symbole Windsurf noir officiel."
+}

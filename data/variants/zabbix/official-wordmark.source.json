@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Zabbix",
+  "origin": "official-site",
+  "page": "https://www.zabbix.com/",
+  "pageTitle": "Zabbix — official site",
+  "file": "https://assets.zabbix.com/img/logo/zabbix.svg",
+  "fileLabel": "zabbix.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.zabbix.com/legal_notice",
+  "conditions": "Logo Zabbix publié sur le domaine officiel ; la marque Zabbix appartient à Zabbix LLC.",
+  "termsQuote": "© 2001-2026 by Zabbix LLC",
+  "transformation": "none",
+  "sha256": "a0de3d17d8b771acc60f5668583b1605089497c32c684a7da89e5ceb8a286c63",
+  "bytes": 2902,
+  "notes": "Logotype Zabbix officiel servi par assets.zabbix.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Better Stack",
+  "origin": "official-site",
+  "page": "https://betterstack.com/",
+  "pageTitle": "Better Stack — official site",
+  "file": "https://betterstack.com/assets/betterstack_v3/home/observability/logo-mark-15cc4fe3.svg",
+  "fileLabel": "logo-mark-15cc4fe3.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://betterstack.com/terms",
+  "conditions": "Marque et logo Better Stack publiés sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "© 2026 Better Stack, Inc",
+  "transformation": "none",
+  "sha256": "5e554ddd0939b3b7c182d503ea10d90fca5a47a6e306d924223cebfcd45e5ddb",
+  "bytes": 777,
+  "notes": "Symbole Better Stack extrait des assets officiels du site."
+}

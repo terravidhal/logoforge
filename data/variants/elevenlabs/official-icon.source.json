@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "ElevenLabs",
+  "origin": "official-site",
+  "page": "https://elevenlabs.io/",
+  "pageTitle": "ElevenLabs — official site",
+  "file": "https://elevenlabs.io/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://elevenlabs.io/terms-of-use",
+  "conditions": "Icône ElevenLabs publiée sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "You hereby grant to ElevenLabs a license to use, reproduce, modify",
+  "transformation": "none",
+  "sha256": "a8ccade64d9d38696c6f47a17ad1eb6d941d687bea0adc7af9b2ccce0e26c29a",
+  "bytes": 404,
+  "notes": "Icône ElevenLabs officielle."
+}

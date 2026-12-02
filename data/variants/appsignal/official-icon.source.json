@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "AppSignal",
+  "origin": "official-site",
+  "page": "https://www.appsignal.com/",
+  "pageTitle": "AppSignal — official site",
+  "file": "https://www.appsignal.com/assets/favicon/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.appsignal.com/terms",
+  "conditions": "Icône AppSignal publiée sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "All intellectual property rights and related rights, including but not limited to copyrights, database rights, design rights, domain name rights, trade name rights, trade mark rights",
+  "transformation": "none",
+  "sha256": "b5c31ab4ce10b3a892872c69745fb2e272a5d69aa04a36b87b69621a2fd6c181",
+  "bytes": 1786,
+  "notes": "Icône officielle servie par l'application AppSignal."
+}

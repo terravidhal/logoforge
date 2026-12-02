@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "replicate",
+  "checked": [
+    {
+      "page": "https://replicate.com/",
+      "date": "2026-12-02",
+      "result": "Le site fournit le glyphe et le wordmark ; aucun lockup vertical.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : les versions canoniques manquantes ne sont pas publiées par la marque ; aucun fichier n'a été inventé ni recomposé."
+}

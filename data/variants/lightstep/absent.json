@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "lightstep",
+  "checked": [
+    {
+      "page": "https://lightstep.com/",
+      "date": "2026-12-02",
+      "result": "La requête expire (timeout) ; aucun SVG de marque n'a pu être récupéré.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://lightstep.com/favicon.svg",
+      "date": "2026-12-02",
+      "result": "Réponse 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Aucun fichier officiel vérifiable au 2026-12-02 ; Lightstep est désormais rattaché à ServiceNow et l'ancien site ne répond pas."
+}

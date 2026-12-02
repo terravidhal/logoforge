@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Jupyter",
+  "origin": "official-site",
+  "page": "https://jupyter.org/",
+  "pageTitle": "Jupyter — official site",
+  "file": "https://jupyter.org/assets/homepage/main-logo.svg",
+  "fileLabel": "main-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://jupyter.org/about",
+  "conditions": "Icône Jupyter publiée sur le site officiel ; Jupyter et son logo sont des marques déposées.",
+  "termsQuote": "The Jupyter® and Jupyter Logo® trademarks are registered with the U.S. Patent and Trademark Office.",
+  "transformation": "none",
+  "sha256": "fec84a811b702cea424fe63b10cdf85583f04a0bf3d738f2d184344acd2e1c02",
+  "bytes": 11002,
+  "notes": "Icône Jupyter officielle (main-logo)."
+}

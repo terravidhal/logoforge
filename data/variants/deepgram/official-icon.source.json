@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Deepgram",
+  "origin": "official-site",
+  "page": "https://deepgram.com/",
+  "pageTitle": "Deepgram — official site",
+  "file": "https://deepgram.com/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://deepgram.com/terms",
+  "conditions": "Icône Deepgram publiée sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "©2026 Deepgram",
+  "transformation": "none",
+  "sha256": "8f9a91c4590f5316b450ea853375b8ec752544bb2ba59656e434c23ba20523d7",
+  "bytes": 1336,
+  "notes": "Icône Deepgram officielle."
+}

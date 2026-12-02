@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Cursor",
+  "origin": "official-site",
+  "page": "https://cursor.com/",
+  "pageTitle": "Cursor — official site",
+  "file": "https://cursor.com/marketing-static/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cursor.com/terms",
+  "conditions": "Icône Cursor publiée sur le site officiel ; usage selon les conditions du site.",
+  "termsQuote": "© 2026 Anysphere, Inc",
+  "transformation": "none",
+  "sha256": "878309a7f82021e76cdf211188dd052fe6aaf2f435c24887a731d8a19582d260",
+  "bytes": 4373,
+  "notes": "Icône Cursor officielle (favicon marketing)."
+}

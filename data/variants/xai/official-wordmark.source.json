@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "xAI",
+  "origin": "official-site",
+  "page": "https://x.ai/brand",
+  "pageTitle": "xAI — brand (SpaceXAI assets)",
+  "file": "https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip#SpaceXAI_Grok_Assets/spacexai - wordmark - black - transparent.svg",
+  "fileLabel": "spacexai - wordmark - black - transparent.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://spacexsi.com/brand",
+  "conditions": "Wordmark xAI/SpaceXAI extrait du kit officiel servi par data.x.ai ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 SpaceX Super Intelligence LLC",
+  "transformation": "none",
+  "sha256": "2376f46f603b781a9aac1a8122e20cd73a454ad3aa0bbfafbd066fd3f35c83be",
+  "bytes": 2155,
+  "notes": "Wordmark officiel sur fond transparent."
+}

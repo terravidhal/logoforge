@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Logstash",
+  "origin": "official-github",
+  "page": "https://github.com/elastic/integrations/tree/main/packages/logstash/img",
+  "pageTitle": "elastic/integrations — packages/logstash/img",
+  "file": "https://raw.githubusercontent.com/elastic/integrations/main/packages/logstash/img/logo_logstash.svg",
+  "fileLabel": "logo_logstash.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.elastic.co/brand",
+  "conditions": "Logo Logstash du dépôt officiel elastic/integrations ; la marque et le logo appartiennent à Elastic et ne sont pas cédés.",
+  "termsQuote": "Elasticsearch's trademarks and service marks are valuable and important assets of Elasticsearch",
+  "transformation": "none",
+  "sha256": "f22d2296224dd9c1d316302b1f66a28725c2bb23637f22be3e7d191b81f16105",
+  "bytes": 380,
+  "notes": "Icône Logstash officielle du dépôt d'intégrations Elastic."
+}

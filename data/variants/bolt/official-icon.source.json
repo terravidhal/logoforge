@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bolt",
+  "origin": "official-site",
+  "page": "https://bolt.new/",
+  "pageTitle": "Bolt — official site",
+  "file": "https://bolt.new/static/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/stackblitz/bolt.new/blob/main/LICENSE",
+  "conditions": "Icône Bolt publiée sur le site officiel ; le projet est sous licence MIT, la marque appartient à StackBlitz.",
+  "termsQuote": "Copyright (c) 2024 StackBlitz, Inc.",
+  "transformation": "none",
+  "sha256": "ffb613a563d769368b996d03b91e8683b645d251a9a27f4cd8a7414715468523",
+  "bytes": 1445,
+  "notes": "Icône Bolt officielle (favicon)."
+}

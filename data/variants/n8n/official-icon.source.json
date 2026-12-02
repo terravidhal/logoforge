@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "n8n",
+  "origin": "official-site",
+  "page": "https://n8n.io/",
+  "pageTitle": "n8n — official site",
+  "file": "https://n8n.io/#symbol",
+  "fileLabel": "SVG inline — icône",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://docs.n8n.io/sustainable-use-license/",
+  "conditions": "Icône n8n extraite du SVG inline officiel ; tracé conservé, currentColor résolu en noir.",
+  "termsQuote": "© 2026 n8n All rights reserved",
+  "transformation": "symbol-extraction",
+  "sha256": "da067d5bdcf96110ea9f72ba93c242c38cf8d63599b6e134392b760a38e4c58a",
+  "bytes": 770,
+  "notes": "SVG inline officiel de la navigation n8n.io."
+}
