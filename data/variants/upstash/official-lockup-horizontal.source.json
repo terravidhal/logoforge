@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Upstash",
+  "origin": "official-site",
+  "page": "https://upstash.com/brand",
+  "pageTitle": "Brand Assets | Upstash",
+  "file": "https://upstash.com/logo/upstash-white-bg.svg",
+  "fileLabel": "upstash-white-bg.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://upstash.com/brand",
+  "conditions": "Marque Upstash ; fichiers de la page Brand Assets ; ne pas modifier.",
+  "termsQuote": "Brand Assets",
+  "transformation": "none",
+  "sha256": "5f84096668438592ca95f0d96d5375b076093a74268e66d819b3016cd7f54611",
+  "bytes": 4272,
+  "notes": "Logo horizontal Upstash pour fond clair."
+}

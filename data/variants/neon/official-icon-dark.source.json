@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Neon",
+  "origin": "official-site",
+  "page": "https://neon.tech/brand",
+  "pageTitle": "Neon Logo + Brand Guidelines",
+  "file": "https://neon.com/brand/neon-logomark-dark-color.svg",
+  "fileLabel": "neon-logomark-dark-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://neon.tech/brand",
+  "conditions": "Marque Neon ; ne pas éditer, déformer, recolorer ou reconfigurer le logo.",
+  "termsQuote": "Do not edit, change, distort, recolor, or reconfigure the Neon logo.",
+  "transformation": "none",
+  "sha256": "6f36debfc1d707351c7bc3a1e771fb24bc47700a622950e7f987edebd13efdef",
+  "bytes": 275,
+  "notes": "Logomark couleur pour fond sombre."
+}

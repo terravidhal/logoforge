@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Dolt",
+  "origin": "official-github",
+  "page": "https://github.com/dolthub/dolt/tree/main/images",
+  "pageTitle": "dolthub/dolt — images",
+  "file": "https://raw.githubusercontent.com/dolthub/dolt/main/images/Dolt-Logo@3x.svg",
+  "fileLabel": "images/Dolt-Logo@3x.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/dolthub/dolt/blob/main/LICENSE",
+  "conditions": "Fichier du dépôt officiel dolthub/dolt publié sous Apache-2.0 ; le nom et le logo Dolt restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "2c056cd98affd3cc6cd75973991f885ac42bbc22c422e45b607f3515ba493928",
+  "bytes": 1591,
+  "notes": "Logo horizontal Dolt."
+}

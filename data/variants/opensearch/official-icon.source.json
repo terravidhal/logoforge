@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OpenSearch",
+  "origin": "official-github",
+  "page": "https://github.com/opensearch-project/project-website/tree/main/assets/brand/SVG/Mark",
+  "pageTitle": "opensearch-project/project-website — brand marks",
+  "file": "https://raw.githubusercontent.com/opensearch-project/project-website/main/assets/brand/SVG/Mark/opensearch_mark_default.svg",
+  "fileLabel": "assets/brand/SVG/Mark/opensearch_mark_default.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/opensearch-project/project-website/blob/main/LICENSE",
+  "conditions": "Assets brand du dépôt officiel opensearch-project/project-website, publiés sous Apache-2.0 ; la marque OpenSearch reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "d89d0555a75fa2c745bfdd782589cc17ce596d3fd41e5008bef8ff3fec695bc8",
+  "bytes": 1103,
+  "notes": "Mark OpenSearch couleur."
+}

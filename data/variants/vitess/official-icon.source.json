@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Vitess",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/vitess",
+  "pageTitle": "cncf/artwork — projects/vitess",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/vitess/icon/color/vitess-icon-color.svg",
+  "fileLabel": "projects/vitess/icon/color/vitess-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/cncf/artwork",
+  "conditions": "Artwork officiel du projet Vitess publié par la CNCF dans le dépôt cncf/artwork ; la marque Vitess reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "c6d8100e52eb19668bbfa9950c3d84e72dd46c4a4d4ef9cd5ca24c49926289db",
+  "bytes": 3400,
+  "notes": "Icône Vitess des artwork CNCF."
+}

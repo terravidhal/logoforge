@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Xata",
+  "origin": "official-site",
+  "page": "https://xata.io/brand",
+  "pageTitle": "Xata - Brand",
+  "file": "https://xata.io/images/xata-brand-assets/logo-symbol/logo-symbol.svg",
+  "fileLabel": "logo-symbol/logo-symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://xata.io/brand",
+  "conditions": "Marque Xata ; ne pas éditer, modifier, déformer, recolorer ou reconfigurer le logo.",
+  "termsQuote": "Do not edit, modify, distort, recolor, or reconfigure the xata logo.",
+  "transformation": "none",
+  "sha256": "8c4d5b4089ca195e61e599d9657f4c941527e92f8327b9dec5a459c97e4b6e6e",
+  "bytes": 828,
+  "notes": "Symbole Xata."
+}

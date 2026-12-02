@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PlanetScale",
+  "origin": "official-site",
+  "page": "https://planetscale.com/brand",
+  "pageTitle": "Brand assets - PlanetScale",
+  "file": "https://planetscale.com/brand/planetscale-logo-mark-black.svg",
+  "fileLabel": "planetscale-logo-mark-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://planetscale.com/brand",
+  "conditions": "Marque PlanetScale ; utiliser le lockup complet pour la plupart des placements et le mark quand l'espace est contraint.",
+  "termsQuote": "Use our full logo lockup for most circumstances.",
+  "transformation": "none",
+  "sha256": "f15c3ee6cbf65c2324ab73b6f36c376aa55a303ebccab42e26a14c8ac1155c2d",
+  "bytes": 471,
+  "notes": "Mark noir PlanetScale."
+}

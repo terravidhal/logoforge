@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Neo4j",
+  "origin": "official-site",
+  "page": "https://neo4j.com/",
+  "pageTitle": "Neo4j Graph Intelligence Platform",
+  "file": "https://neo4j.com/safari-pinned-tab.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://neo4j.com/",
+  "conditions": "Marque Neo4j ; logo publié sur le domaine officiel ; ne pas modifier le tracé ni les couleurs.",
+  "termsQuote": "©2026 Neo4j, Inc.",
+  "transformation": "none",
+  "sha256": "c5473062e9fc50a738b0d9671f184c7982b759e020911c9e76b20c6fa8fc9098",
+  "bytes": 1015,
+  "notes": "Icône Neo4j servie par neo4j.com."
+}

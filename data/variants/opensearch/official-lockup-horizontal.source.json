@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "OpenSearch",
+  "origin": "official-github",
+  "page": "https://github.com/opensearch-project/project-website/tree/main/assets/brand/SVG/Logo",
+  "pageTitle": "opensearch-project/project-website — brand logos",
+  "file": "https://raw.githubusercontent.com/opensearch-project/project-website/main/assets/brand/SVG/Logo/opensearch_logo_default.svg",
+  "fileLabel": "assets/brand/SVG/Logo/opensearch_logo_default.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/opensearch-project/project-website/blob/main/LICENSE",
+  "conditions": "Assets brand du dépôt officiel opensearch-project/project-website, publiés sous Apache-2.0 ; la marque OpenSearch reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "44e0882ef03a40fefc148bab511a9b6bbc394c1865500206f6532f66bf4f4482",
+  "bytes": 7480,
+  "notes": "Logo horizontal OpenSearch."
+}

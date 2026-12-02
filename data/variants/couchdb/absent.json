@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "couchdb",
+  "checked": [
+    {
+      "page": "https://couchdb.apache.org/",
+      "date": "2026-12-02",
+      "result": "Aucun logo de marque SVG ; favicon et logos partenaires seulement.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/apache/couchdb",
+      "date": "2026-12-02",
+      "result": "Le dépôt ne contient qu'un logo.png (src/docs/images/logo.png), aucun SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo CouchDB en SVG sur le site ni dans le dépôt."
+}

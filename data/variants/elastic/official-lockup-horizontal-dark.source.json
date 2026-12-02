@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Elastic",
+  "origin": "official-site",
+  "page": "https://www.elastic.co/legal/trademarks",
+  "pageTitle": "Trademarks | Elastic",
+  "file": "https://images.contentstack.io/v3/assets/bltefdd0b53724fa2ce/blt8807621f74b861bb/5c98d800acf2956c56cb19a6/elastic-logo-white.svg",
+  "fileLabel": "elastic-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.elastic.co/legal/trademarks",
+  "conditions": "Marque Elastic ; les logos Elastic sont réservés à un usage autorisé et ne doivent pas suggérer une affiliation ; fichiers repris tels quels depuis le domaine officiel.",
+  "termsQuote": "Elasticsearch's trademarks and service marks are valuable and important assets of Elasticsearch.",
+  "transformation": "none",
+  "sha256": "27da27f5fcb4f72cf6890a10776551ea2fa9a60c17e71374e91d6b4fb2421d24",
+  "bytes": 3296,
+  "notes": "Lockup horizontal blanc officiel servi par elastic.co via son CDN Contentstack."
+}

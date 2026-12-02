@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "circleci",
+  "checked": [
+    {
+      "page": "https://github.com/CircleCI-Public/circleci-docs/tree/master/jekyll/assets/img/logos",
+      "date": "2026-12-02",
+      "result": "Le dépôt fournit le wordmark ; aucun symbole seul, lockup horizontal ou vertical en SVG (icônes en PNG).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : wordmark trouvé ; icône et lockups absents."
+}

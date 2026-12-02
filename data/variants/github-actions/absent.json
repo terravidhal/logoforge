@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "github-actions",
+  "checked": [
+    {
+      "page": "https://brand.github.com/",
+      "date": "2026-12-02",
+      "result": "Le ZIP GitHub_Logos.zip ne contient que les logos GitHub (Invertocat et lockups), aucun logo GitHub Actions.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/logos",
+      "date": "2026-12-02",
+      "result": "Les logos GitHub généraux sont proposés, pas de logo GitHub Actions.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://docs.github.com/en/actions",
+      "date": "2026-12-02",
+      "result": "La documentation utilise des icônes d'interface, pas un logo de marque GitHub Actions téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo GitHub Actions officiel en SVG dans le kit GitHub ni la documentation."
+}

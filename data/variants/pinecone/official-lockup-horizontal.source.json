@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Pinecone",
+  "origin": "official-site",
+  "page": "https://www.pinecone.io/brand/",
+  "pageTitle": "Brand guidelines and logos | Pinecone",
+  "file": "https://www.pinecone.io/images/brand/pinecone-lockup-black.svg",
+  "fileLabel": "pinecone-lockup-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.pinecone.io/brand/",
+  "conditions": "Marque Pinecone ; utiliser les fichiers tels que fournis, sans modifier le tracé ni les couleurs.",
+  "termsQuote": "Use the files as provided.",
+  "transformation": "none",
+  "sha256": "ff1dcbe5326b42b23a913c6292958063924c515cb1e2970e559f45e2cd93737c",
+  "bytes": 3891,
+  "notes": "Lockup noir Pinecone."
+}

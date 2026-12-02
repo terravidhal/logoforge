@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "PlanetScale",
+  "origin": "official-site",
+  "page": "https://planetscale.com/brand",
+  "pageTitle": "Brand assets - PlanetScale",
+  "file": "https://planetscale.com/brand/planetscale-logo-full-black.svg",
+  "fileLabel": "planetscale-logo-full-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://planetscale.com/brand",
+  "conditions": "Marque PlanetScale ; utiliser le lockup complet pour la plupart des placements et le mark quand l'espace est contraint.",
+  "termsQuote": "Use our full logo lockup for most circumstances.",
+  "transformation": "none",
+  "sha256": "3f2f9d62f1c4a6bf0e8df05b69617757a5ddb2e1b1e907f88bc225f92b9b3845",
+  "bytes": 4393,
+  "notes": "Lockup complet noir PlanetScale."
+}

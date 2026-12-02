@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "arangodb",
+  "checked": [
+    {
+      "page": "https://www.arangodb.com/",
+      "date": "2026-12-02",
+      "result": "Le site publie un logo inversé uniquement ; aucun symbole, lockup horizontal couleur, vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : seul un lockup inversé est disponible ; les autres versions canoniques sont absentes."
+}

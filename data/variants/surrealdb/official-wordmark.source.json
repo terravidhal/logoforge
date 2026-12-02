@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "SurrealDB",
+  "origin": "official-site",
+  "page": "https://surrealdb.com/brand",
+  "pageTitle": "Brand assets and logos | SurrealDB",
+  "file": "https://surrealdb.com/static/logo/light-pink.svg",
+  "fileLabel": "static/logo/light-pink.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://surrealdb.com/brand",
+  "conditions": "Marque SurrealDB ; fichiers de la page Brand assets and logos ; ne pas modifier.",
+  "termsQuote": "Copyright © 2026 SurrealDB Ltd. Registered in England and Wales.",
+  "transformation": "none",
+  "sha256": "84c10f1b012c082222799a846833b978486277c3214d5528b6e4a0a540858919",
+  "bytes": 5192,
+  "notes": "Wordmark SurrealDB rose pour fond clair."
+}

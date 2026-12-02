@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "OpenSearch",
+  "origin": "official-github",
+  "page": "https://github.com/opensearch-project/project-website/tree/main/assets/brand/SVG/Mark",
+  "pageTitle": "opensearch-project/project-website — brand marks",
+  "file": "https://raw.githubusercontent.com/opensearch-project/project-website/main/assets/brand/SVG/Mark/opensearch_mark_darkmode.svg",
+  "fileLabel": "assets/brand/SVG/Mark/opensearch_mark_darkmode.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/opensearch-project/project-website/blob/main/LICENSE",
+  "conditions": "Assets brand du dépôt officiel opensearch-project/project-website, publiés sous Apache-2.0 ; la marque OpenSearch reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "72c3cc4bdb44fe9bc567d1345aa8a00d3ee059ce23f38248c067dc580448821d",
+  "bytes": 1104,
+  "notes": "Mark OpenSearch pour fond sombre."
+}

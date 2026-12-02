@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Elastic",
+  "origin": "official-site",
+  "page": "https://www.elastic.co/",
+  "pageTitle": "Elastic: The search database for AI",
+  "file": "https://www.elastic.co/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.elastic.co/legal/trademarks",
+  "conditions": "Marque Elastic ; les logos Elastic sont réservés à un usage autorisé et ne doivent pas suggérer une affiliation ; fichiers repris tels quels depuis le domaine officiel.",
+  "termsQuote": "Elasticsearch's trademarks and service marks are valuable and important assets of Elasticsearch.",
+  "transformation": "none",
+  "sha256": "f602ddacafcf305798018ff2ab21f52b889a72e2e04d0031f45d29dd652c9d23",
+  "bytes": 3314,
+  "notes": "Icône Elastic servie par le site officiel (favicon SVG)."
+}

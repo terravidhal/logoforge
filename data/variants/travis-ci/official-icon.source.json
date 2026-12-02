@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Travis CI",
+  "origin": "official-site",
+  "page": "https://www.travis-ci.com/",
+  "pageTitle": "Simple, Flexible, Trustworthy CI/CD Tools - Travis CI",
+  "file": "https://www.travis-ci.com/wp-content/uploads/2025/06/t-icon.svg",
+  "fileLabel": "t-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.travis-ci.com/",
+  "conditions": "Marque Travis CI ; logos publiés sur le site officiel ; ne pas modifier.",
+  "termsQuote": "© Copyright 2026, All Rights Reserved",
+  "transformation": "none",
+  "sha256": "fc63f7c026eb8c74a1c13b342b70751ada88c25fbe1e81f977a2d3503f68267d",
+  "bytes": 958,
+  "notes": "Icône Travis CI."
+}

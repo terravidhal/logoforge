@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Pinecone",
+  "origin": "official-site",
+  "page": "https://www.pinecone.io/brand/",
+  "pageTitle": "Brand guidelines and logos | Pinecone",
+  "file": "https://www.pinecone.io/images/brand/pinecone-logomark-black.svg",
+  "fileLabel": "pinecone-logomark-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.pinecone.io/brand/",
+  "conditions": "Marque Pinecone ; utiliser les fichiers tels que fournis, sans modifier le tracé ni les couleurs.",
+  "termsQuote": "Use the files as provided.",
+  "transformation": "none",
+  "sha256": "34755f91827edbfd409d8edb8a7209b8704cc39af69ac7518640b1016db15add",
+  "bytes": 1829,
+  "notes": "Logomark noir Pinecone."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Dgraph",
+  "origin": "official-site",
+  "page": "https://docs.dgraph.io/",
+  "pageTitle": "Dgraph Documentation",
+  "file": "https://docs.dgraph.io/img/dgraph-light.svg",
+  "fileLabel": "img/dgraph-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dgraph.io/",
+  "conditions": "Marque Dgraph ; logos servis par docs.dgraph.io ; ne pas modifier.",
+  "termsQuote": "Dgraph Documentation",
+  "transformation": "none",
+  "sha256": "3a318bd97de5d73d04ae41a42a50e2009b54ff572ab6fa1d88bebde76d39690d",
+  "bytes": 4895,
+  "notes": "Logo horizontal Dgraph pour fond clair."
+}

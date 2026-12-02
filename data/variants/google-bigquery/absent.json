@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "google-bigquery",
+  "checked": [
+    {
+      "page": "https://cloud.google.com/icons",
+      "date": "2026-12-02",
+      "result": "La bibliothèque d'icônes Google Cloud fournit l'icône BigQuery ; aucun lockup horizontal, vertical ou wordmark produit séparé en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône BigQuery trouvée ; lockups et wordmark séparé absents."
+}

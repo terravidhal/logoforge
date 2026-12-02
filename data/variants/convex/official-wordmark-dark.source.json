@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Convex",
+  "origin": "official-site",
+  "page": "https://www.convex.dev/brand",
+  "pageTitle": "Convex Brand Guidelines",
+  "file": "https://www.convex.dev/_next/static/immutable/media/logo.389jibsodr711.svg",
+  "fileLabel": "logo.389jibsodr711.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.convex.dev/brand",
+  "conditions": "Marque Convex ; ne pas altérer les fichiers ni les couleurs du logo.",
+  "termsQuote": "Like many brand kits out there, please don't alter these files in any shape or form.",
+  "transformation": "none",
+  "sha256": "6438ea09c291ec44107e8025f6c7e562516bd4e0489a898f9bcff3ba800b772b",
+  "bytes": 2998,
+  "notes": "Wordmark Convex blanc (asset du site)."
+}

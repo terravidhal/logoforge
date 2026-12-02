@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Qdrant",
+  "origin": "official-github",
+  "page": "https://github.com/qdrant/qdrant/tree/master/docs",
+  "pageTitle": "qdrant/qdrant — docs",
+  "file": "https://raw.githubusercontent.com/qdrant/qdrant/master/docs/logo-dark.svg",
+  "fileLabel": "docs/logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/qdrant/qdrant/blob/master/LICENSE",
+  "conditions": "Fichiers du dépôt officiel qdrant/qdrant publiés sous Apache-2.0 ; le nom et le logo Qdrant restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "7b5d7cab08eb62c943d3d3476cf80d33c9d941f518b06d0740584d98f96a33da",
+  "bytes": 5086,
+  "notes": "Logo horizontal Qdrant pour fond sombre."
+}

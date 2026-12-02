@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "databricks",
+  "checked": [
+    {
+      "page": "https://github.com/databricks/databricks-sdk-py/tree/main/docs/images",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel fournit un logo horizontal ; aucun symbole seul, lockup vertical ou wordmark séparé en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : lockup horizontal trouvé ; icône seule, vertical et wordmark séparé absents."
+}

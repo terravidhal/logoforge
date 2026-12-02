@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "meilisearch",
+  "checked": [
+    {
+      "page": "https://github.com/meilisearch/meilisearch/tree/main/assets",
+      "date": "2026-12-02",
+      "result": "Le dépôt fournit les logos horizontaux clair/sombre ; aucun symbole seul, vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : lockups horizontaux trouvés ; icône seule, vertical et wordmark séparé absents."
+}

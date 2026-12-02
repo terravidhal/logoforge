@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Valkey",
+  "origin": "official-site",
+  "page": "https://valkey.io/",
+  "pageTitle": "Valkey",
+  "file": "https://valkey.io/img/valkey-horizontal.svg",
+  "fileLabel": "img/valkey-horizontal.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://valkey.io/",
+  "conditions": "Valkey et le logo Valkey sont des marques de LF Projects, LLC ; utiliser conformément à la Trademark Policy.",
+  "termsQuote": "Valkey and the Valkey logo are trademarks of LF Projects, LLC.",
+  "transformation": "none",
+  "sha256": "b4878cd62f3ffa2e8f4fff9cf66fe00fde0b483a63d8e3c38ee5336e7fd1e0c3",
+  "bytes": 6515,
+  "notes": "Lockup horizontal Valkey."
+}

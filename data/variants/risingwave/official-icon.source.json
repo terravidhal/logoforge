@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "RisingWave",
+  "origin": "official-site",
+  "page": "https://risingwave.com/",
+  "pageTitle": "Analytics, Search, and Decisions over Real-Time Streaming Data | RisingWave",
+  "file": "https://risingwave.com/metadata/icon.svg",
+  "fileLabel": "metadata/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://risingwave.com/",
+  "conditions": "Marque RisingWave ; fichiers servis par le site officiel ; ne pas modifier.",
+  "termsQuote": "© 2026 RisingWave. All rights reserved.",
+  "transformation": "none",
+  "sha256": "4d1e520bef07da13668f906cc0937098e8ee1712e8b7af9aef3054b76d31cbbe",
+  "bytes": 1538,
+  "notes": "Icône RisingWave."
+}

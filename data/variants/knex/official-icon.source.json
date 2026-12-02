@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Knex.js",
+  "origin": "official-site",
+  "page": "https://knexjs.org/",
+  "pageTitle": "SQL Query Builder for Javascript | Knex.js",
+  "file": "https://knexjs.org/knex-logo.svg",
+  "fileLabel": "knex-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://knexjs.org/",
+  "conditions": "Marque Knex.js ; logo publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "SQL Query Builder for Javascript | Knex.js",
+  "transformation": "none",
+  "sha256": "94e9982fad4af6124b7d6e6ca8fb974fd38bf801e6e1f4fe95695f6518214034",
+  "bytes": 4339,
+  "notes": "Logo/icône carré Knex.js."
+}

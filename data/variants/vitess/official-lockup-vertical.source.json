@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Vitess",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/vitess",
+  "pageTitle": "cncf/artwork — projects/vitess",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/vitess/stacked/color/vitess-stacked-color.svg",
+  "fileLabel": "projects/vitess/stacked/color/vitess-stacked-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/cncf/artwork",
+  "conditions": "Artwork officiel du projet Vitess publié par la CNCF dans le dépôt cncf/artwork ; la marque Vitess reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "f5c583ac396cbf9e13a232813c88a3ac936468923a3aba817fa9266eab233754",
+  "bytes": 12334,
+  "notes": "Lockup vertical (stacked) Vitess des artwork CNCF."
+}

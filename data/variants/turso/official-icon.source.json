@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Turso",
+  "origin": "official-site",
+  "page": "https://turso.tech/brand",
+  "pageTitle": "Turso Logo Downloads and Brand Guidelines",
+  "file": "https://turso.tech/logokit/turso-logomark-dark.svg",
+  "fileLabel": "turso-logomark-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://turso.tech/brand",
+  "conditions": "Marque Turso ; utiliser ces fichiers lorsque la marque Turso est citée.",
+  "termsQuote": "Use these logo files when referencing Turso.",
+  "transformation": "none",
+  "sha256": "7f04eab84307f5c622f40aa7fe9203c715f52d2a7963569a87a055c79c6ee309",
+  "bytes": 1139,
+  "notes": "Logomark Turso."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Vitess",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/vitess",
+  "pageTitle": "cncf/artwork — projects/vitess",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/vitess/horizontal/color/vitess-horizontal-color.svg",
+  "fileLabel": "projects/vitess/horizontal/color/vitess-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/cncf/artwork",
+  "conditions": "Artwork officiel du projet Vitess publié par la CNCF dans le dépôt cncf/artwork ; la marque Vitess reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "11f791b50121393278eb46395c96b84077b1f66eb0a6e8129e88eb5f2a61170b",
+  "bytes": 12185,
+  "notes": "Lockup horizontal Vitess des artwork CNCF."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Xano",
+  "origin": "official-site",
+  "page": "https://www.xano.com/",
+  "pageTitle": "Xano",
+  "file": "https://cdn.xano.com/home/0.0.655-wmD0jH8f/assets/img/home/xanoWhite.svg",
+  "fileLabel": "xanoWhite.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.xano.com/",
+  "conditions": "Marque Xano ; logos servis par le CDN officiel ; ne pas modifier.",
+  "termsQuote": "© 2026 Xano. All Rights Reserved.",
+  "transformation": "none",
+  "sha256": "01978b53586a6eb611a82decec35b2ca556ec2c6d84b74cf8a07c04c14ea4ced",
+  "bytes": 1829,
+  "notes": "Logo horizontal Xano blanc."
+}

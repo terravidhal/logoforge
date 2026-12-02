@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "duckdb",
+  "checked": [
+    {
+      "page": "https://duckdb.org/",
+      "date": "2026-12-02",
+      "result": "Le site fournit le logo horizontal et le favicon ; aucun vertical ni wordmark séparé.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône et lockup horizontal trouvés ; vertical et wordmark séparé absents."
+}

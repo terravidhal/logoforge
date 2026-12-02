@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "CircleCI",
+  "origin": "official-github",
+  "page": "https://github.com/CircleCI-Public/circleci-docs/tree/master/jekyll/assets/img/logos",
+  "pageTitle": "CircleCI-Public/circleci-docs — logos",
+  "file": "https://raw.githubusercontent.com/CircleCI-Public/circleci-docs/master/jekyll/assets/img/logos/logo-wordmark-black.svg",
+  "fileLabel": "jekyll/assets/img/logos/logo-wordmark-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/CircleCI-Public/circleci-docs",
+  "conditions": "Wordmark du dépôt officiel de documentation CircleCI ; aucune licence de marque explicite dans le dépôt ; le nom et le logo restent des marques.",
+  "termsQuote": "CircleCI logo wordmark black",
+  "transformation": "none",
+  "sha256": "c1f0eb7037290cf8772418cf37e5e715041de81a1b241336540d3707a30bb026",
+  "bytes": 3188,
+  "notes": "Wordmark CircleCI noir."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Realm",
+  "origin": "official-github",
+  "page": "https://github.com/realm/realm-js/tree/main/media",
+  "pageTitle": "realm/realm-js — media",
+  "file": "https://raw.githubusercontent.com/realm/realm-js/main/media/logo.svg",
+  "fileLabel": "media/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/realm/realm-js/blob/main/LICENSE",
+  "conditions": "Fichier du dépôt officiel realm/realm-js publié sous Apache-2.0 ; le nom et le logo Realm restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "a7c5dd188b390351311d3fc9a66bff409cd333d889b3a14b1a4b9f9aeee2ea66",
+  "bytes": 5267,
+  "notes": "Logo horizontal Realm."
+}

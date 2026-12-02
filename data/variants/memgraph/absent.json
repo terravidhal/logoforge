@@ -1,0 +1,57 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "memgraph",
+  "checked": [
+    {
+      "page": "https://memgraph.com/",
+      "date": "2026-12-02",
+      "result": "Aucun logo SVG dans le site ; le header utilise d'autres formats.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://memgraph.com/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucune page brand.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://memgraph.com/brand-assets",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucune page d'assets.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/memgraph/docs/tree/master/static/img",
+      "date": "2026-12-02",
+      "result": "Seulement des PNG (Memgraph-logo-gradient-rgb-transparent.png, Memgraph-logo-white-rgb.png).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo Memgraph SVG sur le site ni dans la doc officielle ; PNG uniquement."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Neo4j",
+  "origin": "official-site",
+  "page": "https://neo4j.com/",
+  "pageTitle": "Neo4j Graph Intelligence Platform",
+  "file": "https://dist.neo4j.com/wp-content/uploads/20230926084108/Logo_FullColor_RGB_TransBG.svg",
+  "fileLabel": "Logo_FullColor_RGB_TransBG.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://neo4j.com/",
+  "conditions": "Marque Neo4j ; logo publié sur le domaine officiel ; ne pas modifier le tracé ni les couleurs.",
+  "termsQuote": "©2026 Neo4j, Inc.",
+  "transformation": "none",
+  "sha256": "47ef2925035bfc097a4f429830a0a8836591d9afcc7f1095457386dd28184885",
+  "bytes": 2474,
+  "notes": "Lockup horizontal couleur officiel servi par dist.neo4j.com."
+}

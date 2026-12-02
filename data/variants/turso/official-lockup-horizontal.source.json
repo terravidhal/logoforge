@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Turso",
+  "origin": "official-site",
+  "page": "https://turso.tech/brand",
+  "pageTitle": "Turso Logo Downloads and Brand Guidelines",
+  "file": "https://turso.tech/logokit/turso-logo-dark.svg",
+  "fileLabel": "turso-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://turso.tech/brand",
+  "conditions": "Marque Turso ; utiliser ces fichiers lorsque la marque Turso est citée.",
+  "termsQuote": "Use these logo files when referencing Turso.",
+  "transformation": "none",
+  "sha256": "4b149fd2b4a36e63500ff0118d7d027c4449dc3895774f7a5f31f85167d36387",
+  "bytes": 2847,
+  "notes": "Logo complet Turso."
+}

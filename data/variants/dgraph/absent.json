@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dgraph",
+  "checked": [
+    {
+      "page": "https://docs.dgraph.io/",
+      "date": "2026-12-02",
+      "result": "La documentation fournit des logos horizontaux clair/sombre ; aucun symbole seul, vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : lockups horizontaux trouvés ; icône seule, vertical et wordmark séparé absents."
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "snowflake",
+  "checked": [
+    {
+      "page": "https://www.snowflake.com/en/",
+      "date": "2026-12-02",
+      "result": "HTTP 403 (Cloudflare) au moment de la vérification ; aucun fichier SVG récupérable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.snowflake.com/en/company/brand/",
+      "date": "2026-12-02",
+      "result": "HTTP 403 (Cloudflare) ; page brand inaccessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.snowflake.com/en/company/brand-guidelines/",
+      "date": "2026-12-02",
+      "result": "HTTP 403 (Cloudflare) ; aucun asset SVG accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le domaine Snowflake bloque les requêtes (403) ; aucun fichier officiel n'a pu être obtenu, rien n'est inventé."
+}

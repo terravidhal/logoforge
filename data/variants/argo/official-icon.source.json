@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Argo",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/argo",
+  "pageTitle": "cncf/artwork — projects/argo",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/argo/icon/color/argo-icon-color.svg",
+  "fileLabel": "projects/argo/icon/color/argo-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/cncf/artwork",
+  "conditions": "Artwork officiel du projet Argo publié par la CNCF dans le dépôt cncf/artwork ; la marque Argo reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "e926e477a7912364ea2f582f9cb08b04c3adf92a7b67c39693095960ed50b46a",
+  "bytes": 4681,
+  "notes": "Icône Argo des artwork CNCF."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Hasura",
+  "origin": "official-github",
+  "page": "https://github.com/hasura/graphql-engine/tree/master/assets/brand",
+  "pageTitle": "hasura/graphql-engine — assets/brand",
+  "file": "https://raw.githubusercontent.com/hasura/graphql-engine/master/assets/brand/hasura_icon_colour.svg",
+  "fileLabel": "assets/brand/hasura_icon_colour.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/hasura/graphql-engine/blob/master/LICENSE",
+  "conditions": "Fichiers du dossier assets/brand du dépôt officiel Hasura, publiés sous Apache-2.0 ; le nom et le logo Hasura restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "37b7c50e8dd70a5d59c90e7d77415e420659748ea110cc235b4016cfed947657",
+  "bytes": 1833,
+  "notes": "Icône couleur Hasura."
+}

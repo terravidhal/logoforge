@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "OpenSearch",
+  "origin": "official-github",
+  "page": "https://github.com/opensearch-project/project-website/tree/main/assets/brand/SVG/Logo",
+  "pageTitle": "opensearch-project/project-website — brand logos",
+  "file": "https://raw.githubusercontent.com/opensearch-project/project-website/main/assets/brand/SVG/Logo/opensearch_logo_darkmode.svg",
+  "fileLabel": "assets/brand/SVG/Logo/opensearch_logo_darkmode.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/opensearch-project/project-website/blob/main/LICENSE",
+  "conditions": "Assets brand du dépôt officiel opensearch-project/project-website, publiés sous Apache-2.0 ; la marque OpenSearch reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "f08d2b1bcc9fa3aa5fa450d8d06087ae64f611ea3dfe084e5db8b29a2f9f8090",
+  "bytes": 7481,
+  "notes": "Logo horizontal OpenSearch pour fond sombre."
+}

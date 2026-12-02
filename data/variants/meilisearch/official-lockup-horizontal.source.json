@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Meilisearch",
+  "origin": "official-github",
+  "page": "https://github.com/meilisearch/meilisearch/tree/main/assets",
+  "pageTitle": "meilisearch/meilisearch — assets",
+  "file": "https://raw.githubusercontent.com/meilisearch/meilisearch/main/assets/meilisearch-logo-light.svg",
+  "fileLabel": "assets/meilisearch-logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/meilisearch/meilisearch/blob/main/LICENSE",
+  "conditions": "Fichiers du dépôt officiel meilisearch/meilisearch ; certaines parties du dépôt relèvent de l'Enterprise Edition ; le nom et le logo restent des marques.",
+  "termsQuote": "Meilisearch Enterprise Edition (EE)",
+  "transformation": "none",
+  "sha256": "a95addb8ec2a08210a6d7256c24aeb80132040da6ff83ba91959d8d5c260340b",
+  "bytes": 6000,
+  "notes": "Logo horizontal Meilisearch pour fond clair."
+}

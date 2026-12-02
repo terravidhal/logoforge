@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "keydb",
+  "checked": [
+    {
+      "page": "https://keydb.dev/",
+      "date": "2026-12-02",
+      "result": "Page quasi vide (403/placeholder) ; aucun logo SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/Snapchat/KeyDB",
+      "date": "2026-12-02",
+      "result": "Aucun SVG de marque ; seul un logo de dépendance tiers (cpp-statsd-client).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo officiel KeyDB en SVG."
+}

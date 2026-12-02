@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Mongoose",
+  "origin": "official-site",
+  "page": "https://mongoosejs.com/",
+  "pageTitle": "Mongoose ODM v9.13.1",
+  "file": "https://mongoosejs.com/docs/images/mongoose.svg",
+  "fileLabel": "docs/images/mongoose.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mongoosejs.com/",
+  "conditions": "Marque Mongoose ; logo publié sur mongoosejs.com ; ne pas modifier.",
+  "termsQuote": "Mongoose ODM v9.13.1",
+  "transformation": "none",
+  "sha256": "95e54ff2498941cd0aa3e2508397a1876512a7018c2041869984320d27204808",
+  "bytes": 5505,
+  "notes": "Logo horizontal Mongoose."
+}

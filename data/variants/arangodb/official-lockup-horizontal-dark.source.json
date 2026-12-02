@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "ArangoDB",
+  "origin": "official-site",
+  "page": "https://www.arangodb.com/",
+  "pageTitle": "Arango Contextual Data Platform",
+  "file": "https://cdn-ileelek.nitrocdn.com/sXYAZLumybqOWnupmQzoYCIzmJyAtkMh/assets/images/source/rev-b746f7d/arango.ai/wp-content/uploads/2025/09/logo_reversed.svg",
+  "fileLabel": "logo_reversed.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.arangodb.com/",
+  "conditions": "Marque Arango/ArangoDB ; logo inversé publié sur le site officiel ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 Arango. All Rights Reserved.",
+  "transformation": "none",
+  "sha256": "4cc528efbc6e8fe2640e17944b8e8d8851b635367b0832ccbdd7f27719aebe43",
+  "bytes": 6231,
+  "notes": "Logo inversé servi par arangodb.com (marque Arango actuelle)."
+}

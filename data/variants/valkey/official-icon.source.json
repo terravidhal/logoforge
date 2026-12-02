@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Valkey",
+  "origin": "official-site",
+  "page": "https://valkey.io/",
+  "pageTitle": "Valkey",
+  "file": "https://valkey.io/img/favicon/safari-pinned-tab.svg",
+  "fileLabel": "img/favicon/safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://valkey.io/",
+  "conditions": "Valkey et le logo Valkey sont des marques de LF Projects, LLC ; utiliser conformément à la Trademark Policy.",
+  "termsQuote": "Valkey and the Valkey logo are trademarks of LF Projects, LLC.",
+  "transformation": "none",
+  "sha256": "6a140f9f686517854b55d2937d0bcfd0f70551d041eb35e848b60c966b6e960d",
+  "bytes": 5407,
+  "notes": "Icône Valkey (favicon SVG) du site officiel."
+}

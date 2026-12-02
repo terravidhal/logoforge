@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "surrealdb",
+  "checked": [
+    {
+      "page": "https://surrealdb.com/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand fournit les wordmarks (couleur et monochrome) ; aucun fichier icône, lockup horizontal ou vertical autonome n'a été trouvé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : wordmarks trouvés ; icône, lockups horizontal et vertical absents."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Hasura",
+  "origin": "official-github",
+  "page": "https://github.com/hasura/graphql-engine/tree/master/assets/brand",
+  "pageTitle": "hasura/graphql-engine — assets/brand",
+  "file": "https://raw.githubusercontent.com/hasura/graphql-engine/master/assets/brand/hasura_logo_mono_lightbg.svg",
+  "fileLabel": "assets/brand/hasura_logo_mono_lightbg.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/hasura/graphql-engine/blob/master/LICENSE",
+  "conditions": "Fichiers du dossier assets/brand du dépôt officiel Hasura, publiés sous Apache-2.0 ; le nom et le logo Hasura restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "5189b1ce85157850d1005fcc3eeb3cc7877ae8b9e6cf62a8620621979af6ef83",
+  "bytes": 4204,
+  "notes": "Lockup horizontal monochrome Hasura."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "YugabyteDB",
+  "origin": "official-site",
+  "page": "https://www.yugabyte.com/",
+  "pageTitle": "YugabyteDB: AI-Native, Distributed, PostgreSQL-Compatible",
+  "file": "https://www.yugabyte.com/wp-content/uploads/2023/11/yb-logo-tm.svg",
+  "fileLabel": "yb-logo-tm.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.yugabyte.com/",
+  "conditions": "Marque YugabyteDB ; logo publié sur le site officiel ; ne pas modifier le tracé.",
+  "termsQuote": "© 2026 YUGABYTEDB INC. All rights reserved.",
+  "transformation": "none",
+  "sha256": "f3b97214559837db1e2a9e02f92f4a8502ad3016bd3a17dfa30840b521b351ad",
+  "bytes": 1704,
+  "notes": "Symbole/logo carré YugabyteDB."
+}

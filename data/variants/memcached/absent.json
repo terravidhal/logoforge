@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "memcached",
+  "checked": [
+    {
+      "page": "https://memcached.org/",
+      "date": "2026-12-02",
+      "result": "La page officielle ne propose aucun fichier logo SVG ; seuls le texte et l'interface du site.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/memcached/memcached",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun fichier logo/brand SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo officiel SVG sur le site ni dans le dépôt ; rien n'est inventé."
+}

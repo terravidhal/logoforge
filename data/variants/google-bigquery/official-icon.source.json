@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google BigQuery",
+  "origin": "official-site",
+  "page": "https://cloud.google.com/icons",
+  "pageTitle": "Icon library | Google Cloud",
+  "file": "https://services.google.com/fh/files/misc/core-products-icons.zip#Unique%20Icons/BigQuery/SVG/BigQuery-512-color.svg",
+  "fileLabel": "Unique Icons/BigQuery/SVG/BigQuery-512-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cloud.google.com/icons",
+  "conditions": "Marque Google Cloud ; icône extraite du ZIP officiel des core product icons ; ne pas modifier.",
+  "termsQuote": "Core product icons Download the SVG and PNG icons (ZIP).",
+  "transformation": "none",
+  "sha256": "6c088a2a7afbfcab01918c959aad90d76835093cfc2ec8314bf7ba25b85aaae8",
+  "bytes": 1600,
+  "notes": "Icône BigQuery extraite du ZIP officiel Google Cloud core product icons."
+}

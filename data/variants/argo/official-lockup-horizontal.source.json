@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Argo",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/argo",
+  "pageTitle": "cncf/artwork — projects/argo",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/argo/horizontal/color/argo-horizontal-color.svg",
+  "fileLabel": "projects/argo/horizontal/color/argo-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/cncf/artwork",
+  "conditions": "Artwork officiel du projet Argo publié par la CNCF dans le dépôt cncf/artwork ; la marque Argo reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "23ec845205248e2edc8f1e809dd5c4ee4effda9589cf29449ec2347cd15e55a4",
+  "bytes": 5145,
+  "notes": "Lockup horizontal Argo des artwork CNCF."
+}

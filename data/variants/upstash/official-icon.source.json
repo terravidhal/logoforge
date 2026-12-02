@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Upstash",
+  "origin": "official-site",
+  "page": "https://upstash.com/brand",
+  "pageTitle": "Brand Assets | Upstash",
+  "file": "https://upstash.com/logo/upstash-icon-white-bg.svg",
+  "fileLabel": "upstash-icon-white-bg.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://upstash.com/brand",
+  "conditions": "Marque Upstash ; fichiers de la page Brand Assets ; ne pas modifier.",
+  "termsQuote": "Brand Assets",
+  "transformation": "none",
+  "sha256": "e96aca390468d5cf86d888c7b7e640c2379ec1660d464f125ab6e0f3c3c520c2",
+  "bytes": 1619,
+  "notes": "Icône Upstash pour fond clair."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "EdgeDB",
+  "origin": "official-github",
+  "page": "https://github.com/edgedb/edgedb",
+  "pageTitle": "edgedb/edgedb",
+  "file": "https://raw.githubusercontent.com/edgedb/edgedb/master/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/edgedb/edgedb/blob/master/LICENSE",
+  "conditions": "Fichier du dépôt officiel edgedb/edgedb publié sous Apache-2.0 ; le nom et le logo EdgeDB restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "be8dbd256a916e7b19cab84bcabdd5738b187cc4422d5683d19e69c57fab5e0f",
+  "bytes": 1383,
+  "notes": "Symbole EdgeDB du dépôt officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Helm",
+  "origin": "official-github",
+  "page": "https://github.com/helm/helm-www/tree/main/static/img",
+  "pageTitle": "helm/helm-www — static/img",
+  "file": "https://raw.githubusercontent.com/helm/helm-www/main/static/img/helm-icon-color.svg",
+  "fileLabel": "static/img/helm-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/helm/helm-www/blob/main/LICENSE",
+  "conditions": "Fichier du dépôt officiel helm/helm-www publié sous MIT ; le nom et le logo Helm restent des marques.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "ad04fbc7841a55023ad7806aa133a86ebd0aab21c2179be97f9048617138e7b1",
+  "bytes": 5797,
+  "notes": "Icône Helm couleur."
+}

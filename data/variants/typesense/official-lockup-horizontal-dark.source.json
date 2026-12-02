@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Typesense",
+  "origin": "official-site",
+  "page": "https://typesense.org/",
+  "pageTitle": "Typesense | Open Source Alternative to Algolia + Pinecone",
+  "file": "https://typesense.org/typesense-logo-dark.svg",
+  "fileLabel": "typesense-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://typesense.org/",
+  "conditions": "Marque Typesense ; logo publié sur le site officiel ; ne pas modifier le tracé ni les couleurs.",
+  "termsQuote": "Typesense | Open Source Alternative to Algolia + Pinecone",
+  "transformation": "none",
+  "sha256": "fa5730d39d001d8644ce995598df3ceed7d41cc0c9578073bc1bce6231b472bf",
+  "bytes": 31309,
+  "notes": "Logo horizontal Typesense pour fond sombre."
+}

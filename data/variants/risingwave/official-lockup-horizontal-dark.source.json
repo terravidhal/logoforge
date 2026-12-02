@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "RisingWave",
+  "origin": "official-site",
+  "page": "https://risingwave.com/",
+  "pageTitle": "Analytics, Search, and Decisions over Real-Time Streaming Data | RisingWave",
+  "file": "https://risingwave.com/_next/static/media/risingwave-logo-white-text.86234334.svg",
+  "fileLabel": "risingwave-logo-white-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://risingwave.com/",
+  "conditions": "Marque RisingWave ; fichiers servis par le site officiel ; ne pas modifier.",
+  "termsQuote": "© 2026 RisingWave. All rights reserved.",
+  "transformation": "none",
+  "sha256": "b864ef51ced0be4e43363073a830b8862a229aa8104d3fb9a2aeda130c0747b0",
+  "bytes": 12671,
+  "notes": "Logo horizontal à texte blanc pour fond sombre."
+}

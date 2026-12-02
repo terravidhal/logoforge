@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Qdrant",
+  "origin": "official-github",
+  "page": "https://github.com/qdrant/qdrant/tree/master/docs",
+  "pageTitle": "qdrant/qdrant — docs",
+  "file": "https://raw.githubusercontent.com/qdrant/qdrant/master/docs/logo-light.svg",
+  "fileLabel": "docs/logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/qdrant/qdrant/blob/master/LICENSE",
+  "conditions": "Fichiers du dépôt officiel qdrant/qdrant publiés sous Apache-2.0 ; le nom et le logo Qdrant restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "1617c15a3039cbf7b040227c4aa2ed216c8e80bf4d3da1958682ed38e9f295c1",
+  "bytes": 5089,
+  "notes": "Logo horizontal Qdrant monochrome clair."
+}

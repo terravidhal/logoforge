@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mariadb",
+  "checked": [
+    {
+      "page": "https://mariadb.org/about/logos/",
+      "date": "2026-12-02",
+      "result": "La page Logos and Badges publie le logo complet et mariadb.com sert une version blanche ; aucun fichier icône seule, lockup vertical ou wordmark séparé en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : lockup horizontal et version blanche trouvés ; icône seule, vertical et wordmark séparé absents."
+}

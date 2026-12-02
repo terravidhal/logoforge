@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "timescale",
+  "checked": [
+    {
+      "page": "https://www.timescale.com/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand redirige vers Tiger Data ; seuls des logos Tiger Data sont publiés, pas de fichier Timescale.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.timescale.com/company/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucun asset Timescale.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.timescale.com/brand-assets",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucun asset Timescale.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Timescale a été rebaptisé Tiger Data ; aucun SVG du logo Timescale n'est publié et le logo Tiger Data n'est pas réattribué."
+}

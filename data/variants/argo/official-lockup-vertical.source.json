@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Argo",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/argo",
+  "pageTitle": "cncf/artwork — projects/argo",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/argo/stacked/color/argo-stacked-color.svg",
+  "fileLabel": "projects/argo/stacked/color/argo-stacked-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/cncf/artwork",
+  "conditions": "Artwork officiel du projet Argo publié par la CNCF dans le dépôt cncf/artwork ; la marque Argo reste celle de ses propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "59ac0c55ac34cb6e09fae633cf96f13423d95f477c93fb9725dfec51f154447e",
+  "bytes": 5261,
+  "notes": "Lockup vertical (stacked) Argo des artwork CNCF."
+}

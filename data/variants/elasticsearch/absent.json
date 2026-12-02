@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "elasticsearch",
+  "checked": [
+    {
+      "page": "https://www.elastic.co/elasticsearch",
+      "date": "2026-12-02",
+      "result": "La page produit Elasticsearch ne publie aucun logo Elasticsearch en SVG téléchargeable ; seuls des visuels marketing et des icônes de fonctionnalités sont servis.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://brand.elastic.co",
+      "date": "2026-12-02",
+      "result": "Le portail Brand Elastic (zeroheight) ne propose pas de fichier SVG Elasticsearch public ; les ressources sont derrière le portail/SSO.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.elastic.co/legal/trademarks",
+      "date": "2026-12-02",
+      "result": "La charte de marque décrit l'usage des marques sans fournir de fichier logo Elasticsearch téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun fichier logo Elasticsearch officiel en SVG n'est publié sur les pages vérifiées ; le logo corporate Elastic ne remplace pas le logo produit."
+}

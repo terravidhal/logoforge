@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "DataGrip",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/DataGrip_icon.svg",
+  "fileLabel": "DataGrip_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Marque JetBrains/DataGrip ; utiliser les assets de la page Brand officielle sans modifier le tracé.",
+  "termsQuote": "JetBrains Brand Assets",
+  "transformation": "none",
+  "sha256": "3945f10efffe676fdd9bae8dab402ea0787697a3430cb6893834a268c84bd8da",
+  "bytes": 3203,
+  "notes": "Icône produit DataGrip."
+}

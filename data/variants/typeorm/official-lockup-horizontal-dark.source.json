@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "TypeORM",
+  "origin": "official-github",
+  "page": "https://github.com/typeorm/typeorm/tree/master/docs/static/img",
+  "pageTitle": "typeorm/typeorm — docs/static/img",
+  "file": "https://raw.githubusercontent.com/typeorm/typeorm/master/docs/static/img/typeorm-logo-white.svg",
+  "fileLabel": "docs/static/img/typeorm-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/typeorm/typeorm/blob/master/LICENSE",
+  "conditions": "Fichiers du dépôt officiel typeorm/typeorm publiés sous MIT ; le nom et le logo restent des marques.",
+  "termsQuote": "The MIT License",
+  "transformation": "none",
+  "sha256": "ede36b068fe32f31708d60fdf56c65e97e9b7783f5b2a12b9e7ade0d26df894a",
+  "bytes": 6358,
+  "notes": "Logo horizontal TypeORM blanc."
+}

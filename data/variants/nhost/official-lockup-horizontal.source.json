@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Nhost",
+  "origin": "official-site",
+  "page": "https://nhost.io/",
+  "pageTitle": "Nhost: Launch in minutes. Scale without limits",
+  "file": "https://nhost.io/common/logo.svg",
+  "fileLabel": "common/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://nhost.io/",
+  "conditions": "Marque Nhost ; logo servi par le site officiel ; ne pas modifier.",
+  "termsQuote": "Nhost: Launch in minutes. Scale without limits",
+  "transformation": "none",
+  "sha256": "919a5acb5e60f02c60a8397874df0808d2adde6ed4c7e6b07ebb6e65b581e174",
+  "bytes": 2477,
+  "notes": "Logo horizontal Nhost."
+}

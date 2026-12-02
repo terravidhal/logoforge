@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rethinkdb",
+  "checked": [
+    {
+      "page": "https://rethinkdb.com/",
+      "date": "2026-12-02",
+      "result": "Aucun logo SVG ; le site n'expose pas de fichier de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/rethinkdb/rethinkdb",
+      "date": "2026-12-02",
+      "result": "Aucun SVG de marque dans le dépôt officiel.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo officiel SVG sur le site ni dans le dépôt."
+}

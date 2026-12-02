@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PocketBase",
+  "origin": "official-site",
+  "page": "https://pocketbase.io/",
+  "pageTitle": "PocketBase - Open Source backend in 1 file",
+  "file": "https://pocketbase.io/images/logo.svg",
+  "fileLabel": "images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://pocketbase.io/",
+  "conditions": "Marque PocketBase ; logo publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "PocketBase - Open Source backend in 1 file",
+  "transformation": "none",
+  "sha256": "9b16753395c56c101ba2d4db176f7d257a631627256246bcbe52e405377d27d8",
+  "bytes": 3172,
+  "notes": "Logo/icône carré PocketBase."
+}

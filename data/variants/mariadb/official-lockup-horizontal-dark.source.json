@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "MariaDB",
+  "origin": "official-site",
+  "page": "https://mariadb.com/",
+  "pageTitle": "MariaDB",
+  "file": "https://mariadb.com/images/mariadb-logo-white.svg",
+  "fileLabel": "mariadb-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://mariadb.org/about/logos/",
+  "conditions": "Le logo MariaDB est publié pour usage sous licence Creative Commons CC-BY-SA ; ne pas suggérer d'endossement et ne pas l'incorporer dans un autre logo.",
+  "termsQuote": "The logo is available for use under the Creative Commons CC-BY-SA license.",
+  "transformation": "none",
+  "sha256": "85c94db4a1b3e0a190afb5bda4b5718c24f0021dc424c55f9f13f8428e8c3a8f",
+  "bytes": 6463,
+  "notes": "Version blanche du logo horizontal servie par mariadb.com."
+}

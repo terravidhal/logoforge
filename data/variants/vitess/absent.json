@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vitess",
+  "checked": [
+    {
+      "page": "https://github.com/cncf/artwork/tree/main/projects/vitess",
+      "date": "2026-12-02",
+      "result": "Les artwork CNCF fournissent icône, horizontal et stacked ; aucun wordmark séparé.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : icône, lockups horizontal et vertical trouvés ; wordmark séparé absent."
+}

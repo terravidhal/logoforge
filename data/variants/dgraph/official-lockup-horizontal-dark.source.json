@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Dgraph",
+  "origin": "official-site",
+  "page": "https://docs.dgraph.io/",
+  "pageTitle": "Dgraph Documentation",
+  "file": "https://docs.dgraph.io/img/dgraph-dark.svg",
+  "fileLabel": "img/dgraph-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dgraph.io/",
+  "conditions": "Marque Dgraph ; logos servis par docs.dgraph.io ; ne pas modifier.",
+  "termsQuote": "Dgraph Documentation",
+  "transformation": "none",
+  "sha256": "db632dcd5e21f2d882a2851366d2bae8c6b1160e7b49ebdb9ad1e84a6488595a",
+  "bytes": 4725,
+  "notes": "Logo horizontal Dgraph pour fond sombre."
+}

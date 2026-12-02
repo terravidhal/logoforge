@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Typesense",
+  "origin": "official-github",
+  "page": "https://github.com/typesense/typesense/tree/master/assets",
+  "pageTitle": "typesense/typesense — assets",
+  "file": "https://raw.githubusercontent.com/typesense/typesense/master/assets/typesense_logo.svg",
+  "fileLabel": "assets/typesense_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/typesense/typesense",
+  "conditions": "Fichiers du dépôt officiel typesense/typesense publiés sous GPL-3.0 ; le nom et le logo restent des marques.",
+  "termsQuote": "GNU General Public License v3.0",
+  "transformation": "none",
+  "sha256": "a0da56739f2084b6f7c0101c9819c8f6c758b505d041c38850966d4a29ffc214",
+  "bytes": 7191,
+  "notes": "Logo horizontal Typesense."
+}

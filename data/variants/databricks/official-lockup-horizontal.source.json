@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Databricks",
+  "origin": "official-github",
+  "page": "https://github.com/databricks/databricks-sdk-py/tree/main/docs/images",
+  "pageTitle": "databricks/databricks-sdk-py — docs/images",
+  "file": "https://raw.githubusercontent.com/databricks/databricks-sdk-py/main/docs/images/databricks-logo.svg",
+  "fileLabel": "docs/images/databricks-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/databricks/databricks-sdk-py/blob/main/LICENSE",
+  "conditions": "Fichier du dépôt officiel databricks/databricks-sdk-py publié sous Apache-2.0 ; le nom et le logo Databricks restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "80c4fa93f06b6506763378bd736b4f3df40947ee3e23525cde3c685b624a68cf",
+  "bytes": 4525,
+  "notes": "Lockup horizontal officiel du dépôt Databricks."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Convex",
+  "origin": "official-site",
+  "page": "https://www.convex.dev/brand",
+  "pageTitle": "Convex Brand Guidelines",
+  "file": "https://www.convex.dev/logo-color.svg",
+  "fileLabel": "logo-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.convex.dev/brand",
+  "conditions": "Marque Convex ; ne pas altérer les fichiers ni les couleurs du logo.",
+  "termsQuote": "Like many brand kits out there, please don't alter these files in any shape or form.",
+  "transformation": "none",
+  "sha256": "aff1e6fb757cda7fd8ac2a709a1af10d7347511bf163f1aa349a3beb41957567",
+  "bytes": 3949,
+  "notes": "Logo horizontal couleur Convex."
+}

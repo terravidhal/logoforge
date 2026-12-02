@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Algolia",
+  "origin": "official-site",
+  "page": "https://www.algolia.com/",
+  "pageTitle": "The AI search and retrieval platform - Algolia",
+  "file": "https://www.algolia.com/files/live/sites/algolia-assets/files/icons/algolialogo.svg",
+  "fileLabel": "algolialogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.algolia.com/",
+  "conditions": "Marque Algolia ; mark publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "©2026 Algolia - All rights reserved.",
+  "transformation": "none",
+  "sha256": "ccfab7cd00067c3e6b39b60ab5bd2dc5981a35926afce2713e2ad5cf3a13f287",
+  "bytes": 1049,
+  "notes": "Mark Algolia blanc."
+}

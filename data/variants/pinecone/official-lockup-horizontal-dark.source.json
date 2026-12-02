@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Pinecone",
+  "origin": "official-site",
+  "page": "https://www.pinecone.io/brand/",
+  "pageTitle": "Brand guidelines and logos | Pinecone",
+  "file": "https://www.pinecone.io/images/brand/pinecone-lockup-white.svg",
+  "fileLabel": "pinecone-lockup-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.pinecone.io/brand/",
+  "conditions": "Marque Pinecone ; utiliser les fichiers tels que fournis, sans modifier le tracé ni les couleurs.",
+  "termsQuote": "Use the files as provided.",
+  "transformation": "none",
+  "sha256": "1d79a1b17de123f0c800b67575c48010b5449946955aadbf0665fc8a0770892d",
+  "bytes": 3888,
+  "notes": "Lockup blanc Pinecone pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Travis CI",
+  "origin": "official-site",
+  "page": "https://www.travis-ci.com/",
+  "pageTitle": "Simple, Flexible, Trustworthy CI/CD Tools - Travis CI",
+  "file": "https://www.travis-ci.com/wp-content/uploads/2025/04/travis-ci-logo-svg.svg",
+  "fileLabel": "travis-ci-logo-svg.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.travis-ci.com/",
+  "conditions": "Marque Travis CI ; logos publiés sur le site officiel ; ne pas modifier.",
+  "termsQuote": "© Copyright 2026, All Rights Reserved",
+  "transformation": "none",
+  "sha256": "3f6d003e6afa388479325e46a0c5dad8676c2be3defd9455d48629763a7ee1df",
+  "bytes": 16750,
+  "notes": "Logo horizontal Travis CI."
+}

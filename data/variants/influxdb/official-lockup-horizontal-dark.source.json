@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "InfluxDB",
+  "origin": "official-github",
+  "page": "https://github.com/influxdata/docs-v2/tree/master/static/svgs",
+  "pageTitle": "influxdata/docs-v2 — static/svgs",
+  "file": "https://raw.githubusercontent.com/influxdata/docs-v2/master/static/svgs/influxdb-logo-white.svg",
+  "fileLabel": "static/svgs/influxdb-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/influxdata/docs-v2/blob/master/LICENSE",
+  "conditions": "Fichiers du dépôt officiel influxdata/docs-v2 publiés sous licence MIT ; le nom et le logo InfluxDB restent des marques.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "2378e13521d4b8f9d146843376c851a07cd3320e11327af77b8ebe33f8d3dff6",
+  "bytes": 7738,
+  "notes": "Logo horizontal InfluxDB blanc."
+}

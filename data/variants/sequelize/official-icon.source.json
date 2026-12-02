@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Sequelize",
+  "origin": "official-site",
+  "page": "https://sequelize.org/",
+  "pageTitle": "Sequelize | Feature-rich ORM for modern TypeScript & JavaScript",
+  "file": "https://sequelize.org/img/logo.svg",
+  "fileLabel": "img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://sequelize.org/",
+  "conditions": "Marque Sequelize ; symbole publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "Sequelize | Feature-rich ORM for modern TypeScript & JavaScript",
+  "transformation": "none",
+  "sha256": "54f270491f8dd713409d17d0686995d14e0cee6637e5f52e851d717cc713f042",
+  "bytes": 3460,
+  "notes": "Symbole Sequelize."
+}

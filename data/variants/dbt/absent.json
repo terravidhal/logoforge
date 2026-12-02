@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dbt",
+  "checked": [
+    {
+      "page": "https://www.getdbt.com/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; la page brand n'existe plus.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.getdbt.com/company/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucune page brand accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/dbt-labs/dbt-core/tree/main/assets",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient que des PNG (dbt-logo-full.png, artwork/logo.png), aucun SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : pages brand 404 et dépôt officiel sans SVG ; aucun logo dbt officiel en SVG."
+}

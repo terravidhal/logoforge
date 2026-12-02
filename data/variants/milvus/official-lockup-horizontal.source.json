@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Milvus",
+  "origin": "official-github",
+  "page": "https://github.com/milvus-io/milvus/tree/master/internal/http/webui/assets",
+  "pageTitle": "milvus-io/milvus — webui assets",
+  "file": "https://raw.githubusercontent.com/milvus-io/milvus/master/internal/http/webui/assets/milvus-logo-CDzTGerQ.svg",
+  "fileLabel": "internal/http/webui/assets/milvus-logo-CDzTGerQ.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/milvus-io/milvus/blob/master/LICENSE",
+  "conditions": "Fichiers du dépôt officiel milvus-io/milvus publiés sous Apache-2.0 ; le nom et le logo Milvus restent des marques.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "828adaab14912e5a0390298743d5845c1bac4cc6837a3dc30fd9e697f8f87514",
+  "bytes": 8271,
+  "notes": "Logo horizontal Milvus du dépôt officiel."
+}

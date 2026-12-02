@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Xata",
+  "origin": "official-site",
+  "page": "https://xata.io/brand",
+  "pageTitle": "Xata - Brand",
+  "file": "https://xata.io/images/xata-brand-assets/logo-wordmark/logo-wordmark-light-mode.svg",
+  "fileLabel": "logo-wordmark/logo-wordmark-light-mode.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://xata.io/brand",
+  "conditions": "Marque Xata ; ne pas éditer, modifier, déformer, recolorer ou reconfigurer le logo.",
+  "termsQuote": "Do not edit, modify, distort, recolor, or reconfigure the xata logo.",
+  "transformation": "none",
+  "sha256": "5000243ecbf1fef7257380bdfd88f9c526ca9a105bf1852649a0df671525c90e",
+  "bytes": 2402,
+  "notes": "Wordmark Xata pour fond clair."
+}

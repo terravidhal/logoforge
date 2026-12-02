@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rocksdb",
+  "checked": [
+    {
+      "page": "https://rocksdb.org/",
+      "date": "2026-12-02",
+      "result": "Le seul SVG est une planche 841,9×595,3 avec carte de visite, pas un logo isolé ; aucun fichier logo propre.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/facebook/rocksdb/tree/main/docs/static",
+      "date": "2026-12-02",
+      "result": "docs/static/logo.svg est la même planche non isolée ; aucun autre SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo RocksDB isolé en SVG ; le découpage de la planche serait une recomposition, donc absent."
+}

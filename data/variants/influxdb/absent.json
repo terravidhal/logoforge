@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "influxdb",
+  "checked": [
+    {
+      "page": "https://github.com/influxdata/docs-v2/tree/master/static/svgs",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel fournit les logos horizontaux bleu et blanc ; aucun symbole seul, vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : lockups horizontaux trouvés ; icône seule, vertical et wordmark séparé absents."
+}

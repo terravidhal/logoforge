@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-mono",
+  "brand": "SurrealDB",
+  "origin": "official-site",
+  "page": "https://surrealdb.com/brand",
+  "pageTitle": "Brand assets and logos | SurrealDB",
+  "file": "https://surrealdb.com/static/logo/surrealdb-monochrome-dark.svg",
+  "fileLabel": "static/logo/surrealdb-monochrome-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://surrealdb.com/brand",
+  "conditions": "Marque SurrealDB ; fichiers de la page Brand assets and logos ; ne pas modifier.",
+  "termsQuote": "Copyright © 2026 SurrealDB Ltd. Registered in England and Wales.",
+  "transformation": "none",
+  "sha256": "b97bb57fe777b36938fb30c5827c1d58e93e1c8edd5ccae216d1b108ee3189c5",
+  "bytes": 4737,
+  "notes": "Wordmark SurrealDB monochrome."
+}

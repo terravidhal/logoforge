@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "DataGrip",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/DataGrip.svg",
+  "fileLabel": "DataGrip.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Marque JetBrains/DataGrip ; utiliser les assets de la page Brand officielle sans modifier le tracé.",
+  "termsQuote": "JetBrains Brand Assets",
+  "transformation": "none",
+  "sha256": "c76c44cfd16909e7215f78620221402727e3a3a77679f0b8ae47bd0dc2d09b98",
+  "bytes": 9492,
+  "notes": "Lockup horizontal DataGrip."
+}

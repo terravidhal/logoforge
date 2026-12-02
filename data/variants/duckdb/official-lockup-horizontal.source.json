@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "DuckDB",
+  "origin": "official-site",
+  "page": "https://duckdb.org/",
+  "pageTitle": "An analytical SQL database management system – DuckDB",
+  "file": "https://duckdb.org/images/designmanual/DuckDB_inline-lightmode.svg",
+  "fileLabel": "images/designmanual/DuckDB_inline-lightmode.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://duckdb.org/",
+  "conditions": "Logo et favicon publiés sur duckdb.org ; la marque reste celle de la DuckDB Foundation ; ne pas modifier.",
+  "termsQuote": "DuckDB and related projects are MIT-licensed, governed by the independent DuckDB Foundation.",
+  "transformation": "none",
+  "sha256": "24f1ec624c2663322e3a3160ae66dba7d36363f64d75464e17a0092dac4687ae",
+  "bytes": 3800,
+  "notes": "Logo horizontal DuckDB du design manual officiel."
+}

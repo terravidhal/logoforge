@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "MariaDB",
+  "origin": "official-site",
+  "page": "https://mariadb.org/about/logos/",
+  "pageTitle": "About MariaDB Server - MariaDB.org",
+  "file": "https://mariadb.org/wp-content/uploads/2019/10/mariadb_logo.svg",
+  "fileLabel": "mariadb_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://mariadb.org/about/logos/",
+  "conditions": "Le logo MariaDB est publié pour usage sous licence Creative Commons CC-BY-SA ; ne pas suggérer d'endossement et ne pas l'incorporer dans un autre logo.",
+  "termsQuote": "The logo is available for use under the Creative Commons CC-BY-SA license.",
+  "transformation": "none",
+  "sha256": "f640fd15c0f6782ea40ec984bb8335cacf3c624fa8300dfc33f9c84557cd409f",
+  "bytes": 6428,
+  "notes": "Logo MariaDB publié sur la page Logos and Badges de mariadb.org."
+}

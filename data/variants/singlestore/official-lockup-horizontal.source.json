@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "SingleStore",
+  "origin": "official-site",
+  "page": "https://www.singlestore.com/brand/",
+  "pageTitle": "Visual Identity Guidelines + Assets | SingleStore",
+  "file": "https://www.singlestore.com/assets/img/20698b0287773c48c5a1bf6d9e50ecb428233ac8-544x306.svg",
+  "fileLabel": "SingleStore horizontal lock-up black",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.singlestore.com/brand/",
+  "conditions": "Marque SingleStore ; fichiers extraits de la page Visual Identity Guidelines + Assets ; ne pas modifier.",
+  "termsQuote": "© SingleStore, Inc.",
+  "transformation": "none",
+  "sha256": "bca3dadbab71b05fcc7359e57cae551e90b0c75ca663d4ad1a73cf53af25b2e1",
+  "bytes": 11440,
+  "notes": "Lockup horizontal noir SingleStore."
+}

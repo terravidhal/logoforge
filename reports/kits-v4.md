@@ -527,3 +527,140 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 
 Les 68 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
 aucun code du site n'a été modifié.
+
+## Lot 5 (#229–285) — Elasticsearch à Helm
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des
+> fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP
+> officiels ouverts ; SVG inline officiels extraits sans redessin. Aucun site tiers, aucune
+> vectorisation d'image, aucune recomposition icône + texte.
+
+### Bilan
+
+- **57 logos** traités.
+- **44 marques** ont reçu au moins un fichier officiel ; **13 marques** restent sans aucune
+  version et sont documentées dans `absent.json`.
+- **87 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/logos.json` avant/après `npm run logos:import` : **272 → 316**
+  marques avec ≥ 1 version officielle, **634 → 721** fichiers officiels.
+- Les variantes de ton (`-dark`, `-mono`) sont des extras et ne comptent pas comme canoniques
+  manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 229 | `elasticsearch` | Elasticsearch | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | elastic.co, brand.elastic.co |
+| 230 | `elastic` | Elastic | 2 | icon, lockup-horizontal-dark | lockup-horizontal, lockup-vertical, wordmark | elastic.co |
+| 231 | `mariadb` | MariaDB | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | mariadb.com, mariadb.org |
+| 232 | `memcached` | Memcached | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | memcached.org, github.com/memcached/memcached |
+| 233 | `neo4j` | Neo4j | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | neo4j.com |
+| 234 | `pinecone` | Pinecone | 4 | icon, lockup-horizontal-dark, lockup-horizontal, wordmark | lockup-vertical | pinecone.io |
+| 235 | `snowflake` | Snowflake | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | snowflake.com |
+| 236 | `databricks` | Databricks | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/databricks/databricks-sdk-py |
+| 237 | `dbt` | dbt | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | getdbt.com, github.com/dbt-labs/dbt-core |
+| 238 | `influxdb` | InfluxDB | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | github.com/influxdata/docs-v2 |
+| 239 | `hasura` | Hasura | 4 | icon, lockup-horizontal-dark, lockup-horizontal-mono, lockup-horizontal | lockup-vertical, wordmark | github.com/hasura/graphql-engine |
+| 240 | `planetscale` | PlanetScale | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | planetscale.com |
+| 241 | `neon` | Neon | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | neon.tech |
+| 242 | `turso` | Turso | 3 | icon, lockup-horizontal, wordmark | lockup-vertical | turso.tech |
+| 243 | `xata` | Xata | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | xata.io |
+| 244 | `fauna` | Fauna | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | fauna.com, github.com/fauna/faunadb |
+| 245 | `arangodb` | ArangoDB | 1 | lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | arangodb.com |
+| 246 | `rethinkdb` | RethinkDB | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | rethinkdb.com, github.com/rethinkdb/rethinkdb |
+| 247 | `rocksdb` | RocksDB | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | rocksdb.org, github.com/facebook/rocksdb |
+| 248 | `leveldb` | LevelDB | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | github.com/google/leveldb |
+| 249 | `duckdb` | DuckDB | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | duckdb.org |
+| 250 | `meilisearch` | Meilisearch | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | github.com/meilisearch/meilisearch |
+| 251 | `typesense` | typesense | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | typesense.org, github.com/typesense/typesense |
+| 252 | `opensearch` | OpenSearch | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/opensearch-project/project-website |
+| 253 | `memgraph` | Memgraph | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | memgraph.com, github.com/memgraph/docs |
+| 254 | `milvus` | Milvus | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/milvus-io/milvus |
+| 255 | `qdrant` | Qdrant | 3 | lockup-horizontal-dark, lockup-horizontal-mono, lockup-horizontal | icon, lockup-vertical, wordmark | github.com/qdrant/qdrant |
+| 256 | `timescale` | Timescale | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | timescale.com |
+| 257 | `yugabyte` | YugabyteDB | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | yugabyte.com |
+| 258 | `vitess` | Vitess | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 259 | `singlestore` | SingleStore | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | singlestore.com |
+| 260 | `risingwave` | RisingWave | 2 | icon, lockup-horizontal-dark | lockup-horizontal, lockup-vertical, wordmark | risingwave.com |
+| 261 | `upstash` | Upstash | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | upstash.com |
+| 262 | `valkey` | Valkey | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | valkey.io |
+| 263 | `keydb` | KeyDB | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | keydb.dev, github.com/Snapchat/KeyDB |
+| 264 | `dolt` | dolt | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/dolthub/dolt |
+| 265 | `edgedb` | EdgeDB | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/edgedb/edgedb |
+| 266 | `surrealdb` | SurrealDB | 3 | wordmark-dark, wordmark-mono, wordmark | icon, lockup-horizontal, lockup-vertical | surrealdb.com |
+| 267 | `pocketbase` | PocketBase | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | pocketbase.io |
+| 268 | `nhost` | Nhost | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | nhost.io |
+| 269 | `convex` | Convex | 2 | lockup-horizontal, wordmark-dark | icon, lockup-vertical, wordmark | convex.dev |
+| 270 | `xano` | Xano | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | xano.com |
+| 271 | `algolia` | Algolia | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | algolia.com |
+| 272 | `datagrip` | DataGrip | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | jetbrains.com |
+| 273 | `knex` | Knex.js | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | knexjs.org |
+| 274 | `mongoose` | Mongoose | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | mongoosejs.com |
+| 275 | `sequelize` | Sequelize | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | sequelize.org |
+| 276 | `typeorm` | TypeORM | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | github.com/typeorm/typeorm |
+| 277 | `realm` | Realm | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/realm/realm-js |
+| 278 | `couchdb` | CouchDB | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | couchdb.apache.org, github.com/apache/couchdb |
+| 279 | `dgraph` | Dgraph | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | docs.dgraph.io |
+| 280 | `google-bigquery` | Google BigQuery | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | cloud.google.com |
+| 281 | `github-actions` | GitHub Actions | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | brand.github.com, github.com/logos, docs.github.com |
+| 282 | `circleci` | CircleCI | 1 | wordmark | icon, lockup-horizontal, lockup-vertical | github.com/CircleCI-Public/circleci-docs |
+| 283 | `travis-ci` | Travis CI | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | travis-ci.com |
+| 284 | `argo` | Argo | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 285 | `helm` | Helm | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/helm/helm-www |
+
+### Ce que ce lot a réellement ajouté
+
+- **Kits ZIP officiels ouverts** : **Google Cloud** — `core-products-icons.zip`
+  (`cloud.google.com/icons`) : icône BigQuery 512 extraite telle quelle. **GitHub** —
+  `GitHub_Logos.zip` (`brand.github.com`) a été ouvert pour vérifier l'absence d'un logo
+  GitHub Actions ; seuls les logos GitHub généraux y figurent.
+- **Dépôts GitHub officiels** : Databricks (`databricks-sdk-py`), InfluxDB (`docs-v2`),
+  Hasura (`graphql-engine`), Meilisearch, Typesense, OpenSearch (`project-website`), Milvus,
+  Qdrant, Dolt, EdgeDB, TypeORM, Realm, Helm (`helm-www`), CircleCI (`circleci-docs`).
+- **Artwork CNCF pour les projets CNCF** : Vitess et Argo depuis `cncf/artwork` (icône,
+  horizontal, stacked), comme les lots précédents pour les projets de la fondation.
+- **Pages Brand / sites officiels** : Elastic, MariaDB, Neo4j, Pinecone, PlanetScale, Neon,
+  Turso, Xata, ArangoDB, DuckDB, YugabyteDB, SingleStore, RisingWave, Upstash, Valkey,
+  SurrealDB, PocketBase, Nhost, Convex, Xano, Algolia, JetBrains DataGrip, Knex, Mongoose,
+  Sequelize, Dgraph et Travis CI.
+- **Aucune conversion PDF/EPS/AI** dans ce lot : aucun logo du périmètre n'était publié sous
+  cette forme. Aucune vectorisation d'image et aucune recomposition.
+
+### Marques sans aucune version officielle (13)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| elasticsearch | La page produit et le portail Brand Elastic ne publient aucun SVG du logo produit Elasticsearch ; le logo corporate Elastic n'est pas réattribué. |
+| memcached | Aucun fichier logo SVG sur memcached.org ni dans le dépôt officiel. |
+| snowflake | Site et pages Brand bloqués par Cloudflare (HTTP 403) au moment de la vérification. |
+| dbt | Pages brand 404 ; le dépôt officiel ne contient que des PNG. |
+| fauna | Domaine inaccessible (échec de connexion) et dépôt officiel sans SVG. |
+| rethinkdb | Aucun logo SVG sur le site ni dans le dépôt officiel. |
+| rocksdb | Le seul SVG est une planche A4 avec carte de visite, pas un logo isolé ; découper serait une recomposition. |
+| leveldb | Aucun SVG de marque dans le dépôt officiel. |
+| memgraph | Site sans SVG et documentation officielle en PNG uniquement. |
+| timescale | Timescale a été rebaptisé Tiger Data ; aucun SVG du logo Timescale n'est publié, et le logo Tiger Data n'est pas réattribué. |
+| keydb | Site placeholder et dépôt sans SVG de marque. |
+| couchdb | Site et dépôt officiels sans SVG de marque (logo.png uniquement). |
+| github-actions | Le kit GitHub ne contient pas de logo GitHub Actions ; la documentation produit n'expose pas de fichier de marque. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou
+recomposé.
+
+### Vérifications du Lot 5
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | 1 032 logos · **3 957 fichiers** · 1 032 composants · 0 exclu · 6 à revoir |
+| `npm run check` (dans `logos-data/`) | **Vert** — 1 032 logos, 3 957 fichiers |
+| `npx vitest run` (dans `site/`) | **15 fichiers, 97 tests — tous verts** |
+
+Les 87 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
+aucun code du site n'a été modifié.
