@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Fastly",
+  "origin": "official-site",
+  "page": "https://www.fastly.com/",
+  "pageTitle": "Powering the best of the internet | Fastly",
+  "file": "https://www.fastly.com/bimages/WKD2SZOL/at/k8tzf9m734b7sqx8gj3w4s/Black_Default.svg",
+  "fileLabel": "Black_Default.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logos Fastly servis par fastly.com (wordmark noir et marque couleur) ; ne pas modifier le tracé.",
+  "termsQuote": "Powering the best of the internet",
+  "transformation": "none",
+  "sha256": "48a25257a3992ec0499e9eb8d092d622130cb2342add4a512cb29940ce6eacc9",
+  "bytes": 4446,
+  "notes": "Wordmark horizontal Fastly noir (490 x 100)."
+}

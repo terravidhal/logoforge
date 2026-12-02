@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Netlify",
+  "origin": "official-site",
+  "page": "https://www.netlify.com/about/",
+  "pageTitle": "About Netlify",
+  "file": "https://www.netlify.com/assets/logos/netlify-logo-full.zip#logo-netlify-full-black.svg",
+  "fileLabel": "logo-netlify-full-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.netlify.com/about/",
+  "conditions": "Kits officiels Netlify (logo complet et monogramme) publiés sur netlify.com ; ne pas modifier les ressources.",
+  "termsQuote": "Download and use the logo assets below. Please do not modify or change the resources.",
+  "transformation": "none",
+  "sha256": "131843bcdcd2ff3c71944152d4820519cba7c0f6f0df1c961aaca5e2cef05bd7",
+  "bytes": 3828,
+  "notes": "Logo complet Netlify noir (fond clair)."
+}

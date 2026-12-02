@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Bunny",
+  "origin": "official-site",
+  "page": "https://bunny.net/",
+  "pageTitle": "bunny.net - The Global Edge Platform that truly Hops",
+  "file": "https://bunny.net/static/bunnynet-dark-d6a41260b1e4b665cb2dc413e3eb84ca.svg",
+  "fileLabel": "bunnynet-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logos Bunny servis par bunny.net ; utiliser les fichiers fournis sans modifier le tracé.",
+  "termsQuote": "bunny.net - The Global Edge Platform that truly Hops",
+  "transformation": "none",
+  "sha256": "d3b6c26c84f8c6cd4225d5639a710a21fd4c3e2392abc4c73eafa3cb99c92452",
+  "bytes": 13188,
+  "notes": "Lockup horizontal Bunny couleur (149 x 43)."
+}

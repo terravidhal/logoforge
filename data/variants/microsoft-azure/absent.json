@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "microsoft-azure",
+  "checked": [
+    {
+      "page": "https://learn.microsoft.com/en-us/azure/architecture/icons/",
+      "date": "2026-12-02",
+      "result": "Kit V25 d'icônes de service Azure ; pas de logo de marque Microsoft Azure.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://azure.microsoft.com/en-us/",
+      "date": "2026-12-02",
+      "result": "Aucun fichier SVG du logo Azure ; /svghandler/azure renvoie une image PNG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark restent absentes des sources officielles."
+}

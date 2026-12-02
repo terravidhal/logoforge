@@ -182,3 +182,79 @@ Commandes exécutées dans `site/` :
 
 Le pipeline a généré un composant par nouveau fichier officiel. Les cartes de versions du site
 suivent automatiquement `officialVariants` ; rien n'est codé en dur par marque.
+
+## Lot 2 (#58–114) — Sails à Alibaba Cloud
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP officiels ouverts ; SVG inline officiels extraits sans redessin ; PDF/EPS/AI non utilisés faute de conversion disponible.
+
+### Bilan
+
+- **57 logos** traités.
+- **49 marques** ont reçu au moins un fichier officiel ; **8 marques** restent sans aucune version et sont documentées dans `absent.json`.
+- **88 fichiers SVG** ajoutés dans `data/variants/` pour ce lot.
+- Les variantes de ton (`-dark`, `-mono`) sont des extras et ne comptent pas comme canoniques manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **lockup-horizontal**, **lockup-vertical**, **wordmark**. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 58 | `sails` | Sails | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | sailsjs.com |
+| 59 | `shadcn-ui` | shadcn/ui | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | ui.shadcn.com |
+| 60 | `stenciljs` | Stencil | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/ionic-team/stencil/tree/main/test/wdio/image-import |
+| 61 | `stimulus` | Stimulus | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/hotwired/stimulus/tree/main/assets |
+| 62 | `struts` | Struts | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | struts.apache.org |
+| 63 | `t3` | T3 | 2 | icon-dark, icon | lockup-horizontal, lockup-vertical, wordmark | create.t3.gg |
+| 64 | `tanstack` | TanStack | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | tanstack.com |
+| 65 | `vaadin` | Vaadin | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/vaadin/web-components/blob/main/vaadin-logo.svg |
+| 66 | `yii` | Yii | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | www.yiiframework.com |
+| 67 | `analog` | Analog | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | analogjs.org |
+| 68 | `amp` | AMP | 9 | icon-dark, icon-mono, icon, lockup-horizontal-dark, lockup-horizontal-mono, lockup-horizontal, lockup-vertical-dark, lockup-vertical-mono, lockup-vertical | wordmark | amp.dev |
+| 69 | `compose-multiplatform` | Compose Multiplatform | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | kotlinlang.org/compose-multiplatform |
+| 70 | `aurelia` | Aurelia | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/aurelia/aurelia/blob/master/docs/images |
+| 71 | `aws-lambda` | AWS Lambda | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 72 | `aws-s3` | AWS S3 | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 73 | `aws-ec2` | AWS EC2 | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 74 | `aws-dynamodb` | AWS DynamoDB | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 75 | `aws-api-gateway` | AWS API Gateway | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 76 | `aws-cloudfront` | AWS CloudFront | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 77 | `aws-cloudwatch` | AWS CloudWatch | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 78 | `aws-cognito` | AWS Cognito | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 79 | `aws-ecs` | AWS ECS | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 80 | `aws-eks` | AWS EKS | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 81 | `aws-fargate` | AWS Fargate | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 82 | `aws-iam` | AWS IAM | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 83 | `aws-rds` | AWS RDS | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 84 | `aws-route53` | AWS Route 53 | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 85 | `aws-sns` | AWS SNS | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 86 | `aws-sqs` | AWS SQS | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 87 | `aws-lightsail` | AWS Lightsail | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 88 | `aws-elastic-beanstalk` | AWS Elastic Beanstalk | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 89 | `aws-amplify` | AWS Amplify | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | aws.amazon.com/architecture/icons |
+| 90 | `microsoft-azure` | Microsoft Azure | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | learn.microsoft.com/en-us/azure/architecture/icons |
+| 91 | `google-cloud` | Google Cloud | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | cloud.google.com/icons |
+| 92 | `google-cloud-run` | Google Cloud Run | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | cloud.google.com/icons |
+| 93 | `google-cloud-functions` | Google Cloud Functions | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | cloud.google.com/icons |
+| 94 | `heroku` | Heroku | 6 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal, lockup-vertical-dark, lockup-vertical | wordmark | devcenter.heroku.com/articles/heroku-brand-guidelines |
+| 95 | `netlify` | Netlify | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | www.netlify.com/about |
+| 96 | `cloudflare-pages` | Cloudflare Pages | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | developers.cloudflare.com/pages |
+| 97 | `cloudflare-workers` | Cloudflare Workers | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | developers.cloudflare.com/workers |
+| 98 | `linode` | Linode | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | www.linode.com/brand |
+| 99 | `vultr` | Vultr | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | www.vultr.com/company/brand |
+| 100 | `hetzner` | Hetzner | 1 | wordmark | icon, lockup-horizontal, lockup-vertical | www.hetzner.com/unternehmen/ueber-uns/press |
+| 101 | `ovh` | OVH | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.ovhcloud.com/en |
+| 102 | `scaleway` | Scaleway | 1 | lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | www.scaleway.com/en |
+| 103 | `fly-io` | Fly.io | 9 | icon-dark, icon-mono, icon, lockup-horizontal-dark, lockup-horizontal-mono, lockup-horizontal, lockup-vertical-dark, lockup-vertical-mono, lockup-vertical | wordmark | docs.fly.io/about/brand |
+| 104 | `railway` | Railway | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | railway.com |
+| 105 | `render` | Render | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | render.com |
+| 106 | `koyeb` | Koyeb | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | www.koyeb.com/brand |
+| 107 | `akamai` | Akamai | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.linode.com |
+| 108 | `fastly` | Fastly | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | www.fastly.com |
+| 109 | `cloudinary` | Cloudinary | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | cloudinary.com |
+| 110 | `backblaze` | Backblaze | 4 | lockup-horizontal-dark, lockup-horizontal, lockup-vertical-dark, lockup-vertical | icon, wordmark | www.backblaze.com/company/news |
+| 111 | `bunny-net` | Bunny | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | bunny.net |
+| 112 | `jsdelivr` | jsDelivr | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | www.jsdelivr.com |
+| 113 | `keycdn` | KeyCDN | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | www.keycdn.com |
+| 114 | `alibaba-cloud` | Alibaba Cloud | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.alibabacloud.com |
+

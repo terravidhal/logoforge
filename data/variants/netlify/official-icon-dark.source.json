@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Netlify",
+  "origin": "official-site",
+  "page": "https://www.netlify.com/about/",
+  "pageTitle": "About Netlify",
+  "file": "https://www.netlify.com/assets/logos/netlify-logo-monogram.zip#logo-netlify-monogram-darkmode.svg",
+  "fileLabel": "logo-netlify-monogram-darkmode.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.netlify.com/about/",
+  "conditions": "Kits officiels Netlify (logo complet et monogramme) publiés sur netlify.com ; ne pas modifier les ressources.",
+  "termsQuote": "Download and use the logo assets below. Please do not modify or change the resources.",
+  "transformation": "none",
+  "sha256": "423082c0f2f2256c07d866a7856aa4faaf1b9f6a85d9956908ed4341682cd866",
+  "bytes": 1424,
+  "notes": "Monogramme Netlify blanc (fond sombre)."
+}

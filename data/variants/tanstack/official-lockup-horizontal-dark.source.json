@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "TanStack",
+  "origin": "official-site",
+  "page": "https://tanstack.com/",
+  "pageTitle": "TanStack | High Quality Open-Source Software for Web Developers",
+  "file": "https://tanstack.com/images/brand/tanstack-landscape-white.svg",
+  "fileLabel": "images/brand/tanstack-landscape-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logos TanStack publiés sur tanstack.com ; utiliser les fichiers fournis sans modifier le tracé.",
+  "termsQuote": "Logos, tokens, and UI components.",
+  "transformation": "none",
+  "sha256": "a1e07a8b452040cd0a6f601347ebe4db41ce46367aea0e7243ed92cb94deedde",
+  "bytes": 4793,
+  "notes": "Lockup horizontal TanStack blanc (fond sombre)."
+}

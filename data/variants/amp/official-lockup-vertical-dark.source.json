@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "AMP",
+  "origin": "official-site",
+  "page": "https://amp.dev/",
+  "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+  "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-stacked-white.svg",
+  "fileLabel": "amp-artwork/amp-logo-stacked-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://amp.dev/",
+  "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+  "termsQuote": "AMP Brand Materials",
+  "transformation": "none",
+  "sha256": "91591c38ef4fa331f6c919970ab222ba357ca59afcf5b5f0946b3ae3a8bdaecd",
+  "bytes": 2689,
+  "notes": "Lockup vertical AMP blanc (fond sombre)."
+}

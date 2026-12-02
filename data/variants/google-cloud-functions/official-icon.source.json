@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Cloud Functions",
+  "origin": "official-site",
+  "page": "https://cloud.google.com/icons",
+  "pageTitle": "Icon library | Google Cloud",
+  "file": "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip#cloud_functions/cloud_functions.svg",
+  "fileLabel": "cloud_functions/cloud_functions.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cloud.google.com/icons",
+  "conditions": "Icône de produit officielle Google Cloud extraite du ZIP « Legacy console icons » publié sur cloud.google.com/icons.",
+  "termsQuote": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more.",
+  "transformation": "none",
+  "sha256": "4083203f7fc949eca008ad06b9495d89c3ceff7b3980948f6093bd4e7db4d734",
+  "bytes": 1242,
+  "notes": "Icône Cloud Functions officielle."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Aurelia",
+  "origin": "official-github",
+  "page": "https://github.com/aurelia/aurelia/blob/master/docs/images",
+  "pageTitle": "aurelia/aurelia — docs/images",
+  "file": "https://raw.githubusercontent.com/aurelia/aurelia/master/docs/images/Aurelia_Logo_Color_RGB.svg",
+  "fileLabel": "docs/images/Aurelia_Logo_Color_RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/aurelia/aurelia/blob/master/LICENSE",
+  "conditions": "Logo Aurelia publié dans le dépôt officiel aurelia/aurelia ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "b30b785cb28068c065bfa088e596692874742276a86c96d16a2521c97b7524e4",
+  "bytes": 19985,
+  "notes": "Lockup horizontal Aurelia officiel (1000 x 300)."
+}

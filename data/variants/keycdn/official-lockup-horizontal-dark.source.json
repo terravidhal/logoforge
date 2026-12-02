@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "KeyCDN",
+  "origin": "official-site",
+  "page": "https://www.keycdn.com/",
+  "pageTitle": "KeyCDN - Content delivery made easy",
+  "file": "https://www.keycdn.com/#logo-white",
+  "fileLabel": "logo-white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo KeyCDN publié en SVG inline sur le site officiel en colorways foncé et blanc ; extrait sans redessin.",
+  "termsQuote": "KeyCDN - Content delivery made easy",
+  "transformation": "symbol-extraction",
+  "sha256": "592c110d31bff948d33f4a768145b6cace75fae6901435a4646e5d14cca3f42c",
+  "bytes": 4675,
+  "notes": "Lockup horizontal KeyCDN blanc (fond sombre), extrait du SVG inline."
+}

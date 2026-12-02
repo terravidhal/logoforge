@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Cloudinary",
+  "origin": "official-site",
+  "page": "https://cloudinary.com/",
+  "pageTitle": "Image and Video Platform for Visual Experiences | Cloudinary",
+  "file": "https://cloudinary.com/#cld-main-logo",
+  "fileLabel": "Cloudinary Logo",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Cloudinary publié en SVG inline sur le site officiel ; extrait sans redessin.",
+  "termsQuote": "Cloudinary Logo",
+  "transformation": "symbol-extraction",
+  "sha256": "b7df0ea93864a0ff47113c3635481c61760368fdeb8677642ef5821ae405da38",
+  "bytes": 4485,
+  "notes": "Lockup horizontal Cloudinary (#3448c5) extrait du SVG inline (500 x 97)."
+}

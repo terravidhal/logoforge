@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Fastly",
+  "origin": "official-site",
+  "page": "https://www.fastly.com/",
+  "pageTitle": "Powering the best of the internet | Fastly",
+  "file": "https://www.fastly.com/bimages/WKD2SZOL/at/swg5jprp4zh9sw5p8v5nssgj/Color.svg",
+  "fileLabel": "Color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logos Fastly servis par fastly.com (wordmark noir et marque couleur) ; ne pas modifier le tracé.",
+  "termsQuote": "Powering the best of the internet",
+  "transformation": "none",
+  "sha256": "a544047bed608ce31a967101292ba7bac335e82c769e7a421d10e51333516547",
+  "bytes": 564,
+  "notes": "Marque Fastly couleur (324 x 119)."
+}

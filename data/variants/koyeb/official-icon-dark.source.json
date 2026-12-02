@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Koyeb",
+  "origin": "official-site",
+  "page": "https://www.koyeb.com/brand",
+  "pageTitle": "Brand guidelines - Koyeb",
+  "file": "https://www.koyeb.com/static/images/logos/koyeb-logomark-light.svg",
+  "fileLabel": "koyeb-logomark-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.koyeb.com/brand",
+  "conditions": "Logos et logomarks Koyeb publiés sur la page Brand officielle ; utiliser les fichiers tels quels, sans modifier ni recolorer.",
+  "termsQuote": "Use the Koyeb logo provided below as is. Do not modify, alter, distort, recolor, or reconfigure it in any way.",
+  "transformation": "none",
+  "sha256": "a4dc7a98903cefaa149985446e6489bebd21e827e17f2b443d949aca80ce8921",
+  "bytes": 488,
+  "notes": "Logomark Koyeb blanc (fond sombre)."
+}

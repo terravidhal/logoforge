@@ -2,11 +2,11 @@
 
 Sources: simple-icons@16.32.0 · gilbarbara/logos@a5b6527 (CC0 only)
 
-Official files (data/variants): 376 across 138 brands.
+Official files (data/variants): 464 across 187 brands.
 
 | Logos | icon | icon-mono | icon-dark | wordmark | wordmark-dark | official | Excluded |
 |---|---|---|---|---|---|---|---|
-| 1032 | 1032 | 1021 | 513 | 375 | 295 | 376 | 0 |
+| 1032 | 1032 | 1021 | 513 | 375 | 295 | 464 | 0 |
 
 ## Excluded
 
@@ -41,18 +41,18 @@ None.
 | airbrake | icon, icon-mono, icon-dark | Simple Icons skipped: Simple Icons licence is Apache-2.0, not CC0; icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | airtable | icon, icon-mono, icon-dark |  |
 | airtel | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
-| akamai | icon, icon-mono, wordmark | color icon = Simple Icons path in brand hex (single color) |
+| akamai | icon, icon-mono, wordmark, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | algolia | icon, icon-mono, wordmark, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | algorand | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
-| alibaba-cloud | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
+| alibaba-cloud | icon, icon-mono, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | alipay | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | alpine-linux | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | alpinejs | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-lockup-horizontal | official official-lockup-horizontal (official-site, MIT, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | amd | icon, icon-mono, wordmark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | amex | icon, icon-mono |  |
-| amp | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
+| amp | icon, icon-mono, official-icon-dark, official-icon-mono, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal-mono, official-lockup-horizontal, official-lockup-vertical-dark, official-lockup-vertical-mono, official-lockup-vertical | color icon = Simple Icons path in brand hex (single color); official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon-mono (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal-mono (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official official-lockup-vertical-dark (official-site, trademark, 2026-12-02); official official-lockup-vertical-mono (official-site, trademark, 2026-12-02); official official-lockup-vertical (official-site, trademark, 2026-12-02); official absent: official-wordmark (1 page(s) checked) |
 | amplitude | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| analog | icon, icon-mono | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| analog | icon, icon-mono, official-lockup-horizontal | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | andela | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | android | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon | Simple Icons skipped: Simple Icons licence is CC-BY-3.0, not CC0; reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, other, 2026-11-24); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | android-studio | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
@@ -88,35 +88,35 @@ None.
 | astro | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | official official-icon-dark (official-site, trademark, 2026-11-24); official official-icon (official-site, trademark, 2026-11-24); official official-lockup-horizontal-dark (official-site, trademark, 2026-11-24); official official-lockup-horizontal (official-site, trademark, 2026-11-24); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | atlassian | icon, icon-mono, icon-dark, official-icon-inverse, official-icon-mono, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal-mono, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-icon-inverse (official-site, trademark, 2026-12-02); official official-icon-mono (official-site, trademark, 2026-11-23); official official-icon (official-site, trademark, 2026-11-23); official official-lockup-horizontal-dark (official-site, trademark, 2026-11-23); official official-lockup-horizontal-mono (official-site, trademark, 2026-11-23); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-wordmark, official-lockup-vertical (2 page(s) checked) |
 | atom | icon, icon-mono, wordmark, wordmark-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aurelia | icon, icon-mono, icon-dark |  |
+| aurelia | icon, icon-mono, icon-dark, official-lockup-horizontal | official official-lockup-horizontal (official-github, MIT, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | auth0 | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | authentik | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | authy | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
 | ava | icon, icon-mono, icon-dark | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | aws | icon, icon-mono, icon-dark | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked); ✓ 2026-09-27: derived mono checked on the review sheet |
-| aws-amplify | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| aws-api-gateway | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-cloudfront | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-cloudwatch | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-cognito | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-dynamodb | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-ec2 | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-ecs | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-eks | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-elastic-beanstalk | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-fargate | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-iam | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-lambda | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
-| aws-lightsail | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| aws-rds | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-route53 | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-s3 | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-sns | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| aws-sqs | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
+| aws-amplify | icon, icon-mono, official-icon | reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| aws-api-gateway | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-cloudfront | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-cloudwatch | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-cognito | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-dynamodb | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-ec2 | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-ecs | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-eks | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-elastic-beanstalk | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-fargate | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-iam | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-lambda | icon, icon-mono, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-lightsail | icon, icon-mono, official-icon | reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| aws-rds | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-route53 | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-s3 | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-sns | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| aws-sqs | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | axios | icon, icon-mono, wordmark, icon-dark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | babel | icon, icon-mono, wordmark, wordmark-dark, official-wordmark | babel.svg: large file (43 KB); color icon = Simple Icons path in brand hex (single color); official official-wordmark (official-site, MIT, 2026-11-24); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical (1 page(s) checked) |
 | babylonjs | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
-| backblaze | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
+| backblaze | icon, icon-mono, official-lockup-horizontal-dark, official-lockup-horizontal, official-lockup-vertical-dark, official-lockup-vertical | color icon = Simple Icons path in brand hex (single color); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official official-lockup-vertical-dark (official-site, trademark, 2026-12-02); official official-lockup-vertical (official-site, trademark, 2026-12-02); official absent: official-icon, official-wordmark (1 page(s) checked) |
 | backbone | icon, icon-mono, wordmark, icon-dark, wordmark-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked) |
 | bamboo | icon, icon-mono, icon-dark |  |
 | base-ui | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color); icon is all-light: darkened for light mode, original kept for dark |
@@ -153,7 +153,7 @@ None.
 | buildkite | icon, icon-mono, wordmark, wordmark-dark |  |
 | bulma | icon, icon-mono |  |
 | bun | icon, icon-mono, icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | official official-icon (official-site, MIT, 2026-11-24); official official-lockup-horizontal-dark (official-github, MIT, 2026-12-02); official official-lockup-horizontal (official-github, MIT, 2026-12-02); official absent: official-lockup-vertical, official-wordmark (2 page(s) checked) |
-| bunny-net | icon, icon-mono, wordmark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| bunny-net | icon, icon-mono, wordmark, wordmark-dark, official-icon, official-lockup-horizontal | reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | buy-me-a-coffee | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | c | icon, icon-mono |  |
 | cachet | icon, icon-mono, wordmark | color icon = Simple Icons path in brand hex (single color) |
@@ -189,9 +189,9 @@ None.
 | clion | icon, icon-mono, icon-dark |  |
 | clojure | icon, icon-mono |  |
 | cloudflare | icon, icon-mono, wordmark, wordmark-dark, official-lockup-horizontal-dark, official-lockup-horizontal | official official-lockup-horizontal-dark (official-site, trademark, 2026-11-23); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-icon, official-wordmark, official-lockup-vertical (2 page(s) checked) |
-| cloudflare-pages | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
-| cloudflare-workers | icon, icon-mono, wordmark, wordmark-dark |  |
-| cloudinary | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
+| cloudflare-pages | icon, icon-mono | color icon = Simple Icons path in brand hex (single color); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| cloudflare-workers | icon, icon-mono, wordmark, wordmark-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| cloudinary | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-lockup-horizontal | official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | cockroachdb | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | cocoapods | icon, icon-mono | Simple Icons skipped: Simple Icons licence is CC-BY-NC-4.0, not CC0; mono = knockout of the badge (symbol cut out of its background) |
 | coda | icon, icon-mono, wordmark, wordmark-dark |  |
@@ -213,7 +213,7 @@ None.
 | coinbase | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | collabora | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | commitizen | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| compose-multiplatform | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| compose-multiplatform | icon, icon-mono, official-icon | reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | composer | icon, icon-mono, icon-dark | composer.svg: large file (122 KB) |
 | concourse | icon, icon-mono |  |
 | conda | icon, icon-mono | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
@@ -325,7 +325,7 @@ None.
 | faker | icon, icon-mono, icon-dark | faker.svg: large file (28 KB) |
 | fastapi | icon, icon-mono, wordmark, wordmark-dark, official-icon-dark, official-lockup-horizontal | official official-icon-dark (official-github, MIT, 2026-11-23); official official-lockup-horizontal (official-github, MIT, 2026-11-23); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | fastify | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon | official official-icon (official-site, MIT, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
-| fastly | icon, icon-mono, wordmark | color icon = Simple Icons path in brand hex (single color) |
+| fastly | icon, icon-mono, wordmark, official-icon, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | fathom | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | fauna | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | feathersjs | icon, icon-mono, icon-dark, official-icon | reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, MIT, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
@@ -339,7 +339,7 @@ None.
 | flutter | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-lockup-horizontal-dark, official-lockup-horizontal, official-lockup-vertical-dark | official official-icon-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official official-lockup-vertical-dark (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | flutterwave | icon, icon-mono, icon-dark | addition from official website (trademark, 2026-09-27); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: African brands sheet checked (light, dark, mono) |
 | fly | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| fly-io | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
+| fly-io | icon, icon-mono, icon-dark, official-icon-dark, official-icon-mono, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal-mono, official-lockup-horizontal, official-lockup-vertical-dark, official-lockup-vertical-mono, official-lockup-vertical | color icon = Simple Icons path in brand hex (single color); official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon-mono (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal-mono (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official official-lockup-vertical-dark (official-site, trademark, 2026-12-02); official official-lockup-vertical-mono (official-site, trademark, 2026-12-02); official official-lockup-vertical (official-site, trademark, 2026-12-02); official absent: official-wordmark (1 page(s) checked) |
 | font-awesome | icon, icon-mono, icon-dark |  |
 | fortran | icon, icon-mono |  |
 | foundation | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
@@ -375,9 +375,9 @@ None.
 | google-bigquery | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | google-calendar | icon, icon-mono |  |
 | google-classroom | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
-| google-cloud | icon, icon-mono |  |
-| google-cloud-functions | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
-| google-cloud-run | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
+| google-cloud | icon, icon-mono, official-lockup-horizontal | official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| google-cloud-functions | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| google-cloud-run | icon, icon-mono, icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | google-colab | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | google-drive | icon, icon-mono, icon-dark |  |
 | google-gemini | icon, icon-mono, wordmark, icon-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (3 page(s) checked) |
@@ -425,9 +425,9 @@ None.
 | helix | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | helm | icon, icon-mono, icon-dark |  |
 | helpscout | icon, icon-mono, wordmark, wordmark-dark |  |
-| heroku | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| heroku | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal, official-lockup-vertical-dark, official-lockup-vertical | reviewed: mono derived from the color icon (check overlapping shapes); official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official official-lockup-vertical-dark (official-site, trademark, 2026-12-02); official official-lockup-vertical (official-site, trademark, 2026-12-02); official absent: official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | heroui | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
-| hetzner | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
+| hetzner | icon, icon-mono, official-wordmark | color icon = Simple Icons path in brand hex (single color); official official-wordmark (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical (1 page(s) checked) |
 | hexo | icon, icon-mono, official-icon | official official-icon (official-site, MIT, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | hhvm | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | highcharts | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
@@ -479,7 +479,7 @@ None.
 | jotai | icon, icon-mono, icon-dark | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | jquery | icon, icon-mono, wordmark, wordmark-dark | color icon = Simple Icons path in brand hex (single color); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked) |
 | jruby | icon, icon-mono, icon-dark | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| jsdelivr | icon, icon-mono, icon-dark |  |
+| jsdelivr | icon, icon-mono, icon-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked) |
 | jsfiddle | icon, icon-mono, wordmark | color icon = Simple Icons path in brand hex (single color) |
 | json | icon, icon-mono, icon-dark | icon is all-light: darkened for light mode, original kept for dark |
 | json-schema | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
@@ -496,7 +496,7 @@ None.
 | katalon | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | kde | icon, icon-mono |  |
 | keras | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
-| keycdn | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
+| keycdn | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-lockup-horizontal-dark, official-lockup-horizontal | official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | keydb | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | keystonejs | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | khan-academy | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
@@ -511,7 +511,7 @@ None.
 | ko-fi | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | koa | icon, icon-mono, wordmark, icon-dark, wordmark-dark | color icon = Simple Icons path in brand hex (single color); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked) |
 | kotlin | icon, icon-mono, wordmark, wordmark-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | official official-icon (official-site, trademark, 2026-11-24); official official-lockup-horizontal-dark (official-site, trademark, 2026-11-24); official official-lockup-horizontal (official-site, trademark, 2026-11-24); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
-| koyeb | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
+| koyeb | icon, icon-mono, icon-dark, official-icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | kubernetes | icon, icon-mono, official-icon-mono, official-icon, official-lockup-horizontal, official-lockup-vertical | official official-icon-mono (official-github, trademark, 2026-11-23); official official-icon (official-github, trademark, 2026-11-23); official official-lockup-horizontal (official-github, trademark, 2026-11-23); official official-lockup-vertical (official-github, trademark, 2026-11-23); official absent: official-wordmark (1 page(s) checked) |
 | kuda | icon, icon-mono, icon-dark | addition from official website (trademark, 2026-09-27); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: African brands sheet checked (light, dark, mono) |
 | langchain | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
@@ -533,7 +533,7 @@ None.
 | linear | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-inverse, official-icon-mono, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | official official-icon-inverse (official-site, trademark, 2026-11-23); official official-icon-mono (official-site, trademark, 2026-11-23); official official-icon (official-site, trademark, 2026-11-23); official official-lockup-horizontal-dark (official-site, trademark, 2026-11-23); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-wordmark, official-lockup-vertical (1 page(s) checked) |
 | linkedin | icon, icon-mono, wordmark | reviewed: mono derived from the color icon (check overlapping shapes); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | linkerd | icon, icon-mono, icon-dark |  |
-| linode | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| linode | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | linux | icon, icon-mono, icon-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (3 page(s) checked) |
 | linux-mint | icon, icon-mono |  |
 | lit | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon, official-lockup-horizontal | official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
@@ -592,7 +592,7 @@ None.
 | meteor | icon, icon-mono, wordmark, wordmark-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked) |
 | micropython | icon, icon-mono, icon-dark |  |
 | microsoft | icon, icon-mono, wordmark, official-icon | reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (3 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| microsoft-azure | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| microsoft-azure | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | microsoft-edge | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | microsoft-onedrive | icon, icon-mono | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | microsoft-power-bi | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
@@ -632,7 +632,7 @@ None.
 | nestjs | icon, icon-mono, official-icon | official official-icon (official-site, MIT, 2026-11-24); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | netbeans | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | netflix | icon, icon-mono, wordmark, icon-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
-| netlify | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
+| netlify | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | new-relic | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | nextjs | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon, official-wordmark-dark, official-wordmark | official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-11-23); official official-wordmark-dark (official-site, trademark, 2026-12-02); official official-wordmark (official-site, trademark, 2026-11-23); official absent: official-lockup-horizontal, official-lockup-vertical (2 page(s) checked) |
 | nginx | icon, icon-mono, official-lockup-horizontal-dark, official-lockup-horizontal | official official-lockup-horizontal-dark (official-site, trademark, 2026-11-24); official official-lockup-horizontal (official-site, trademark, 2026-11-24); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
@@ -683,7 +683,7 @@ None.
 | orange-money | icon, icon-mono, icon-dark | addition from Wikimedia Commons (public-domain, 2026-09-27); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: African brands sheet checked (light, dark, mono) |
 | ory | icon, icon-mono, wordmark |  |
 | outline | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
-| ovh | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
+| ovh | icon, icon-mono, icon-dark, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | oxc | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | p5js | icon, icon-mono, wordmark | color icon = Simple Icons path in brand hex (single color) |
 | packer | icon, icon-mono |  |
@@ -769,7 +769,7 @@ None.
 | rackspace | icon, icon-mono, wordmark, wordmark-dark | mono = knockout of the badge (symbol cut out of its background) |
 | radix-ui | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | rails | icon, icon-mono, icon-dark, official-icon | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-github, MIT, 2026-11-23); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| railway | icon, icon-mono, icon-dark |  |
+| railway | icon, icon-mono, icon-dark, official-lockup-horizontal | official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | ramda | icon, icon-mono, icon-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | rancher | icon, icon-mono, wordmark, wordmark-dark |  |
 | raspberry-pi | icon, icon-mono, icon-dark |  |
@@ -793,7 +793,7 @@ None.
 | reflex | icon, icon-mono, official-wordmark-dark, official-wordmark | color icon = Simple Icons path in brand hex (single color); official official-wordmark-dark (official-github, Apache-2.0, 2026-12-02); official official-wordmark (official-github, Apache-2.0, 2026-12-02); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical (1 page(s) checked) |
 | relay | icon, icon-mono, wordmark | color icon = Simple Icons path in brand hex (single color) |
 | remix | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon, official-wordmark-dark, official-wordmark | official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-wordmark-dark (official-site, trademark, 2026-12-02); official official-wordmark (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical (1 page(s) checked) |
-| render | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
+| render | icon, icon-mono, icon-dark, official-icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | renovatebot | icon, icon-mono |  |
 | replicate | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | replit | icon, icon-mono, wordmark, wordmark-dark |  |
@@ -819,13 +819,13 @@ None.
 | rush | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | rust | icon, icon-mono, icon-dark, official-icon | Simple Icons skipped: Simple Icons licence is CC-BY-SA-4.0, not CC0; reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, other, 2026-11-24); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: derived mono checked on the review sheet |
 | safari | icon, icon-mono, icon-dark | safari.svg: large file (35 KB) |
-| sails | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
+| sails | icon, icon-mono | reviewed: mono derived from the color icon (check overlapping shapes); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | samsung | icon, icon-mono, wordmark, icon-dark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | sanity | icon, icon-mono | Simple Icons skipped: Simple Icons licence is MIT, not CC0; icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | sass | icon, icon-mono | Simple Icons skipped: Simple Icons licence is CC-BY-NC-SA-3.0, not CC0; reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | saucelabs | icon, icon-mono |  |
 | scala | icon, icon-mono, icon-dark |  |
-| scaleway | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
+| scaleway | icon, icon-mono, icon-dark, official-lockup-horizontal-dark | color icon = Simple Icons path in brand hex (single color); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | scikit-learn | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | scrimba | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | seaborn | icon, icon-mono, wordmark, icon-dark, wordmark-dark | mono = knockout of the badge (symbol cut out of its background) |
@@ -839,7 +839,7 @@ None.
 | sentry | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon | official official-icon (official-github, trademark, 2026-11-24); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | sequelize | icon, icon-mono, icon-dark |  |
 | serverless | icon, icon-mono |  |
-| shadcn-ui | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
+| shadcn-ui | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked) |
 | shopify | icon, icon-mono, official-icon-inverse, official-icon-mono, official-icon, official-lockup-horizontal-inverse, official-lockup-horizontal-mono, official-lockup-horizontal | official official-icon-inverse (official-site, trademark, 2026-11-24); official official-icon-mono (official-site, trademark, 2026-11-24); official official-icon (official-site, trademark, 2026-11-24); official official-lockup-horizontal-inverse (official-site, trademark, 2026-11-24); official official-lockup-horizontal-mono (official-site, trademark, 2026-11-24); official official-lockup-horizontal (official-site, trademark, 2026-11-24); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | signal | icon, icon-mono |  |
 | signoz | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
@@ -879,15 +879,15 @@ None.
 | statuspage | icon, icon-mono, icon-dark |  |
 | steam | icon, icon-mono, icon-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | steam-deck | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
-| stenciljs | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
-| stimulus | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
+| stenciljs | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon | official official-icon (official-github, MIT, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| stimulus | icon, icon-mono, official-icon | color icon = Simple Icons path in brand hex (single color); official official-icon (official-github, MIT, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | stoplight | icon, icon-mono | mono = knockout of the badge (symbol cut out of its background) |
 | storyblok | icon, icon-mono, wordmark, wordmark-dark |  |
 | storybook | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon-mono, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | Simple Icons skipped: Simple Icons licence is MIT, not CC0; mono = knockout of the badge (symbol cut out of its background); official official-icon-dark (official-github, MIT, 2026-11-24); official official-icon-mono (official-github, MIT, 2026-11-24); official official-icon (official-github, MIT, 2026-11-24); official official-lockup-horizontal-dark (official-github, MIT, 2026-11-24); official official-lockup-horizontal (official-github, MIT, 2026-11-24); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | strapi | icon, icon-mono, wordmark, wordmark-dark |  |
 | streamlit | icon, icon-mono, wordmark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | stripe | icon, icon-mono, wordmark, official-wordmark-dark, official-wordmark-mono, official-wordmark | color icon = Simple Icons path in brand hex (single color); official official-wordmark-dark (official-site, trademark, 2026-11-23); official official-wordmark-mono (official-site, trademark, 2026-12-02); official official-wordmark (official-site, trademark, 2026-11-23); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical (2 page(s) checked) |
-| struts | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
+| struts | icon, icon-mono, icon-dark, official-lockup-horizontal | mono = knockout of the badge (symbol cut out of its background); official official-lockup-horizontal (official-site, Apache-2.0, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | styled-components | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | stylelint | icon, icon-mono, icon-dark |  |
 | stylex | icon, icon-mono, wordmark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
@@ -911,10 +911,10 @@ None.
 | swr | icon, icon-mono, wordmark, icon-dark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | symfony | icon, icon-mono, icon-dark, official-lockup-horizontal-dark, official-lockup-horizontal, official-lockup-vertical-dark, official-lockup-vertical | official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official official-lockup-vertical-dark (official-site, trademark, 2026-12-02); official official-lockup-vertical (official-site, trademark, 2026-12-02); official absent: official-icon, official-wordmark (1 page(s) checked) |
 | sysdig | icon, icon-mono, wordmark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
-| t3 | icon, icon-mono, icon-dark | mono = knockout of the badge (symbol cut out of its background) |
+| t3 | icon, icon-mono, icon-dark, official-icon-dark, official-icon | mono = knockout of the badge (symbol cut out of its background); official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | tableau | icon, icon-mono, wordmark, icon-dark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | tailwindcss | icon, icon-mono, wordmark, wordmark-dark, official-icon, official-lockup-horizontal | official official-icon (official-github, trademark, 2026-11-23); official official-lockup-horizontal (official-github, trademark, 2026-11-23); official absent: official-wordmark, official-lockup-vertical (1 page(s) checked) |
-| tanstack | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color); icon is all-light: darkened for light mode, original kept for dark |
+| tanstack | icon, icon-mono, icon-dark, official-lockup-horizontal-dark, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); icon is all-light: darkened for light mode, original kept for dark; official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | taskade | icon, icon-mono, wordmark, icon-dark, wordmark-dark | mono = knockout of the badge (symbol cut out of its background) |
 | tauri | icon, icon-mono, official-icon, official-lockup-horizontal-dark | Simple Icons skipped: Simple Icons licence is CC-BY-NC-ND-4.0, not CC0; reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, MIT, 2026-12-02); official official-lockup-horizontal-dark (official-site, MIT, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | teamcity | icon, icon-mono, icon-dark |  |
@@ -975,7 +975,7 @@ None.
 | v | icon, icon-mono, icon-dark | Simple Icons skipped: Simple Icons licence is MIT, not CC0; reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | v0 | icon, icon-mono, wordmark, icon-dark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | v8 | icon, icon-mono, icon-dark |  |
-| vaadin | icon, icon-mono, wordmark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
+| vaadin | icon, icon-mono, wordmark, wordmark-dark, official-icon | color icon = Simple Icons path in brand hex (single color); official official-icon (official-github, other, 2026-12-02); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | vagrant | icon, icon-mono, wordmark, wordmark-dark |  |
 | valkey | icon, icon-mono, wordmark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | vault | icon, icon-mono, wordmark, wordmark-dark |  |
@@ -996,7 +996,7 @@ None.
 | vue | icon, icon-mono, icon-dark, official-icon-dark, official-icon-mono, official-icon | Simple Icons skipped: Simple Icons licence is CC-BY-NC-SA-4.0, not CC0; reviewed: mono derived from the color icon (check overlapping shapes); official official-icon-dark (official-github, other, 2026-11-24); official official-icon-mono (official-github, other, 2026-11-24); official official-icon (official-github, other, 2026-11-24); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked); ✓ 2026-09-27: derived mono checked on the review sheet |
 | vuetifyjs | icon, icon-mono | Simple Icons skipped: Simple Icons licence is MIT, not CC0; reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | vueuse | icon, icon-mono, icon-dark |  |
-| vultr | icon, icon-mono, wordmark, wordmark-dark |  |
+| vultr | icon, icon-mono, wordmark, wordmark-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | vwo | icon, icon-mono, icon-dark | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | w3schools | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
 | wagtail | icon, icon-mono, icon-dark |  |
@@ -1036,7 +1036,7 @@ None.
 | yaml | icon, icon-mono, wordmark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | yarn | icon, icon-mono, official-icon, official-lockup-horizontal | Simple Icons skipped: Simple Icons licence is CC-BY-4.0, not CC0; mono = knockout of the badge (symbol cut out of its background); official official-icon (official-site, other, 2026-11-24); official official-lockup-horizontal (official-site, other, 2026-11-24); official absent: official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | ycombinator | icon, icon-mono |  |
-| yii | icon, icon-mono |  |
+| yii | icon, icon-mono, official-lockup-horizontal-dark, official-lockup-horizontal | official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | yoco | icon, icon-mono, icon-dark | addition from Wikimedia Commons (public-domain, 2026-09-27); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: African brands sheet checked (light, dark, mono) |
 | youtube | icon, icon-mono, wordmark, icon-dark, wordmark-dark | icon is all-light: darkened for light mode, original kept for dark; official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | youtubemusic | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |

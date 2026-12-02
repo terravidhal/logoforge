@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "Fly.io",
+  "origin": "official-site",
+  "page": "https://docs.fly.io/about/brand",
+  "pageTitle": "Using Our Brand - Fly.io",
+  "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-portrait-light.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=d238770c1948f146e9e5369180cd0ce8",
+  "fileLabel": "logo-portrait-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://docs.fly.io/about/brand",
+  "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+  "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+  "transformation": "none",
+  "sha256": "b9f962aaf0b35d9e10c826bc5796cb8b815a3647417474b7e4735d3177c72d4a",
+  "bytes": 7111,
+  "notes": "Lockup portrait Fly.io blanc (fond sombre)."
+}

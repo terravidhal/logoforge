@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Heroku",
+  "origin": "official-site",
+  "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+  "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+  "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Logo Mark/Light/Heroku-Logo-Mark-Light-RGB.svg",
+  "fileLabel": "Heroku Logo Mark/Light/Heroku-Logo-Mark-Light-RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+  "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+  "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+  "transformation": "none",
+  "sha256": "76c65985e8a33b7da6f53993d7d90df132f5263025a616123435fe2f049ed427",
+  "bytes": 1021,
+  "notes": "Marque Heroku couleur, pour fond clair."
+}

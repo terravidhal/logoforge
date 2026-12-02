@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Scaleway",
+  "origin": "official-site",
+  "page": "https://www.scaleway.com/en/",
+  "pageTitle": "European Cloud & AI. | Scaleway",
+  "file": "https://www.scaleway.com/_next/static/media/logo.364z9575fph9v.svg",
+  "fileLabel": "logo.364z9575fph9v.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Scaleway servi par scaleway.com en colorway clair (fond sombre) ; aucun autre colorway SVG n'a été trouvé.",
+  "termsQuote": "European Cloud & AI.",
+  "transformation": "none",
+  "sha256": "383c2d029a072e000f36f404c29f08924f6c58e161068d9cf115843b3c7af5bc",
+  "bytes": 6126,
+  "notes": "Lockup horizontal Scaleway blanc (166 x 32), pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Fly.io",
+  "origin": "official-site",
+  "page": "https://docs.fly.io/about/brand",
+  "pageTitle": "Using Our Brand - Fly.io",
+  "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/brandmark-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=7feb7ca386483c259e575579e530440c",
+  "fileLabel": "brandmark-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://docs.fly.io/about/brand",
+  "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+  "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+  "transformation": "none",
+  "sha256": "c0db1160612daace64e76fca4664bd90e9d24dd1c9ca9c5d47bc767b6f2e73b0",
+  "bytes": 6370,
+  "notes": "Brandmark Fly.io sombre monochrome."
+}

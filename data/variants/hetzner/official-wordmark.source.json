@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Hetzner",
+  "origin": "official-site",
+  "page": "https://www.hetzner.com/unternehmen/ueber-uns/press/",
+  "pageTitle": "About Hetzner",
+  "file": "https://www.hetzner.com/_resources/themes/hetzner/images/logo/hetzner-logo.svg?m=1796044173",
+  "fileLabel": "hetzner-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Hetzner servi par hetzner.com ; utiliser le fichier officiel sans modifier le tracé.",
+  "termsQuote": "Downloads",
+  "transformation": "none",
+  "sha256": "6de3e1a1ca77d258e807240d1895f5ac28c4073158a33efeeb288192a6f487a3",
+  "bytes": 2036,
+  "notes": "Logotype horizontal Hetzner (181 x 22)."
+}

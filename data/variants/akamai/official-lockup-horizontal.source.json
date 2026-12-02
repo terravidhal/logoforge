@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Akamai",
+  "origin": "official-site",
+  "page": "https://www.linode.com/",
+  "pageTitle": "Linode (Akamai)",
+  "file": "https://assets.linode.com/akamai-logo.svg",
+  "fileLabel": "akamai-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Akamai servi par assets.linode.com, domaine officiel du groupe Akamai ; aucune clause d'usage détaillée n'était accessible (akamai.com renvoie 403).",
+  "termsQuote": "Akamai",
+  "transformation": "none",
+  "sha256": "81e3512ddbb996ecb04ab2ef37a5017ea9e6d63e2d44eed740cf0e40354135ba",
+  "bytes": 2068,
+  "notes": "Lockup horizontal Akamai couleur (423 x 186), fichier officiel assets.linode.com."
+}

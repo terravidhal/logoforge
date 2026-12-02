@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Cloud Run",
+  "origin": "official-site",
+  "page": "https://cloud.google.com/icons",
+  "pageTitle": "Icon library | Google Cloud",
+  "file": "https://services.google.com/fh/files/misc/core-products-icons.zip#Unique Icons/Cloud Run/SVG/CloudRun-512-color-rgb.svg",
+  "fileLabel": "Unique Icons/Cloud Run/SVG/CloudRun-512-color-rgb.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cloud.google.com/icons",
+  "conditions": "Icône de produit officielle Google Cloud extraite du ZIP « Core product icons » publié sur cloud.google.com/icons.",
+  "termsQuote": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more.",
+  "transformation": "none",
+  "sha256": "42a910e5d9f5a8685227f91623bf50c8c9259c556a41eb9a97157fd1e78b0cea",
+  "bytes": 1415,
+  "notes": "Icône Cloud Run officielle (512 x 512)."
+}

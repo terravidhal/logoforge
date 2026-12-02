@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Stencil",
+  "origin": "official-github",
+  "page": "https://github.com/ionic-team/stencil/tree/main/test/wdio/image-import",
+  "pageTitle": "ionic-team/stencil — test/wdio/image-import",
+  "file": "https://raw.githubusercontent.com/ionic-team/stencil/main/test/wdio/image-import/stencil-logo.svg",
+  "fileLabel": "test/wdio/image-import/stencil-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/ionic-team/stencil/blob/main/LICENSE",
+  "conditions": "Logo Stencil publié dans le dépôt officiel ionic-team/stencil ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "a585d464557cda875fe34abf9e288ad3d5c22be92b51e11ff33f58e371bbab54",
+  "bytes": 772,
+  "notes": "Icône Stencil officielle (512 x 512), fichier du dépôt officiel."
+}

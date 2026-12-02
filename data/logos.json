@@ -790,7 +790,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -810,10 +811,39 @@
           "file": "akamai.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/akamai.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://assets.linode.com/akamai-logo.svg",
+          "url": "https://www.linode.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.linode.com/",
+          "pageTitle": "Linode (Akamai)",
+          "file": "https://assets.linode.com/akamai-logo.svg",
+          "fileLabel": "akamai-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Akamai servi par assets.linode.com, domaine officiel du groupe Akamai ; aucune clause d'usage détaillée n'était accessible (akamai.com renvoie 403).",
+          "termsQuote": "Akamai",
+          "transformation": "none",
+          "sha256": "81e3512ddbb996ecb04ab2ef37a5017ea9e6d63e2d44eed740cf0e40354135ba",
+          "bytes": 2068,
+          "notes": "Lockup horizontal Akamai couleur (423 x 186), fichier officiel assets.linode.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "algolia",
@@ -910,7 +940,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -924,10 +955,39 @@
           "file": "alibabacloud.svg",
           "url": "https://www.alibabagroup.com/en/ir/reports",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.alibabacloud.com/#alibaba-cloud-logo",
+          "url": "https://www.alibabacloud.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.alibabacloud.com/",
+          "pageTitle": "Alibaba Cloud: Reliable Secure Cloud Solutions to Empower Your Global Business",
+          "file": "https://www.alibabacloud.com/#alibaba-cloud-logo",
+          "fileLabel": "alibaba-cloud-logo",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Alibaba Cloud publié en SVG inline sur le site officiel ; extrait sans redessin.",
+          "termsQuote": "Alibaba Cloud: Reliable Secure Cloud Solutions to Empower Your Global Business",
+          "transformation": "symbol-extraction",
+          "sha256": "f8744bedbc783bd97f0c6c76a4825d3b8e404ca805aaadf52f0996eb49280c91",
+          "bytes": 3026,
+          "notes": "Lockup horizontal Alibaba Cloud (#ff6a00) extrait du SVG inline (296 x 37)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "alipay",
@@ -1169,7 +1229,16 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical-mono",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -1183,10 +1252,222 @@
           "file": "amp.svg",
           "url": "https://amp.dev",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-icon-white.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-icon-black.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-icon-color.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-horizontal-white.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-horizontal-black.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-horizontal-color.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-stacked-white.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-mono": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-stacked-black.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-stacked-color.svg",
+          "url": "https://amp.dev/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical-mono",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-icon-white.svg",
+          "fileLabel": "amp-artwork/amp-icon-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "ba25ad5ece6642f79527ff9a832d7f276e3520a0f7c34b098461a6162f570c3c",
+          "bytes": 1073,
+          "notes": "Icône AMP blanche (fond sombre)."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-icon-black.svg",
+          "fileLabel": "amp-artwork/amp-icon-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "da52c7ec7fab2907ec4fca9795d11e17880f7358d8848d8d23fb31195ab9236e",
+          "bytes": 1097,
+          "notes": "Icône AMP noire (monochrome)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-icon-color.svg",
+          "fileLabel": "amp-artwork/amp-icon-color.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "aaf0d2fcc16b45f9877aa32bd58822fd21ec2721c4c11f9ae0b8e75cf5129003",
+          "bytes": 1088,
+          "notes": "Icône AMP couleur."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-horizontal-white.svg",
+          "fileLabel": "amp-artwork/amp-logo-horizontal-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "38a4830df368b5b86881b4a9fe5886cf42496a24ddd25570baeb63a9ccd4d03c",
+          "bytes": 2189,
+          "notes": "Lockup horizontal AMP blanc (fond sombre)."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-horizontal-black.svg",
+          "fileLabel": "amp-artwork/amp-logo-horizontal-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "5b1c8dd8a2fefe3eb9b5e177fd6b0a8851ca416cde27d3b650955df47866dafd",
+          "bytes": 2213,
+          "notes": "Lockup horizontal AMP noir (monochrome)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-horizontal-color.svg",
+          "fileLabel": "amp-artwork/amp-logo-horizontal-color.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "88b8a20d626033299671e388fe8a9ac437c7537d45a361d5613c6cfa91f0e8ff",
+          "bytes": 2204,
+          "notes": "Lockup horizontal AMP couleur."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-stacked-white.svg",
+          "fileLabel": "amp-artwork/amp-logo-stacked-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "91591c38ef4fa331f6c919970ab222ba357ca59afcf5b5f0946b3ae3a8bdaecd",
+          "bytes": 2689,
+          "notes": "Lockup vertical AMP blanc (fond sombre)."
+        },
+        "official-lockup-vertical-mono": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-stacked-black.svg",
+          "fileLabel": "amp-artwork/amp-logo-stacked-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "47aadbd7218ec7ceba3f8350a1ec7dbef214e2ae1ac5138d55b1a9d1489580d1",
+          "bytes": 2725,
+          "notes": "Lockup vertical AMP noir (monochrome)."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://amp.dev/",
+          "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+          "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-stacked-color.svg",
+          "fileLabel": "amp-artwork/amp-logo-stacked-color.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://amp.dev/",
+          "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "AMP Brand Materials",
+          "transformation": "none",
+          "sha256": "ad8fb19b97ce38adaf2bf63583b4b033306ded1f7a7cac45255ee45ee4dbf827",
+          "bytes": 2719,
+          "notes": "Lockup vertical (stacked) AMP couleur."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "amplitude",
@@ -1252,7 +1533,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -1266,10 +1548,39 @@
           "file": "analog.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/analog.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://analogjs.org/img/logos/analog-logo.svg",
+          "url": "https://analogjs.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://analogjs.org/",
+          "pageTitle": "Analog",
+          "file": "https://analogjs.org/img/logos/analog-logo.svg",
+          "fileLabel": "img/logos/analog-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Analog publié sur le site officiel analogjs.org ; ne pas modifier le tracé.",
+          "termsQuote": "Analog",
+          "transformation": "none",
+          "sha256": "701e70fab09aa3e5bea1d082bc053fca9d634cae4ccbe615662f894dec54912f",
+          "bytes": 9762,
+          "notes": "Logo Analog officiel (271 x 193)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "andela",
@@ -3257,7 +3568,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -3277,10 +3589,40 @@
           "file": "aurelia.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aurelia.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/aurelia/aurelia/master/docs/images/Aurelia_Logo_Color_RGB.svg",
+          "url": "https://github.com/aurelia/aurelia/blob/master/docs/images",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/aurelia/aurelia/blob/master/docs/images",
+          "pageTitle": "aurelia/aurelia — docs/images",
+          "file": "https://raw.githubusercontent.com/aurelia/aurelia/master/docs/images/Aurelia_Logo_Color_RGB.svg",
+          "fileLabel": "docs/images/Aurelia_Logo_Color_RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/aurelia/aurelia/blob/master/LICENSE",
+          "conditions": "Logo Aurelia publié dans le dépôt officiel aurelia/aurelia ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+          "termsQuote": "MIT License",
+          "transformation": "none",
+          "sha256": "b30b785cb28068c065bfa088e596692874742276a86c96d16a2521c97b7524e4",
+          "bytes": 19985,
+          "notes": "Lockup horizontal Aurelia officiel (1000 x 300)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "auth0",
@@ -3492,7 +3834,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3506,10 +3849,40 @@
           "file": "aws-amplify.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-amplify.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Front-End-Web-Mobile/64/Arch_AWS-Amplify_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Front-End-Web-Mobile/64/Arch_AWS-Amplify_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Front-End-Web-Mobile/64/Arch_AWS-Amplify_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "d38fd389b67c4df1a22be0f1308b577bb874dbe9dd8ee065ebb69d4e5508b08f",
+          "bytes": 2453,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-api-gateway",
@@ -3524,7 +3897,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3544,10 +3918,40 @@
           "file": "aws-api-gateway.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-api-gateway.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-API-Gateway_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-API-Gateway_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-API-Gateway_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "a91afd652b8d3412179d0257a818165149224d521e4e1906ee8ea0cd28666a31",
+          "bytes": 1915,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-cloudfront",
@@ -3562,7 +3966,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3582,10 +3987,40 @@
           "file": "aws-cloudfront.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-cloudfront.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-CloudFront_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-CloudFront_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-CloudFront_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "664919982792a69058077eaf39240afd320bbcbd082d36a9148184ec32708cd5",
+          "bytes": 3819,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-cloudwatch",
@@ -3600,7 +4035,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3620,10 +4056,40 @@
           "file": "aws-cloudwatch.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-cloudwatch.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Management-Tools/64/Arch_Amazon-CloudWatch_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Management-Tools/64/Arch_Amazon-CloudWatch_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Management-Tools/64/Arch_Amazon-CloudWatch_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "a84b5b88172ab39170eaa6154345332d755758a37cda6a5580981cf679e01c0b",
+          "bytes": 4292,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-cognito",
@@ -3637,7 +4103,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3651,10 +4118,40 @@
           "file": "aws-cognito.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-cognito.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Security-Identity/64/Arch_Amazon-Cognito_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Security-Identity/64/Arch_Amazon-Cognito_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Security-Identity/64/Arch_Amazon-Cognito_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "cf9c55baa325d5d07aea0054115b1b24d68c1d7e046a4f8a360ccdefbba507e9",
+          "bytes": 4935,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-dynamodb",
@@ -3669,7 +4166,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3689,10 +4187,40 @@
           "file": "aws-dynamodb.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-dynamodb.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Databases/64/Arch_Amazon-DynamoDB_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Databases/64/Arch_Amazon-DynamoDB_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Databases/64/Arch_Amazon-DynamoDB_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "ed169f049cc24c954cfbe3d14695d5b022558c45e5605936a565d1347c14b664",
+          "bytes": 6016,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-ec2",
@@ -3708,7 +4236,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3722,10 +4251,40 @@
           "file": "aws-ec2.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-ec2.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_Amazon-EC2_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_Amazon-EC2_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_Amazon-EC2_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "5a7a0cef7a9f44ccdd544564ce9076abec3024090be0d6454504c49d149ce9ec",
+          "bytes": 1969,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-ecs",
@@ -3741,7 +4300,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3755,10 +4315,40 @@
           "file": "aws-ecs.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-ecs.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Container-Service_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Container-Service_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Container-Service_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "768688ef725e0e02c5817b218d2cb9dda45c1b76921872f607253da91d881552",
+          "bytes": 2357,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-eks",
@@ -3774,7 +4364,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3788,10 +4379,40 @@
           "file": "aws-eks.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-eks.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Kubernetes-Service_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Kubernetes-Service_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Kubernetes-Service_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "abda372bab3e7e0e873edf2b078972625b2cff255d8626fbf955546e71bdf9cb",
+          "bytes": 2566,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-elastic-beanstalk",
@@ -3805,7 +4426,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3819,10 +4441,40 @@
           "file": "aws-elastic-beanstalk.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-elastic-beanstalk.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_AWS-Elastic-Beanstalk_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_AWS-Elastic-Beanstalk_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_AWS-Elastic-Beanstalk_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "591b7339580b86718ecc72e455fc738b750340d2b14c12b0a7f11704d6debce7",
+          "bytes": 4476,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-fargate",
@@ -3836,7 +4488,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3850,10 +4503,40 @@
           "file": "aws-fargate.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-fargate.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_AWS-Fargate_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_AWS-Fargate_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_AWS-Fargate_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "003cc5280deebfdd044db0a393be0cd7c35fd376013dd72950d7e5b60c7c1917",
+          "bytes": 3003,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-iam",
@@ -3869,7 +4552,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3883,10 +4567,40 @@
           "file": "aws-iam.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-iam.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Security-Identity/64/Arch_AWS-Identity-and-Access-Management_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Security-Identity/64/Arch_AWS-Identity-and-Access-Management_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Security-Identity/64/Arch_AWS-Identity-and-Access-Management_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "3135793557c065d0481a3985ccc0574b36278d56a2e2c5d59107d0d28f51b827",
+          "bytes": 2027,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-lambda",
@@ -3900,7 +4614,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3914,10 +4629,40 @@
           "file": "aws-lambda.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-lambda.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_AWS-Lambda_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_AWS-Lambda_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_AWS-Lambda_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "5818c80cd8e7d08891a2492c7694f472ca914fb3a99d9ef8e597db0b37ad7f13",
+          "bytes": 1810,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-lightsail",
@@ -3931,7 +4676,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3945,10 +4691,40 @@
           "file": "aws-lightsail.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-lightsail.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_Amazon-Lightsail_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_Amazon-Lightsail_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_Amazon-Lightsail_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "29299e75d9dc489c416ca66a2653027d2f61f68540c7cd0c9c9181fb549ca79a",
+          "bytes": 2162,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-rds",
@@ -3965,7 +4741,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -3985,10 +4762,40 @@
           "file": "aws-rds.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-rds.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Databases/64/Arch_Amazon-RDS_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Databases/64/Arch_Amazon-RDS_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Databases/64/Arch_Amazon-RDS_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "1b24caf4baf274a12164053f05bf0cba331f4d5e30fdd4164000702c1ec192a6",
+          "bytes": 2520,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-route53",
@@ -4003,7 +4810,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -4023,10 +4831,40 @@
           "file": "aws-route53.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-route53.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-Route-53_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-Route-53_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Networking-Content-Delivery/64/Arch_Amazon-Route-53_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "24c50725731048a342c329ad400a08e820b5832af04e5890a7b93d7f39e7fc56",
+          "bytes": 6663,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-s3",
@@ -4043,7 +4881,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -4063,10 +4902,40 @@
           "file": "aws-s3.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-s3.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Storage/64/Arch_Amazon-Simple-Storage-Service_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Storage/64/Arch_Amazon-Simple-Storage-Service_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Storage/64/Arch_Amazon-Simple-Storage-Service_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "b92c5101cc6565dd12df37655802279f8fba0c719279f62f93106d26750b36c6",
+          "bytes": 2010,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-sns",
@@ -4083,7 +4952,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -4103,10 +4973,40 @@
           "file": "aws-sns.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-sns.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Application-Integration/64/Arch_Amazon-Simple-Notification-Service_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Application-Integration/64/Arch_Amazon-Simple-Notification-Service_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Application-Integration/64/Arch_Amazon-Simple-Notification-Service_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "f0781cd57174dd2ddfe2d2033566c73f5c0bf8192610eec5194e7a7756187dfe",
+          "bytes": 2922,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "aws-sqs",
@@ -4123,7 +5023,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -4143,10 +5044,40 @@
           "file": "aws-sqs.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/aws-sqs.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Application-Integration/64/Arch_Amazon-Simple-Queue-Service_64.svg",
+          "url": "https://aws.amazon.com/architecture/icons/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://aws.amazon.com/architecture/icons/",
+          "pageTitle": "Architecture Icon Page",
+          "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Application-Integration/64/Arch_Amazon-Simple-Queue-Service_64.svg",
+          "fileLabel": "Architecture-Service-Icons_07312026/Arch_Application-Integration/64/Arch_Amazon-Simple-Queue-Service_64.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+          "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+          "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+          "transformation": "none",
+          "sha256": "bbab2545dccba2e11aff74e42c7f8078a9051b14b16114e539da1c4b09bdbdcd",
+          "bytes": 6056,
+          "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "axios",
@@ -4319,7 +5250,11 @@
       "guidelines": "https://www.backblaze.com/company/news.html",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -4333,10 +5268,104 @@
           "file": "backblaze.svg",
           "url": "https://www.backblaze.com/company/news.html",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Horizontal Logo/SVG/horizontal-white-navy.svg",
+          "url": "https://www.backblaze.com/company/news",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Horizontal Logo/SVG/horizontal-red-navy.svg",
+          "url": "https://www.backblaze.com/company/news",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Vertical Logo/SVG/vertical-white-navy.svg",
+          "url": "https://www.backblaze.com/company/news",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Vertical Logo/SVG/vertical-red-navy.svg",
+          "url": "https://www.backblaze.com/company/news",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.backblaze.com/company/news",
+          "pageTitle": "Newsroom & Press | Backblaze",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Horizontal Logo/SVG/horizontal-white-navy.svg",
+          "fileLabel": "horizontal-white-navy.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Kit de logos Backblaze officiel (horizontal et vertical, colorways rouge/navy et blanc/navy) publié par backblaze.com.",
+          "termsQuote": "Backblaze logos in multiple formats and colors.",
+          "transformation": "none",
+          "sha256": "dcbd2812025fb0b9013c0acc53baf8e13f211fba4dd08908f683c3bfcc9f8424",
+          "bytes": 5551,
+          "notes": "Lockup horizontal Backblaze blanc/navy (fond sombre)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.backblaze.com/company/news",
+          "pageTitle": "Newsroom & Press | Backblaze",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Horizontal Logo/SVG/horizontal-red-navy.svg",
+          "fileLabel": "horizontal-red-navy.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Kit de logos Backblaze officiel (horizontal et vertical, colorways rouge/navy et blanc/navy) publié par backblaze.com.",
+          "termsQuote": "Backblaze logos in multiple formats and colors.",
+          "transformation": "none",
+          "sha256": "f34c08b276a8624bb09cb52d1eeb61ef0e67e5410b3f0208276661226608d730",
+          "bytes": 5549,
+          "notes": "Lockup horizontal Backblaze rouge/navy (fond clair)."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://www.backblaze.com/company/news",
+          "pageTitle": "Newsroom & Press | Backblaze",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Vertical Logo/SVG/vertical-white-navy.svg",
+          "fileLabel": "vertical-white-navy.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Kit de logos Backblaze officiel (horizontal et vertical, colorways rouge/navy et blanc/navy) publié par backblaze.com.",
+          "termsQuote": "Backblaze logos in multiple formats and colors.",
+          "transformation": "none",
+          "sha256": "004bcdba28e1b8f61038184192540294a8f0f278775fab7a6bb5bcb48f242373",
+          "bytes": 5707,
+          "notes": "Lockup vertical Backblaze blanc/navy (fond sombre)."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://www.backblaze.com/company/news",
+          "pageTitle": "Newsroom & Press | Backblaze",
+          "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Vertical Logo/SVG/vertical-red-navy.svg",
+          "fileLabel": "vertical-red-navy.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Kit de logos Backblaze officiel (horizontal et vertical, colorways rouge/navy et blanc/navy) publié par backblaze.com.",
+          "termsQuote": "Backblaze logos in multiple formats and colors.",
+          "transformation": "none",
+          "sha256": "c6bc1466c6e3eba01bd764297d1fc76bb950354ff6f7187ee332574939d47398",
+          "bytes": 5685,
+          "notes": "Lockup vertical Backblaze rouge/navy (fond clair)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "backbone",
@@ -5855,7 +6884,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -5881,10 +6912,60 @@
           "file": "bunny-net.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/bunny-net.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://bunny.net/images/bunny-cdn-icon-modern.svg",
+          "url": "https://bunny.net/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://bunny.net/static/bunnynet-dark-d6a41260b1e4b665cb2dc413e3eb84ca.svg",
+          "url": "https://bunny.net/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://bunny.net/",
+          "pageTitle": "bunny.net - The Global Edge Platform that truly Hops",
+          "file": "https://bunny.net/images/bunny-cdn-icon-modern.svg",
+          "fileLabel": "bunny-cdn-icon-modern.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos Bunny servis par bunny.net ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "bunny.net - The Global Edge Platform that truly Hops",
+          "transformation": "none",
+          "sha256": "7df7f06996bdd57d5ccadc211e7c0b086d7a18b56825a81a85804e46aa965773",
+          "bytes": 8985,
+          "notes": "Icône Bunny officielle."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://bunny.net/",
+          "pageTitle": "bunny.net - The Global Edge Platform that truly Hops",
+          "file": "https://bunny.net/static/bunnynet-dark-d6a41260b1e4b665cb2dc413e3eb84ca.svg",
+          "fileLabel": "bunnynet-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos Bunny servis par bunny.net ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "bunny.net - The Global Edge Platform that truly Hops",
+          "transformation": "none",
+          "sha256": "d3b6c26c84f8c6cd4225d5639a710a21fd4c3e2392abc4c73eafa3cb99c92452",
+          "bytes": 13188,
+          "notes": "Lockup horizontal Bunny couleur (149 x 43)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "buy-me-a-coffee",
@@ -7455,7 +8536,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "cloudflare-workers",
@@ -7501,7 +8588,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "cloudinary",
@@ -7518,7 +8611,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -7550,10 +8644,39 @@
           "file": "cloudinary.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/cloudinary.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://cloudinary.com/#cld-main-logo",
+          "url": "https://cloudinary.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://cloudinary.com/",
+          "pageTitle": "Image and Video Platform for Visual Experiences | Cloudinary",
+          "file": "https://cloudinary.com/#cld-main-logo",
+          "fileLabel": "Cloudinary Logo",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Cloudinary publié en SVG inline sur le site officiel ; extrait sans redessin.",
+          "termsQuote": "Cloudinary Logo",
+          "transformation": "symbol-extraction",
+          "sha256": "b7df0ea93864a0ff47113c3635481c61760368fdeb8677642ef5821ae405da38",
+          "bytes": 4485,
+          "notes": "Lockup horizontal Cloudinary (#3448c5) extrait du SVG inline (500 x 97)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "cockroachdb",
@@ -8402,7 +9525,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -8416,10 +9540,39 @@
           "file": "compose-multiplatform.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/compose-multiplatform.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://kotlinlang.org/images/compose-multiplatform/hero/compose-multiplatform-logo.svg",
+          "url": "https://kotlinlang.org/compose-multiplatform/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://kotlinlang.org/compose-multiplatform/",
+          "pageTitle": "Compose Multiplatform – Beautiful UIs Everywhere",
+          "file": "https://kotlinlang.org/images/compose-multiplatform/hero/compose-multiplatform-logo.svg",
+          "fileLabel": "images/compose-multiplatform/hero/compose-multiplatform-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Compose Multiplatform publié sur kotlinlang.org ; marque de JetBrains, ne pas modifier le tracé.",
+          "termsQuote": "Compose Multiplatform – Beautiful UIs Everywhere",
+          "transformation": "none",
+          "sha256": "985de89ced3de0f597d83bae44c7ffc0839f2a0d6c9d994208249773d0b81104",
+          "bytes": 1303,
+          "notes": "Icône Compose Multiplatform officielle (56 x 64)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "composer",
@@ -14166,7 +15319,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -14186,10 +15341,60 @@
           "file": "fastly.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/fastly.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.fastly.com/bimages/WKD2SZOL/at/swg5jprp4zh9sw5p8v5nssgj/Color.svg",
+          "url": "https://www.fastly.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.fastly.com/bimages/WKD2SZOL/at/k8tzf9m734b7sqx8gj3w4s/Black_Default.svg",
+          "url": "https://www.fastly.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.fastly.com/",
+          "pageTitle": "Powering the best of the internet | Fastly",
+          "file": "https://www.fastly.com/bimages/WKD2SZOL/at/swg5jprp4zh9sw5p8v5nssgj/Color.svg",
+          "fileLabel": "Color.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos Fastly servis par fastly.com (wordmark noir et marque couleur) ; ne pas modifier le tracé.",
+          "termsQuote": "Powering the best of the internet",
+          "transformation": "none",
+          "sha256": "a544047bed608ce31a967101292ba7bac335e82c769e7a421d10e51333516547",
+          "bytes": 564,
+          "notes": "Marque Fastly couleur (324 x 119)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.fastly.com/",
+          "pageTitle": "Powering the best of the internet | Fastly",
+          "file": "https://www.fastly.com/bimages/WKD2SZOL/at/k8tzf9m734b7sqx8gj3w4s/Black_Default.svg",
+          "fileLabel": "Black_Default.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos Fastly servis par fastly.com (wordmark noir et marque couleur) ; ne pas modifier le tracé.",
+          "termsQuote": "Powering the best of the internet",
+          "transformation": "none",
+          "sha256": "48a25257a3992ec0499e9eb8d092d622130cb2342add4a512cb29940ce6eacc9",
+          "bytes": 4446,
+          "notes": "Wordmark horizontal Fastly noir (490 x 100)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "fathom",
@@ -15247,7 +16452,16 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical-mono",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -15267,10 +16481,222 @@
           "file": "flydotio.svg",
           "url": "https://fly.io/docs/about/brand",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/brandmark-light.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=09752b634f409b10da60b34e2d386f16",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/brandmark-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=7feb7ca386483c259e575579e530440c",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/brandmark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-landscape-light.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=28b0d8b01ae9b548085ab044e94e3d37",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-landscape-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=97b1695a92304089fc508cb29f6039bb",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-landscape.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=d95f93624e77cfd10545ba051cddd823",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-portrait-light.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=d238770c1948f146e9e5369180cd0ce8",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-mono": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-portrait-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=9fcf5d39ee29ec0d0bf4a6f3eb33eac9",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-portrait.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=b4a0578902681b4600e477d0ef9c9224",
+          "url": "https://docs.fly.io/about/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical-mono",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/brandmark-light.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=09752b634f409b10da60b34e2d386f16",
+          "fileLabel": "brandmark-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "1120c7b4b78fea6437b3b11753c668d9ed0da951f188cc88d101397099836fea",
+          "bytes": 3952,
+          "notes": "Brandmark Fly.io blanc (fond sombre)."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/brandmark-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=7feb7ca386483c259e575579e530440c",
+          "fileLabel": "brandmark-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "c0db1160612daace64e76fca4664bd90e9d24dd1c9ca9c5d47bc767b6f2e73b0",
+          "bytes": 6370,
+          "notes": "Brandmark Fly.io sombre monochrome."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/brandmark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85",
+          "fileLabel": "brandmark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "2537036348d617f5b81c564f35276a85321d80ccd7d169acb7ea041fd260a674",
+          "bytes": 6647,
+          "notes": "Brandmark Fly.io couleur."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-landscape-light.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=28b0d8b01ae9b548085ab044e94e3d37",
+          "fileLabel": "logo-landscape-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "782a4de9106cc4e08b4ae1999d130f6e17de104d8ac94925cf648b3d5e9b104d",
+          "bytes": 7300,
+          "notes": "Lockup paysage Fly.io blanc (fond sombre)."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-landscape-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=97b1695a92304089fc508cb29f6039bb",
+          "fileLabel": "logo-landscape-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "a5a2e9ce624a2b4adf8ed1d9e6ae83e51c17bfe9c178b4d6691a8f0149f28f54",
+          "bytes": 9606,
+          "notes": "Lockup paysage Fly.io sombre monochrome."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-landscape.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=d95f93624e77cfd10545ba051cddd823",
+          "fileLabel": "logo-landscape.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "e80cf60b6243500efc05fc42357978a7a47bc32695e7508bf3f594382f412820",
+          "bytes": 19374,
+          "notes": "Lockup paysage Fly.io couleur."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-portrait-light.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=d238770c1948f146e9e5369180cd0ce8",
+          "fileLabel": "logo-portrait-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "b9f962aaf0b35d9e10c826bc5796cb8b815a3647417474b7e4735d3177c72d4a",
+          "bytes": 7111,
+          "notes": "Lockup portrait Fly.io blanc (fond sombre)."
+        },
+        "official-lockup-vertical-mono": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-portrait-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=9fcf5d39ee29ec0d0bf4a6f3eb33eac9",
+          "fileLabel": "logo-portrait-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "d69a78cf8af049d06228de1616291b6f7251dda8394f7ab71f84b88bab64bf71",
+          "bytes": 9370,
+          "notes": "Lockup portrait Fly.io sombre monochrome."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://docs.fly.io/about/brand",
+          "pageTitle": "Using Our Brand - Fly.io",
+          "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-portrait.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=b4a0578902681b4600e477d0ef9c9224",
+          "fileLabel": "logo-portrait.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.fly.io/about/brand",
+          "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+          "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+          "transformation": "none",
+          "sha256": "cbcc84a0ea47ae7da9ddae34e9972fc9dc3bd799b578615f6be1fee87ba874c9",
+          "bytes": 9648,
+          "notes": "Lockup portrait Fly.io couleur."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "font-awesome",
@@ -17564,7 +18990,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -17578,10 +19005,40 @@
           "file": "googlecloud.svg",
           "url": "https://cloud.google.com",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/cgc/google-cloud-logo-fullcolor.svg",
+          "url": "https://cloud.google.com/icons",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://cloud.google.com/icons",
+          "pageTitle": "Icon library | Google Cloud",
+          "file": "https://www.gstatic.com/cgc/google-cloud-logo-fullcolor.svg",
+          "fileLabel": "google-cloud-logo-fullcolor.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cloud.google.com/icons",
+          "conditions": "Logo Google Cloud servi par gstatic.com ; la bibliothèque officielle d'icônes Google Cloud est publiée sur cloud.google.com/icons.",
+          "termsQuote": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more.",
+          "transformation": "none",
+          "sha256": "9579d2aca20e69e79eafb41c89c421d82d926bdc2d54c037d5d67874a4d6f2f3",
+          "bytes": 6004,
+          "notes": "Lockup horizontal Google Cloud couleur (123 x 20)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-cloud-functions",
@@ -17596,7 +19053,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -17616,10 +19074,40 @@
           "file": "google-cloud-functions.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/google-cloud-functions.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip#cloud_functions/cloud_functions.svg",
+          "url": "https://cloud.google.com/icons",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://cloud.google.com/icons",
+          "pageTitle": "Icon library | Google Cloud",
+          "file": "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip#cloud_functions/cloud_functions.svg",
+          "fileLabel": "cloud_functions/cloud_functions.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cloud.google.com/icons",
+          "conditions": "Icône de produit officielle Google Cloud extraite du ZIP « Legacy console icons » publié sur cloud.google.com/icons.",
+          "termsQuote": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more.",
+          "transformation": "none",
+          "sha256": "4083203f7fc949eca008ad06b9495d89c3ceff7b3980948f6093bd4e7db4d734",
+          "bytes": 1242,
+          "notes": "Icône Cloud Functions officielle."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-cloud-run",
@@ -17634,7 +19122,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -17654,10 +19143,40 @@
           "file": "google-cloud-run.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/google-cloud-run.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://services.google.com/fh/files/misc/core-products-icons.zip#Unique Icons/Cloud Run/SVG/CloudRun-512-color-rgb.svg",
+          "url": "https://cloud.google.com/icons",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://cloud.google.com/icons",
+          "pageTitle": "Icon library | Google Cloud",
+          "file": "https://services.google.com/fh/files/misc/core-products-icons.zip#Unique Icons/Cloud Run/SVG/CloudRun-512-color-rgb.svg",
+          "fileLabel": "Unique Icons/Cloud Run/SVG/CloudRun-512-color-rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cloud.google.com/icons",
+          "conditions": "Icône de produit officielle Google Cloud extraite du ZIP « Core product icons » publié sur cloud.google.com/icons.",
+          "termsQuote": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more.",
+          "transformation": "none",
+          "sha256": "42a910e5d9f5a8685227f91623bf50c8c9259c556a41eb9a97157fd1e78b0cea",
+          "bytes": 1415,
+          "notes": "Icône Cloud Run officielle (512 x 512)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-colab",
@@ -19731,7 +21250,13 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -19763,10 +21288,153 @@
           "file": "heroku.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/heroku.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Logo Mark/Dark/Heroku-Logo-Mark-Dark-RGB.svg",
+          "url": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Logo Mark/Light/Heroku-Logo-Mark-Light-RGB.svg",
+          "url": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Primary Logo (horizontal)/Dark/Heroku-Logo-Dark-RGB.svg",
+          "url": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Primary Logo (horizontal)/Light/Heroku-Logo-Light-RGB.svg",
+          "url": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Secondary Logo (vertical)/Dark/Heroku-Logo-Vert-Dark-RGB.svg",
+          "url": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Secondary Logo (vertical)/Light/Heroku-Logo-Vert-Light-RGB.svg",
+          "url": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Logo Mark/Dark/Heroku-Logo-Mark-Dark-RGB.svg",
+          "fileLabel": "Heroku Logo Mark/Dark/Heroku-Logo-Mark-Dark-RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+          "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+          "transformation": "none",
+          "sha256": "49012eea4812d32f4f5a6ae75dac2ea74303400cd1287835982a287973b6f545",
+          "bytes": 1021,
+          "notes": "Marque Heroku claire, pour fond sombre."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Logo Mark/Light/Heroku-Logo-Mark-Light-RGB.svg",
+          "fileLabel": "Heroku Logo Mark/Light/Heroku-Logo-Mark-Light-RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+          "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+          "transformation": "none",
+          "sha256": "76c65985e8a33b7da6f53993d7d90df132f5263025a616123435fe2f049ed427",
+          "bytes": 1021,
+          "notes": "Marque Heroku couleur, pour fond clair."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Primary Logo (horizontal)/Dark/Heroku-Logo-Dark-RGB.svg",
+          "fileLabel": "Heroku Primary Logo (horizontal)/Dark/Heroku-Logo-Dark-RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+          "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+          "transformation": "none",
+          "sha256": "1fc7abeeace2534f7970e1abbb0274233bea133e0e7a1678099950b90a1c9da5",
+          "bytes": 10039,
+          "notes": "Lockup horizontal Heroku clair, pour fond sombre."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Primary Logo (horizontal)/Light/Heroku-Logo-Light-RGB.svg",
+          "fileLabel": "Heroku Primary Logo (horizontal)/Light/Heroku-Logo-Light-RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+          "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+          "transformation": "none",
+          "sha256": "fe8b3822db53ea037cb595b58c26cc6ab8095259f4afcf7f916eb8591c249d63",
+          "bytes": 10039,
+          "notes": "Lockup horizontal Heroku couleur, pour fond clair."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Secondary Logo (vertical)/Dark/Heroku-Logo-Vert-Dark-RGB.svg",
+          "fileLabel": "Heroku Secondary Logo (vertical)/Dark/Heroku-Logo-Vert-Dark-RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+          "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+          "transformation": "none",
+          "sha256": "454523c56b52a3642791ec023828219ddf81951f4e96ba9c1e7282bad63c2285",
+          "bytes": 9798,
+          "notes": "Lockup vertical Heroku clair, pour fond sombre."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+          "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Secondary Logo (vertical)/Light/Heroku-Logo-Vert-Light-RGB.svg",
+          "fileLabel": "Heroku Secondary Logo (vertical)/Light/Heroku-Logo-Vert-Light-RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+          "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+          "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+          "transformation": "none",
+          "sha256": "640d2fcf1938404842a9f5310ac3ba314c98bbe218e0859c30e33af5e91556b6",
+          "bytes": 9808,
+          "notes": "Lockup vertical Heroku couleur, pour fond clair."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "heroui",
@@ -19818,7 +21486,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -19832,10 +21501,39 @@
           "file": "hetzner.svg",
           "url": "https://www.hetzner.com",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.hetzner.com/_resources/themes/hetzner/images/logo/hetzner-logo.svg?m=1796044173",
+          "url": "https://www.hetzner.com/unternehmen/ueber-uns/press/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.hetzner.com/unternehmen/ueber-uns/press/",
+          "pageTitle": "About Hetzner",
+          "file": "https://www.hetzner.com/_resources/themes/hetzner/images/logo/hetzner-logo.svg?m=1796044173",
+          "fileLabel": "hetzner-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Hetzner servi par hetzner.com ; utiliser le fichier officiel sans modifier le tracé.",
+          "termsQuote": "Downloads",
+          "transformation": "none",
+          "sha256": "6de3e1a1ca77d258e807240d1895f5ac28c4073158a33efeeb288192a6f487a3",
+          "bytes": 2036,
+          "notes": "Logotype horizontal Hetzner (181 x 22)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "hexo",
@@ -22578,7 +24276,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "jsfiddle",
@@ -23206,7 +24910,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -23238,10 +24944,61 @@
           "file": "keycdn.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/keycdn.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.keycdn.com/#logo-white",
+          "url": "https://www.keycdn.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.keycdn.com/#logo",
+          "url": "https://www.keycdn.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.keycdn.com/",
+          "pageTitle": "KeyCDN - Content delivery made easy",
+          "file": "https://www.keycdn.com/#logo-white",
+          "fileLabel": "logo-white",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo KeyCDN publié en SVG inline sur le site officiel en colorways foncé et blanc ; extrait sans redessin.",
+          "termsQuote": "KeyCDN - Content delivery made easy",
+          "transformation": "symbol-extraction",
+          "sha256": "592c110d31bff948d33f4a768145b6cace75fae6901435a4646e5d14cca3f42c",
+          "bytes": 4675,
+          "notes": "Lockup horizontal KeyCDN blanc (fond sombre), extrait du SVG inline."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.keycdn.com/",
+          "pageTitle": "KeyCDN - Content delivery made easy",
+          "file": "https://www.keycdn.com/#logo",
+          "fileLabel": "logo",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo KeyCDN publié en SVG inline sur le site officiel en colorways foncé et blanc ; extrait sans redessin.",
+          "termsQuote": "KeyCDN - Content delivery made easy",
+          "transformation": "symbol-extraction",
+          "sha256": "11150848294c851a59406606a3175fc6975aef2c818067691500a00ba0e058e0",
+          "bytes": 4685,
+          "notes": "Lockup horizontal KeyCDN (#2e3234 / #047aed) extrait du SVG inline (137 x 40)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "keydb",
@@ -23878,7 +25635,11 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -23898,10 +25659,108 @@
           "file": "koyeb.svg",
           "url": "https://www.koyeb.com",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logomark-light.svg",
+          "url": "https://www.koyeb.com/brand",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logomark-dark.svg",
+          "url": "https://www.koyeb.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logo-light.svg",
+          "url": "https://www.koyeb.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logo-dark.svg",
+          "url": "https://www.koyeb.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://www.koyeb.com/brand",
+          "pageTitle": "Brand guidelines - Koyeb",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logomark-light.svg",
+          "fileLabel": "koyeb-logomark-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.koyeb.com/brand",
+          "conditions": "Logos et logomarks Koyeb publiés sur la page Brand officielle ; utiliser les fichiers tels quels, sans modifier ni recolorer.",
+          "termsQuote": "Use the Koyeb logo provided below as is. Do not modify, alter, distort, recolor, or reconfigure it in any way.",
+          "transformation": "none",
+          "sha256": "a4dc7a98903cefaa149985446e6489bebd21e827e17f2b443d949aca80ce8921",
+          "bytes": 488,
+          "notes": "Logomark Koyeb blanc (fond sombre)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.koyeb.com/brand",
+          "pageTitle": "Brand guidelines - Koyeb",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logomark-dark.svg",
+          "fileLabel": "koyeb-logomark-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.koyeb.com/brand",
+          "conditions": "Logos et logomarks Koyeb publiés sur la page Brand officielle ; utiliser les fichiers tels quels, sans modifier ni recolorer.",
+          "termsQuote": "Use the Koyeb logo provided below as is. Do not modify, alter, distort, recolor, or reconfigure it in any way.",
+          "transformation": "none",
+          "sha256": "cda6e1a23bb3426733e8486b48cf04debafff1aa75d24160b3d3f2689cca1432",
+          "bytes": 493,
+          "notes": "Logomark Koyeb noir (fond clair)."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.koyeb.com/brand",
+          "pageTitle": "Brand guidelines - Koyeb",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logo-light.svg",
+          "fileLabel": "koyeb-logo-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.koyeb.com/brand",
+          "conditions": "Logos et logomarks Koyeb publiés sur la page Brand officielle ; utiliser les fichiers tels quels, sans modifier ni recolorer.",
+          "termsQuote": "Use the Koyeb logo provided below as is. Do not modify, alter, distort, recolor, or reconfigure it in any way.",
+          "transformation": "none",
+          "sha256": "4155931f844269b939300906c03ca0d8c4132a2e3755c466efcc69823d7fda4b",
+          "bytes": 2806,
+          "notes": "Logo horizontal Koyeb blanc (fond sombre)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.koyeb.com/brand",
+          "pageTitle": "Brand guidelines - Koyeb",
+          "file": "https://www.koyeb.com/static/images/logos/koyeb-logo-dark.svg",
+          "fileLabel": "koyeb-logo-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.koyeb.com/brand",
+          "conditions": "Logos et logomarks Koyeb publiés sur la page Brand officielle ; utiliser les fichiers tels quels, sans modifier ni recolorer.",
+          "termsQuote": "Use the Koyeb logo provided below as is. Do not modify, alter, distort, recolor, or reconfigure it in any way.",
+          "transformation": "none",
+          "sha256": "1539489f2ae4a0d35cb654baec2bc438b7334690f07a7e0fa12d895257fde9bb",
+          "bytes": 2813,
+          "notes": "Logo horizontal Koyeb noir (fond clair)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "kubernetes",
@@ -25044,7 +26903,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "linux",
@@ -27673,7 +29538,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "microsoft-edge",
@@ -29387,7 +31258,11 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -29419,10 +31294,108 @@
           "file": "netlify.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/netlify.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-monogram.zip#logo-netlify-monogram-darkmode.svg",
+          "url": "https://www.netlify.com/about/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-monogram.zip#logo-netlify-monogram-black.svg",
+          "url": "https://www.netlify.com/about/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-full.zip#logo-netlify-full-darkmode.svg",
+          "url": "https://www.netlify.com/about/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-full.zip#logo-netlify-full-black.svg",
+          "url": "https://www.netlify.com/about/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://www.netlify.com/about/",
+          "pageTitle": "About Netlify",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-monogram.zip#logo-netlify-monogram-darkmode.svg",
+          "fileLabel": "logo-netlify-monogram-darkmode.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.netlify.com/about/",
+          "conditions": "Kits officiels Netlify (logo complet et monogramme) publiés sur netlify.com ; ne pas modifier les ressources.",
+          "termsQuote": "Download and use the logo assets below. Please do not modify or change the resources.",
+          "transformation": "none",
+          "sha256": "423082c0f2f2256c07d866a7856aa4faaf1b9f6a85d9956908ed4341682cd866",
+          "bytes": 1424,
+          "notes": "Monogramme Netlify blanc (fond sombre)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.netlify.com/about/",
+          "pageTitle": "About Netlify",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-monogram.zip#logo-netlify-monogram-black.svg",
+          "fileLabel": "logo-netlify-monogram-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.netlify.com/about/",
+          "conditions": "Kits officiels Netlify (logo complet et monogramme) publiés sur netlify.com ; ne pas modifier les ressources.",
+          "termsQuote": "Download and use the logo assets below. Please do not modify or change the resources.",
+          "transformation": "none",
+          "sha256": "502348288dfbaddc9fc3ffb7b733c321e5a709c8cf9a1b48a14011d5af4879fc",
+          "bytes": 1424,
+          "notes": "Monogramme Netlify noir (fond clair)."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.netlify.com/about/",
+          "pageTitle": "About Netlify",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-full.zip#logo-netlify-full-darkmode.svg",
+          "fileLabel": "logo-netlify-full-darkmode.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.netlify.com/about/",
+          "conditions": "Kits officiels Netlify (logo complet et monogramme) publiés sur netlify.com ; ne pas modifier les ressources.",
+          "termsQuote": "Download and use the logo assets below. Please do not modify or change the resources.",
+          "transformation": "none",
+          "sha256": "9df30665d9ffc12430596b5a5de5c24fe8579236675ca87ba9dbed3de0dc3fe7",
+          "bytes": 3828,
+          "notes": "Logo complet Netlify blanc (fond sombre)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.netlify.com/about/",
+          "pageTitle": "About Netlify",
+          "file": "https://www.netlify.com/assets/logos/netlify-logo-full.zip#logo-netlify-full-black.svg",
+          "fileLabel": "logo-netlify-full-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.netlify.com/about/",
+          "conditions": "Kits officiels Netlify (logo complet et monogramme) publiés sur netlify.com ; ne pas modifier les ressources.",
+          "termsQuote": "Download and use the logo assets below. Please do not modify or change the resources.",
+          "transformation": "none",
+          "sha256": "131843bcdcd2ff3c71944152d4820519cba7c0f6f0df1c961aaca5e2cef05bd7",
+          "bytes": 3828,
+          "notes": "Logo complet Netlify noir (fond clair)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "new-relic",
@@ -32147,7 +34120,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -32167,10 +34141,39 @@
           "file": "ovh.svg",
           "url": "https://www.ovh.com/ca/en/newsroom/",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.ovhcloud.com/7af16cdb/contrib/ovh_theme_patternlab/images/logos/OVHcloud_logo.svg#ocmscloud_logo",
+          "url": "https://www.ovhcloud.com/en/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.ovhcloud.com/en/",
+          "pageTitle": "Cloud Computing & Web Hosting | OVHcloud Worldwide",
+          "file": "https://www.ovhcloud.com/7af16cdb/contrib/ovh_theme_patternlab/images/logos/OVHcloud_logo.svg#ocmscloud_logo",
+          "fileLabel": "OVHcloud_logo.svg#ocmscloud_logo",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo OVHcloud publié dans le thème officiel d'ovhcloud.com sous forme de <symbol> ; extrait sans redessin, currentColor résolu en noir.",
+          "termsQuote": "OVHcloud",
+          "transformation": "symbol-extraction",
+          "sha256": "e3d488e56926f538d158808da4ff9464ea9bfdbcfa4c38e1493e56d8c37f5e1c",
+          "bytes": 2599,
+          "notes": "Symbole OVHcloud (298 x 47) extrait du SVG inline ; currentColor résolu en #000."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "oxc",
@@ -36520,7 +38523,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -36540,10 +38544,39 @@
           "file": "railway.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/railway.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://railway.com/#railway-logo",
+          "url": "https://railway.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://railway.com/",
+          "pageTitle": "Railway | The all-in-one intelligent cloud provider",
+          "file": "https://railway.com/#railway-logo",
+          "fileLabel": "railway-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Railway publié en SVG inline sur le site officiel railway.com ; extrait sans redessin.",
+          "termsQuote": "Railway | The all-in-one intelligent cloud provider",
+          "transformation": "symbol-extraction",
+          "sha256": "0a5b5aa928a333e1cb7d2a22638de2364abfe5c8803f2acbcb88130c1c8d67f4",
+          "bytes": 6521,
+          "notes": "Lockup horizontal Railway extrait du SVG inline (663 x 144)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ramda",
@@ -37849,7 +39882,11 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -37869,10 +39906,104 @@
           "file": "render.svg",
           "url": "https://render.com",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/White/Render logomark - White.svg",
+          "url": "https://render.com/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/Black/Render logomark - Black.svg",
+          "url": "https://render.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/White/Render logo - White.svg",
+          "url": "https://render.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/Black/Render logo - Black.svg",
+          "url": "https://render.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://render.com/",
+          "pageTitle": "Render | The cloud for builders",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/White/Render logomark - White.svg",
+          "fileLabel": "Render logomark - White.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Render Brand Kit officiel (logos et logomarks noir/blanc) publié sur render.com ; ne pas modifier les fichiers.",
+          "termsQuote": "Render | The cloud for builders",
+          "transformation": "none",
+          "sha256": "84aff92790e9e79d949e1aaa3f2ab3f07084945a08628d1011d4be65e6bedf7a",
+          "bytes": 2371,
+          "notes": "Logomark Render blanc (fond sombre)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://render.com/",
+          "pageTitle": "Render | The cloud for builders",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/Black/Render logomark - Black.svg",
+          "fileLabel": "Render logomark - Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Render Brand Kit officiel (logos et logomarks noir/blanc) publié sur render.com ; ne pas modifier les fichiers.",
+          "termsQuote": "Render | The cloud for builders",
+          "transformation": "none",
+          "sha256": "c5f3790ed18ab18658cffae2bab49cc7e699955f534de013107f14f2f8398aed",
+          "bytes": 2371,
+          "notes": "Logomark Render noir (fond clair)."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://render.com/",
+          "pageTitle": "Render | The cloud for builders",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/White/Render logo - White.svg",
+          "fileLabel": "Render logo - White.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Render Brand Kit officiel (logos et logomarks noir/blanc) publié sur render.com ; ne pas modifier les fichiers.",
+          "termsQuote": "Render | The cloud for builders",
+          "transformation": "none",
+          "sha256": "9dc1f88a6009b883c002426c82dd8ade0abdafa83fa9604086c7df47b7dcd3f4",
+          "bytes": 4626,
+          "notes": "Logo Render blanc (fond sombre)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://render.com/",
+          "pageTitle": "Render | The cloud for builders",
+          "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/Black/Render logo - Black.svg",
+          "fileLabel": "Render logo - Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Render Brand Kit officiel (logos et logomarks noir/blanc) publié sur render.com ; ne pas modifier les fichiers.",
+          "termsQuote": "Render | The cloud for builders",
+          "transformation": "none",
+          "sha256": "cd0cb88289d02db2675b0edb10779916179e171d92fefaa778500af41918ce6a",
+          "bytes": 4626,
+          "notes": "Logo Render noir (fond clair)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "renovatebot",
@@ -39055,7 +41186,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "samsung",
@@ -39253,7 +41390,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -39273,10 +41411,40 @@
           "file": "scaleway.svg",
           "url": "https://ultraviolet.scaleway.com",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.scaleway.com/_next/static/media/logo.364z9575fph9v.svg",
+          "url": "https://www.scaleway.com/en/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.scaleway.com/en/",
+          "pageTitle": "European Cloud & AI. | Scaleway",
+          "file": "https://www.scaleway.com/_next/static/media/logo.364z9575fph9v.svg",
+          "fileLabel": "logo.364z9575fph9v.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo Scaleway servi par scaleway.com en colorway clair (fond sombre) ; aucun autre colorway SVG n'a été trouvé.",
+          "termsQuote": "European Cloud & AI.",
+          "transformation": "none",
+          "sha256": "383c2d029a072e000f36f404c29f08924f6c58e161068d9cf115843b3c7af5bc",
+          "bytes": 6126,
+          "notes": "Lockup horizontal Scaleway blanc (166 x 32), pour fond sombre."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "scikit-learn",
@@ -39835,7 +42003,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "shopify",
@@ -41825,7 +43999,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -41857,10 +44032,40 @@
           "file": "stenciljs.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/stenciljs.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/ionic-team/stencil/main/test/wdio/image-import/stencil-logo.svg",
+          "url": "https://github.com/ionic-team/stencil/tree/main/test/wdio/image-import",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/ionic-team/stencil/tree/main/test/wdio/image-import",
+          "pageTitle": "ionic-team/stencil — test/wdio/image-import",
+          "file": "https://raw.githubusercontent.com/ionic-team/stencil/main/test/wdio/image-import/stencil-logo.svg",
+          "fileLabel": "test/wdio/image-import/stencil-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/ionic-team/stencil/blob/main/LICENSE",
+          "conditions": "Logo Stencil publié dans le dépôt officiel ionic-team/stencil ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+          "termsQuote": "The MIT License (MIT)",
+          "transformation": "none",
+          "sha256": "a585d464557cda875fe34abf9e288ad3d5c22be92b51e11ff33f58e371bbab54",
+          "bytes": 772,
+          "notes": "Icône Stencil officielle (512 x 512), fichier du dépôt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "stimulus",
@@ -41874,7 +44079,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -41888,10 +44094,40 @@
           "file": "stimulus.svg",
           "url": "https://stimulus.hotwire.dev",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/hotwired/stimulus/main/assets/logo.svg",
+          "url": "https://github.com/hotwired/stimulus/tree/main/assets",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/hotwired/stimulus/tree/main/assets",
+          "pageTitle": "hotwired/stimulus — assets",
+          "file": "https://raw.githubusercontent.com/hotwired/stimulus/main/assets/logo.svg",
+          "fileLabel": "assets/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/hotwired/stimulus/blob/main/LICENSE",
+          "conditions": "Logo Stimulus publié dans le dépôt officiel hotwired/stimulus ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+          "termsQuote": "MIT License",
+          "transformation": "none",
+          "sha256": "2838e55e00ff60a526f962f24e183a712eefe7e628e784601cadf76a6cfbe293",
+          "bytes": 1079,
+          "notes": "Icône Stimulus officielle (340 x 340)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "stoplight",
@@ -42368,7 +44604,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -42388,10 +44625,40 @@
           "file": "struts.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/struts.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://struts.apache.org/img/struts-logo.svg",
+          "url": "https://struts.apache.org/",
+          "license": "Apache-2.0"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://struts.apache.org/",
+          "pageTitle": "Welcome to the Apache Struts project",
+          "file": "https://struts.apache.org/img/struts-logo.svg",
+          "fileLabel": "img/struts-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "Apache-2.0",
+          "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+          "conditions": "Logo Apache Struts servi par struts.apache.org ; projet Apache sous licence Apache-2.0, la marque Apache Struts reste celle de l'ASF.",
+          "termsQuote": "Welcome to the Apache Struts project",
+          "transformation": "none",
+          "sha256": "ec0891a8841e1e7b54f2563c94a6558a18c29885c0c44007050629f64974b8fe",
+          "bytes": 2446,
+          "notes": "Lockup officiel Apache Struts (210 x 60)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "styled-components",
@@ -43925,7 +46192,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -43945,10 +46214,61 @@
           "file": "t3.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/t3.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://create.t3.gg/images/t3-light.svg",
+          "url": "https://create.t3.gg/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://create.t3.gg/images/t3-dark.svg",
+          "url": "https://create.t3.gg/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://create.t3.gg/",
+          "pageTitle": "Create T3 App",
+          "file": "https://create.t3.gg/images/t3-light.svg",
+          "fileLabel": "images/t3-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo T3 publié sur le site officiel create.t3.gg en deux colorways (sombre pour fond clair, clair pour fond sombre).",
+          "termsQuote": "Create T3 App",
+          "transformation": "none",
+          "sha256": "f39bd17df51f5054cb25f633f4ed13c41968487d878c18a62cffe3311c8f70e2",
+          "bytes": 900,
+          "notes": "Marque T3, colorway clair (fond sombre)."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://create.t3.gg/",
+          "pageTitle": "Create T3 App",
+          "file": "https://create.t3.gg/images/t3-dark.svg",
+          "fileLabel": "images/t3-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logo T3 publié sur le site officiel create.t3.gg en deux colorways (sombre pour fond clair, clair pour fond sombre).",
+          "termsQuote": "Create T3 App",
+          "transformation": "none",
+          "sha256": "3664404c980eda6debd0a88ea4f15895655d088a1ca1a61f5315264905a0c71e",
+          "bytes": 892,
+          "notes": "Marque T3, colorway sombre (fond clair)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "tableau",
@@ -44117,7 +46437,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -44137,10 +46459,61 @@
           "file": "tanstack.svg",
           "url": "https://tanstack.com/images/brand/tanstack-emblem-cream.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://tanstack.com/images/brand/tanstack-landscape-white.svg",
+          "url": "https://tanstack.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://tanstack.com/images/brand/tanstack-landscape-black.svg",
+          "url": "https://tanstack.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://tanstack.com/",
+          "pageTitle": "TanStack | High Quality Open-Source Software for Web Developers",
+          "file": "https://tanstack.com/images/brand/tanstack-landscape-white.svg",
+          "fileLabel": "images/brand/tanstack-landscape-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos TanStack publiés sur tanstack.com ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "Logos, tokens, and UI components.",
+          "transformation": "none",
+          "sha256": "a1e07a8b452040cd0a6f601347ebe4db41ce46367aea0e7243ed92cb94deedde",
+          "bytes": 4793,
+          "notes": "Lockup horizontal TanStack blanc (fond sombre)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://tanstack.com/",
+          "pageTitle": "TanStack | High Quality Open-Source Software for Web Developers",
+          "file": "https://tanstack.com/images/brand/tanstack-landscape-black.svg",
+          "fileLabel": "images/brand/tanstack-landscape-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos TanStack publiés sur tanstack.com ; utiliser les fichiers fournis sans modifier le tracé.",
+          "termsQuote": "Logos, tokens, and UI components.",
+          "transformation": "none",
+          "sha256": "85159c237b2d955f231a9b0faf47648b7b8cb757c3566c0d00c5ed42507175ea",
+          "bytes": 4796,
+          "notes": "Lockup horizontal TanStack noir (fond clair)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "taskade",
@@ -46737,7 +49110,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -46763,10 +49137,40 @@
           "file": "vaadin.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/vaadin.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/vaadin/web-components/main/vaadin-logo.svg",
+          "url": "https://github.com/vaadin/web-components/blob/main/vaadin-logo.svg",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/vaadin/web-components/blob/main/vaadin-logo.svg",
+          "pageTitle": "vaadin/web-components — vaadin-logo.svg",
+          "file": "https://raw.githubusercontent.com/vaadin/web-components/main/vaadin-logo.svg",
+          "fileLabel": "vaadin-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://github.com/vaadin/web-components",
+          "conditions": "Logo Vaadin publié dans le dépôt officiel vaadin/web-components ; le nom et le logo restent des marques de Vaadin Ltd.",
+          "termsQuote": "vaadin-logo",
+          "transformation": "none",
+          "sha256": "9da777d0b636834f6b8e042f7fd6cf10ec308fc6320d37b0974aa5cfd06d7061",
+          "bytes": 843,
+          "notes": "Icône Vaadin officielle (77 x 74)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "vagrant",
@@ -47945,7 +50349,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "vwo",
@@ -49816,7 +52226,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -49830,10 +52242,61 @@
           "file": "yii.svg",
           "url": "https://www.yiiframework.com",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.yiiframework.com/image/design/logo/yii3_full_for_dark.svg",
+          "url": "https://www.yiiframework.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.yiiframework.com/image/design/logo/yii3_full_for_light.svg",
+          "url": "https://www.yiiframework.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.yiiframework.com/",
+          "pageTitle": "Yii PHP Framework",
+          "file": "https://www.yiiframework.com/image/design/logo/yii3_full_for_dark.svg",
+          "fileLabel": "image/design/logo/yii3_full_for_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos Yii publiés sur yiiframework.com en deux colorways (pour fond clair et fond sombre).",
+          "termsQuote": "Yii PHP Framework",
+          "transformation": "none",
+          "sha256": "a9b245625e5c3a14ae418ce6442266e3a5242b092a9d89c43b33c8abc00b5513",
+          "bytes": 9718,
+          "notes": "Lockup horizontal Yii pour fond sombre."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.yiiframework.com/",
+          "pageTitle": "Yii PHP Framework",
+          "file": "https://www.yiiframework.com/image/design/logo/yii3_full_for_light.svg",
+          "fileLabel": "image/design/logo/yii3_full_for_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "conditions": "Logos Yii publiés sur yiiframework.com en deux colorways (pour fond clair et fond sombre).",
+          "termsQuote": "Yii PHP Framework",
+          "transformation": "none",
+          "sha256": "bb8a8db965e051bbe07d135c08f68caaf17ee6fadd1922ee96361068c2ce9e4e",
+          "bytes": 9718,
+          "notes": "Lockup horizontal Yii pour fond clair."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "yoco",

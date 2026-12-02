@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Heroku",
+  "origin": "official-site",
+  "page": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+  "pageTitle": "Heroku Brand Guidelines | Heroku Dev Center",
+  "file": "https://devcenter3.assets.heroku.com/article-images/heroku-logos.zip#Heroku Primary Logo (horizontal)/Dark/Heroku-Logo-Dark-RGB.svg",
+  "fileLabel": "Heroku Primary Logo (horizontal)/Dark/Heroku-Logo-Dark-RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://devcenter.heroku.com/articles/heroku-brand-guidelines",
+  "conditions": "Kit de logos officiel Heroku publié par le Dev Center ; la marque Heroku est une marque de Salesforce ; ne pas déformer ni modifier les fichiers.",
+  "termsQuote": "The Heroku brand name is trademarked, so please handle it with care.",
+  "transformation": "none",
+  "sha256": "1fc7abeeace2534f7970e1abbb0274233bea133e0e7a1678099950b90a1c9da5",
+  "bytes": 10039,
+  "notes": "Lockup horizontal Heroku clair, pour fond sombre."
+}

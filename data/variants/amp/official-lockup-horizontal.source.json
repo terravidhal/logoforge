@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "AMP",
+  "origin": "official-site",
+  "page": "https://amp.dev/",
+  "pageTitle": "AMP - a web component framework to easily create user-first web experiences - amp.dev",
+  "file": "https://amp.dev/static/files/brand-material/AMP_Logo_Rebrush.zip#amp-artwork/amp-logo-horizontal-color.svg",
+  "fileLabel": "amp-artwork/amp-logo-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://amp.dev/",
+  "conditions": "Kit officiel AMP Logo Rebrush publié sur amp.dev ; utiliser les fichiers fournis sans modifier le tracé.",
+  "termsQuote": "AMP Brand Materials",
+  "transformation": "none",
+  "sha256": "88b8a20d626033299671e388fe8a9ac437c7537d45a361d5613c6cfa91f0e8ff",
+  "bytes": 2204,
+  "notes": "Lockup horizontal AMP couleur."
+}

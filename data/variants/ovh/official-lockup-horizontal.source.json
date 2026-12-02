@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "OVHcloud",
+  "origin": "official-site",
+  "page": "https://www.ovhcloud.com/en/",
+  "pageTitle": "Cloud Computing & Web Hosting | OVHcloud Worldwide",
+  "file": "https://www.ovhcloud.com/7af16cdb/contrib/ovh_theme_patternlab/images/logos/OVHcloud_logo.svg#ocmscloud_logo",
+  "fileLabel": "OVHcloud_logo.svg#ocmscloud_logo",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo OVHcloud publié dans le thème officiel d'ovhcloud.com sous forme de <symbol> ; extrait sans redessin, currentColor résolu en noir.",
+  "termsQuote": "OVHcloud",
+  "transformation": "symbol-extraction",
+  "sha256": "e3d488e56926f538d158808da4ff9464ea9bfdbcfa4c38e1493e56d8c37f5e1c",
+  "bytes": 2599,
+  "notes": "Symbole OVHcloud (298 x 47) extrait du SVG inline ; currentColor résolu en #000."
+}

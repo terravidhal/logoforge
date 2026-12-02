@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Backblaze",
+  "origin": "official-site",
+  "page": "https://www.backblaze.com/company/news",
+  "pageTitle": "Newsroom & Press | Backblaze",
+  "file": "https://f001.backblazeb2.com/file/backblaze-com-assets/backblaze-assets-20.zip#Backblaze Logos/Horizontal Logo/SVG/horizontal-red-navy.svg",
+  "fileLabel": "horizontal-red-navy.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Kit de logos Backblaze officiel (horizontal et vertical, colorways rouge/navy et blanc/navy) publié par backblaze.com.",
+  "termsQuote": "Backblaze logos in multiple formats and colors.",
+  "transformation": "none",
+  "sha256": "f34c08b276a8624bb09cb52d1eeb61ef0e67e5410b3f0208276661226608d730",
+  "bytes": 5549,
+  "notes": "Lockup horizontal Backblaze rouge/navy (fond clair)."
+}

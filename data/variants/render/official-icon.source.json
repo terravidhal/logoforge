@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Render",
+  "origin": "official-site",
+  "page": "https://render.com/",
+  "pageTitle": "Render | The cloud for builders",
+  "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/Black/Render logomark - Black.svg",
+  "fileLabel": "Render logomark - Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Render Brand Kit officiel (logos et logomarks noir/blanc) publié sur render.com ; ne pas modifier les fichiers.",
+  "termsQuote": "Render | The cloud for builders",
+  "transformation": "none",
+  "sha256": "c5f3790ed18ab18658cffae2bab49cc7e699955f534de013107f14f2f8398aed",
+  "bytes": 2371,
+  "notes": "Logomark Render noir (fond clair)."
+}

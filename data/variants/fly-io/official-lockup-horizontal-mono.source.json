@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Fly.io",
+  "origin": "official-site",
+  "page": "https://docs.fly.io/about/brand",
+  "pageTitle": "Using Our Brand - Fly.io",
+  "file": "https://mintcdn.com/fly-io/v-XOGeVK6s4rQ-4y/images/brand/logo-landscape-dark.svg?fit=max&auto=format&n=v-XOGeVK6s4rQ-4y&q=85&s=97b1695a92304089fc508cb29f6039bb",
+  "fileLabel": "logo-landscape-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://docs.fly.io/about/brand",
+  "conditions": "Logos Fly.io publiés sur la page Brand officielle (couleur, monochrome clair/sombre, paysage, portrait, brandmark) ; l'usage vaut acceptation du Trademark Usage Agreement.",
+  "termsQuote": "Download Fly.io logos in color and monochrome landscape, portrait, and brandmark formats, and review the trademark usage agreement for using them.",
+  "transformation": "none",
+  "sha256": "a5a2e9ce624a2b4adf8ed1d9e6ae83e51c17bfe9c178b4d6691a8f0149f28f54",
+  "bytes": 9606,
+  "notes": "Lockup paysage Fly.io sombre monochrome."
+}

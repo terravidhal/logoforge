@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Alibaba Cloud",
+  "origin": "official-site",
+  "page": "https://www.alibabacloud.com/",
+  "pageTitle": "Alibaba Cloud: Reliable Secure Cloud Solutions to Empower Your Global Business",
+  "file": "https://www.alibabacloud.com/#alibaba-cloud-logo",
+  "fileLabel": "alibaba-cloud-logo",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Alibaba Cloud publié en SVG inline sur le site officiel ; extrait sans redessin.",
+  "termsQuote": "Alibaba Cloud: Reliable Secure Cloud Solutions to Empower Your Global Business",
+  "transformation": "symbol-extraction",
+  "sha256": "f8744bedbc783bd97f0c6c76a4825d3b8e404ca805aaadf52f0996eb49280c91",
+  "bytes": 3026,
+  "notes": "Lockup horizontal Alibaba Cloud (#ff6a00) extrait du SVG inline (296 x 37)."
+}

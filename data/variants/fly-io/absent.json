@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "fly-io",
+  "checked": [
+    {
+      "page": "https://docs.fly.io/about/brand",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie pas : official-wordmark.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-wordmark restent absentes des sources officielles."
+}

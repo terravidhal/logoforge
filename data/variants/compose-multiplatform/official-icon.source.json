@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Compose Multiplatform",
+  "origin": "official-site",
+  "page": "https://kotlinlang.org/compose-multiplatform/",
+  "pageTitle": "Compose Multiplatform – Beautiful UIs Everywhere",
+  "file": "https://kotlinlang.org/images/compose-multiplatform/hero/compose-multiplatform-logo.svg",
+  "fileLabel": "images/compose-multiplatform/hero/compose-multiplatform-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Compose Multiplatform publié sur kotlinlang.org ; marque de JetBrains, ne pas modifier le tracé.",
+  "termsQuote": "Compose Multiplatform – Beautiful UIs Everywhere",
+  "transformation": "none",
+  "sha256": "985de89ced3de0f597d83bae44c7ffc0839f2a0d6c9d994208249773d0b81104",
+  "bytes": 1303,
+  "notes": "Icône Compose Multiplatform officielle (56 x 64)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Koyeb",
+  "origin": "official-site",
+  "page": "https://www.koyeb.com/brand",
+  "pageTitle": "Brand guidelines - Koyeb",
+  "file": "https://www.koyeb.com/static/images/logos/koyeb-logo-light.svg",
+  "fileLabel": "koyeb-logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.koyeb.com/brand",
+  "conditions": "Logos et logomarks Koyeb publiés sur la page Brand officielle ; utiliser les fichiers tels quels, sans modifier ni recolorer.",
+  "termsQuote": "Use the Koyeb logo provided below as is. Do not modify, alter, distort, recolor, or reconfigure it in any way.",
+  "transformation": "none",
+  "sha256": "4155931f844269b939300906c03ca0d8c4132a2e3755c466efcc69823d7fda4b",
+  "bytes": 2806,
+  "notes": "Logo horizontal Koyeb blanc (fond sombre)."
+}

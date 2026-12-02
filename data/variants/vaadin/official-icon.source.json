@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Vaadin",
+  "origin": "official-github",
+  "page": "https://github.com/vaadin/web-components/blob/main/vaadin-logo.svg",
+  "pageTitle": "vaadin/web-components — vaadin-logo.svg",
+  "file": "https://raw.githubusercontent.com/vaadin/web-components/main/vaadin-logo.svg",
+  "fileLabel": "vaadin-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/vaadin/web-components",
+  "conditions": "Logo Vaadin publié dans le dépôt officiel vaadin/web-components ; le nom et le logo restent des marques de Vaadin Ltd.",
+  "termsQuote": "vaadin-logo",
+  "transformation": "none",
+  "sha256": "9da777d0b636834f6b8e042f7fd6cf10ec308fc6320d37b0974aa5cfd06d7061",
+  "bytes": 843,
+  "notes": "Icône Vaadin officielle (77 x 74)."
+}

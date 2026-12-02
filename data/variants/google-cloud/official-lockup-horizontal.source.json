@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Google Cloud",
+  "origin": "official-site",
+  "page": "https://cloud.google.com/icons",
+  "pageTitle": "Icon library | Google Cloud",
+  "file": "https://www.gstatic.com/cgc/google-cloud-logo-fullcolor.svg",
+  "fileLabel": "google-cloud-logo-fullcolor.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cloud.google.com/icons",
+  "conditions": "Logo Google Cloud servi par gstatic.com ; la bibliothèque officielle d'icônes Google Cloud est publiée sur cloud.google.com/icons.",
+  "termsQuote": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more.",
+  "transformation": "none",
+  "sha256": "9579d2aca20e69e79eafb41c89c421d82d926bdc2d54c037d5d67874a4d6f2f3",
+  "bytes": 6004,
+  "notes": "Lockup horizontal Google Cloud couleur (123 x 20)."
+}

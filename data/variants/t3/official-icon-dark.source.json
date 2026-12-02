@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "T3",
+  "origin": "official-site",
+  "page": "https://create.t3.gg/",
+  "pageTitle": "Create T3 App",
+  "file": "https://create.t3.gg/images/t3-light.svg",
+  "fileLabel": "images/t3-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo T3 publié sur le site officiel create.t3.gg en deux colorways (sombre pour fond clair, clair pour fond sombre).",
+  "termsQuote": "Create T3 App",
+  "transformation": "none",
+  "sha256": "f39bd17df51f5054cb25f633f4ed13c41968487d878c18a62cffe3311c8f70e2",
+  "bytes": 900,
+  "notes": "Marque T3, colorway clair (fond sombre)."
+}

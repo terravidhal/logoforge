@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Railway",
+  "origin": "official-site",
+  "page": "https://railway.com/",
+  "pageTitle": "Railway | The all-in-one intelligent cloud provider",
+  "file": "https://railway.com/#railway-logo",
+  "fileLabel": "railway-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Railway publié en SVG inline sur le site officiel railway.com ; extrait sans redessin.",
+  "termsQuote": "Railway | The all-in-one intelligent cloud provider",
+  "transformation": "symbol-extraction",
+  "sha256": "0a5b5aa928a333e1cb7d2a22638de2364abfe5c8803f2acbcb88130c1c8d67f4",
+  "bytes": 6521,
+  "notes": "Lockup horizontal Railway extrait du SVG inline (663 x 144)."
+}

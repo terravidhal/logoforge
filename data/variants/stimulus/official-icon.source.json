@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Stimulus",
+  "origin": "official-github",
+  "page": "https://github.com/hotwired/stimulus/tree/main/assets",
+  "pageTitle": "hotwired/stimulus — assets",
+  "file": "https://raw.githubusercontent.com/hotwired/stimulus/main/assets/logo.svg",
+  "fileLabel": "assets/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/hotwired/stimulus/blob/main/LICENSE",
+  "conditions": "Logo Stimulus publié dans le dépôt officiel hotwired/stimulus ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "2838e55e00ff60a526f962f24e183a712eefe7e628e784601cadf76a6cfbe293",
+  "bytes": 1079,
+  "notes": "Icône Stimulus officielle (340 x 340)."
+}

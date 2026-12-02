@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Render",
+  "origin": "official-site",
+  "page": "https://render.com/",
+  "pageTitle": "Render | The cloud for builders",
+  "file": "https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip#Render Brand Kit/Logos/White/Render logo - White.svg",
+  "fileLabel": "Render logo - White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Render Brand Kit officiel (logos et logomarks noir/blanc) publié sur render.com ; ne pas modifier les fichiers.",
+  "termsQuote": "Render | The cloud for builders",
+  "transformation": "none",
+  "sha256": "9dc1f88a6009b883c002426c82dd8ade0abdafa83fa9604086c7df47b7dcd3f4",
+  "bytes": 4626,
+  "notes": "Logo Render blanc (fond sombre)."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cloudflare-workers",
+  "checked": [
+    {
+      "page": "https://developers.cloudflare.com/workers/",
+      "date": "2026-12-02",
+      "result": "La documentation Cloudflare Workers ne publie pas de logo produit Workers autonome ; seule l'identité corporate Cloudflare est utilisée.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark restent absentes des sources officielles."
+}

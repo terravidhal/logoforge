@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Yii",
+  "origin": "official-site",
+  "page": "https://www.yiiframework.com/",
+  "pageTitle": "Yii PHP Framework",
+  "file": "https://www.yiiframework.com/image/design/logo/yii3_full_for_light.svg",
+  "fileLabel": "image/design/logo/yii3_full_for_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logos Yii publiés sur yiiframework.com en deux colorways (pour fond clair et fond sombre).",
+  "termsQuote": "Yii PHP Framework",
+  "transformation": "none",
+  "sha256": "bb8a8db965e051bbe07d135c08f68caaf17ee6fadd1922ee96361068c2ce9e4e",
+  "bytes": 9718,
+  "notes": "Lockup horizontal Yii pour fond clair."
+}

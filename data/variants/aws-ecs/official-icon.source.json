@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Amazon ECS",
+  "origin": "official-site",
+  "page": "https://aws.amazon.com/architecture/icons/",
+  "pageTitle": "Architecture Icon Page",
+  "file": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip#Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Container-Service_64.svg",
+  "fileLabel": "Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Container-Service_64.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://aws.amazon.com/architecture/icons/",
+  "conditions": "Icône de service du kit officiel AWS Architecture Icons ; AWS autorise leur usage dans les schémas d'architecture, les livres blancs, présentations, fiches techniques et posters. Le nom et les icônes AWS restent des marques d'Amazon ; ne pas modifier le tracé.",
+  "termsQuote": "We allow customers and partners to use these toolkits and assets to create architecture diagrams.",
+  "transformation": "none",
+  "sha256": "768688ef725e0e02c5817b218d2cb9dda45c1b76921872f607253da91d881552",
+  "bytes": 2357,
+  "notes": "Icône de service AWS extraite du kit officiel AWS Architecture Icons (taille 64 px)."
+}

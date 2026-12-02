@@ -1,0 +1,18 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Analog",
+  "origin": "official-site",
+  "page": "https://analogjs.org/",
+  "pageTitle": "Analog",
+  "file": "https://analogjs.org/img/logos/analog-logo.svg",
+  "fileLabel": "img/logos/analog-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "conditions": "Logo Analog publié sur le site officiel analogjs.org ; ne pas modifier le tracé.",
+  "termsQuote": "Analog",
+  "transformation": "none",
+  "sha256": "701e70fab09aa3e5bea1d082bc053fca9d634cae4ccbe615662f894dec54912f",
+  "bytes": 9762,
+  "notes": "Logo Analog officiel (271 x 193)."
+}

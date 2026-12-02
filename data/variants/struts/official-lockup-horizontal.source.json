@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Apache Struts",
+  "origin": "official-site",
+  "page": "https://struts.apache.org/",
+  "pageTitle": "Welcome to the Apache Struts project",
+  "file": "https://struts.apache.org/img/struts-logo.svg",
+  "fileLabel": "img/struts-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+  "conditions": "Logo Apache Struts servi par struts.apache.org ; projet Apache sous licence Apache-2.0, la marque Apache Struts reste celle de l'ASF.",
+  "termsQuote": "Welcome to the Apache Struts project",
+  "transformation": "none",
+  "sha256": "ec0891a8841e1e7b54f2563c94a6558a18c29885c0c44007050629f64974b8fe",
+  "bytes": 2446,
+  "notes": "Lockup officiel Apache Struts (210 x 60)."
+}
