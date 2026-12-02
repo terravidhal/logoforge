@@ -1580,7 +1580,9 @@
         "wordmark",
         "icon-dark",
         "wordmark-dark",
+        "official-icon-inverse",
         "official-icon",
+        "official-wordmark-inverse",
         "official-wordmark"
       ],
       "sources": {
@@ -1614,7 +1616,19 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/anthropic.svg",
           "license": "CC0-1.0"
         },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://www-cdn.anthropic.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip",
+          "url": "https://www.anthropic.com/press-kit",
+          "license": "trademark"
+        },
         "official-icon": {
+          "origin": "official-site",
+          "file": "https://www-cdn.anthropic.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip",
+          "url": "https://www.anthropic.com/press-kit",
+          "license": "trademark"
+        },
+        "official-wordmark-inverse": {
           "origin": "official-site",
           "file": "https://www-cdn.anthropic.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip",
           "url": "https://www.anthropic.com/press-kit",
@@ -1628,10 +1642,28 @@
         }
       },
       "officialVariants": [
+        "official-icon-inverse",
         "official-icon",
+        "official-wordmark-inverse",
         "official-wordmark"
       ],
       "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://www.anthropic.com/press-kit",
+          "pageTitle": "Anthropic press kit",
+          "file": "https://www-cdn.anthropic.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip",
+          "fileLabel": "Anthropic media resources/Anthropic logos/Anthropic logos/2 Anthropic symbol/SVG/Anthropic symbol - Ivory.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.anthropic.com/legal/terms",
+          "conditions": "Marque d'Anthropic PBC ; ne pas utiliser sans permission écrite préalable ni suggérer une affiliation.",
+          "termsQuote": "You may not, without our prior written permission, use our name, logos, or other trademarks in connection with products or services other than the Services, or in any other way that implies our affiliation, endorsement, or sponsorship.",
+          "transformation": "none",
+          "sha256": "38fc06d8e9390654cc4e96aa53691e2e78d929667c0034805b6d1b3891ba22dd",
+          "bytes": 340,
+          "notes": "Extrait du kit officiel, fichier interne Anthropic media resources/Anthropic logos/Anthropic logos/2 Anthropic symbol/SVG/Anthropic symbol - Ivory.svg. Symbole Anthropic officiel, colorway Ivory (#FAF9F5)."
+        },
         "official-icon": {
           "origin": "official-site",
           "page": "https://www.anthropic.com/press-kit",
@@ -1647,6 +1679,22 @@
           "sha256": "d55918884053460f24c958fca3fba8d10b48fdd86e73ba3cd1237713bc0a03bb",
           "bytes": 350,
           "notes": "Symbole A\\ officiel (Slate), extrait de l'archive Anthropic media resources servie par www-cdn.anthropic.com."
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://www.anthropic.com/press-kit",
+          "pageTitle": "Anthropic press kit",
+          "file": "https://www-cdn.anthropic.com/ae59ca4ca194dac9c9dc3bc78c5829468cb0e8af.zip",
+          "fileLabel": "Anthropic media resources/Anthropic logos/Anthropic logos/1 Anthropic logo/SVG/Anthropic logo - Ivory.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.anthropic.com/legal/terms",
+          "conditions": "Marque d'Anthropic PBC ; ne pas utiliser sans permission écrite préalable ni suggérer une affiliation.",
+          "termsQuote": "You may not, without our prior written permission, use our name, logos, or other trademarks in connection with products or services other than the Services, or in any other way that implies our affiliation, endorsement, or sponsorship.",
+          "transformation": "none",
+          "sha256": "4278eb78a584084a1857acbc2e89c846a0cc7434e68bbb70a63b6df0baa7b255",
+          "bytes": 1976,
+          "notes": "Extrait du kit officiel, fichier interne Anthropic media resources/Anthropic logos/Anthropic logos/1 Anthropic logo/SVG/Anthropic logo - Ivory.svg. Wordmark Anthropic officiel, colorway Ivory (#FAF9F5)."
         },
         "official-wordmark": {
           "origin": "official-site",
@@ -2844,6 +2892,7 @@
         "icon",
         "icon-mono",
         "icon-dark",
+        "official-icon-inverse",
         "official-icon-mono",
         "official-icon",
         "official-lockup-horizontal-dark",
@@ -2868,6 +2917,12 @@
           "file": "atlassian.svg",
           "url": "https://atlassian.design/resources/logo-library",
           "license": "CC0-1.0"
+        },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/97d038eb1b6c/logos/atlassian_logo.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
         },
         "official-icon-mono": {
           "origin": "official-site",
@@ -2901,6 +2956,7 @@
         }
       },
       "officialVariants": [
+        "official-icon-inverse",
         "official-icon-mono",
         "official-icon",
         "official-lockup-horizontal-dark",
@@ -2908,6 +2964,22 @@
         "official-lockup-horizontal"
       ],
       "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/97d038eb1b6c/logos/atlassian_logo.zip",
+          "fileLabel": "Atlassian/Atlassian Mark/SVG/Atlassian mark inverse RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.atlassian.com/legal/trademark",
+          "conditions": "Utiliser les logos Atlassian officiels sans modification ; ne pas combiner avec sa propre marque.",
+          "termsQuote": "All uses of Atlassian’s trademarks must abide by these Guidelines, and any other terms that may apply, as specified, in any separate agreement you may have with Atlassian, including but not limited to the Atlassian Marketplace Partner Agreement.",
+          "transformation": "none",
+          "sha256": "bd4503224b66618b57600d6adf3f03e7a1a783a52319de7bee2dd626544a004e",
+          "bytes": 1136,
+          "notes": "Extrait du kit officiel, fichier interne Atlassian/Atlassian Mark/SVG/Atlassian mark inverse RGB.svg. Logomark Atlassian inversé officiel (fond sombre)."
+        },
         "official-icon-mono": {
           "origin": "official-site",
           "page": "https://atlassian.design/foundations/logos",
@@ -13724,10 +13796,16 @@
         "icon",
         "icon-mono",
         "wordmark",
+        "official-icon-inverse",
         "official-icon-mono",
         "official-icon",
         "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
         "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical-inverse",
+        "official-lockup-vertical-mono",
         "official-lockup-vertical"
       ],
       "sources": {
@@ -13749,6 +13827,12 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/firebase.svg",
           "license": "CC0-1.0"
         },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "url": "https://firebase.google.com/brand-guidelines",
+          "license": "trademark"
+        },
         "official-icon-mono": {
           "origin": "official-site",
           "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
@@ -13767,7 +13851,37 @@
           "url": "https://firebase.google.com/brand-guidelines",
           "license": "trademark"
         },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "url": "https://firebase.google.com/brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "url": "https://firebase.google.com/brand-guidelines",
+          "license": "trademark"
+        },
         "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "url": "https://firebase.google.com/brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "url": "https://firebase.google.com/brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-inverse": {
+          "origin": "official-site",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "url": "https://firebase.google.com/brand-guidelines",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-mono": {
           "origin": "official-site",
           "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
           "url": "https://firebase.google.com/brand-guidelines",
@@ -13781,13 +13895,35 @@
         }
       },
       "officialVariants": [
+        "official-icon-inverse",
         "official-icon-mono",
         "official-icon",
         "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
         "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical-inverse",
+        "official-lockup-vertical-mono",
         "official-lockup-vertical"
       ],
       "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://firebase.google.com/brand-guidelines",
+          "pageTitle": "Firebase Brand Guidelines",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "fileLabel": "firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Logomark/SVG/Logomark_Monochrome_White.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://firebase.google.com/brand-guidelines",
+          "conditions": "Ne pas altérer la marque Firebase ni l'utiliser de façon trompeuse ; ne jamais en faire l'élément le plus proéminent.",
+          "termsQuote": "Do not alter or use the Firebase mark in a way that may be confusing or misleading, and never use Firebase branding as the most prominent element on your page.",
+          "transformation": "none",
+          "sha256": "537da37ea9113137b9ade4e70ccf61bea048d2c0077e6c04f9240bb646f7b1c6",
+          "bytes": 3217,
+          "notes": "Extrait du kit officiel, fichier interne firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Logomark/SVG/Logomark_Monochrome_White.svg. Logomark Firebase monochrome blanc officiel."
+        },
         "official-icon-mono": {
           "origin": "official-site",
           "page": "https://firebase.google.com/brand-guidelines",
@@ -13836,6 +13972,38 @@
           "bytes": 8206,
           "notes": "Lockup horizontal inversé officiel (fond sombre)."
         },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://firebase.google.com/brand-guidelines",
+          "pageTitle": "Firebase Brand Guidelines",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "fileLabel": "firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Horizontal_Lockup_White.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://firebase.google.com/brand-guidelines",
+          "conditions": "Ne pas altérer la marque Firebase ni l'utiliser de façon trompeuse ; ne jamais en faire l'élément le plus proéminent.",
+          "termsQuote": "Do not alter or use the Firebase mark in a way that may be confusing or misleading, and never use Firebase branding as the most prominent element on your page.",
+          "transformation": "none",
+          "sha256": "e65eb64c6519030e9bea45a22dc415480d9cbbc0c571f715abbb4e96bf78543a",
+          "bytes": 10018,
+          "notes": "Extrait du kit officiel, fichier interne firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Horizontal_Lockup_White.svg. Lockup horizontal Firebase monochrome blanc officiel."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://firebase.google.com/brand-guidelines",
+          "pageTitle": "Firebase Brand Guidelines",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "fileLabel": "firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Horizontal_Lockup_Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://firebase.google.com/brand-guidelines",
+          "conditions": "Ne pas altérer la marque Firebase ni l'utiliser de façon trompeuse ; ne jamais en faire l'élément le plus proéminent.",
+          "termsQuote": "Do not alter or use the Firebase mark in a way that may be confusing or misleading, and never use Firebase branding as the most prominent element on your page.",
+          "transformation": "none",
+          "sha256": "75d04a8afe4d12e1b69ef973542db413208e237e540350d1b9a482165da6f4f6",
+          "bytes": 10036,
+          "notes": "Extrait du kit officiel, fichier interne firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Horizontal_Lockup_Black.svg. Lockup horizontal Firebase monochrome noir officiel."
+        },
         "official-lockup-horizontal": {
           "origin": "official-site",
           "page": "https://firebase.google.com/brand-guidelines",
@@ -13851,6 +14019,54 @@
           "sha256": "db97d4d0a12162556871631cdf028fc5963dd4790a1e79760365a77825325aeb",
           "bytes": 8218,
           "notes": "Lockup horizontal couleur officiel, extrait de firebase-brand-assets.zip."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://firebase.google.com/brand-guidelines",
+          "pageTitle": "Firebase Brand Guidelines",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "fileLabel": "firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Primary_Vertical_Lockup_Full_Color_Inverted.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://firebase.google.com/brand-guidelines",
+          "conditions": "Ne pas altérer la marque Firebase ni l'utiliser de façon trompeuse ; ne jamais en faire l'élément le plus proéminent.",
+          "termsQuote": "Do not alter or use the Firebase mark in a way that may be confusing or misleading, and never use Firebase branding as the most prominent element on your page.",
+          "transformation": "none",
+          "sha256": "817ee9ff6a8387458f4f949eed3a35479f4f543f27030d350b31710655637d9e",
+          "bytes": 8287,
+          "notes": "Extrait du kit officiel, fichier interne firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Primary_Vertical_Lockup_Full_Color_Inverted.svg. Lockup vertical Firebase couleur inversé officiel (fond sombre)."
+        },
+        "official-lockup-vertical-inverse": {
+          "origin": "official-site",
+          "page": "https://firebase.google.com/brand-guidelines",
+          "pageTitle": "Firebase Brand Guidelines",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "fileLabel": "firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Vertical_Lockup_White.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://firebase.google.com/brand-guidelines",
+          "conditions": "Ne pas altérer la marque Firebase ni l'utiliser de façon trompeuse ; ne jamais en faire l'élément le plus proéminent.",
+          "termsQuote": "Do not alter or use the Firebase mark in a way that may be confusing or misleading, and never use Firebase branding as the most prominent element on your page.",
+          "transformation": "none",
+          "sha256": "ed9d5bf2108f511b2685f072bbe6721466537cea106ed4fc6e7bb58f24867c87",
+          "bytes": 9735,
+          "notes": "Extrait du kit officiel, fichier interne firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Vertical_Lockup_White.svg. Lockup vertical Firebase monochrome blanc officiel."
+        },
+        "official-lockup-vertical-mono": {
+          "origin": "official-site",
+          "page": "https://firebase.google.com/brand-guidelines",
+          "pageTitle": "Firebase Brand Guidelines",
+          "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+          "fileLabel": "firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Vertical_Lockup_Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://firebase.google.com/brand-guidelines",
+          "conditions": "Ne pas altérer la marque Firebase ni l'utiliser de façon trompeuse ; ne jamais en faire l'élément le plus proéminent.",
+          "termsQuote": "Do not alter or use the Firebase mark in a way that may be confusing or misleading, and never use Firebase branding as the most prominent element on your page.",
+          "transformation": "none",
+          "sha256": "c86f98de17d093bf3a0fdec88b11ca335605487d6b4ec4330a90ac1a9283f83a",
+          "bytes": 9753,
+          "notes": "Extrait du kit officiel, fichier interne firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Vertical_Lockup_Black.svg. Lockup vertical Firebase monochrome noir officiel."
         },
         "official-lockup-vertical": {
           "origin": "official-site",
@@ -39028,6 +39244,7 @@
         "icon-mono",
         "wordmark",
         "official-wordmark-dark",
+        "official-wordmark-mono",
         "official-wordmark"
       ],
       "sources": {
@@ -39055,6 +39272,12 @@
           "url": "https://stripe.com/newsroom/brand-assets",
           "license": "trademark"
         },
+        "official-wordmark-mono": {
+          "origin": "official-site",
+          "file": "https://assets.stripeassets.com/fzn2n1nzq965/7q0dJGs6fRS1LRmMpChoAF/87def4edfbb7fd5aef4ab9baf904b2db/Stripe_logo_kit.zip",
+          "url": "https://stripe.com/newsroom/brand-assets",
+          "license": "trademark"
+        },
         "official-wordmark": {
           "origin": "official-site",
           "file": "https://assets.stripeassets.com/fzn2n1nzq965/7q0dJGs6fRS1LRmMpChoAF/87def4edfbb7fd5aef4ab9baf904b2db/Stripe_logo_kit.zip",
@@ -39064,6 +39287,7 @@
       },
       "officialVariants": [
         "official-wordmark-dark",
+        "official-wordmark-mono",
         "official-wordmark"
       ],
       "officialSources": {
@@ -39082,6 +39306,22 @@
           "sha256": "c3b7d6fce2f2beb40d808a094b02b32eaa60ff8fa2f97e8bc7a7785e7a859a2b",
           "bytes": 2176,
           "notes": "Extrait de Stripe_logo_kit.zip, fichier interne asset-wordmark/Stripe wordmark - White.svg."
+        },
+        "official-wordmark-mono": {
+          "origin": "official-site",
+          "page": "https://stripe.com/newsroom/brand-assets",
+          "pageTitle": "Stripe brand assets",
+          "file": "https://assets.stripeassets.com/fzn2n1nzq965/7q0dJGs6fRS1LRmMpChoAF/87def4edfbb7fd5aef4ab9baf904b2db/Stripe_logo_kit.zip",
+          "fileLabel": "asset-wordmark/Stripe wordmark - Slate.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://stripe.com/newsroom/brand-assets",
+          "conditions": "Marques déposées, logos et éléments de marque Stripe soumis au Stripe Marks Usage Agreement ; usage pour désigner Stripe, sans modification.",
+          "termsQuote": "L'ensemble des marques déposées, logos et autres éléments de marque de Stripe sont soumis au Contrat d'utilisation des marques de Stripe.",
+          "transformation": "none",
+          "sha256": "c243d6a693df3a3678a8353d89199d0c7fdb5efc7d93983dea77166c5ba75f36",
+          "bytes": 2182,
+          "notes": "Extrait du kit officiel, fichier interne asset-wordmark/Stripe wordmark - Slate.svg. Wordmark Stripe monochrome Slate officiel."
         },
         "official-wordmark": {
           "origin": "official-site",

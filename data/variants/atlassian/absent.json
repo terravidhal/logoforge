@@ -10,6 +10,15 @@
         "official-wordmark",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://atlassian.design/foundations/logos",
+      "date": "2026-12-02",
+      "result": "Archive atlassian_logo.zip rouverte : logomark et lockups horizontaux en couleur, neutre et inversé ; aucun wordmark Atlassian seul ni lockup vertical.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [

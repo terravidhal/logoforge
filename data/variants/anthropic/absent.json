@@ -10,6 +10,15 @@
         "official-lockup-horizontal",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://www.anthropic.com/press-kit",
+      "date": "2026-12-02",
+      "result": "Archive Anthropic media resources rouverte : symboles et wordmarks en Slate et Ivory, plus les assets Claude ; aucun lockup combiné icône+nom.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [

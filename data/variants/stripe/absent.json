@@ -11,6 +11,16 @@
         "official-lockup-horizontal",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://stripe.com/newsroom/brand-assets",
+      "date": "2026-12-02",
+      "result": "Stripe_logo_kit.zip rouvert : wordmarks Blurple, Slate et White ; aucun logo icône ni lockup en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [

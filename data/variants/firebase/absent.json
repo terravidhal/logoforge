@@ -9,6 +9,14 @@
       "covers": [
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://firebase.google.com/brand-guidelines",
+      "date": "2026-12-02",
+      "result": "Kit firebase-brand-assets.zip rouvert : logomark, lockups horizontal et vertical en couleur, inversé et monochrome noir/blanc ; aucun wordmark Firebase seul.",
+      "covers": [
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [

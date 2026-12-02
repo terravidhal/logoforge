@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-inverse",
+  "brand": "Firebase",
+  "origin": "official-site",
+  "page": "https://firebase.google.com/brand-guidelines",
+  "pageTitle": "Firebase Brand Guidelines",
+  "file": "https://firebase.google.com/static/downloads/brand-guidelines/firebase-brand-assets.zip",
+  "fileLabel": "firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Vertical_Lockup_White.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://firebase.google.com/brand-guidelines",
+  "conditions": "Ne pas altérer la marque Firebase ni l'utiliser de façon trompeuse ; ne jamais en faire l'élément le plus proéminent.",
+  "termsQuote": "Do not alter or use the Firebase mark in a way that may be confusing or misleading, and never use Firebase branding as the most prominent element on your page.",
+  "transformation": "none",
+  "sha256": "ed9d5bf2108f511b2685f072bbe6721466537cea106ed4fc6e7bb58f24867c87",
+  "bytes": 9735,
+  "notes": "Extrait du kit officiel, fichier interne firebase-brand-assets/Firebase Logo & Product Icons  2/Firebase Logo/Primary Lockup/SVG/Monochrome_Vertical_Lockup_White.svg. Lockup vertical Firebase monochrome blanc officiel."
+}
