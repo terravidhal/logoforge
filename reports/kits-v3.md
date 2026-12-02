@@ -220,3 +220,25 @@ La marque Docker, exemple de départ, était déjà traitée dans les commits pr
 branche : **9 versions** officielles (icône, logo horizontal, wordmark, chacun en Ether / Zero /
 Canvas), sans lockup vertical car Docker n'en publie pas. La présente vague applique la même
 méthode aux logos 61–120.
+
+## 9. État final de la couche versions (2026-12-02)
+
+Chiffres dérivés de `data/logos.json` après `npm run logos:import`, jamais saisis à la main :
+
+| Indicateur | Valeur |
+|---|---:|
+| Logos dans le catalogue | 1 032 |
+| Logos avec au moins une version officielle | 95 |
+| Fichiers officiels (toutes marques) | 278 |
+
+| Famille canonique | Fichiers | | Suffixe de ton | Fichiers |
+|---|---:|---|---|---:|
+| icône | 119 | | dark | 55 |
+| lockup horizontal | 104 | | inverse | 26 |
+| lockup vertical | 25 | | mono | 28 |
+| wordmark | 27 | | canvas | 3 |
+| app icon | 3 | | | |
+
+Ces fichiers alimentent automatiquement les cartes de la galerie, les routes
+`/logos/<slug>/<version>`, le sitemap, l'API (`versions[]`) et le serveur MCP : rien n'est codé en
+dur par marque.
