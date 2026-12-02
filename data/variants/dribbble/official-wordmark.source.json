@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Dribbble",
+  "origin": "official-site",
+  "page": "https://dribbble.com/media-kit",
+  "pageTitle": "Dribbble Media Kit",
+  "file": "https://cdn.dribbble.com/uploads/48952/original/636122d76554288248eec64ad170fd2a.zip?1693371020",
+  "fileLabel": "Dribbble Media Kit/wordmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dribbble.com/terms",
+  "conditions": "Kit média Dribbble officiel ; ne pas modifier les fichiers.",
+  "termsQuote": "Dribbble Media Kit",
+  "transformation": "none",
+  "notes": "Wordmark Dribbble extrait du media kit officiel.",
+  "sha256": "728a3c412c39160f69872fe17255c4aeb7f31891eb327fa8355aa7119a372831",
+  "bytes": 7363
+}

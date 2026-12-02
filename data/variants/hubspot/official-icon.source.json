@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "HubSpot",
+  "origin": "official-site",
+  "page": "https://www.hubspot.com/media-kit",
+  "pageTitle": "Press Center | HubSpot",
+  "file": "https://www.hubspot.com/media-kit#logo-icon",
+  "fileLabel": "SVG inline — HubSpot sprocket",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://legal.hubspot.com/tm-usage-guidelines",
+  "conditions": "Guide d'usage des marques HubSpot ; ne pas modifier le logo.",
+  "termsQuote": "HubSpot, the sprocket design, the HubSpot logos, and other marks that we use are our trademarks",
+  "transformation": "symbol-extraction",
+  "notes": "Icône HubSpot (sprocket) extraite du SVG inline officiel du Press Center.",
+  "sha256": "b06912289dd946cfbfe63598efe503c495a17e591fa44faf2a05dad8eb6c36e3",
+  "bytes": 1003
+}

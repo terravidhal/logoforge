@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Excalidraw",
+  "origin": "official-github",
+  "page": "https://github.com/excalidraw/excalidraw/tree/master/public",
+  "pageTitle": "excalidraw/excalidraw — public",
+  "file": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/public/favicon.svg",
+  "fileLabel": "public/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel excalidraw/excalidraw ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Icône Excalidraw officielle (favicon du dépôt).",
+  "sha256": "ff042440a415c5e3f0b3c77dfbf2a367906e38cbabdd5b2270e6e01ff4f8a97f",
+  "bytes": 4937
+}

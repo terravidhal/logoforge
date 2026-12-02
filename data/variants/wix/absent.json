@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "wix",
+  "checked": [
+    {
+      "page": "https://www.wix.com/about/design-assets",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels récupérés : official-wordmark. Aucune version canonique supplémentaire publiée sur cette page.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : versions officielles trouvées pour official-wordmark ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical."
+}

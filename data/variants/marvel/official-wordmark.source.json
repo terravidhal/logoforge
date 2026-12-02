@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Marvel",
+  "origin": "official-site",
+  "page": "https://marvel-ui.marvelapp.com/design/brand",
+  "pageTitle": "Marvel UI — Brand",
+  "file": "https://storage.googleapis.com/marvel-misc/logos.zip",
+  "fileLabel": "SVG/Full Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://marvel-ui.marvelapp.com/design/brand",
+  "conditions": "Logos Marvel publiés dans le kit ZIP de la page Brand officielle ; ne pas modifier.",
+  "termsQuote": "Logo Download (PNG, JPG, AI & SVG)",
+  "transformation": "none",
+  "notes": "Wordmark Marvel extrait du ZIP officiel logos.zip (SVG/Full Logo.svg).",
+  "sha256": "c35d6dd7216bea2c5c94dc1ff05ce748a88cd05338c759a9ed192418d9c892ed",
+  "bytes": 2673
+}

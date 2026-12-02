@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Google Search Console",
+  "origin": "official-site",
+  "page": "https://search.google.com/search-console/about",
+  "pageTitle": "Google Search Console",
+  "file": "https://gstatic.com/search-console/scfe/logo_search_console.svg",
+  "fileLabel": "logo_search_console.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Logo horizontal Google Search Console officiel ; ne pas modifier.",
+  "termsQuote": "Google Search Console",
+  "transformation": "none",
+  "notes": "Lockup horizontal officiel servi par gstatic.com.",
+  "sha256": "bc52c531b6979c37593b308e2ded028e0a93b02b796b561031e7883e564f1486",
+  "bytes": 8827
+}

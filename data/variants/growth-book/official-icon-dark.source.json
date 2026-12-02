@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "GrowthBook",
+  "origin": "official-github",
+  "page": "https://github.com/growthbook/growthbook/tree/main/docs/static/img",
+  "pageTitle": "growthbook/growthbook — docs/static/img",
+  "file": "https://raw.githubusercontent.com/growthbook/growthbook/main/docs/static/img/growthbook-logomark-white.svg",
+  "fileLabel": "docs/static/img/growthbook-logomark-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/growthbook/growthbook/blob/main/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel growthbook/growthbook ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Logomark GrowthBook blanc officiel.",
+  "sha256": "e6f53849c7dc1989fbebc5f7b687d9a8c3a3092f0808e34e5189df2674fa923c",
+  "bytes": 1022
+}

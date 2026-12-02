@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Mixpanel",
+  "origin": "official-github",
+  "page": "https://github.com/mixpanel/docs/tree/main/images",
+  "pageTitle": "mixpanel/docs — images",
+  "file": "https://raw.githubusercontent.com/mixpanel/docs/main/images/mixpanel-logo-mark-white.svg",
+  "fileLabel": "images/mixpanel-logo-mark-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mixpanel.com/legal/terms-of-service/",
+  "conditions": "Logo publié dans le dépôt officiel mixpanel/docs ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Our logo comes in two forms: the full wordmark and the logomark.",
+  "transformation": "none",
+  "notes": "Logomark Mixpanel blanc officiel.",
+  "sha256": "50599165b9025884989d13f151265fc37ae9455d092d87895e110e6ae98091fe",
+  "bytes": 1329
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Payload CMS",
+  "origin": "official-github",
+  "page": "https://github.com/payloadcms/payload/tree/main/packages/ui/src/assets",
+  "pageTitle": "payloadcms/payload — packages/ui/src/assets",
+  "file": "https://raw.githubusercontent.com/payloadcms/payload/main/packages/ui/src/assets/payload-logo-light.svg",
+  "fileLabel": "packages/ui/src/assets/payload-logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/payloadcms/payload/blob/main/LICENSE.md",
+  "conditions": "Logo publié dans le dépôt officiel payloadcms/payload ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Lockup horizontal Payload officiel (entrée Payload CMS).",
+  "sha256": "c240aa33bf4ebfcbe3d03ca727298da61a28df82f6a14b0677d3a872706c98ff",
+  "bytes": 2918
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Analytics",
+  "origin": "official-site",
+  "page": "https://developers.google.com/analytics/terms/branding-policy",
+  "pageTitle": "Google Analytics Developer Branding Guidelines & Policies",
+  "file": "https://www.gstatic.com/analytics-suite/header/suite/v2/ic_analytics.svg",
+  "fileLabel": "ic_analytics.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Icône Google Analytics officielle ; ne pas modifier ; usage conforme à la politique de branding Google Analytics.",
+  "termsQuote": "This page shows the icons and logos that you are allowed to use for adding Google Analytics-logoed branding to your application, device, or marketing materials",
+  "transformation": "none",
+  "notes": "Icône Google Analytics officielle servie par gstatic.com.",
+  "sha256": "aa7d39ae684b9dc29b319257ad078f97fd90350aa6ace71fc9cfb66eb316c045",
+  "bytes": 658
+}

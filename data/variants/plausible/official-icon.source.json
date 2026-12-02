@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Plausible Analytics",
+  "origin": "official-github",
+  "page": "https://github.com/plausible/analytics/tree/master/priv/static/images/ce",
+  "pageTitle": "plausible/analytics — priv/static/images/ce",
+  "file": "https://raw.githubusercontent.com/plausible/analytics/master/priv/static/images/ce/favicon.svg",
+  "fileLabel": "priv/static/images/ce/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/plausible/analytics/blob/master/LICENSE.md",
+  "conditions": "Logo publié dans le dépôt officiel plausible/analytics ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU Affero General Public License v3.0",
+  "transformation": "none",
+  "notes": "Icône Plausible officielle (favicon du dépôt).",
+  "sha256": "58d3aed754bc0c534e86d82e6948362b4d414591f597b0ddfff14fe563af66b3",
+  "bytes": 1784
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "WooCommerce",
+  "origin": "official-github",
+  "page": "https://github.com/woocommerce/woocommerce/tree/trunk/plugins/woocommerce/.wordpress-org",
+  "pageTitle": "woocommerce/woocommerce — plugins/woocommerce/.wordpress-org",
+  "file": "https://raw.githubusercontent.com/woocommerce/woocommerce/trunk/plugins/woocommerce/.wordpress-org/icon.svg",
+  "fileLabel": "plugins/woocommerce/.wordpress-org/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/woocommerce/woocommerce/blob/trunk/LICENSE.md",
+  "conditions": "Logo publié dans le dépôt officiel woocommerce/woocommerce ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU General Public License v3.0 or later",
+  "transformation": "none",
+  "notes": "Icône WooCommerce officielle du dépôt.",
+  "sha256": "9ff684f37e2b9d9aa36ac51dfdda47fe80203f5544597ab4f38662338fc05bf5",
+  "bytes": 1769
+}

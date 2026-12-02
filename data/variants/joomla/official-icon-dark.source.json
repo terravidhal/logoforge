@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Joomla",
+  "origin": "official-github",
+  "page": "https://github.com/joomla/joomla-cms/tree/6.2-dev/media_source/installation/template/images",
+  "pageTitle": "joomla/joomla-cms — media_source/installation/template/images",
+  "file": "https://raw.githubusercontent.com/joomla/joomla-cms/6.2-dev/media_source/installation/template/images/Joomla-brandmark-monochrome-white-RGB.svg",
+  "fileLabel": "media_source/installation/template/images/Joomla-brandmark-monochrome-white-RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/joomla/joomla-cms/blob/6.2-dev/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel joomla/joomla-cms ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU General Public License v2.0 or later",
+  "transformation": "none",
+  "notes": "Brandmark Joomla blanc officiel.",
+  "sha256": "d75566db53039e95cc047af0d15c65dffa70e3371393469f3041f6985cef7e7e",
+  "bytes": 1376
+}

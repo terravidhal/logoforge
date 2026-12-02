@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ghost",
+  "checked": [
+    {
+      "page": "https://ghost.org/",
+      "date": "2026-12-02",
+      "result": "Le logo Ghost est servi comme background-image WebP dans un SVG ; aucun SVG vectoriel du logo.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://ghost.org/brand",
+      "date": "2026-12-02",
+      "result": "Page absente (404).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark."
+}

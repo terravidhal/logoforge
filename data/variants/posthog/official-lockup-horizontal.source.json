@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "PostHog",
+  "origin": "official-github",
+  "page": "https://github.com/PostHog/posthog/tree/master/frontend/public",
+  "pageTitle": "PostHog/posthog — frontend/public",
+  "file": "https://raw.githubusercontent.com/PostHog/posthog/master/frontend/public/posthog-logo.svg",
+  "fileLabel": "frontend/public/posthog-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/PostHog/posthog/blob/master/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel PostHog/posthog ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Lockup horizontal PostHog officiel.",
+  "sha256": "ab43b8e8f999da4c57937fd1a3879035a9ecdad79631cc4082eb0d3a7ef1d30b",
+  "bytes": 5855
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Wix",
+  "origin": "official-site",
+  "page": "https://www.wix.com/about/design-assets",
+  "pageTitle": "Design Assets | Wix.com",
+  "file": "https://www.wix.com/about/design-assets#logo",
+  "fileLabel": "SVG inline — WIX wordmark",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.wix.com/about/terms-of-use",
+  "conditions": "Assets de marque Wix publiés sur la page Design Assets ; ne pas modifier.",
+  "termsQuote": "Design Assets",
+  "transformation": "symbol-extraction",
+  "notes": "Wordmark WIX extrait du SVG inline officiel de la page Design Assets.",
+  "sha256": "c56f10e141865001cc6c5354af7a756e23634569df7fee63e645df176ac54895",
+  "bytes": 984
+}

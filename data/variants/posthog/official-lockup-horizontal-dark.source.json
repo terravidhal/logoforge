@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "PostHog",
+  "origin": "official-github",
+  "page": "https://github.com/PostHog/posthog/tree/master/.github",
+  "pageTitle": "PostHog/posthog — .github",
+  "file": "https://raw.githubusercontent.com/PostHog/posthog/master/.github/posthog-logo-dark.svg",
+  "fileLabel": ".github/posthog-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/PostHog/posthog/blob/master/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel PostHog/posthog ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Lockup horizontal PostHog pour fonds sombres.",
+  "sha256": "a747348ff09fada64bfdf91229ff5b68df8e5d6b29a1ba35b2e0dccb14c90556",
+  "bytes": 3287
+}

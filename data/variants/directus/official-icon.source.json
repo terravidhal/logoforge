@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Directus",
+  "origin": "official-github",
+  "page": "https://github.com/directus/directus/tree/main/app/src/assets",
+  "pageTitle": "directus/directus — app/src/assets",
+  "file": "https://raw.githubusercontent.com/directus/directus/main/app/src/assets/logo.svg",
+  "fileLabel": "app/src/assets/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/directus/directus/blob/main/license",
+  "conditions": "Logo publié dans le dépôt officiel directus/directus ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Business Source License 1.1",
+  "transformation": "none",
+  "notes": "Icône Directus officielle.",
+  "sha256": "eba1b3556412b295850f85a42e46adf4b34a28666e36e1376972d9c67edc4762",
+  "bytes": 1258
+}

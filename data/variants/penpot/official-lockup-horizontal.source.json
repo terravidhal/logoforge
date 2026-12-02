@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Penpot",
+  "origin": "official-github",
+  "page": "https://github.com/penpot/penpot/tree/develop/frontend/resources/images/assets",
+  "pageTitle": "penpot/penpot — frontend/resources/images/assets",
+  "file": "https://raw.githubusercontent.com/penpot/penpot/develop/frontend/resources/images/assets/penpot-logo.svg",
+  "fileLabel": "frontend/resources/images/assets/penpot-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/penpot/penpot/blob/develop/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel penpot/penpot ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Mozilla Public License Version 2.0",
+  "transformation": "none",
+  "notes": "Lockup horizontal Penpot officiel.",
+  "sha256": "a07620b7e4dc1e3786a4df3b893d3c65122ffa1cfd3aa8292ecc12f58ee6425d",
+  "bytes": 6551
+}

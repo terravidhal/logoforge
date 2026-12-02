@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Builder",
+  "origin": "official-site",
+  "page": "https://www.builder.io/brand/design-system.md",
+  "pageTitle": "Builder brand assets — design system",
+  "file": "https://www.builder.io/brand/design-system.md#appendix-b-logo-svgs",
+  "fileLabel": "Appendix B — Logo (116×130)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.builder.io/legal/terms",
+  "conditions": "Builder trademarks and logos may not be modified or used for any purpose other than representing Builder.io.",
+  "termsQuote": "Builder trademarks and logos may not be modified or used for any purpose other than representing Builder.io.",
+  "transformation": "symbol-extraction",
+  "notes": "Icône Builder blanche extraite du SVG inline officiel (Appendix B).",
+  "sha256": "22f6b2b75206d9aa8cc0713256e63d84d06768cca27e2bb9cce954b2e0875eb2",
+  "bytes": 850
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Squarespace",
+  "origin": "official-site",
+  "page": "https://www.squarespace.com/",
+  "pageTitle": "Squarespace — official site",
+  "file": "https://www.squarespace.com/#logo-mark",
+  "fileLabel": "SVG inline — Squarespace mark white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.squarespace.com/terms-of-service",
+  "conditions": "Logo Squarespace officiel ; suivre les Brand Guidelines et ne pas modifier.",
+  "termsQuote": "Squarespace encourages and supports other products and services that use and supplement our services.",
+  "transformation": "symbol-extraction",
+  "notes": "Marque Squarespace blanche extraite du SVG inline officiel.",
+  "sha256": "ded0e21060190d8ee3f36e5d50335708af512ed6cee7629651dbb792c5ca76a4",
+  "bytes": 1595
+}

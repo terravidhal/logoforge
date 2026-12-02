@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Matomo",
+  "origin": "official-github",
+  "page": "https://github.com/matomo-org/matomo/tree/6.x-dev/plugins/Morpheus/images",
+  "pageTitle": "matomo-org/matomo — plugins/Morpheus/images",
+  "file": "https://raw.githubusercontent.com/matomo-org/matomo/6.x-dev/plugins/Morpheus/images/logo.svg",
+  "fileLabel": "plugins/Morpheus/images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/matomo-org/matomo/blob/6.x-dev/LEGALNOTICE",
+  "conditions": "Logo publié dans le dépôt officiel matomo-org/matomo ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU General Public License v3.0",
+  "transformation": "none",
+  "notes": "Lockup horizontal Matomo officiel.",
+  "sha256": "7bb08158bc274e4b2dbcc43224f6ec93878b9a17721b24573f51ba720bdbae19",
+  "bytes": 5337
+}

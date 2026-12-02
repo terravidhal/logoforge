@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Strapi",
+  "origin": "official-github",
+  "page": "https://github.com/strapi/strapi/tree/develop/docs/static/img",
+  "pageTitle": "strapi/strapi — docs/static/img",
+  "file": "https://raw.githubusercontent.com/strapi/strapi/develop/docs/static/img/logo.svg",
+  "fileLabel": "docs/static/img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/strapi/strapi/blob/develop/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel strapi/strapi ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU Affero General Public License",
+  "transformation": "none",
+  "notes": "Lockup horizontal Strapi officiel.",
+  "sha256": "7f5e80ac27b06fc0bc6ebbb6e4c0cd3cc8eb3543455305dc95ddbae744dff6af",
+  "bytes": 6643
+}

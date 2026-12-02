@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "hotjar",
+  "checked": [
+    {
+      "page": "https://www.hotjar.com/brand",
+      "date": "2026-12-02",
+      "result": "Redirection vers contentsquare.com/hotjar ; aucun SVG Hotjar téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.hotjar.com/press",
+      "date": "2026-12-02",
+      "result": "Redirection vers contentsquare.com/press ; aucun SVG Hotjar téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark."
+}

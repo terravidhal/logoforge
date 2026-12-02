@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Storyblok",
+  "origin": "official-site",
+  "page": "https://www.storyblok.com/press",
+  "pageTitle": "Press | Storyblok",
+  "file": "https://www.storyblok.com/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.storyblok.com/legal",
+  "conditions": "Icône Storyblok officielle ; ne pas modifier.",
+  "termsQuote": "Press | Storyblok",
+  "transformation": "none",
+  "notes": "Icône Storyblok officielle (favicon du site).",
+  "sha256": "6bb5d43811d8555d6e466e15ccee16f3accadbc150324eb6e9caaddd95ff4ccf",
+  "bytes": 2352
+}

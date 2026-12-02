@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Builder",
+  "origin": "official-site",
+  "page": "https://www.builder.io/brand/design-system.md",
+  "pageTitle": "Builder brand assets — design system",
+  "file": "https://www.builder.io/brand/design-system.md#appendix-b-wordmark",
+  "fileLabel": "Appendix B — Wordmark (118×24)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.builder.io/legal/terms",
+  "conditions": "Builder trademarks and logos may not be modified or used for any purpose other than representing Builder.io.",
+  "termsQuote": "Builder trademarks and logos may not be modified or used for any purpose other than representing Builder.io.",
+  "transformation": "symbol-extraction",
+  "notes": "Wordmark Builder blanc extrait du SVG inline officiel (Appendix B).",
+  "sha256": "a5635dc14070ec221a575264ff43ad60aacb4f4ba2001ff9503f308f52a53e61",
+  "bytes": 3882
+}

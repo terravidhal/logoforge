@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Dribbble",
+  "origin": "official-site",
+  "page": "https://dribbble.com/media-kit",
+  "pageTitle": "Dribbble Media Kit",
+  "file": "https://cdn.dribbble.com/uploads/48952/original/636122d76554288248eec64ad170fd2a.zip?1693371020",
+  "fileLabel": "Dribbble Media Kit/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dribbble.com/terms",
+  "conditions": "Kit média Dribbble officiel ; ne pas modifier les fichiers.",
+  "termsQuote": "Dribbble Media Kit",
+  "transformation": "none",
+  "notes": "Icône Dribbble extraite du media kit officiel.",
+  "sha256": "c64f0efd2d9ddd118a0b07b6745645253a1488194eec276f1bc238b69c60a1c9",
+  "bytes": 4500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Search Console",
+  "origin": "official-site",
+  "page": "https://marketingplatform.google.com/about/analytics/",
+  "pageTitle": "Google Marketing Platform — Analytics",
+  "file": "https://marketingplatform.google.com/about/analytics/#logo-search-console-inner",
+  "fileLabel": "logo-search-console icon (inner SVG)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Icône officielle Google Search Console publiée par Google Marketing Platform ; ne pas modifier.",
+  "termsQuote": "logo-search-console icon",
+  "transformation": "symbol-extraction",
+  "notes": "SVG inline officiel de Google Marketing Platform.",
+  "sha256": "39ba60cd3f3efdb3df71daed9c97bdd8553d4a9433e028d385d8228baa2b2877",
+  "bytes": 3185
+}

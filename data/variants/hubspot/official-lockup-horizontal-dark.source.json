@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "HubSpot",
+  "origin": "official-site",
+  "page": "https://www.hubspot.com/media-kit",
+  "pageTitle": "Press Center | HubSpot",
+  "file": "https://www.hubspot.com/media-kit#logo-full-light",
+  "fileLabel": "SVG inline — HubSpot lockup light",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://legal.hubspot.com/tm-usage-guidelines",
+  "conditions": "Guide d'usage des marques HubSpot ; ne pas modifier le logo.",
+  "termsQuote": "HubSpot, the sprocket design, the HubSpot logos, and other marks that we use are our trademarks",
+  "transformation": "symbol-extraction",
+  "notes": "Lockup HubSpot clair extrait du SVG inline officiel.",
+  "sha256": "390b83568008211fc6ba705603f9ed3facc9c8a0f77915cbd82b233399c3c427",
+  "bytes": 2883
+}

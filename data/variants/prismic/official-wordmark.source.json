@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Prismic",
+  "origin": "official-site",
+  "page": "https://prismic.io/",
+  "pageTitle": "Prismic — official site",
+  "file": "https://prismic.io/#logo",
+  "fileLabel": "SVG inline — Prismic wordmark",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://prismic.io/legal",
+  "conditions": "Wordmark Prismic publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "Prismic — official site",
+  "transformation": "symbol-extraction",
+  "notes": "Wordmark Prismic extrait du SVG inline officiel.",
+  "sha256": "8f47748901c72da755dab6eb795d10139cbf88bffbc622ce1dfb6c0a5ef8dafd",
+  "bytes": 7126
+}

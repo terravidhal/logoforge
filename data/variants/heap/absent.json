@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "heap",
+  "checked": [
+    {
+      "page": "https://www.heap.io/press",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels récupérés : official-icon, official-icon-dark, official-lockup-horizontal, official-lockup-horizontal-dark, official-lockup-vertical, official-lockup-vertical-dark. Aucune version canonique supplémentaire publiée sur cette page.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : versions officielles trouvées pour official-icon, official-icon-dark, official-lockup-horizontal, official-lockup-horizontal-dark, official-lockup-vertical, official-lockup-vertical-dark ; variantes canoniques absentes : official-wordmark."
+}

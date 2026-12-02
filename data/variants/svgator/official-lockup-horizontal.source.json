@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Svgator",
+  "origin": "official-site",
+  "page": "https://www.svgator.com/",
+  "pageTitle": "SVGator — official site",
+  "file": "https://cdn.svgator.com/assets/logo.svg",
+  "fileLabel": "assets/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.svgator.com/terms-of-use",
+  "conditions": "Logo SVGator publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "SVGator — official site",
+  "transformation": "none",
+  "notes": "Lockup horizontal SVGator officiel.",
+  "sha256": "ac2e5c29f26a6e6c67adff73fe4816e8d74ab9e24fbf8bfa4e2e5397c40adedd",
+  "bytes": 9805
+}

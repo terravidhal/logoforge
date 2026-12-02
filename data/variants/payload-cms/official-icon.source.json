@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Payload CMS",
+  "origin": "official-github",
+  "page": "https://github.com/payloadcms/payload/tree/main/packages/ui/src/assets",
+  "pageTitle": "payloadcms/payload — packages/ui/src/assets",
+  "file": "https://raw.githubusercontent.com/payloadcms/payload/main/packages/ui/src/assets/payload-favicon.svg",
+  "fileLabel": "packages/ui/src/assets/payload-favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/payloadcms/payload/blob/main/LICENSE.md",
+  "conditions": "Logo publié dans le dépôt officiel payloadcms/payload ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Icône Payload officielle (entrée Payload CMS).",
+  "sha256": "a4544781adc6df7e7fa8d659a3e05d24b0e2a3f25cac53ee1e3a9f23e91e0f67",
+  "bytes": 906
+}

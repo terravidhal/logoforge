@@ -1,0 +1,31 @@
+/**
+ * Microsoft Power BI logo — Icon (official file, kept as published).
+ * Logoforge (https://logoforge.terravidhal.me/logos/microsoft-power-bi) · Artwork: official-github (other).
+ * Microsoft Power BI is a trademark of its respective owner.
+ */
+import type { SVGProps } from "react";
+
+const MicrosoftPowerBiIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 1200 1600" {...props}><mask id="microsoft-power-bi-official-icon-a-official-icon" width={1200} height={1600} x={200} y={0} mask-type="alpha" maskUnits="userSpaceOnUse"><path fill="#fff" d="M1333.25 0c36.86 0 66.75 29.885 66.75 66.75v1466.5c0 36.86-29.89 66.75-66.75 66.75H266.667c-36.819 0-66.667-29.85-66.667-66.67V866.667C200 829.848 229.848 800 266.667 800H525V466.667C525 429.848 554.848 400 591.667 400H850V66.75C850 29.885 879.885 0 916.75 0Z" /></mask><g mask="url(#microsoft-power-bi-official-icon-a-official-icon)" transform="translate(-200)"><path fill="url(#microsoft-power-bi-official-icon-b-official-icon)" d="M1400 66.75v1466.5c0 36.86-29.89 66.75-66.75 66.75h-416.5c-36.865 0-66.75-29.89-66.75-66.75V66.75C850 29.885 879.885 0 916.75 0h416.5c36.87 0 66.75 29.885 66.75 66.75" style={{
+      fill: "url(#microsoft-power-bi-official-icon-b-official-icon)"
+    }} /><g filter="url(#microsoft-power-bi-official-icon-c-official-icon)"><path fill="url(#microsoft-power-bi-official-icon-d-official-icon)" d="M1075 466.667V1600H525V466.667C525 429.848 554.848 400 591.667 400h416.663c36.82 0 66.67 29.848 66.67 66.667" style={{
+        fill: "url(#microsoft-power-bi-official-icon-d-official-icon)"
+      }} /></g><path fill="url(#microsoft-power-bi-official-icon-e-official-icon)" d="M200 866.667v666.663c0 36.82 29.848 66.67 66.667 66.67H750V866.667C750 829.848 720.152 800 683.333 800H266.667C229.848 800 200 829.848 200 866.667" style={{
+      fill: "url(#microsoft-power-bi-official-icon-e-official-icon)"
+    }} /></g><defs><linearGradient id="microsoft-power-bi-official-icon-b-official-icon" x1={758.333} x2={1447.82} y1={0} y2={1507.15} gradientUnits="userSpaceOnUse"><stop stopColor="#e6ad10" /><stop offset={1} stopColor="#c87e0e" /></linearGradient><linearGradient id="microsoft-power-bi-official-icon-d-official-icon" x1={524.955} x2={1105.79} y1={400} y2={1561.67} gradientUnits="userSpaceOnUse"><stop stopColor="#f6d751" /><stop offset={1} stopColor="#e6ad10" /></linearGradient><linearGradient id="microsoft-power-bi-official-icon-e-official-icon" x1={199.955} x2={519.784} y1={800} y2={1581.68} gradientUnits="userSpaceOnUse"><stop stopColor="#f9e589" /><stop offset={1} stopColor="#f6d751" /></linearGradient><filter id="microsoft-power-bi-official-icon-c-official-icon" width={560.667} height={1210.67} x={519.667} y={396} colorInterpolationFilters="sRGB" filterUnits="userSpaceOnUse"><feFlood floodOpacity={0} result="BackgroundImageFix" /><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" /><feOffset dy={0.253} /><feGaussianBlur stdDeviation={0.253} /><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0" /><feBlend in2="BackgroundImageFix" result="effect1_dropShadow" /><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" /><feOffset dy={1.333} /><feGaussianBlur stdDeviation={2.667} /><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.18 0" /><feBlend in2="effect1_dropShadow" result="effect2_dropShadow" /><feBlend in="SourceGraphic" in2="effect2_dropShadow" result="shape" /></filter></defs></svg>;
+
+export function MicrosoftPowerBiIconLogo({
+  title = "Microsoft Power BI",
+  className,
+  ...props
+}: Omit<SVGProps<SVGSVGElement>, "title"> & { title?: string }) {
+  return (
+    <MicrosoftPowerBiIconLogoArt
+      height="1em"
+      {...(title ? { role: "img", "aria-label": title } : { "aria-hidden": true })}
+      {...props}
+      className={className}
+    />
+  );
+}
+
+export default MicrosoftPowerBiIconLogo;

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "builder-io",
+  "checked": [
+    {
+      "page": "https://www.builder.io/brand/design-system.md",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels récupérés : official-icon-dark, official-lockup-horizontal-dark. Aucune version canonique supplémentaire publiée sur cette page.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : versions officielles trouvées pour official-icon-dark, official-lockup-horizontal-dark ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark."
+}

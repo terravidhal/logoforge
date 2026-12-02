@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "tldraw",
+  "origin": "official-github",
+  "page": "https://github.com/tldraw/tldraw/tree/main/apps/docs/public",
+  "pageTitle": "tldraw/tldraw — apps/docs/public",
+  "file": "https://raw.githubusercontent.com/tldraw/tldraw/main/apps/docs/public/favicon.svg",
+  "fileLabel": "apps/docs/public/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://tldraw.dev/terms",
+  "conditions": "Logo publié dans le dépôt officiel tldraw/tldraw ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "tldraw",
+  "transformation": "none",
+  "notes": "Icône tldraw officielle (favicon du site, dépôt tldraw/tldraw).",
+  "sha256": "b0ffc0c90f43f822bbc91308019c919e693ebbfde030f6a995d06fd3d0173ea1",
+  "bytes": 1360
+}

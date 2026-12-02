@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "looker",
+  "checked": [
+    {
+      "page": "https://looker.com/",
+      "date": "2026-12-02",
+      "result": "looker.com redirige vers cloud.google.com/looker-bi ; aucune page brand Looker.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://looker.com/brand",
+      "date": "2026-12-02",
+      "result": "Redirection vers Google Cloud ; aucun SVG Looker publié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "KeystoneJS",
+  "origin": "official-site",
+  "page": "https://keystonejs.com/branding/",
+  "pageTitle": "KeystoneJS Brand",
+  "file": "https://keystonejs.s3.amazonaws.com/framework-assets/211123-KeystoneJS-logos.zip",
+  "fileLabel": "211123-KeystoneJS-logos/SVG/SVG.monogram.blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://keystonejs.com/branding/",
+  "conditions": "Kit de marque KeystoneJS officiel ; ne pas modifier.",
+  "termsQuote": "KeystoneJS Brand",
+  "transformation": "none",
+  "notes": "Monogramme KeystoneJS extrait du ZIP officiel.",
+  "sha256": "f4ba9f7ac42f807767717b12bc09f27d9eea8059e6e42574176046169b2bab41",
+  "bytes": 486
+}

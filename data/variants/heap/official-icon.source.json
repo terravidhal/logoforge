@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Heap",
+  "origin": "official-site",
+  "page": "https://www.heap.io/press",
+  "pageTitle": "Heap Press Center",
+  "file": "https://downloads.ctfassets.net/jicu8fwm4fvs/3vSrGRTZfMq2bpMRPsJp8u/6e067dcafc250950a6745281ee5f06d9/Heap_Press_Kit.zip",
+  "fileLabel": "Heap Press Kit/Digital/SVG/Heap_Logomark-Color_RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.heap.io/terms",
+  "conditions": "Press kit Heap officiel ; ne pas modifier les fichiers.",
+  "termsQuote": "Heap Press Kit",
+  "transformation": "none",
+  "notes": "Logomark Heap extrait du press kit officiel.",
+  "sha256": "09263ef286603057a283b04dcefc17429d8b7a1b0bc0c9c7cffa8c7fe12ee4a5",
+  "bytes": 404
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Plausible Analytics",
+  "origin": "official-github",
+  "page": "https://github.com/plausible/analytics/tree/master/priv/static/images/ce",
+  "pageTitle": "plausible/analytics — priv/static/images/ce",
+  "file": "https://raw.githubusercontent.com/plausible/analytics/master/priv/static/images/ce/logo_dark.svg",
+  "fileLabel": "priv/static/images/ce/logo_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/plausible/analytics/blob/master/LICENSE.md",
+  "conditions": "Logo publié dans le dépôt officiel plausible/analytics ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU Affero General Public License v3.0",
+  "transformation": "none",
+  "notes": "Lockup horizontal Plausible pour fonds sombres.",
+  "sha256": "15a55c87f058bc6a4368aad842e196965171591e1c0e5c96d7d77c86eb4ec7df",
+  "bytes": 23904
+}

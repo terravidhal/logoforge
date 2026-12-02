@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "contentful",
+  "checked": [
+    {
+      "page": "https://www.contentful.com/brand",
+      "date": "2026-12-02",
+      "result": "Page officielle renvoie 403 aux requêtes automatisées ; aucun SVG obtenu.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.contentful.com/",
+      "date": "2026-12-02",
+      "result": "Page officielle renvoie 403 aux requêtes automatisées ; aucun SVG obtenu.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark."
+}

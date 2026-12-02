@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "drupal",
+  "checked": [
+    {
+      "page": "https://www.drupal.org/brand",
+      "date": "2026-12-02",
+      "result": "Page protégée par un challenge Cloudflare ; aucun SVG obtenu.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://raw.githubusercontent.com/drupal/drupal/11.x/core/misc/druplicon.svg",
+      "date": "2026-12-02",
+      "result": "Chemin SVG testé dans le dépôt officiel : 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark."
+}

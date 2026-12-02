@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "LottieFiles",
+  "origin": "official-site",
+  "page": "https://lottiefiles.com/brand-assets",
+  "pageTitle": "Official LottieFiles Brand Assets: Logos, Colors, & Guidelines",
+  "file": "https://lottiefiles.com/icons/favicon.svg",
+  "fileLabel": "icons/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lottiefiles.com/terms-of-service",
+  "conditions": "Assets LottieFiles officiels ; ne pas modifier les logos.",
+  "termsQuote": "Explore the official LottieFiles brand assets page for downloadable logos, precise color codes, and detailed usage",
+  "transformation": "none",
+  "notes": "Icône LottieFiles officielle (favicon du site).",
+  "sha256": "c3c0ec8ee8b286206454af1a1e1fcfdd722de15860615e6bc08a0aad567840dc",
+  "bytes": 1187
+}

@@ -1622,3 +1622,79 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 | `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
 
 Les 92 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n'a été modifié.
+
+
+## Lot 14 — #742–798 (Adobe Lightroom à BigCommerce)
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP officiels ouverts ; SVG inline officiels extraits sans redessin ; aucun site tiers, aucune vectorisation, aucune recomposition.
+
+### Bilan
+
+- **57 logos** traités.
+- **39 marques** ont reçu au moins un fichier officiel ; **18 marques** restent sans aucune version et sont documentées dans `absent.json`.
+- **84 fichiers SVG** ajoutés dans `data/variants/` pour ce lot.
+- Les variantes de ton (`-dark`, `-mono`, `-inverse`) sont des extras et ne comptent pas comme canoniques manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **lockup-horizontal**, **lockup-vertical**, **wordmark**. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 742 | `adobe-lightroom` | Adobe Lightroom | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.adobe.com/creativecloud/photography.html |
+| 743 | `invision` | Invision | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 744 | `zeplin` | Zeplin | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 745 | `marvel` | Marvel | 1 | wordmark | icon, lockup-horizontal, lockup-vertical | marvel-ui.marvelapp.com/design/brand |
+| 746 | `zeroheight` | zeroheight | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 747 | `penpot` | Penpot | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/penpot/penpot |
+| 748 | `excalidraw` | Excalidraw | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/excalidraw/excalidraw |
+| 749 | `tldraw` | tldraw | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/tldraw/tldraw |
+| 750 | `lottie` | LottieFiles | 3 | icon, lockup-horizontal, wordmark-dark | lockup-vertical, wordmark | lottiefiles.com/brand-assets |
+| 751 | `svgator` | Svgator | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.svgator.com/ |
+| 752 | `photopea` | Photopea | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 753 | `dribbble` | Dribbble | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | dribbble.com/media-kit |
+| 754 | `behance` | Behance | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.adobe.com/legal/permissions/icons-web-logos.html |
+| 755 | `unsplash` | Unsplash | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 756 | `google-analytics` | Google Analytics | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | developers.google.com/analytics/terms/branding-policy |
+| 757 | `google-search-console` | Google Search Console | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | marketingplatform.google.com/about/analytics/ + search.google.com/search-console/about |
+| 758 | `google-tag-manager` | Google Tag Manager | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | marketingplatform.google.com/about/tag-manager/ |
+| 759 | `mixpanel` | Mixpanel | 4 | icon-dark, icon, wordmark-dark, wordmark | lockup-horizontal, lockup-vertical | github.com/mixpanel/docs |
+| 760 | `amplitude` | Amplitude | 2 | lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | brand.amplitude.com/ |
+| 761 | `segment` | Segment | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 762 | `hotjar` | Hotjar | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 763 | `heap` | Heap | 6 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal, lockup-vertical-dark, lockup-vertical | wordmark | www.heap.io/press |
+| 764 | `posthog` | PostHog | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/PostHog/posthog |
+| 765 | `plausible` | Plausible Analytics | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/plausible/analytics |
+| 766 | `matomo` | Matomo | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/matomo-org/matomo |
+| 767 | `metabase` | Metabase | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/metabase/metabase |
+| 768 | `looker` | Looker | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 769 | `tableau` | Tableau | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 770 | `microsoft-power-bi` | Microsoft Power BI | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/microsoft/PowerBI-Icons |
+| 771 | `apache-superset` | Superset | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/apache/superset |
+| 772 | `hubspot` | HubSpot | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | www.hubspot.com/media-kit |
+| 773 | `semrush` | Semrush | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 774 | `optimizely` | Optimizely | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 775 | `vwo` | VWO | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 776 | `launchdarkly` | LaunchDarkly | 2 | wordmark-dark, wordmark | icon, lockup-horizontal, lockup-vertical | launchdarkly.com/ |
+| 777 | `fathom` | Fathom | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 778 | `growth-book` | GrowthBook | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/growthbook/growthbook |
+| 779 | `wix` | Wix | 1 | wordmark | icon, lockup-horizontal, lockup-vertical | www.wix.com/about/design-assets |
+| 780 | `squarespace` | Squarespace | 2 | icon-dark, wordmark-dark | icon, lockup-horizontal, lockup-vertical, wordmark | www.squarespace.com/ |
+| 781 | `drupal` | Drupal | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 782 | `joomla` | Joomla | 3 | icon-dark, lockup-horizontal-dark, lockup-horizontal | icon, lockup-vertical, wordmark | github.com/joomla/joomla-cms |
+| 783 | `ghost` | Ghost | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 784 | `strapi` | Strapi | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/strapi/strapi |
+| 785 | `contentful` | Contentful | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 786 | `sanity` | Sanity | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/sanity-io/sanity |
+| 787 | `directus` | Directus | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/directus/directus |
+| 788 | `payload` | Payload | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/payloadcms/payload |
+| 789 | `payload-cms` | Payload CMS | 3 | icon, lockup-horizontal-dark, lockup-horizontal | lockup-vertical, wordmark | github.com/payloadcms/payload |
+| 790 | `prismic` | Prismic | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | prismic.io/ |
+| 791 | `storyblok` | Storyblok | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | www.storyblok.com/press |
+| 792 | `datocms` | DatoCMS | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | www.datocms.com/company/brand-assets |
+| 793 | `builder-io` | Builder | 2 | icon-dark, lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | www.builder.io/brand/design-system.md |
+| 794 | `tina` | Tina | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 795 | `keystonejs` | KeystoneJS | 5 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal-mono, lockup-horizontal | lockup-vertical, wordmark | keystonejs.com/branding/ |
+| 796 | `medusa` | Medusa | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 797 | `woocommerce` | WooCommerce | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | github.com/woocommerce/woocommerce + woocommerce.com/ |
+| 798 | `bigcommerce` | BigCommerce | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | www.bigcommerce.com.au/press/ |

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Amplitude",
+  "origin": "official-site",
+  "page": "https://brand.amplitude.com/",
+  "pageTitle": "Amplitude Brand Guide",
+  "file": "https://brand.amplitude.com/#amplitude-logo-white",
+  "fileLabel": "SVG inline — Amplitude lockup white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://amplitude.com/terms",
+  "conditions": "Lockup Amplitude publié dans le brand guide officiel ; ne pas modifier.",
+  "termsQuote": "Build the future of analytics with us",
+  "transformation": "symbol-extraction",
+  "notes": "Lockup horizontal Amplitude blanc extrait du SVG inline officiel.",
+  "sha256": "0c0b2f64edd0cb4337b075586cd18c6649ce0b4d4d6b353fc3b0658c334416fd",
+  "bytes": 6201
+}

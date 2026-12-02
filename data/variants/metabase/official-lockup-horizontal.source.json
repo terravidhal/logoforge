@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Metabase",
+  "origin": "official-github",
+  "page": "https://github.com/metabase/metabase/tree/master/docs/images",
+  "pageTitle": "metabase/metabase — docs/images",
+  "file": "https://raw.githubusercontent.com/metabase/metabase/master/docs/images/metabase-logo.svg",
+  "fileLabel": "docs/images/metabase-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/metabase/metabase/blob/master/LICENSE.txt",
+  "conditions": "Logo publié dans le dépôt officiel metabase/metabase ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU Affero General Public License",
+  "transformation": "none",
+  "notes": "Lockup horizontal Metabase officiel.",
+  "sha256": "f35e64c0e27e5112550bd6bb88af7c2bf85c9541608f576fb9ce34df1eb08145",
+  "bytes": 18804
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Heap",
+  "origin": "official-site",
+  "page": "https://www.heap.io/press",
+  "pageTitle": "Heap Press Center",
+  "file": "https://downloads.ctfassets.net/jicu8fwm4fvs/3vSrGRTZfMq2bpMRPsJp8u/6e067dcafc250950a6745281ee5f06d9/Heap_Press_Kit.zip",
+  "fileLabel": "Heap Press Kit/Digital/SVG/Heap_Logo_Vertical-Color_RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.heap.io/terms",
+  "conditions": "Press kit Heap officiel ; ne pas modifier les fichiers.",
+  "termsQuote": "Heap Press Kit",
+  "transformation": "none",
+  "notes": "Lockup vertical Heap extrait du press kit officiel.",
+  "sha256": "546fea889e30c52a59f23e76f6e401f6c4ce355914ae7c42447aac6cde62317c",
+  "bytes": 2306
+}

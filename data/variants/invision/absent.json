@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "invision",
+  "checked": [
+    {
+      "page": "https://www.invisionapp.com/",
+      "date": "2026-12-02",
+      "result": "invisionapp.com redirige vers miro.com ; la marque InVision n'est plus servie par un site officiel.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.invisionapp.com/press",
+      "date": "2026-12-02",
+      "result": "Redirection vers miro.com ; aucun asset de marque InVision n'est publié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark."
+}

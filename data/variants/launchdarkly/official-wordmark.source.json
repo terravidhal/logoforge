@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "LaunchDarkly",
+  "origin": "official-site",
+  "page": "https://launchdarkly.com/",
+  "pageTitle": "LaunchDarkly — official site",
+  "file": "https://launchdarkly.com/#brand-dark",
+  "fileLabel": "SVG inline — LaunchDarkly wordmark dark",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://launchdarkly.com/terms/",
+  "conditions": "Wordmark LaunchDarkly publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "LaunchDarkly — official site",
+  "transformation": "symbol-extraction",
+  "notes": "Wordmark LaunchDarkly extrait du SVG inline officiel.",
+  "sha256": "6e31256e92f55ae666e96266ef06b7f93545b42a98cee9e7dd6c16df1ad10faa",
+  "bytes": 4607
+}

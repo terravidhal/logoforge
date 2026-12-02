@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "WooCommerce",
+  "origin": "official-site",
+  "page": "https://woocommerce.com/",
+  "pageTitle": "WooCommerce — official site",
+  "file": "https://woocommerce.com/wp-content/themes/woo/images/woo-logo.svg",
+  "fileLabel": "woo-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://woocommerce.com/terms-conditions/",
+  "conditions": "Wordmark WooCommerce publié sur le site officiel ; ne pas modifier.",
+  "termsQuote": "WooCommerce — official site",
+  "transformation": "none",
+  "notes": "Wordmark Woo officiel servi par woocommerce.com.",
+  "sha256": "e4218cf5b58aafc865b7816c58e3002c424b8a4108fd4439a18e2bd0c440a0cb",
+  "bytes": 1824
+}

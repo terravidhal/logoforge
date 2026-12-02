@@ -1,0 +1,29 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "posthog",
+  "checked": [
+    {
+      "page": "https://github.com/PostHog/posthog/tree/master/frontend/public",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels récupérés : official-icon, official-lockup-horizontal, official-lockup-horizontal-dark. Aucune version canonique supplémentaire publiée sur cette page.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/PostHog/posthog/tree/master/.github",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels récupérés : official-icon, official-lockup-horizontal, official-lockup-horizontal-dark. Aucune version canonique supplémentaire publiée sur cette page.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : versions officielles trouvées pour official-icon, official-lockup-horizontal, official-lockup-horizontal-dark ; variantes canoniques absentes : official-lockup-vertical, official-wordmark."
+}

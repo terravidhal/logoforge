@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PostHog",
+  "origin": "official-github",
+  "page": "https://github.com/PostHog/posthog/tree/master/frontend/public",
+  "pageTitle": "PostHog/posthog — frontend/public",
+  "file": "https://raw.githubusercontent.com/PostHog/posthog/master/frontend/public/posthog-icon.svg",
+  "fileLabel": "frontend/public/posthog-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/PostHog/posthog/blob/master/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel PostHog/posthog ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Icône PostHog officielle.",
+  "sha256": "5fa6abdd28f761f3264b4b5d53319804113b8490f1ff512afa21057bc1654aec",
+  "bytes": 2876
+}

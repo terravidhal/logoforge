@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Apache Superset",
+  "origin": "official-github",
+  "page": "https://github.com/apache/superset/tree/master/docs/static/img",
+  "pageTitle": "apache/superset — docs/static/img",
+  "file": "https://raw.githubusercontent.com/apache/superset/master/docs/static/img/superset-logo-horiz.svg",
+  "fileLabel": "docs/static/img/superset-logo-horiz.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/apache/superset/blob/master/LICENSE.txt",
+  "conditions": "Logo publié dans le dépôt officiel apache/superset ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Apache License 2.0",
+  "transformation": "none",
+  "notes": "Lockup horizontal Superset officiel.",
+  "sha256": "b439797de0bbd2cd2d04a47d2ae9069ab3db508a11a36ffc4b1e1c7cc041300c",
+  "bytes": 8912
+}

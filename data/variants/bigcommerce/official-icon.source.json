@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "BigCommerce",
+  "origin": "official-site",
+  "page": "https://www.bigcommerce.com.au/press/",
+  "pageTitle": "Press Center | BigCommerce",
+  "file": "https://dam.bigcommerce.com/m/780d051412681442/original/BigCommerce-B-Mark-Black.svg",
+  "fileLabel": "BigCommerce-B-Mark-Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.bigcommerce.com/legal/terms/",
+  "conditions": "Assets de presse BigCommerce officiels ; ne pas modifier les logos.",
+  "termsQuote": "This is known as the icon, the mark, or the \"B version\" of our logo, stripped of any wordmark.",
+  "transformation": "none",
+  "notes": "Marque B officielle BigCommerce.",
+  "sha256": "38ab06d69932461b74ee784ae0687f3e34f57b5c8bf8fe2fb715c7561142a6ae",
+  "bytes": 1181
+}

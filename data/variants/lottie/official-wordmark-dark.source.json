@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "LottieFiles",
+  "origin": "official-site",
+  "page": "https://lottiefiles.com/brand-assets",
+  "pageTitle": "Official LottieFiles Brand Assets: Logos, Colors, & Guidelines",
+  "file": "https://assets-v2.lottiefiles.com/home-page-assets/lottiefiles-logo-dark.svg",
+  "fileLabel": "lottiefiles-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lottiefiles.com/terms-of-service",
+  "conditions": "Assets LottieFiles officiels ; ne pas modifier les logos.",
+  "termsQuote": "Explore the official LottieFiles brand assets page for downloadable logos, precise color codes, and detailed usage",
+  "transformation": "none",
+  "notes": "Wordmark blanc LottieFiles, pour fonds sombres.",
+  "sha256": "0835783df3e394b3b1096ac5bda0f751225f71468b13ba072e03a85eac8e7772",
+  "bytes": 5022
+}

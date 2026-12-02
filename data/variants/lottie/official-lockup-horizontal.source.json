@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "LottieFiles",
+  "origin": "official-site",
+  "page": "https://lottiefiles.com/brand-assets",
+  "pageTitle": "Official LottieFiles Brand Assets: Logos, Colors, & Guidelines",
+  "file": "https://assets-v2.lottiefiles.com/home-page-assets/lottiefiles-logo.svg",
+  "fileLabel": "lottiefiles-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lottiefiles.com/terms-of-service",
+  "conditions": "Assets LottieFiles officiels ; ne pas modifier les logos.",
+  "termsQuote": "Explore the official LottieFiles brand assets page for downloadable logos, precise color codes, and detailed usage",
+  "transformation": "none",
+  "notes": "Lockup horizontal LottieFiles officiel servi par l'asset CDN de la marque.",
+  "sha256": "49870d6353f40f329e2fe8aab4d979636a1159d1f3117169e5cfa2f79a3cbc08",
+  "bytes": 3102
+}

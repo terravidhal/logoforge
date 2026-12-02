@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Joomla",
+  "origin": "official-github",
+  "page": "https://github.com/joomla/joomla-cms/tree/6.2-dev/media_source/installation/template/images",
+  "pageTitle": "joomla/joomla-cms — media_source/installation/template/images",
+  "file": "https://raw.githubusercontent.com/joomla/joomla-cms/6.2-dev/media_source/installation/template/images/Joomla-logo-monochrome-horizontal-white.svg",
+  "fileLabel": "media_source/installation/template/images/Joomla-logo-monochrome-horizontal-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/joomla/joomla-cms/blob/6.2-dev/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel joomla/joomla-cms ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU General Public License v2.0 or later",
+  "transformation": "none",
+  "notes": "Lockup horizontal Joomla blanc officiel.",
+  "sha256": "56c3097373982bf1cca8cf4a07fa3a940b88e32f5d761516a4a5edda0af7375c",
+  "bytes": 3178
+}

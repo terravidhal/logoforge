@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Apache Superset",
+  "origin": "official-github",
+  "page": "https://github.com/apache/superset/tree/master/docs/static/img",
+  "pageTitle": "apache/superset — docs/static/img",
+  "file": "https://raw.githubusercontent.com/apache/superset/master/docs/static/img/superset-logo-horiz-dark.svg",
+  "fileLabel": "docs/static/img/superset-logo-horiz-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/apache/superset/blob/master/LICENSE.txt",
+  "conditions": "Logo publié dans le dépôt officiel apache/superset ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Apache License 2.0",
+  "transformation": "none",
+  "notes": "Lockup horizontal Superset pour fonds sombres.",
+  "sha256": "53c49d0c99a606095e7943d5d00f8f9e9290f6f14f0a75e7a22a6e60c2b680e3",
+  "bytes": 8858
+}

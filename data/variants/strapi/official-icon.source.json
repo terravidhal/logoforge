@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Strapi",
+  "origin": "official-github",
+  "page": "https://github.com/strapi/strapi/tree/develop/packages/core/admin/admin/src/assets/images",
+  "pageTitle": "strapi/strapi — packages/core/admin/admin/src/assets/images",
+  "file": "https://raw.githubusercontent.com/strapi/strapi/develop/packages/core/admin/admin/src/assets/images/logo-strapi-2022.svg",
+  "fileLabel": "packages/core/admin/admin/src/assets/images/logo-strapi-2022.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/strapi/strapi/blob/develop/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel strapi/strapi ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU Affero General Public License",
+  "transformation": "none",
+  "notes": "Icône carrée Strapi officielle.",
+  "sha256": "eba0601559619d9281c26b2217795724af3b0ddc5600006d79fdfe8d9b020627",
+  "bytes": 838
+}

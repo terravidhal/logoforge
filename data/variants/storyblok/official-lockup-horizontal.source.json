@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Storyblok",
+  "origin": "official-site",
+  "page": "https://www.storyblok.com/press",
+  "pageTitle": "Press | Storyblok",
+  "file": "https://www.storyblok.com/_astro/logotype-black.0LhNMJ6k.svg",
+  "fileLabel": "logotype-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.storyblok.com/legal",
+  "conditions": "Logo Storyblok officiel publié sur la page Press ; ne pas modifier.",
+  "termsQuote": "Press | Storyblok",
+  "transformation": "none",
+  "notes": "Lockup horizontal Storyblok officiel.",
+  "sha256": "21a89ca796aef4da2f8a6561d7129476ef9bc6be75a7cb4bf755bfc0c31f364e",
+  "bytes": 6798
+}

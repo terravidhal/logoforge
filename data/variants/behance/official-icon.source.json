@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Behance",
+  "origin": "official-site",
+  "page": "https://www.adobe.com/legal/permissions/icons-web-logos.html",
+  "pageTitle": "Icons and web logo guidelines | Adobe Legal",
+  "file": "https://main--da-cc--adobecom.aem.live/cc-shared/assets/img/product-icons/svg/behance.svg",
+  "fileLabel": "behance.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.adobe.com/legal/permissions/icons-web-logos.html",
+  "conditions": "Icône produit Behance officielle d'Adobe ; suivre les permissions Adobe et ne pas modifier l'icône.",
+  "termsQuote": "An Adobe product icon (or logo or signature) is a design or image that is associated with and identifies a specific Adobe product or service.",
+  "transformation": "none",
+  "notes": "Icône Behance officielle servie par l'infrastructure Adobe Experience Manager.",
+  "sha256": "d0bc186cd9da5ac4cb6c578de6c124c146eb9dbb097d64874e3242427a2333dc",
+  "bytes": 1627
+}

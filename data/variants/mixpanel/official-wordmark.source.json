@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Mixpanel",
+  "origin": "official-github",
+  "page": "https://github.com/mixpanel/docs/tree/main/logo",
+  "pageTitle": "mixpanel/docs — logo",
+  "file": "https://raw.githubusercontent.com/mixpanel/docs/main/logo/light.svg",
+  "fileLabel": "logo/light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mixpanel.com/legal/terms-of-service/",
+  "conditions": "Logo publié dans le dépôt officiel mixpanel/docs ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Our logo comes in two forms: the full wordmark and the logomark.",
+  "transformation": "none",
+  "notes": "Wordmark Mixpanel officiel (logo/light.svg).",
+  "sha256": "68b786582119ce8b89598950e1c46af85dc93e47e9fcb8d070eeb9e2b384ad1a",
+  "bytes": 5515
+}

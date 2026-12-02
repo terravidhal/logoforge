@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Sanity",
+  "origin": "official-github",
+  "page": "https://github.com/sanity-io/sanity/tree/main/packages/sanity/static/favicons",
+  "pageTitle": "sanity-io/sanity — packages/sanity/static/favicons",
+  "file": "https://raw.githubusercontent.com/sanity-io/sanity/main/packages/sanity/static/favicons/favicon.svg",
+  "fileLabel": "packages/sanity/static/favicons/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/sanity-io/sanity/blob/main/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel sanity-io/sanity ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Icône Sanity officielle (favicon du dépôt).",
+  "sha256": "27fb9318f958b971c7edf1ffd73c2218005ee043fabf154e4632d4e7a0ab68db",
+  "bytes": 1100
+}

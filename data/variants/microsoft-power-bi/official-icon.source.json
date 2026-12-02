@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Microsoft Power BI",
+  "origin": "official-github",
+  "page": "https://github.com/microsoft/PowerBI-Icons/tree/main/SVG",
+  "pageTitle": "microsoft/PowerBI-Icons — SVG",
+  "file": "https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg",
+  "fileLabel": "SVG/Power-BI.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/microsoft/PowerBI-Icons/blob/main/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel microsoft/PowerBI-Icons ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Creative Commons Attribution 4.0 International Public License",
+  "transformation": "none",
+  "notes": "Icône Power BI officielle du dépôt Microsoft ; les marques restent des trademarks Microsoft.",
+  "sha256": "55daee85ccbe0d410909cd3b2b2d974d9a450ca3c6208992eec99fa9fa7b0b8d",
+  "bytes": 4988
+}

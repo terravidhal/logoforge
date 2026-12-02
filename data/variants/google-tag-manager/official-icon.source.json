@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Tag Manager",
+  "origin": "official-site",
+  "page": "https://marketingplatform.google.com/about/tag-manager/",
+  "pageTitle": "Google Marketing Platform — Tag Manager",
+  "file": "https://marketingplatform.google.com/about/tag-manager/#GMP_Logo_tag-manager",
+  "fileLabel": "GMP_Logo_tag-manager",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Icône officielle Google Tag Manager publiée par Google Marketing Platform ; ne pas modifier.",
+  "termsQuote": "GMP_Logo_tag-manager",
+  "transformation": "symbol-extraction",
+  "notes": "SVG inline officiel de Google Marketing Platform.",
+  "sha256": "e40d37add9090bc427bd6a8d9747aada42c54e638134b99322dbd67fb4a62395",
+  "bytes": 701
+}

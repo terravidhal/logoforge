@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "DatoCMS",
+  "origin": "official-site",
+  "page": "https://www.datocms.com/company/brand-assets",
+  "pageTitle": "DatoCMS brand assets",
+  "file": "https://www.datocms.com/brand/main-icon.svg",
+  "fileLabel": "main-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.datocms.com/legal/terms",
+  "conditions": "Assets de marque DatoCMS officiels ; ne pas modifier.",
+  "termsQuote": "DatoCMS brand assets",
+  "transformation": "none",
+  "notes": "Icône DatoCMS officielle.",
+  "sha256": "f45ce18f8ad6674382a54b968db78ac5c9d2e9db2c5187caf4bd7a6cb05d7b2a",
+  "bytes": 2014
+}

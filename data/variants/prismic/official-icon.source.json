@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Prismic",
+  "origin": "official-site",
+  "page": "https://prismic.io/",
+  "pageTitle": "Prismic — official site",
+  "file": "https://prismic.io/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://prismic.io/legal",
+  "conditions": "Icône Prismic publiée sur le site officiel ; ne pas modifier.",
+  "termsQuote": "Prismic — official site",
+  "transformation": "none",
+  "notes": "Icône Prismic officielle.",
+  "sha256": "6c4d29ef84675a0bd38c691874e4393dfd89ebf0432b0a2d2f2c9fe393d95da9",
+  "bytes": 2821
+}

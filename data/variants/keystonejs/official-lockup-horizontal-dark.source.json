@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "KeystoneJS",
+  "origin": "official-site",
+  "page": "https://keystonejs.com/branding/",
+  "pageTitle": "KeystoneJS Brand",
+  "file": "https://keystonejs.s3.amazonaws.com/framework-assets/211123-KeystoneJS-logos.zip",
+  "fileLabel": "211123-KeystoneJS-logos/SVG/SVG.logo.white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://keystonejs.com/branding/",
+  "conditions": "Kit de marque KeystoneJS officiel ; ne pas modifier.",
+  "termsQuote": "KeystoneJS Brand",
+  "transformation": "none",
+  "notes": "Lockup horizontal KeystoneJS blanc extrait du ZIP officiel.",
+  "sha256": "0d471ebd904f3735dcb21227395d19cc40ecb5ba6d93ae63f0dac4deaa345e89",
+  "bytes": 4612
+}

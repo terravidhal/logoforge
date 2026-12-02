@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "GrowthBook",
+  "origin": "official-github",
+  "page": "https://github.com/growthbook/growthbook/tree/main/docs/static/img",
+  "pageTitle": "growthbook/growthbook — docs/static/img",
+  "file": "https://raw.githubusercontent.com/growthbook/growthbook/main/docs/static/img/growthbook-logo-white.svg",
+  "fileLabel": "docs/static/img/growthbook-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/growthbook/growthbook/blob/main/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel growthbook/growthbook ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "notes": "Lockup horizontal GrowthBook blanc officiel.",
+  "sha256": "9e1fb9bb5481bc06b43ab3ea50fe734e7d6c3a8effe6e0bed8fbc816a4be98e6",
+  "bytes": 3530
+}

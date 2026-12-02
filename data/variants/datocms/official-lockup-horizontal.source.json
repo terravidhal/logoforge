@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "DatoCMS",
+  "origin": "official-site",
+  "page": "https://www.datocms.com/company/brand-assets",
+  "pageTitle": "DatoCMS brand assets",
+  "file": "https://www.datocms.com/brand/main-lockup.svg",
+  "fileLabel": "main-lockup.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.datocms.com/legal/terms",
+  "conditions": "Assets de marque DatoCMS officiels ; ne pas modifier.",
+  "termsQuote": "DatoCMS brand assets",
+  "transformation": "none",
+  "notes": "Lockup horizontal DatoCMS officiel.",
+  "sha256": "0e8003cd8feed6a5083f6f3a8fbe93d07274b3af9a3a887c441d4d90cb0453a0",
+  "bytes": 5858
+}

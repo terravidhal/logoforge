@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Penpot",
+  "origin": "official-github",
+  "page": "https://github.com/penpot/penpot/tree/develop/frontend/resources/images/assets",
+  "pageTitle": "penpot/penpot — frontend/resources/images/assets",
+  "file": "https://raw.githubusercontent.com/penpot/penpot/develop/frontend/resources/images/assets/penpot-logo-icon.svg",
+  "fileLabel": "frontend/resources/images/assets/penpot-logo-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/penpot/penpot/blob/develop/LICENSE",
+  "conditions": "Logo publié dans le dépôt officiel penpot/penpot ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Mozilla Public License Version 2.0",
+  "transformation": "none",
+  "notes": "Icône Penpot officielle.",
+  "sha256": "fd78bc6b5a9f49da0e8dc7020f1783ae3d7674740c86f707e97ab7cb4496f8c9",
+  "bytes": 1248
+}
