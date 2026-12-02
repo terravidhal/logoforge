@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-inverse",
+  "brand": "TypeScript",
+  "origin": "official-site",
+  "page": "https://www.typescriptlang.org/branding/",
+  "pageTitle": "TypeScript: Branding",
+  "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip#ts-lettermark-white.svg",
+  "fileLabel": "ts-lettermark-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.typescriptlang.org/branding/",
+  "conditions": "Utiliser la marque bleue TypeScript comme logo principal ; ne pas modifier la forme, ne pas l'intégrer au logo d'un produit.",
+  "termsQuote": "Please use the blue TypeScript mark above as the primary logo for TypeScript.",
+  "transformation": "none",
+  "sha256": "4d1ba376b5f85943c6d65f2a5c6057f7b2be0a5bad4a1d7cd29c4741440d4663",
+  "bytes": 4506,
+  "notes": "Extrait de typescript-design-assets.zip (pack officiel de la page branding), fichier interne ts-lettermark-white.svg. Wordmark TypeScript blanc pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Microsoft",
+  "origin": "official-site",
+  "page": "https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps",
+  "pageTitle": "Sign in with Microsoft branding guidelines - Microsoft identity platform | Microsoft Learn",
+  "file": "https://learn.microsoft.com/en-us/entra/identity-platform/media/howto-add-branding-in-apps/ms-symbollockup_mssymbol_19.svg",
+  "fileLabel": "ms-symbollockup_mssymbol_19.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+  "conditions": "Marque Microsoft ; le symbole quatre carrés est publié dans la documentation officielle pour accompagner le logotype ; ne pas modifier le tracé ni les couleurs, ne pas suggérer d'affiliation.",
+  "termsQuote": "The Microsoft logo is comprised of the symbol and the logotype. The symbol and logotype must be used together.",
+  "transformation": "none",
+  "sha256": "929f48f88c8ca7f3f5d294be47ec4caf51acc28ac25340c19a903125d7ecd84a",
+  "bytes": 343,
+  "notes": "Symbole Microsoft (quatre carrés) en SVG, publié dans la documentation officielle Microsoft Entra ID ; le lockup complet n'est fourni qu'en raster sur la page des marques."
+}

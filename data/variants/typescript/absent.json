@@ -11,12 +11,20 @@
         "official-lockup-horizontal",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://www.typescriptlang.org/branding/",
+      "date": "2026-12-02",
+      "result": "Le pack typescript-design-assets.zip fournit le monogramme TS et le wordmark « TypeScript » (bleu et blanc) ; aucun lockup horizontal ni vertical.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [
-    "official-wordmark",
     "official-lockup-horizontal",
     "official-lockup-vertical"
   ],
-  "conclusion": "Vérifié le 2026-11-23 : seul le monogramme TS est publié en SVG."
+  "conclusion": "Vérifié le 2026-12-02 : monogramme et wordmark officiels ; les lockups restent absents."
 }

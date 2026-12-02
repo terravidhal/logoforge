@@ -10,11 +10,18 @@
         "official-lockup-vertical",
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://developer.apple.com/swift/resources/",
+      "date": "2026-12-02",
+      "result": "Le pack swift-logo.zip fournit l'icône et les lockups horizontal/vertical en couleur, noir et blanc ; aucun wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-lockup-vertical",
     "official-wordmark"
   ],
-  "conclusion": "Lockup vertical et wordmark Swift non publiés en SVG au 2026-11-24."
+  "conclusion": "Vérifié le 2026-12-02 : icône et lockups horizontal/vertical officiels ; le wordmark seul reste absent."
 }

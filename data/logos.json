@@ -16450,6 +16450,9 @@
         "icon",
         "icon-mono",
         "wordmark",
+        "official-icon",
+        "official-wordmark-inverse",
+        "official-wordmark-mono",
         "official-wordmark"
       ],
       "sources": {
@@ -16471,6 +16474,24 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/google.svg",
           "license": "CC0-1.0"
         },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://fonts.gstatic.com/s/i/productlogos/googleg/v6/24px.svg",
+          "url": "https://about.google/brand-resource-center/",
+          "license": "trademark"
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_light_clr_74x24px.svg",
+          "url": "https://about.google/brand-resource-center/",
+          "license": "trademark"
+        },
+        "official-wordmark-mono": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg",
+          "url": "https://about.google/brand-resource-center/",
+          "license": "trademark"
+        },
         "official-wordmark": {
           "origin": "official-site",
           "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg",
@@ -16479,9 +16500,60 @@
         }
       },
       "officialVariants": [
+        "official-icon",
+        "official-wordmark-inverse",
+        "official-wordmark-mono",
         "official-wordmark"
       ],
       "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://about.google/brand-resource-center/",
+          "pageTitle": "Google Brand Resource Center",
+          "file": "https://fonts.gstatic.com/s/i/productlogos/googleg/v6/24px.svg",
+          "fileLabel": "24px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://about.google/brand-resource-center/",
+          "conditions": "Marque Google ; utiliser les éléments officiels sans modifier le tracé ni les couleurs ; ne pas suggérer d'affiliation ni d'endossement.",
+          "termsQuote": "Use the full-color Google logo whenever possible. Don't combine your logo with Google's or modify the Google logo in any way.",
+          "transformation": "none",
+          "sha256": "ed9087d76cdc6d1c53698f6068f79872e77e87c8d012c0cfdad13b05b6ccb37c",
+          "bytes": 742,
+          "notes": "Icône Google G (couleurs officielles) servie par le CDN officiel gstatic.com de Google."
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://about.google/brand-resource-center/",
+          "pageTitle": "Google Brand Resource Center",
+          "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_light_clr_74x24px.svg",
+          "fileLabel": "googlelogo_light_clr_74x24px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://about.google/brand-resource-center/",
+          "conditions": "Marque Google ; utiliser les éléments officiels sans modifier le tracé ni les couleurs ; ne pas suggérer d'affiliation ni d'endossement.",
+          "termsQuote": "Use the full-color Google logo whenever possible. Don't combine your logo with Google's or modify the Google logo in any way.",
+          "transformation": "none",
+          "sha256": "96082c5c47da324dcf17cffe3d0c1e4bcd0a459cadfca28347f36c21f275b3a0",
+          "bytes": 1522,
+          "notes": "Wordmark Google blanc servi par gstatic.com (variante claire pour fond sombre)."
+        },
+        "official-wordmark-mono": {
+          "origin": "official-site",
+          "page": "https://about.google/brand-resource-center/",
+          "pageTitle": "Google Brand Resource Center",
+          "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg",
+          "fileLabel": "googlelogo_dark_clr_74x24px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://about.google/brand-resource-center/",
+          "conditions": "Marque Google ; utiliser les éléments officiels sans modifier le tracé ni les couleurs ; ne pas suggérer d'affiliation ni d'endossement.",
+          "termsQuote": "Use the full-color Google logo whenever possible. Don't combine your logo with Google's or modify the Google logo in any way.",
+          "transformation": "none",
+          "sha256": "f4af84efe90891185d9b29a841181ca9d26d7560864ea47b6cd709d3b964aee3",
+          "bytes": 1510,
+          "notes": "Wordmark Google noir servi par gstatic.com (variante monochrome)."
+        },
         "official-wordmark": {
           "origin": "official-site",
           "page": "https://about.google/brand-resource-center/",
@@ -16500,7 +16572,6 @@
         }
       },
       "officialMissing": [
-        "official-icon",
         "official-lockup-horizontal",
         "official-lockup-vertical"
       ]
@@ -26227,7 +26298,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -26247,12 +26319,36 @@
           "file": "microsoft.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/microsoft.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://learn.microsoft.com/en-us/entra/identity-platform/media/howto-add-branding-in-apps/ms-symbollockup_mssymbol_19.svg",
+          "url": "https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {},
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps",
+          "pageTitle": "Sign in with Microsoft branding guidelines - Microsoft identity platform | Microsoft Learn",
+          "file": "https://learn.microsoft.com/en-us/entra/identity-platform/media/howto-add-branding-in-apps/ms-symbollockup_mssymbol_19.svg",
+          "fileLabel": "ms-symbollockup_mssymbol_19.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "conditions": "Marque Microsoft ; le symbole quatre carrés est publié dans la documentation officielle pour accompagner le logotype ; ne pas modifier le tracé ni les couleurs, ne pas suggérer d'affiliation.",
+          "termsQuote": "The Microsoft logo is comprised of the symbol and the logotype. The symbol and logotype must be used together.",
+          "transformation": "none",
+          "sha256": "929f48f88c8ca7f3f5d294be47ec4caf51acc28ac25340c19a903125d7ecd84a",
+          "bytes": 343,
+          "notes": "Symbole Microsoft (quatre carrés) en SVG, publié dans la documentation officielle Microsoft Entra ID ; le lockup complet n'est fourni qu'en raster sur la page des marques."
+        }
+      },
       "officialMissing": [
-        "official-icon",
         "official-lockup-horizontal",
         "official-lockup-vertical",
         "official-wordmark"
@@ -35031,7 +35127,9 @@
       "variants": [
         "icon",
         "icon-mono",
+        "official-icon-dark",
         "official-icon",
+        "official-wordmark-dark",
         "official-wordmark"
       ],
       "sources": {
@@ -35047,9 +35145,21 @@
           "url": "https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg",
           "license": "CC0-1.0"
         },
+        "official-icon-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/logo_dark.svg",
+          "url": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
+          "license": "trademark"
+        },
         "official-icon": {
           "origin": "official-github",
           "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/logo_light.svg",
+          "url": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/wordmark_dark.svg",
           "url": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
           "license": "trademark"
         },
@@ -35061,10 +35171,28 @@
         }
       },
       "officialVariants": [
+        "official-icon-dark",
         "official-icon",
+        "official-wordmark-dark",
         "official-wordmark"
       ],
       "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
+          "pageTitle": "React brand assets (react.dev repository)",
+          "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/logo_dark.svg",
+          "fileLabel": "logo_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md",
+          "conditions": "Artwork du dépôt officiel react.dev (contenu sous CC BY 4.0) ; le logo et le nom React sont des marques de Meta ; les droits de marque ne sont pas concédés.",
+          "termsQuote": "Patent and trademark rights are not licensed under this Public License.",
+          "transformation": "none",
+          "sha256": "e5278257e728c9527af74185f73f0715ffde03d713512aded478d832665e8f24",
+          "bytes": 6772,
+          "notes": "SVG officiel du dépôt reactjs/react.dev (logo atome, colorway sombre #58C4DC)."
+        },
         "official-icon": {
           "origin": "official-github",
           "page": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
@@ -35080,6 +35208,22 @@
           "sha256": "ebdfad4916a4c4b5ec0bdf80fe9c8476a7cb8b7e925e502f78260098cd65a543",
           "bytes": 6644,
           "notes": "SVG officiel du dépôt reactjs/react.dev (logo atome)."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
+          "pageTitle": "React brand assets (react.dev repository)",
+          "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/wordmark_dark.svg",
+          "fileLabel": "wordmark_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md",
+          "conditions": "Artwork du dépôt officiel react.dev (contenu sous CC BY 4.0) ; le logo et le nom React sont des marques de Meta ; les droits de marque ne sont pas concédés.",
+          "termsQuote": "Patent and trademark rights are not licensed under this Public License.",
+          "transformation": "none",
+          "sha256": "dc8100e855736bcdd4d0744ced2df5a38dd730795695b653647bc59a984b6e7f",
+          "bytes": 20067,
+          "notes": "SVG officiel du dépôt reactjs/react.dev (wordmark React, colorway sombre #F6F7F9)."
         },
         "official-wordmark": {
           "origin": "official-github",
@@ -40555,6 +40699,7 @@
         "wordmark-dark",
         "official-icon",
         "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-inverse",
         "official-lockup-horizontal-mono",
         "official-lockup-horizontal"
       ],
@@ -40595,6 +40740,12 @@
           "url": "https://supabase.com/brand-assets",
           "license": "trademark"
         },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://supabase.com/brand-assets/supabase-logo-white-transparent.svg",
+          "url": "https://supabase.com/brand-assets",
+          "license": "trademark"
+        },
         "official-lockup-horizontal-mono": {
           "origin": "official-site",
           "file": "https://supabase.com/brand-assets/supabase-logo-black-transparent.svg",
@@ -40611,6 +40762,7 @@
       "officialVariants": [
         "official-icon",
         "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-inverse",
         "official-lockup-horizontal-mono",
         "official-lockup-horizontal"
       ],
@@ -40647,6 +40799,22 @@
           "bytes": 5806,
           "notes": "Wordmark officiel pour fond sombre (symbole vert + lettrage blanc)."
         },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://supabase.com/brand-assets",
+          "pageTitle": "Supabase Brand Guidelines — Logos and Icons",
+          "file": "https://supabase.com/brand-assets/supabase-logo-white-transparent.svg",
+          "fileLabel": "supabase-logo-white-transparent.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://supabase.com/terms",
+          "conditions": "Logos officiels Supabase pour fonds clairs et sombres ; ne pas modifier ; usage d'identification uniquement.",
+          "termsQuote": "Official Supabase logos and colors, as SVG and PNG files for light and dark backgrounds",
+          "transformation": "none",
+          "sha256": "214cbf13e82cf9c5c47a2c5651117e5f7b59146a0be0d7f647b4de6c585b8dfe",
+          "bytes": 3256,
+          "notes": "Wordmark officiel une couleur (blanc) pour fond sombre."
+        },
         "official-lockup-horizontal-mono": {
           "origin": "official-site",
           "page": "https://supabase.com/brand-assets",
@@ -40681,8 +40849,8 @@
         }
       },
       "officialMissing": [
-        "official-wordmark",
-        "official-lockup-vertical"
+        "official-lockup-vertical",
+        "official-wordmark"
       ]
     },
     {
@@ -41204,8 +41372,15 @@
       "variants": [
         "icon",
         "icon-mono",
+        "official-icon-inverse",
+        "official-icon-mono",
         "official-icon",
-        "official-lockup-horizontal"
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-inverse",
+        "official-lockup-vertical-mono",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -41220,10 +41395,34 @@
           "url": "https://developer.apple.com/swift/resources/",
           "license": "CC0-1.0"
         },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift logo/SVG/Swift_logo_white.svg",
+          "url": "https://developer.apple.com/swift/resources/",
+          "license": "trademark"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift logo/SVG/Swift_logo_black.svg",
+          "url": "https://developer.apple.com/swift/resources/",
+          "license": "trademark"
+        },
         "official-icon": {
           "origin": "official-site",
           "file": "https://developer.apple.com/swift/images/swift-logo.svg",
           "url": "https://developer.apple.com/swift/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift horizontal lockup/SVG/Swift_logo_horz_lockup_white_rgb.svg",
+          "url": "https://developer.apple.com/swift/resources/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift horizontal lockup/SVG/Swift_logo_horz_lockup_black_rgb.svg",
+          "url": "https://developer.apple.com/swift/resources/",
           "license": "trademark"
         },
         "official-lockup-horizontal": {
@@ -41231,13 +41430,70 @@
           "file": "https://www.swift.org/assets/images/swift.svg",
           "url": "https://www.swift.org/",
           "license": "trademark"
+        },
+        "official-lockup-vertical-inverse": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_white_rgb.svg",
+          "url": "https://developer.apple.com/swift/resources/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-mono": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_black_rgb.svg",
+          "url": "https://developer.apple.com/swift/resources/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_color_rgb.svg",
+          "url": "https://developer.apple.com/swift/resources/",
+          "license": "trademark"
         }
       },
       "officialVariants": [
+        "official-icon-inverse",
+        "official-icon-mono",
         "official-icon",
-        "official-lockup-horizontal"
+        "official-lockup-horizontal-inverse",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-inverse",
+        "official-lockup-vertical-mono",
+        "official-lockup-vertical"
       ],
       "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/resources/",
+          "pageTitle": "Swift - Resources - Apple Developer",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift logo/SVG/Swift_logo_white.svg",
+          "fileLabel": "Swift_logo_white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/swift/resources/",
+          "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+          "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+          "transformation": "none",
+          "sha256": "c5fd88e9f1477399c969f8094b5cfcea4bbc9062e67ddfb01e876e093fad92c2",
+          "bytes": 2921,
+          "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift logo/SVG/Swift_logo_white.svg, fichier conservé tel quel. Icône Swift blanche officielle pour fond sombre."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/resources/",
+          "pageTitle": "Swift - Resources - Apple Developer",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift logo/SVG/Swift_logo_black.svg",
+          "fileLabel": "Swift_logo_black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/swift/resources/",
+          "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+          "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+          "transformation": "none",
+          "sha256": "2c74057bcc87e6493e9cd20f497430b193cb6e26328e87a679370ee82383b97e",
+          "bytes": 2930,
+          "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift logo/SVG/Swift_logo_black.svg, fichier conservé tel quel. Icône Swift noire officielle."
+        },
         "official-icon": {
           "origin": "official-site",
           "page": "https://developer.apple.com/swift/",
@@ -41254,6 +41510,38 @@
           "bytes": 2022,
           "notes": "Icône Swift officielle (oiseau) servie par developer.apple.com."
         },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/resources/",
+          "pageTitle": "Swift - Resources - Apple Developer",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift horizontal lockup/SVG/Swift_logo_horz_lockup_white_rgb.svg",
+          "fileLabel": "Swift_logo_horz_lockup_white_rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/swift/resources/",
+          "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+          "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+          "transformation": "none",
+          "sha256": "d74e4e8fe62928040f59c8edde7103af7e3ed9ff0a60fddb117abfe9a742390a",
+          "bytes": 5028,
+          "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift horizontal lockup/SVG/Swift_logo_horz_lockup_white_rgb.svg, fichier conservé tel quel. Lockup horizontal Swift blanc pour fond sombre."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/resources/",
+          "pageTitle": "Swift - Resources - Apple Developer",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift horizontal lockup/SVG/Swift_logo_horz_lockup_black_rgb.svg",
+          "fileLabel": "Swift_logo_horz_lockup_black_rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/swift/resources/",
+          "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+          "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+          "transformation": "none",
+          "sha256": "dfc639e5c79019c4d9f570f330bc0ae31911d09405bc4ea9e98c62ce1d77b5fd",
+          "bytes": 4969,
+          "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift horizontal lockup/SVG/Swift_logo_horz_lockup_black_rgb.svg, fichier conservé tel quel. Lockup horizontal Swift monochrome noir."
+        },
         "official-lockup-horizontal": {
           "origin": "official-site",
           "page": "https://www.swift.org/",
@@ -41269,10 +41557,57 @@
           "sha256": "254abf7ea9b9ac621e7bbdec5d76758d8444c2c2e8b2ca8824eda778969e4c82",
           "bytes": 3145,
           "notes": "Lockup horizontal officiel Swift (oiseau + « swift ») servi par swift.org."
+        },
+        "official-lockup-vertical-inverse": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/resources/",
+          "pageTitle": "Swift - Resources - Apple Developer",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_white_rgb.svg",
+          "fileLabel": "Swift_logo_vert_lockup_white_rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/swift/resources/",
+          "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+          "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+          "transformation": "none",
+          "sha256": "dd59313f732afb9a17971aa2acbc2499bcc812c8090c06f311754f8d18a2d7a9",
+          "bytes": 5088,
+          "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_white_rgb.svg, fichier conservé tel quel. Lockup vertical Swift blanc pour fond sombre."
+        },
+        "official-lockup-vertical-mono": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/resources/",
+          "pageTitle": "Swift - Resources - Apple Developer",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_black_rgb.svg",
+          "fileLabel": "Swift_logo_vert_lockup_black_rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/swift/resources/",
+          "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+          "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+          "transformation": "none",
+          "sha256": "eb322db6f3ef0e34b218f6d4a607722d1014ca22a55f3c0cd6dbbbfd7b233ba6",
+          "bytes": 5028,
+          "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_black_rgb.svg, fichier conservé tel quel. Lockup vertical Swift monochrome noir."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/swift/resources/",
+          "pageTitle": "Swift - Resources - Apple Developer",
+          "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_color_rgb.svg",
+          "fileLabel": "Swift_logo_vert_lockup_color_rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/swift/resources/",
+          "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+          "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+          "transformation": "none",
+          "sha256": "548c8c58ee3bdb9afe7224486e98a6bc9e265e960769a3ed5c5b177949373dad",
+          "bytes": 4993,
+          "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_color_rgb.svg, fichier conservé tel quel. Lockup vertical Swift en couleur."
         }
       },
       "officialMissing": [
-        "official-lockup-vertical",
         "official-wordmark"
       ]
     },
@@ -43194,7 +43529,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "official-icon"
+        "official-icon",
+        "official-wordmark-inverse",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -43220,10 +43557,24 @@
           "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip",
           "url": "https://www.typescriptlang.org/branding/",
           "license": "trademark"
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip#ts-lettermark-white.svg",
+          "url": "https://www.typescriptlang.org/branding/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip#ts-lettermark-blue.svg",
+          "url": "https://www.typescriptlang.org/branding/",
+          "license": "trademark"
         }
       },
       "officialVariants": [
-        "official-icon"
+        "official-icon",
+        "official-wordmark-inverse",
+        "official-wordmark"
       ],
       "officialSources": {
         "official-icon": {
@@ -43241,10 +43592,41 @@
           "sha256": "139ae451b37a00251fe24358191699efa665f63f1c8369cb9dad833159e159e2",
           "bytes": 1729,
           "notes": "Extrait de typescript-design-assets.zip (pack officiel de la page branding), fichier interne ts-logo-512.svg."
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://www.typescriptlang.org/branding/",
+          "pageTitle": "TypeScript: Branding",
+          "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip#ts-lettermark-white.svg",
+          "fileLabel": "ts-lettermark-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.typescriptlang.org/branding/",
+          "conditions": "Utiliser la marque bleue TypeScript comme logo principal ; ne pas modifier la forme, ne pas l'intégrer au logo d'un produit.",
+          "termsQuote": "Please use the blue TypeScript mark above as the primary logo for TypeScript.",
+          "transformation": "none",
+          "sha256": "4d1ba376b5f85943c6d65f2a5c6057f7b2be0a5bad4a1d7cd29c4741440d4663",
+          "bytes": 4506,
+          "notes": "Extrait de typescript-design-assets.zip (pack officiel de la page branding), fichier interne ts-lettermark-white.svg. Wordmark TypeScript blanc pour fond sombre."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.typescriptlang.org/branding/",
+          "pageTitle": "TypeScript: Branding",
+          "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip#ts-lettermark-blue.svg",
+          "fileLabel": "ts-lettermark-blue.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.typescriptlang.org/branding/",
+          "conditions": "Utiliser la marque bleue TypeScript comme logo principal ; ne pas modifier la forme, ne pas l'intégrer au logo d'un produit.",
+          "termsQuote": "Please use the blue TypeScript mark above as the primary logo for TypeScript.",
+          "transformation": "none",
+          "sha256": "462ba08e83419d7e8f372290f59e87c463af87ea16e06a01919f0268b934acc8",
+          "bytes": 4472,
+          "notes": "Extrait de typescript-design-assets.zip (pack officiel de la page branding), fichier interne ts-lettermark-blue.svg. Wordmark TypeScript bleu."
         }
       },
       "officialMissing": [
-        "official-wordmark",
         "official-lockup-horizontal",
         "official-lockup-vertical"
       ]

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "TypeScript",
+  "origin": "official-site",
+  "page": "https://www.typescriptlang.org/branding/",
+  "pageTitle": "TypeScript: Branding",
+  "file": "https://www.typescriptlang.org/branding/typescript-design-assets.zip#ts-lettermark-blue.svg",
+  "fileLabel": "ts-lettermark-blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.typescriptlang.org/branding/",
+  "conditions": "Utiliser la marque bleue TypeScript comme logo principal ; ne pas modifier la forme, ne pas l'intégrer au logo d'un produit.",
+  "termsQuote": "Please use the blue TypeScript mark above as the primary logo for TypeScript.",
+  "transformation": "none",
+  "sha256": "462ba08e83419d7e8f372290f59e87c463af87ea16e06a01919f0268b934acc8",
+  "bytes": 4472,
+  "notes": "Extrait de typescript-design-assets.zip (pack officiel de la page branding), fichier interne ts-lettermark-blue.svg. Wordmark TypeScript bleu."
+}

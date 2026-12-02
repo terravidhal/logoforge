@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-mono",
+  "brand": "Google",
+  "origin": "official-site",
+  "page": "https://about.google/brand-resource-center/",
+  "pageTitle": "Google Brand Resource Center",
+  "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_dark_clr_74x24px.svg",
+  "fileLabel": "googlelogo_dark_clr_74x24px.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://about.google/brand-resource-center/",
+  "conditions": "Marque Google ; utiliser les éléments officiels sans modifier le tracé ni les couleurs ; ne pas suggérer d'affiliation ni d'endossement.",
+  "termsQuote": "Use the full-color Google logo whenever possible. Don't combine your logo with Google's or modify the Google logo in any way.",
+  "transformation": "none",
+  "sha256": "f4af84efe90891185d9b29a841181ca9d26d7560864ea47b6cd709d3b964aee3",
+  "bytes": 1510,
+  "notes": "Wordmark Google noir servi par gstatic.com (variante monochrome)."
+}

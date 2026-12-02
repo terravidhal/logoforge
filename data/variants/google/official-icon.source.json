@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google",
+  "origin": "official-site",
+  "page": "https://about.google/brand-resource-center/",
+  "pageTitle": "Google Brand Resource Center",
+  "file": "https://fonts.gstatic.com/s/i/productlogos/googleg/v6/24px.svg",
+  "fileLabel": "24px.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://about.google/brand-resource-center/",
+  "conditions": "Marque Google ; utiliser les éléments officiels sans modifier le tracé ni les couleurs ; ne pas suggérer d'affiliation ni d'endossement.",
+  "termsQuote": "Use the full-color Google logo whenever possible. Don't combine your logo with Google's or modify the Google logo in any way.",
+  "transformation": "none",
+  "sha256": "ed9087d76cdc6d1c53698f6068f79872e77e87c8d012c0cfdad13b05b6ccb37c",
+  "bytes": 742,
+  "notes": "Icône Google G (couleurs officielles) servie par le CDN officiel gstatic.com de Google."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Swift",
+  "origin": "official-site",
+  "page": "https://developer.apple.com/swift/resources/",
+  "pageTitle": "Swift - Resources - Apple Developer",
+  "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift logo/SVG/Swift_logo_black.svg",
+  "fileLabel": "Swift_logo_black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developer.apple.com/swift/resources/",
+  "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+  "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+  "transformation": "none",
+  "sha256": "2c74057bcc87e6493e9cd20f497430b193cb6e26328e87a679370ee82383b97e",
+  "bytes": 2930,
+  "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift logo/SVG/Swift_logo_black.svg, fichier conservé tel quel. Icône Swift noire officielle."
+}

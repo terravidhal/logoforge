@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-inverse",
+  "brand": "Google",
+  "origin": "official-site",
+  "page": "https://about.google/brand-resource-center/",
+  "pageTitle": "Google Brand Resource Center",
+  "file": "https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_light_clr_74x24px.svg",
+  "fileLabel": "googlelogo_light_clr_74x24px.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://about.google/brand-resource-center/",
+  "conditions": "Marque Google ; utiliser les éléments officiels sans modifier le tracé ni les couleurs ; ne pas suggérer d'affiliation ni d'endossement.",
+  "termsQuote": "Use the full-color Google logo whenever possible. Don't combine your logo with Google's or modify the Google logo in any way.",
+  "transformation": "none",
+  "sha256": "96082c5c47da324dcf17cffe3d0c1e4bcd0a459cadfca28347f36c21f275b3a0",
+  "bytes": 1522,
+  "notes": "Wordmark Google blanc servi par gstatic.com (variante claire pour fond sombre)."
+}

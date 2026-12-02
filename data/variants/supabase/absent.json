@@ -10,11 +10,20 @@
         "official-wordmark",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://supabase.com/brand-assets",
+      "date": "2026-12-02",
+      "result": "Le kit fournit l'icône et le lockup horizontal (couleur, sombre, mono, blanc) ; aucun lockup vertical ni wordmark sans symbole.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-wordmark",
-    "official-lockup-vertical"
+    "official-lockup-vertical",
+    "official-wordmark"
   ],
-  "conclusion": "Vérifié le 2026-11-23 : le kit Supabase nomme « wordmark » le lockup symbole + lettrage ; aucun fichier nom seul."
+  "conclusion": "Vérifié le 2026-12-02 : le kit Supabase nomme « wordmark » le lockup symbole + lettrage ; aucun fichier nom seul ni lockup vertical."
 }

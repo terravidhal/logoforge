@@ -11,12 +11,20 @@
         "official-lockup-horizontal",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://about.google/brand-resource-center/",
+      "date": "2026-12-02",
+      "result": "Le Brand Resource Center et le CDN gstatic servent le wordmark Google (couleur, blanc, noir) et l'icône G en SVG ; aucun lockup combiné icône + nom n'est publié.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [
-    "official-icon",
     "official-lockup-horizontal",
     "official-lockup-vertical"
   ],
-  "conclusion": "Vérifié le 2026-11-23 : seul le wordmark officiel en SVG a pu être sourcé."
+  "conclusion": "Vérifié le 2026-12-02 : wordmark et icône G officiels en SVG ; les lockups combinés restent absents."
 }

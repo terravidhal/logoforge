@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-inverse",
+  "brand": "Swift",
+  "origin": "official-site",
+  "page": "https://developer.apple.com/swift/resources/",
+  "pageTitle": "Swift - Resources - Apple Developer",
+  "file": "https://developer.apple.com/swift/downloads/swift-logo.zip#Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_white_rgb.svg",
+  "fileLabel": "Swift_logo_vert_lockup_white_rgb.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developer.apple.com/swift/resources/",
+  "conditions": "Marque Apple ; n'utiliser que les versions de logo approuvées fournies par Apple, sans modifier l'artwork ; usage pour désigner Swift.",
+  "termsQuote": "Only the logo versions shown here are approved by Apple. Use logo artwork provided by Apple and do not modify the artwork in any way.",
+  "transformation": "none",
+  "sha256": "dd59313f732afb9a17971aa2acbc2499bcc812c8090c06f311754f8d18a2d7a9",
+  "bytes": 5088,
+  "notes": "Extrait du pack officiel swift-logo.zip, chemin Swift Logo/Assets/Swift vertical lockup/SVG/Swift_logo_vert_lockup_white_rgb.svg, fichier conservé tel quel. Lockup vertical Swift blanc pour fond sombre."
+}

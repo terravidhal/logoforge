@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "React",
+  "origin": "official-github",
+  "page": "https://github.com/reactjs/react.dev/tree/main/public/images/brand",
+  "pageTitle": "React brand assets (react.dev repository)",
+  "file": "https://raw.githubusercontent.com/reactjs/react.dev/main/public/images/brand/wordmark_dark.svg",
+  "fileLabel": "wordmark_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md",
+  "conditions": "Artwork du dépôt officiel react.dev (contenu sous CC BY 4.0) ; le logo et le nom React sont des marques de Meta ; les droits de marque ne sont pas concédés.",
+  "termsQuote": "Patent and trademark rights are not licensed under this Public License.",
+  "transformation": "none",
+  "sha256": "dc8100e855736bcdd4d0744ced2df5a38dd730795695b653647bc59a984b6e7f",
+  "bytes": 20067,
+  "notes": "SVG officiel du dépôt reactjs/react.dev (wordmark React, colorway sombre #F6F7F9)."
+}

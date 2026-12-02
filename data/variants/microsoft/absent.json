@@ -21,13 +21,22 @@
         "official-icon",
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "date": "2026-12-02",
+      "result": "La page des marques ne propose le lockup que raster (JPEG/PNG) ; le symbole quatre carrés est publié en SVG dans la documentation officielle Microsoft Entra ID.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-icon",
     "official-lockup-horizontal",
     "official-lockup-vertical",
     "official-wordmark"
   ],
-  "conclusion": "Vérifié le 2026-11-23 : aucun SVG officiel téléchargeable (guidelines en PDF)."
+  "conclusion": "Vérifié le 2026-12-02 : symbole Microsoft officiel en SVG ; le lockup complet et le wordmark ne sont publiés qu'en raster."
 }
