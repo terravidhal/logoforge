@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "clickhouse",
+  "checked": [
+    {
+      "page": "https://github.com/ClickHouse/ClickHouse/tree/master/docs/_site/logo",
+      "date": "2026-12-02",
+      "result": "Le dépôt fournit light.svg et dark.svg, mais ces lockups incluent le mot « Docs » (ClickHouse Docs) et ne sont pas le logo de marque ClickHouse seul ; l'icône est monochrome currentColor.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://clickhouse.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie pas de page brand téléchargeable ; les URLs /brand, /brand-assets, /company/newsroom et /company/press-kit renvoient 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : ClickHouse ne publie qu'une icône monochrome ; les lockups « ClickHouse Docs » ne sont pas détournés en logo de marque."
+}

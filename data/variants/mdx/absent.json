@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mdx",
+  "checked": [
+    {
+      "page": "https://github.com/mdx-js/mdx/tree/main/docs/_static",
+      "date": "2026-12-02",
+      "result": "Le dossier docs/_static ne contient qu'un fichier icon.svg (wordmark MDX) ; aucune icône seule, lockup horizontal/vertical.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : MDX ne publie qu'un wordmark."
+}

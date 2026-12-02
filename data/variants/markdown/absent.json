@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "markdown",
+  "checked": [
+    {
+      "page": "https://daringfireball.net/projects/markdown/",
+      "date": "2026-12-02",
+      "result": "La page officielle de Markdown ne publie pas de logo de marque en SVG ; seul le logo Daring Fireball (dfstar.svg) est présent.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo Markdown SVG officiel n'est publié."
+}

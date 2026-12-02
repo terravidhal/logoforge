@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "perl",
+  "checked": [
+    {
+      "page": "https://www.perl.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne fournit qu'un wordmark Perl en blanc (logo.svg) ; aucun symbole, lockup horizontal/vertical ni wordmark à encre foncée.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Perl ne publie qu'un wordmark clair ; les versions canoniques manquent."
+}

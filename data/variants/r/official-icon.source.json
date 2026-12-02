@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "R",
+  "origin": "official-site",
+  "page": "https://www.r-project.org/",
+  "pageTitle": "R: The R Project for Statistical Computing",
+  "file": "https://www.r-project.org/logo/Rlogo.svg",
+  "fileLabel": "Rlogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.r-project.org/",
+  "conditions": "Logo R officiel de la R Foundation, publié sur r-project.org ; usage selon la politique de la R Foundation.",
+  "termsQuote": "© The R Foundation.",
+  "transformation": "none",
+  "sha256": "6d3318a61b6370799dc413c8bded66ee3417509c0f4a82c7739e5e1c057c4269",
+  "bytes": 2009,
+  "notes": "Logo R officiel (R bleu dans un ovale gris)."
+}

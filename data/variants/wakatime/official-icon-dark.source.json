@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "WakaTime",
+  "origin": "official-site",
+  "page": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "pageTitle": "Logos and Trademark Usage - WakaTime",
+  "file": "https://wakatime.com/static/WakaTime-logos.zip",
+  "fileLabel": "WakaTime-logos/Logo-inverted.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "conditions": "Logos WakaTime du ZIP officiel ; usage autorisé pour intégrations et articles, sans modification du logo.",
+  "termsQuote": "Create a modified version of the WakaTime logo",
+  "transformation": "none",
+  "sha256": "319fd80e1df1a700126be1659cef264533692fadfbc1ead54634756e56362ebb",
+  "bytes": 1523,
+  "notes": "Extrait du ZIP officiel WakaTime-logos.zip : icône blanche pour fond sombre."
+}

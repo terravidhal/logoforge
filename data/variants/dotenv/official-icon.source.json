@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "dotenv",
+  "origin": "official-github",
+  "page": "https://github.com/motdotla/dotenv",
+  "pageTitle": "motdotla/dotenv — Loads environment variables from .env",
+  "file": "https://raw.githubusercontent.com/motdotla/dotenv/master/dotenv.svg",
+  "fileLabel": "dotenv.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/motdotla/dotenv/blob/master/LICENSE",
+  "conditions": "Fichier dotenv.svg du dépôt officiel motdotla/dotenv ; dépôt sous licence BSD-2-Clause ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:",
+  "transformation": "none",
+  "sha256": "824b89cb34b32c694405e79a879204a2a590270595d901e239a31181251e6adf",
+  "bytes": 466,
+  "notes": "Icône .ENV officielle (jaune et noire) à la racine du dépôt motdotla/dotenv."
+}

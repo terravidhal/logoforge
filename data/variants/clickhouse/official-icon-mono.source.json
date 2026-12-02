@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "ClickHouse",
+  "origin": "official-github",
+  "page": "https://github.com/ClickHouse/ClickHouse/tree/master/docs/images/icons",
+  "pageTitle": "ClickHouse/ClickHouse — docs icons",
+  "file": "https://raw.githubusercontent.com/ClickHouse/ClickHouse/master/docs/images/icons/icon-clickhouse.svg",
+  "fileLabel": "icon-clickhouse.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/ClickHouse/ClickHouse/blob/master/LICENSE",
+  "conditions": "Icône ClickHouse du dépôt officiel ; dépôt sous Apache-2.0 ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "8283386fe935b3eec95aabda3855330d0d815966d4ec1eec83e0f84d76748948",
+  "bytes": 519,
+  "notes": "Icône ClickHouse monochrome (barres en currentColor), asset officiel du dépôt ; pas de colorway figé dans le fichier."
+}

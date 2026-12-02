@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Haxe",
+  "origin": "official-site",
+  "page": "https://haxe.org/",
+  "pageTitle": "Haxe - The Cross-platform Toolkit",
+  "file": "https://haxe.org/img/haxe-logo-horizontal-on-dark.svg",
+  "fileLabel": "haxe-logo-horizontal-on-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://haxe.org/",
+  "conditions": "Logos Haxe publiés sur le site officiel ; marque de la Haxe Foundation.",
+  "termsQuote": "© 2026 Haxe Foundation",
+  "transformation": "none",
+  "sha256": "b1d35286554dfbe1d63dbb2ef2a0ec168db816cb0fe53efe0e50a6b2dd7770a3",
+  "bytes": 1982,
+  "notes": "Lockup horizontal Haxe pour fond sombre (texte clair)."
+}

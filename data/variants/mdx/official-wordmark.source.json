@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "MDX",
+  "origin": "official-github",
+  "page": "https://github.com/mdx-js/mdx/tree/main/docs/_static",
+  "pageTitle": "mdx-js/mdx — docs assets",
+  "file": "https://raw.githubusercontent.com/mdx-js/mdx/main/docs/_static/icon.svg",
+  "fileLabel": "docs/_static/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/mdx-js/mdx/blob/main/license",
+  "conditions": "Logo MDX du dépôt officiel ; dépôt sous MIT ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "3c34b81444050ad4520f7203280f133a46f35c02f28e7a02c30c834e477c1136",
+  "bytes": 584,
+  "notes": "Wordmark MDX (M↓X blanc sur fond sombre arrondi), asset officiel."
+}

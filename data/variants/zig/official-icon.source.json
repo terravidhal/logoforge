@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Zig",
+  "origin": "official-github",
+  "page": "https://github.com/ziglang/www.ziglang.org/tree/master/assets",
+  "pageTitle": "ziglang/www.ziglang.org — website assets",
+  "file": "https://raw.githubusercontent.com/ziglang/www.ziglang.org/master/assets/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/ziglang/www.ziglang.org/blob/master/LICENSE",
+  "conditions": "Assets du dépôt officiel du site ziglang.org ; dépôt sous licence MIT ; le nom et le logo Zig restent des marques de la Zig Software Foundation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "236c91d7ef7af3bbe33a5579e6377e489bdba7d9c02e75f45e4a0e0c98aab194",
+  "bytes": 831,
+  "notes": "Icône Zig (Z orange) servie comme favicon officiel du site."
+}

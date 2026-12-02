@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "dev.to",
+  "origin": "official-site",
+  "page": "https://dev.to/brand",
+  "pageTitle": "DEV Brand Guidelines - DEV Community",
+  "file": "https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg",
+  "fileLabel": "dev-badge.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dev.to/brand",
+  "conditions": "Logos DEV de la page Brand officielle ; les apps non officielles ne peuvent pas utiliser le logo classique ou rainbow.",
+  "termsQuote": "Community-built / non-official DEV team apps may not use the classic or rainbow DEV logo.",
+  "transformation": "none",
+  "sha256": "787fc3c6537ce48dad1d20c60ed1bdcb68d05970d0115700e37db51f168630bd",
+  "bytes": 798,
+  "notes": "Badge DEV classique (carré arrondi noir, DEV blanc), servi par la page Brand officielle."
+}

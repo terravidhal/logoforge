@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Scala",
+  "origin": "official-github",
+  "page": "https://github.com/scala/scala-lang/tree/master/resources/img",
+  "pageTitle": "scala/scala-lang — website resources",
+  "file": "https://raw.githubusercontent.com/scala/scala-lang/master/resources/img/scala-logo-large.svg",
+  "fileLabel": "scala-logo-large.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://www.scala-lang.org/license/",
+  "conditions": "Logos Scala officiels du dépôt scala/scala-lang ; le site est sous Apache-2.0 ; le nom et le logo Scala sont des marques d'EPFL.",
+  "termsQuote": "Scala is licensed under the Apache License, Version 2.0.",
+  "transformation": "none",
+  "sha256": "e5dbaf98e8c24e7b94ee3e650ab69e07953b810ea86264ca5d0f8b5c9eab83d3",
+  "bytes": 2122,
+  "notes": "Symbole Scala (spirale rouge/noire) du site officiel scala-lang.org."
+}

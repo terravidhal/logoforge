@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-square",
+  "brand": "WakaTime",
+  "origin": "official-site",
+  "page": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "pageTitle": "Logos and Trademark Usage - WakaTime",
+  "file": "https://wakatime.com/static/WakaTime-logos.zip",
+  "fileLabel": "WakaTime-logos/Logo-App-Icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "conditions": "Logos WakaTime du ZIP officiel ; usage autorisé pour intégrations et articles, sans modification du logo.",
+  "termsQuote": "Create a modified version of the WakaTime logo",
+  "transformation": "none",
+  "sha256": "2dec446de6bec072409525097917834fa5c2f2ae9541a51c1ece86245e44dfa9",
+  "bytes": 2404,
+  "notes": "Extrait du ZIP officiel WakaTime-logos.zip : icône d'application carrée."
+}

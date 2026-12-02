@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Nim",
+  "origin": "official-site",
+  "page": "https://nim-lang.org/",
+  "pageTitle": "Nim Programming Language",
+  "file": "https://nim-lang.org/assets/img/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://nim-lang.org/",
+  "conditions": "Logo Nim publié sur le site officiel ; contenu du site sous Creative Commons Attribution 3.0, le nom et le logo restent des marques.",
+  "termsQuote": "Unless otherwise stated, the content of this page is licensed under the Creative Commons Attribution 3.0",
+  "transformation": "none",
+  "sha256": "540773cf5d01be1c79a5867f314f87c74f3fbff33bc474e3d78fb52bb7d15054",
+  "bytes": 4777,
+  "notes": "Lockup horizontal Nim (couronne + texte), servi par nim-lang.org."
+}

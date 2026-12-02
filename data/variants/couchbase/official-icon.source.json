@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Couchbase",
+  "origin": "official-site",
+  "page": "https://www.couchbase.com/",
+  "pageTitle": "Couchbase: Your Operational Data Platform for AI",
+  "file": "https://cdn-ilfbdan.nitrocdn.com/idoVlEvqKrcNzrFUIMiaJMETEzDuUyha/assets/images/source/rev-edfffa9/www.couchbase.com/wp-content/uploads/2026/07/couchbase-favicon.svg",
+  "fileLabel": "couchbase-favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.couchbase.com/",
+  "conditions": "Marque Couchbase publiée par le site officiel ; Couchbase et son logo sont des marques déposées de Couchbase, Inc.",
+  "termsQuote": "are registered trademarks of Couchbase, Inc. All rights reserved.",
+  "transformation": "none",
+  "sha256": "acb4eedb0a942ca14c9eda87e10755f4cf198b9c6c2d506a67a4787f0826c4d2",
+  "bytes": 799,
+  "notes": "Icône Couchbase (favicon SVG officiel), servie par le CDN du site couchbase.com."
+}

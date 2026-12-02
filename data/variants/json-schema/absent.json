@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "json-schema",
+  "checked": [
+    {
+      "page": "https://json-schema.org/",
+      "date": "2026-12-02",
+      "result": "La page d'accueil ne propose que les lockups logo-blue.svg et logo-white.svg (accolades + texte) ; aucun fichier icône seule, lockup vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/json-schema-org/website/tree/main/public/img/logos",
+      "date": "2026-12-02",
+      "result": "Le dossier public/img/logos du dépôt officiel ne contient pas d'icône seule ni de wordmark JSON Schema isolé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : JSON Schema publie un lockup horizontal couleur et sa version blanche ; rien d'autre n'est recomposé."
+}

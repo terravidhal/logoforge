@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "julia",
+  "checked": [
+    {
+      "page": "https://julialang.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie que le logo « julia » (points colorés + mot) ; aucun symbole seul, lockup horizontal/vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Julia ne publie qu'un logo-wordmark combiné."
+}

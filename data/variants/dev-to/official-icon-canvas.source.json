@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-canvas",
+  "brand": "dev.to",
+  "origin": "official-site",
+  "page": "https://dev.to/brand",
+  "pageTitle": "DEV Brand Guidelines - DEV Community",
+  "file": "https://d2fltix0v2e0sb.cloudfront.net/dev-rainbow.svg",
+  "fileLabel": "dev-rainbow.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dev.to/brand",
+  "conditions": "Logos DEV de la page Brand officielle ; les apps non officielles ne peuvent pas utiliser le logo classique ou rainbow.",
+  "termsQuote": "Community-built / non-official DEV team apps may not use the classic or rainbow DEV logo.",
+  "transformation": "none",
+  "sha256": "90f426538b5a09913213c62645bad8ac4e35db260bb8d90103d8636e9423d9ec",
+  "bytes": 4043,
+  "notes": "Badge DEV rainbow, colorway alternatif publié par la page Brand officielle."
+}

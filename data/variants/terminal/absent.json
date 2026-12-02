@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "terminal",
+  "checked": [
+    {
+      "page": "https://learn.microsoft.com/en-us/windows/terminal/",
+      "date": "2026-12-02",
+      "result": "La documentation officielle décrit Windows Terminal et fournit Terminal.svg, l'icône du produit Windows Terminal ; ce n'est pas un logo de marque « Terminal » générique.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/microsoft/terminal",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel microsoft/terminal contient les icônes du produit Windows Terminal (res/terminal/*.svg) ; aucune marque générique « Terminal ».",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : « Terminal » est un nom générique sans logo officiel ; le logo Windows Terminal n'est pas réattribué à cette marque."
+}

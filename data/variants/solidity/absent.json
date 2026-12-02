@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "solidity",
+  "checked": [
+    {
+      "page": "https://github.com/ethereum/solidity/tree/develop/docs",
+      "date": "2026-12-02",
+      "result": "Le dossier docs fournit solidity_logo.svg (icône) et logo.svg (petit lockup) ; aucun lockup vertical ni wordmark Solidity séparé.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Solidity ne publie que son icône comme asset de marque exploitable."
+}

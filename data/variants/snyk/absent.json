@@ -1,0 +1,29 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "snyk",
+  "checked": [
+    {
+      "page": "https://snyk.io/",
+      "date": "2026-12-02",
+      "result": "Le dossier brand-logos officiel fournit l'icône et le wordmark en encre foncée et claire ; aucun lockup horizontal ou vertical assemblé n'est publié.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    },
+    {
+      "page": "https://snyk.io/brand",
+      "date": "2026-12-02",
+      "result": "L'ancienne page Brand renvoie une erreur 404 ; les assets restent accessibles via le CDN brand-logos lié au site.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Snyk publie icône et wordmark dans les deux encres, mais pas de lockup assemblé."
+}

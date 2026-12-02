@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "TOML",
+  "origin": "official-site",
+  "page": "https://toml.io/en/",
+  "pageTitle": "TOML: Tom's Obvious Minimal Language",
+  "file": "https://toml.io/en/#toml-icon",
+  "fileLabel": "TOML inline icon",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/toml-lang/toml.io/blob/master/LICENSE",
+  "conditions": "Icône TOML extraite du SVG inline officiel de toml.io ; le dépôt du site est sous MIT.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "symbol-extraction",
+  "sha256": "27f7cc865fa5d42e6f3cd65c391e9bb3facdf40d9dbaaa864031b33e9c133e60",
+  "bytes": 892,
+  "notes": "Icône TOML ([T]) extraite telle quelle du SVG inline de la page toml.io/en, sans redessin."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Erlang",
+  "origin": "official-site",
+  "page": "https://www.erlang.org/",
+  "pageTitle": "Index - Erlang/OTP",
+  "file": "https://www.erlang.org/assets/img/erlang-logo.svg",
+  "fileLabel": "erlang-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/erlang/otp/blob/master/LICENSE.txt",
+  "conditions": "Logo Erlang publié sur le site officiel erlang.org ; Erlang/OTP est distribué sous Apache-2.0 et le logo reste une marque d'Ericsson.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "43e795ed568dc097fa86d4d3ad5badfdf3b8eaa4f52644ce3bd3d20328c6a87d",
+  "bytes": 1724,
+  "notes": "Lockup vertical Erlang (symbole E + ERLANG), servi par erlang.org."
+}

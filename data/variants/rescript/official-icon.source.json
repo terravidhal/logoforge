@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "ReScript",
+  "origin": "official-site",
+  "page": "https://rescript-lang.org/brand",
+  "pageTitle": "ReScript Brand Assets",
+  "file": "https://rescript-lang.org/brand/rescript-brandmark.svg",
+  "fileLabel": "rescript-brandmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rescript-lang.org/",
+  "conditions": "Logos ReScript publiés dans les assets de marque officiels ; marque de The ReScript Project.",
+  "termsQuote": "© 2026 The ReScript Project",
+  "transformation": "none",
+  "sha256": "aa9aae0a8dacb8db46746731d47fb16cbb4e6778c15ad29875c71910e7db929b",
+  "bytes": 3910,
+  "notes": "Marque ReScript (carré rouge), asset de marque officiel."
+}

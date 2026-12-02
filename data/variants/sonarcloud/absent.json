@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sonarcloud",
+  "checked": [
+    {
+      "page": "https://www.sonarsource.com/products/sonarqube/cloud/",
+      "date": "2026-12-02",
+      "result": "La page SonarQube Cloud ne publie pas de logo SonarCloud spécifique en SVG ; seuls le wordmark Sonar et des icônes d'interface y figurent.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.sonarsource.com/",
+      "date": "2026-12-02",
+      "result": "Le site SonarSource publie Sonar, SonarQube et des icônes produit, mais aucun fichier nommé SonarCloud en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : SonarCloud est désormais présenté comme SonarQube Cloud et aucun logo SonarCloud spécifique n'est publié ; aucun assemblage Sonar + Cloud n'est fait."
+}

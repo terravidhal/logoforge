@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Haxe",
+  "origin": "official-site",
+  "page": "https://haxe.org/",
+  "pageTitle": "Haxe - The Cross-platform Toolkit",
+  "file": "https://haxe.org/img/haxe-logo.svg",
+  "fileLabel": "haxe-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://haxe.org/",
+  "conditions": "Logos Haxe publiés sur le site officiel ; marque de la Haxe Foundation.",
+  "termsQuote": "© 2026 Haxe Foundation",
+  "transformation": "none",
+  "sha256": "b4239d0c070cce68e93086f10ec15a4eb42879945c87666c12195e043d210837",
+  "bytes": 1495,
+  "notes": "Icône Haxe orange, servie par haxe.org."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cpp",
+  "checked": [
+    {
+      "page": "https://isocpp.org/",
+      "date": "2026-12-02",
+      "result": "La page officielle isocpp.org ne publie que des PNG (cpp_logo.png) ; aucun SVG de marque C++ n'est proposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le logo C++ officiel n'est disponible qu'en raster ; aucune vectorisation."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OCaml",
+  "origin": "official-github",
+  "page": "https://github.com/ocaml/ocaml-logo",
+  "pageTitle": "ocaml/ocaml-logo — official OCaml logos",
+  "file": "https://raw.githubusercontent.com/ocaml/ocaml-logo/master/Colour/SVG/colour-icon.svg",
+  "fileLabel": "Colour/SVG/colour-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "public-domain",
+  "licenseUrl": "https://ocaml.org/logo",
+  "conditions": "Logos OCaml du dépôt officiel ocaml/ocaml-logo ; le logo est publié sous UNLICENSE (domaine public).",
+  "termsQuote": "OCaml logo is released under the UNLICENSE.",
+  "transformation": "none",
+  "sha256": "a21388fa506f5b0445a3a1259bff0b97e21f24912347fba29fd2b137a5c0183b",
+  "bytes": 8708,
+  "notes": "Icône OCaml couleur (chameau) du dépôt officiel."
+}

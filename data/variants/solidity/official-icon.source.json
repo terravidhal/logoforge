@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Solidity",
+  "origin": "official-github",
+  "page": "https://github.com/ethereum/solidity/tree/develop/docs",
+  "pageTitle": "ethereum/solidity — docs",
+  "file": "https://raw.githubusercontent.com/ethereum/solidity/develop/docs/solidity_logo.svg",
+  "fileLabel": "solidity_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/ethereum/solidity/blob/develop/LICENSE",
+  "conditions": "Logo Solidity du dépôt officiel ethereum/solidity ; dépôt sous GPL-3.0 et le nom/logo restent des marques de leurs propriétaires.",
+  "termsQuote": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007",
+  "transformation": "none",
+  "sha256": "b643aad67f18c02dd159cc96eda1b091721b8063a8ed1a06153151ba271deba7",
+  "bytes": 1665,
+  "notes": "Icône Solidity (S noir), fichier docs du dépôt officiel."
+}

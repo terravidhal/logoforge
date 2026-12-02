@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "codacy",
+  "checked": [
+    {
+      "page": "https://www.codacy.com/",
+      "date": "2026-12-02",
+      "result": "La page officielle ne propose que le lockup blanc Codacylogo.svg ; aucune icône seule, version encre foncée, lockup vertical ou wordmark.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Codacy ne publie qu'un lockup horizontal blanc ; le reste est absent."
+}

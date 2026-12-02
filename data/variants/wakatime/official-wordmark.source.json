@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "WakaTime",
+  "origin": "official-site",
+  "page": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "pageTitle": "Logos and Trademark Usage - WakaTime",
+  "file": "https://wakatime.com/static/WakaTime-logos.zip",
+  "fileLabel": "WakaTime-logos/Text.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "conditions": "Logos WakaTime du ZIP officiel ; usage autorisé pour intégrations et articles, sans modification du logo.",
+  "termsQuote": "Create a modified version of the WakaTime logo",
+  "transformation": "none",
+  "sha256": "5ab58499d1ebef73de8e91f586b603c917dea03e722517f331f9b68f527bca72",
+  "bytes": 10292,
+  "notes": "Extrait du ZIP officiel WakaTime-logos.zip : wordmark WakaTime."
+}

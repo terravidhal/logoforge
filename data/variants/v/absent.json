@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "v",
+  "checked": [
+    {
+      "page": "https://github.com/vlang/v",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient qu'un v-logo.svg (icône) ; aucun lockup horizontal/vertical ni wordmark V.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : V ne publie que son icône."
+}

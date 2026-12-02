@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "haxe",
+  "checked": [
+    {
+      "page": "https://haxe.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel fournit l'icône et un lockup horizontal pour fond sombre ; aucun lockup à encre foncée, vertical ou wordmark séparé.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Haxe publie son icône et un lockup pour fond sombre."
+}

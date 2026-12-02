@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "OCaml",
+  "origin": "official-github",
+  "page": "https://github.com/ocaml/ocaml-logo",
+  "pageTitle": "ocaml/ocaml-logo — official OCaml logos",
+  "file": "https://raw.githubusercontent.com/ocaml/ocaml-logo/master/White/SVG/light-transparent-logo.svg",
+  "fileLabel": "White/SVG/light-transparent-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "public-domain",
+  "licenseUrl": "https://ocaml.org/logo",
+  "conditions": "Logos OCaml du dépôt officiel ocaml/ocaml-logo ; le logo est publié sous UNLICENSE (domaine public).",
+  "termsQuote": "OCaml logo is released under the UNLICENSE.",
+  "transformation": "none",
+  "sha256": "c92d54c3211ef9e1ecdac96a7b2933dd2010b10303ed5ed848fd49fc6f1bd447",
+  "bytes": 7961,
+  "notes": "Lockup horizontal OCaml blanc pour fond sombre."
+}

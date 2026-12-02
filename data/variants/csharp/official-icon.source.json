@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "C#",
+  "origin": "official-github",
+  "page": "https://github.com/dotnet/brand/tree/main/logo/language-icons",
+  "pageTitle": "dotnet/brand — .NET and language logos",
+  "file": "https://raw.githubusercontent.com/dotnet/brand/main/logo/language-icons/csharp-72.svg",
+  "fileLabel": "csharp-72.svg",
+  "retrieved": "2026-12-02",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://github.com/dotnet/brand/blob/main/LICENSE",
+  "conditions": "Icône C# du dépôt officiel dotnet/brand ; le dépôt est sous CC0 1.0 ; C# reste une marque de Microsoft.",
+  "termsQuote": "CC0 1.0 Universal",
+  "transformation": "none",
+  "sha256": "9316224a173d1723fe0c4d1cedb6aaca685e067b1a9e9b5b233dbd5fdbb77208",
+  "bytes": 2575,
+  "notes": "Icône C# 72×72 (hexagone violet) du dépôt officiel dotnet/brand."
+}

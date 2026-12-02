@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "AssemblyScript",
+  "origin": "official-github",
+  "page": "https://github.com/assemblyscript/website/tree/master/src/.vuepress/public/images",
+  "pageTitle": "assemblyscript/website — public images",
+  "file": "https://raw.githubusercontent.com/assemblyscript/website/master/src/.vuepress/public/images/logo.svg",
+  "fileLabel": "images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/assemblyscript/assemblyscript/blob/main/LICENSE",
+  "conditions": "Logos AssemblyScript du dépôt officiel du site ; le projet AssemblyScript est sous Apache-2.0 et ses marques restent à leurs propriétaires.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "060f7aa6958d52253c764eea1fe8f31ab8fb46686a5092d19717e45c0b05e6a4",
+  "bytes": 6584,
+  "notes": "Lockup horizontal AssemblyScript (icône + texte), asset du site officiel."
+}

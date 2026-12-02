@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "SQLite",
+  "origin": "official-site",
+  "page": "https://sqlite.org/",
+  "pageTitle": "SQLite Home Page",
+  "file": "https://sqlite.org/images/sqlite370_banner.svg",
+  "fileLabel": "sqlite370_banner.svg",
+  "retrieved": "2026-12-02",
+  "license": "public-domain",
+  "licenseUrl": "https://www.sqlite.org/copyright.html",
+  "conditions": "Logo SQLite publié sur le site officiel ; le code et la documentation SQLite sont dans le domaine public.",
+  "termsQuote": "All of the code and documentation in SQLite has been dedicated to the public domain by the authors.",
+  "transformation": "none",
+  "sha256": "462c4ce8229b585dd6880cd308b121d9de63eb619db05e469598594e80d7b151",
+  "bytes": 12707,
+  "notes": "Bannière officielle SQLite (icône + SQLite), asset du site sqlite.org."
+}

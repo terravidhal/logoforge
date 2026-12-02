@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "c",
+  "checked": [
+    {
+      "page": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "date": "2026-12-02",
+      "result": "La page officielle du groupe de travail ISO C (WG14) ne publie aucun logo de marque C en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le langage C n'a pas de logo officiel publié en SVG ; aucun visuel communautaire n'est utilisé."
+}

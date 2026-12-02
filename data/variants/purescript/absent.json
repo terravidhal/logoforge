@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "purescript",
+  "checked": [
+    {
+      "page": "https://www.purescript.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne fournit que img/logo.svg, un lockup horizontal clair ; aucun fichier à encre foncée, icône seule, vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : PureScript ne publie qu'un lockup clair, insuffisant pour les variantes canoniques."
+}

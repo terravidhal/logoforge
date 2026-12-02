@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "csharp",
+  "checked": [
+    {
+      "page": "https://github.com/dotnet/brand/tree/main/logo/language-icons",
+      "date": "2026-12-02",
+      "result": "Le dépôt dotnet/brand ne fournit que des icônes carrées par langage (csharp-72.svg) ; aucun lockup, vertical ou wordmark C#.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : C# n'a qu'une icône carrée officielle dans dotnet/brand."
+}

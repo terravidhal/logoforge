@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Drizzle ORM",
+  "origin": "official-github",
+  "page": "https://github.com/drizzle-team/drizzle-orm/tree/main/misc/readme",
+  "pageTitle": "drizzle-team/drizzle-orm — README logos",
+  "file": "https://raw.githubusercontent.com/drizzle-team/drizzle-orm/main/misc/readme/logo-github-sq-light.svg",
+  "fileLabel": "logo-github-sq-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/drizzle-team/drizzle-orm/blob/main/LICENSE",
+  "conditions": "Logos Drizzle ORM du dépôt officiel ; dépôt sous Apache-2.0 ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "6a1da9fc361c63a1f8f317de07ded298bf0a7bb320eb00ae1571f75586ae6389",
+  "bytes": 2465,
+  "notes": "Lockup horizontal Drizzle (tracé + texte) en encre foncée."
+}

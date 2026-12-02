@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "JSON Schema",
+  "origin": "official-site",
+  "page": "https://json-schema.org/",
+  "pageTitle": "JSON Schema",
+  "file": "https://json-schema.org/img/logos/logo-white.svg",
+  "fileLabel": "logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://json-schema.org/",
+  "conditions": "Logo et nom JSON Schema publiés sur le site officiel json-schema.org ; aucune licence de marque explicite n'est accordée.",
+  "termsQuote": "Copyright © 2026 JSON Schema. All rights reserved.",
+  "transformation": "none",
+  "sha256": "58c395a6e94ae81e2e3f5bcc2c92cb9a422e9007979e0a2050bca7b11c210db6",
+  "bytes": 15823,
+  "notes": "Version blanche pour fond sombre du lockup horizontal, servie par json-schema.org."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Codecov",
+  "origin": "official-site",
+  "page": "https://about.codecov.io/brand/",
+  "pageTitle": "Brand - Codecov",
+  "file": "https://about.codecov.io/wp-content/themes/codecov/assets/brand/icons/codecov/codecov-circle.svg",
+  "fileLabel": "codecov-circle.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://about.codecov.io/brand/",
+  "conditions": "Icône Codecov publiée dans le kit de marque officiel ; respecter les guidelines Codecov.",
+  "termsQuote": "Learn how to use Codecov's brand elements including colors, typography, fonts, and much more!",
+  "transformation": "none",
+  "sha256": "33bb8c9084cbaa3949619cf11a3b264b8f0be0db9c518acd420477fe65b2e7eb",
+  "bytes": 3338,
+  "notes": "Icône Codecov (cercle rose), asset du kit de marque officiel."
+}

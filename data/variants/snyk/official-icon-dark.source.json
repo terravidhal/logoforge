@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Snyk",
+  "origin": "official-site",
+  "page": "https://snyk.io/",
+  "pageTitle": "Snyk AI Security Platform",
+  "file": "https://res.cloudinary.com/snyk/image/upload/snyk-mktg-brandui/brand-logos/icon-dark.svg",
+  "fileLabel": "icon-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://snyk.io/",
+  "conditions": "Logos Snyk servis par le CDN officiel du site snyk.io (dossier brand-logos) ; aucune licence de marque n'est concédée.",
+  "termsQuote": "© 2026 Snyk Limited Registered in England and Wales",
+  "transformation": "none",
+  "sha256": "1a3006630e4a05286e06292cc5734139b2ff110667ce9f7e02d4fb931c70a5fd",
+  "bytes": 8919,
+  "notes": "Marque Snyk en encre claire pour fond sombre."
+}

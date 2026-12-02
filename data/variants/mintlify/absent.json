@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mintlify",
+  "checked": [
+    {
+      "page": "https://www.mintlify.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie que le favicon SVG (icône feuille) ; le reste du logotype est rendu en texte/HTML, sans lockup ou wordmark SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Mintlify ne fournit que son icône en SVG."
+}

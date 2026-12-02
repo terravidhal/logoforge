@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cassandra",
+  "checked": [
+    {
+      "page": "https://cassandra.apache.org/_/index.html",
+      "date": "2026-12-02",
+      "result": "La page officielle ne propose que logo-white-r.png (raster) ; le logo.svg servi sous /assets/img/logo.svg est un visuel « NoEqual », pas le logo Apache Cassandra.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/apache/cassandra-website",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel du site contient logo.svg et logo-white.svg, mais ces fichiers sont le visuel « NoEqual » et non le logo Cassandra ; logo-white.svg embarque en plus une image raster.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo Apache Cassandra SVG correct n'est publié ; les fichiers « NoEqual » ne sont pas utilisés."
+}

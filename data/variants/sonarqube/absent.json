@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sonarqube",
+  "checked": [
+    {
+      "page": "https://www.sonarsource.com/",
+      "date": "2026-12-02",
+      "result": "La page produit ne publie que SonarQube.svg (lockup horizontal) ; aucun fichier icône seule, lockup vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : SonarQube n'expose qu'un lockup horizontal ; rien n'est recomposé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "CodeRabbit",
+  "origin": "official-site",
+  "page": "https://www.coderabbit.ai/press-kit",
+  "pageTitle": "CodeRabbit Press Kit",
+  "file": "https://www.coderabbit.ai/press-kit/coderabbit-mark-orange.svg",
+  "fileLabel": "coderabbit-mark-orange.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.coderabbit.ai/press-kit",
+  "conditions": "Logos CodeRabbit du press kit officiel ; utiliser les fichiers fournis sans modification.",
+  "termsQuote": "Official logos, photography, product shots, and company information for press and partners.",
+  "transformation": "none",
+  "sha256": "20eaaee6bb2a4828036ee165e664d9e8cc22b6e841752b68136375abbf72ffd3",
+  "bytes": 1070,
+  "notes": "Marque CodeRabbit orange."
+}

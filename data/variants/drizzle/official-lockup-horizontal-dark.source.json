@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Drizzle ORM",
+  "origin": "official-github",
+  "page": "https://github.com/drizzle-team/drizzle-orm/tree/main/misc/readme",
+  "pageTitle": "drizzle-team/drizzle-orm — README logos",
+  "file": "https://raw.githubusercontent.com/drizzle-team/drizzle-orm/main/misc/readme/logo-github-sq-dark.svg",
+  "fileLabel": "logo-github-sq-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/drizzle-team/drizzle-orm/blob/main/LICENSE",
+  "conditions": "Logos Drizzle ORM du dépôt officiel ; dépôt sous Apache-2.0 ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "c8888a2c4d6b7497d9401491d6d6187d56666911efb963879aa8a280fe48b551",
+  "bytes": 2487,
+  "notes": "Lockup horizontal Drizzle en encre claire pour fond sombre."
+}

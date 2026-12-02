@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Chromatic",
+  "origin": "official-site",
+  "page": "https://www.chromatic.com/",
+  "pageTitle": "Frontend UI Testing & Review Platform for Teams • Chromatic",
+  "file": "https://d1g5x7b3jtu99v.cloudfront.net/_next/static/media/icon-chromatic.0c9a85e6.svg",
+  "fileLabel": "icon-chromatic.0c9a85e6.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.chromatic.com/",
+  "conditions": "Icône Chromatic servie par le CDN du site officiel ; marque de Chroma Software.",
+  "termsQuote": "© Chroma Software Inc.",
+  "transformation": "none",
+  "sha256": "2440e80eb61c47c4dd57254b831706234c75fa1beda880915f7d798eb74e3727",
+  "bytes": 802,
+  "notes": "Icône Chromatic (roue orange) servie par le CDN du site officiel."
+}

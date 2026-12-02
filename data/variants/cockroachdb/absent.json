@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cockroachdb",
+  "checked": [
+    {
+      "page": "https://www.cockroachlabs.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie que le lockup horizontal Cockroach Labs ; aucun favicon/icône SVG, lockup vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/cockroachdb/cockroach",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient pas de logo de marque SVG (uniquement des icônes d'interface).",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Cockroach Labs ne publie qu'un lockup horizontal."
+}

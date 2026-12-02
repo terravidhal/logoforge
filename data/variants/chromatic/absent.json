@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "chromatic",
+  "checked": [
+    {
+      "page": "https://www.chromatic.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel n'expose qu'une icône SVG (icon-chromatic) ; aucun wordmark, lockup horizontal ou vertical en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Chromatic ne publie que son icône en SVG."
+}

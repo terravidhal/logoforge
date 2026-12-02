@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "couchbase",
+  "checked": [
+    {
+      "page": "https://www.couchbase.com/",
+      "date": "2026-12-02",
+      "result": "La page officielle ne fournit qu'un favicon SVG et un marqueur rouge inline ; aucun lockup horizontal/vertical ni wordmark SVG téléchargeable.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.couchbase.com/brand/",
+      "date": "2026-12-02",
+      "result": "La page Brand et plusieurs URL de newsroom renvoient HTTP 403 ; aucun kit de marque téléchargeable.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Couchbase ne publie qu'un favicon SVG accessible ; aucun lockup n'est recomposé."
+}

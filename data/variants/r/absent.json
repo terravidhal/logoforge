@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "r",
+  "checked": [
+    {
+      "page": "https://www.r-project.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne fournit que Rlogo.svg (icône/logo carré) ; aucun lockup horizontal/vertical ni wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : R ne publie que son icône/logo carré."
+}

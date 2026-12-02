@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "gleam",
+  "checked": [
+    {
+      "page": "https://gleam.run/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie pas de logo de marque en SVG ; les seuls SVG sont la mascotte Lucy, des vagues et des logos de sponsors.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/gleam-lang/website",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel du site ne contient que des icônes d'interface et des illustrations, aucun logo de marque SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo Gleam SVG officiel n'est publié."
+}

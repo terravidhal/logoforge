@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Elixir",
+  "origin": "official-github",
+  "page": "https://github.com/elixir-lang/elixir-lang.github.com/tree/master/public/downloads/logos",
+  "pageTitle": "elixir-lang.github.com — public/downloads/logos",
+  "file": "https://raw.githubusercontent.com/elixir-lang/elixir-lang.github.com/master/public/downloads/logos/elixir-dark.svg",
+  "fileLabel": "elixir-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://elixir-lang.org/",
+  "conditions": "Logos Elixir du dépôt officiel du site elixir-lang.org ; Elixir et son logo sont des marques déposées de The Elixir Team.",
+  "termsQuote": "Elixir and the Elixir logo are registered trademarks of The Elixir Team.",
+  "transformation": "none",
+  "sha256": "895cd209a92a7d31986c9f55131c309722aad7879b880b3949b36b68757c720d",
+  "bytes": 4181,
+  "notes": "Lockup horizontal Elixir à texte noir, pour fond clair."
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "coveralls",
+  "checked": [
+    {
+      "page": "https://coveralls.io/",
+      "date": "2026-12-02",
+      "result": "La page officielle n'expose aucun logo de marque en SVG ; le logotype est en texte/HTML et les seuls SVG servis sont les badges de couverture des dépôts.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/lemurheavy/coveralls-public",
+      "date": "2026-12-02",
+      "result": "Le dépôt public officiel est un tracker d'issues et ne contient aucun asset de marque SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun fichier logo Coveralls SVG publié ; aucun badge de couverture n'est utilisé comme logo."
+}

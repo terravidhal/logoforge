@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Cockroach Labs",
+  "origin": "official-site",
+  "page": "https://www.cockroachlabs.com/",
+  "pageTitle": "Cockroach Labs | Continuum built on CockroachDB",
+  "file": "https://www.cockroachlabs.com/_next/static/media/cockroach-labs-BEtUiLDr.2f41b309.svg",
+  "fileLabel": "cockroach-labs-BEtUiLDr.2f41b309.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.cockroachlabs.com/",
+  "conditions": "Lockup Cockroach Labs servi par le site officiel ; marque de Cockroach Labs.",
+  "termsQuote": "© 2026 Cockroach Labs. All rights reserved.",
+  "transformation": "none",
+  "sha256": "56040239b951f4cc8b8933ac0d13abb94c9ac162f121c1790e44f11f0af297fc",
+  "bytes": 10191,
+  "notes": "Lockup horizontal Cockroach Labs (petit symbole + texte), servi par cockroachlabs.com."
+}

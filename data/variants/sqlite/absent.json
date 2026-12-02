@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sqlite",
+  "checked": [
+    {
+      "page": "https://sqlite.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne propose que sqlite370_banner.svg (lockup horizontal) ; aucune icône seule, lockup vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : SQLite ne publie qu'un lockup horizontal."
+}

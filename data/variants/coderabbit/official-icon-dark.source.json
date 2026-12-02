@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "CodeRabbit",
+  "origin": "official-site",
+  "page": "https://www.coderabbit.ai/press-kit",
+  "pageTitle": "CodeRabbit Press Kit",
+  "file": "https://www.coderabbit.ai/press-kit/coderabbit-mark-white.svg",
+  "fileLabel": "coderabbit-mark-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.coderabbit.ai/press-kit",
+  "conditions": "Logos CodeRabbit du press kit officiel ; utiliser les fichiers fournis sans modification.",
+  "termsQuote": "Official logos, photography, product shots, and company information for press and partners.",
+  "transformation": "none",
+  "sha256": "08e914cd238dd636777598c51fae63fe1d262f57b1f0fb8a9b57014ad9d92b04",
+  "bytes": 1141,
+  "notes": "Marque CodeRabbit blanche pour fond sombre."
+}

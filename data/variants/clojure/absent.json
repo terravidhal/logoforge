@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "clojure",
+  "checked": [
+    {
+      "page": "https://clojure.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie que des PNG (clojure-logo-icon-32.png, clojure-logo-icon-256.png, clojure-logo-120b.png) ; aucun SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Clojure n'expose que des PNG ; aucune vectorisation."
+}

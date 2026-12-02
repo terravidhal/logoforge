@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "ReScript",
+  "origin": "official-site",
+  "page": "https://rescript-lang.org/brand",
+  "pageTitle": "ReScript Brand Assets",
+  "file": "https://rescript-lang.org/brand/rescript-logo.svg",
+  "fileLabel": "rescript-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rescript-lang.org/",
+  "conditions": "Logos ReScript publiés dans les assets de marque officiels ; marque de The ReScript Project.",
+  "termsQuote": "© 2026 The ReScript Project",
+  "transformation": "none",
+  "sha256": "6c7924e2c4d48ef372917f70f58cad4f1f231a6fe7c676966f48a741d3855821",
+  "bytes": 9720,
+  "notes": "Lockup horizontal ReScript (marque + rescript), asset de marque officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "CoffeeScript",
+  "origin": "official-github",
+  "page": "https://github.com/jashkenas/coffeescript/tree/master/documentation/site",
+  "pageTitle": "jashkenas/coffeescript — documentation site",
+  "file": "https://raw.githubusercontent.com/jashkenas/coffeescript/master/documentation/site/logo.svg",
+  "fileLabel": "documentation/site/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/jashkenas/coffeescript/blob/master/LICENSE",
+  "conditions": "Logos CoffeeScript du dépôt officiel ; dépôt sous MIT ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "6c136d04dce68b52812494aeae826fc76653298a2a755f6ac6475d08225ea500",
+  "bytes": 4798,
+  "notes": "Lockup horizontal CoffeeScript (tasse + texte), asset du site officiel."
+}

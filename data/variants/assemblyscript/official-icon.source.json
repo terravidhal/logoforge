@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "AssemblyScript",
+  "origin": "official-github",
+  "page": "https://github.com/assemblyscript/website/tree/master/src/.vuepress/public/images",
+  "pageTitle": "assemblyscript/website — public images",
+  "file": "https://raw.githubusercontent.com/assemblyscript/website/master/src/.vuepress/public/images/icon.svg",
+  "fileLabel": "images/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/assemblyscript/assemblyscript/blob/main/LICENSE",
+  "conditions": "Logos AssemblyScript du dépôt officiel du site ; le projet AssemblyScript est sous Apache-2.0 et ses marques restent à leurs propriétaires.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License.",
+  "transformation": "none",
+  "sha256": "9e9d22c156a1604b0ddc69adc3564f9c4919b8d105d0f93b6a1d98cc87e91cc0",
+  "bytes": 1306,
+  "notes": "Icône AssemblyScript (carré bleu avec A), asset du site officiel."
+}

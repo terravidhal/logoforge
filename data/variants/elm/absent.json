@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "elm",
+  "checked": [
+    {
+      "page": "https://elm-lang.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie pas de logo de marque Elm en SVG ; les seuls SVG sont des logos de sponsors.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/elm/elm-lang.org",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel du site ne contient pas de logo Elm SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo Elm SVG officiel n'est publié."
+}

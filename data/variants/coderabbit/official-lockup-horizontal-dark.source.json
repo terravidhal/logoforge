@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "CodeRabbit",
+  "origin": "official-site",
+  "page": "https://www.coderabbit.ai/press-kit",
+  "pageTitle": "CodeRabbit Press Kit",
+  "file": "https://www.coderabbit.ai/press-kit/coderabbit-reverse-white.svg",
+  "fileLabel": "coderabbit-reverse-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.coderabbit.ai/press-kit",
+  "conditions": "Logos CodeRabbit du press kit officiel ; utiliser les fichiers fournis sans modification.",
+  "termsQuote": "Official logos, photography, product shots, and company information for press and partners.",
+  "transformation": "none",
+  "sha256": "6ad7c518394eb4ecd1c93cfda4855e45d597da3feac0f2265f8e9230566096ef",
+  "bytes": 9416,
+  "notes": "Lockup horizontal CodeRabbit pour fond sombre."
+}

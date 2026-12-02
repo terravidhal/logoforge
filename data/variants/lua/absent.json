@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "lua",
+  "checked": [
+    {
+      "page": "https://www.lua.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel n'expose aucun logo de marque en SVG ; la page d'accueil ne contient aucun élément SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo Lua SVG officiel n'est publié."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Crystal",
+  "origin": "official-site",
+  "page": "https://crystal-lang.org/",
+  "pageTitle": "The Crystal Programming Language",
+  "file": "https://crystal-lang.org/assets/media/crystal_logo.svg",
+  "fileLabel": "crystal_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://crystal-lang.org/",
+  "conditions": "Logo Crystal publié sur le site officiel ; le site est sous Apache-2.0 et le nom reste une marque de la Crystal community.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0.",
+  "transformation": "none",
+  "sha256": "c17d110ae230a1126206a5733a27b6dab4b23cd41e725420937c22f72c05080b",
+  "bytes": 1880,
+  "notes": "Lockup horizontal Crystal (gemme + texte), servi par crystal-lang.org."
+}

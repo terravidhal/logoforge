@@ -387,3 +387,143 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 Les 102 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
 aucun code du site n'a été modifié.
 
+
+## Lot 4 (#172–228) — JSON Schema à Couchbase
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des
+> fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP
+> officiels ouverts ; SVG inline officiels extraits sans redessin. Aucun site tiers, aucune
+> vectorisation d'image, aucune recomposition icône + texte.
+
+### Bilan
+
+- **57 logos** traités.
+- **42 marques** ont reçu au moins un fichier officiel ; **15 marques** restent sans aucune
+  version et sont documentées dans `absent.json`.
+- **68 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/logos.json` après `npm run logos:import` : **230 → 272** marques avec
+  ≥ 1 version officielle, **566 → 634** fichiers officiels.
+- Les variantes de ton (`-dark`, `-mono`, `-canvas`, `-square`) restent des extras et ne comptent
+  pas comme canoniques manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 172 | `json-schema` | JSON Schema | 2 | H, H-dark | icon, V, WM | json-schema.org |
+| 173 | `dotenv` | dotenv | 1 | icon | H, V, WM | github.com/motdotla/dotenv |
+| 174 | `drizzle` | Drizzle ORM | 2 | H, H-dark | icon, V, WM | github.com/drizzle-team/drizzle-orm |
+| 175 | `snyk` | Snyk | 4 | icon, icon-dark, WM, WM-dark | H, V | snyk.io (CDN brand-logos) |
+| 176 | `sonarcloud` | SonarCloud | 0 | — | icon, H, V, WM | sonarsource.com (aucun logo SonarCloud) |
+| 177 | `sonarqube` | SonarQube | 1 | H | icon, V, WM | sonarsource.com |
+| 178 | `codacy` | Codacy | 1 | H-dark | icon, H, V, WM | codacy.com |
+| 179 | `codeclimate` | Code Climate | 1 | H | icon, V, WM | codeclimate.com |
+| 180 | `codecov` | Codecov | 1 | icon | H, V, WM | about.codecov.io/brand |
+| 181 | `coveralls` | Coveralls | 0 | — | icon, H, V, WM | coveralls.io |
+| 182 | `coderabbit` | CodeRabbit | 4 | icon, icon-dark, H, H-dark | V, WM | coderabbit.ai/press-kit |
+| 183 | `chromatic` | Chromatic | 1 | icon | H, V, WM | chromatic.com (CDN) |
+| 184 | `wakatime` | WakaTime | 6 | icon, icon-dark, icon-square, H, V, WM | — | WakaTime-logos.zip officiel |
+| 185 | `mintlify` | Mintlify | 1 | icon | H, V, WM | mintlify.com (favicon) |
+| 186 | `ffmpeg` | FFmpeg | 0 | — | icon, H, V, WM | ffmpeg.org |
+| 187 | `dev-to` | dev.to | 2 | icon, icon-canvas | H, V, WM | dev.to/brand |
+| 188 | `terminal` | Terminal | 0 | — | icon, H, V, WM | learn.microsoft.com + github.com/microsoft/terminal |
+| 189 | `c` | C | 0 | — | icon, H, V, WM | open-std.org/jtc1/sc22/wg14 |
+| 190 | `cpp` | C++ | 0 | — | icon, H, V, WM | isocpp.org (PNG seulement) |
+| 191 | `csharp` | C# | 1 | icon | H, V, WM | github.com/dotnet/brand |
+| 192 | `dart` | Dart | 2 | icon, H-dark | H, V, WM | dart.dev |
+| 193 | `scala` | Scala | 2 | icon, icon-dark | H, V, WM | github.com/scala/scala-lang |
+| 194 | `haskell` | Haskell | 1 | H | icon, V, WM | haskell.org |
+| 195 | `elixir` | Elixir | 2 | H, H-dark | icon, V, WM | github.com/elixir-lang/elixir-lang.github.com |
+| 196 | `erlang` | Erlang | 1 | V | icon, H, WM | erlang.org |
+| 197 | `clojure` | Clojure | 0 | — | icon, H, V, WM | clojure.org (PNG seulement) |
+| 198 | `lua` | Lua | 0 | — | icon, H, V, WM | lua.org |
+| 199 | `perl` | Perl | 1 | WM-dark | icon, H, V, WM | perl.org (CDN cdn.perl.org) |
+| 200 | `r` | R | 1 | icon | H, V, WM | r-project.org |
+| 201 | `julia` | Julia | 1 | WM | icon, H, V | julialang.org |
+| 202 | `zig` | Zig | 3 | icon, H, H-dark | V, WM | github.com/ziglang/www.ziglang.org |
+| 203 | `nim` | Nim | 1 | H | icon, V, WM | nim-lang.org |
+| 204 | `crystal` | Crystal | 1 | H | icon, V, WM | crystal-lang.org |
+| 205 | `fortran` | Fortran | 1 | icon | H, V, WM | github.com/fortran-lang/fortran-lang.org |
+| 206 | `ocaml` | OCaml | 4 | icon, icon-dark, H, H-dark | V, WM | github.com/ocaml/ocaml-logo |
+| 207 | `fsharp` | F# | 1 | icon | H, V, WM | github.com/dotnet/brand |
+| 208 | `haxe` | Haxe | 2 | icon, H-dark | H, V, WM | haxe.org |
+| 209 | `gleam` | Gleam | 0 | — | icon, H, V, WM | gleam.run + github.com/gleam-lang/website |
+| 210 | `purescript` | PureScript | 1 | H-dark | icon, H, V, WM | purescript.org |
+| 211 | `reasonml` | Reason ML | 1 | H | icon, V, WM | github.com/reasonml/reasonml.github.io |
+| 212 | `rescript` | ReScript | 2 | icon, H | V, WM | rescript-lang.org/brand |
+| 213 | `solidity` | Solidity | 1 | icon | H, V, WM | github.com/ethereum/solidity |
+| 214 | `v` | V | 1 | icon | H, V, WM | github.com/vlang/v |
+| 215 | `webassembly` | WebAssembly | 0 | — | icon, H, V, WM | webassembly.org + github.com/WebAssembly/design |
+| 216 | `assemblyscript` | AssemblyScript | 2 | icon, H | V, WM | github.com/assemblyscript/website |
+| 217 | `coffeescript` | CoffeeScript | 2 | icon, H | V, WM | github.com/jashkenas/coffeescript |
+| 218 | `markdown` | Markdown | 0 | — | icon, H, V, WM | daringfireball.net/projects/markdown |
+| 219 | `mdx` | MDX | 1 | WM | icon, H, V | github.com/mdx-js/mdx |
+| 220 | `json` | JSON | 0 | — | icon, H, V, WM | json.org |
+| 221 | `toml` | TOML | 1 | icon | H, V, WM | toml.io (SVG inline) |
+| 222 | `yaml` | YAML | 0 | — | icon, H, V, WM | yaml.org (PNG seulement) |
+| 223 | `elm` | elm | 0 | — | icon, H, V, WM | elm-lang.org + github.com/elm/elm-lang.org |
+| 224 | `sqlite` | SQLite | 1 | H | icon, V, WM | sqlite.org |
+| 225 | `cassandra` | Cassandra | 0 | — | icon, H, V, WM | cassandra.apache.org + github.com/apache/cassandra-website |
+| 226 | `clickhouse` | ClickHouse | 1 | icon-mono | icon, H, V, WM | github.com/ClickHouse/ClickHouse |
+| 227 | `cockroachdb` | Cockroach Labs | 1 | H | icon, V, WM | cockroachlabs.com |
+| 228 | `couchbase` | Couchbase | 1 | icon | H, V, WM | couchbase.com (favicon) |
+
+### Ce que ce lot a réellement ajouté
+
+- **ZIP officiel ouvert** : **WakaTime** — `WakaTime-logos.zip` de
+  `wakatime.com/logos` (lien vers la politique d'usage) : icône, icône inversée, wordmark,
+  lockups horizontal et vertical, icône d'application. WakaTime est la seule marque du lot avec
+  les quatre versions canoniques, plus une icône carrée.
+- **SVG inline officiel extrait** : **TOML** — l'icône `[T]` est extraite telle quelle du SVG
+  inline de `toml.io/en` (`transformation: "symbol-extraction"`), sans redessin.
+- **Dépôts GitHub officiels** : dotenv, Drizzle, C#, F# (dotnet/brand), Scala, Elixir, Fortran,
+  OCaml (ocaml-logo), Zig, Reason, Solidity, V, AssemblyScript, CoffeeScript, MDX, ClickHouse.
+  Les licences (MIT, Apache-2.0, CC0-1.0, GPL-3.0, UNLICENSE) sont notées dans chaque
+  `source.json` ; les noms et logos restent des marques de leurs propriétaires.
+- **Pages Brand / sites officiels** : JSON Schema, Snyk (CDN brand-logos), SonarQube, Codacy,
+  Code Climate, Codecov, CodeRabbit press kit, Chromatic, Mintlify, dev.to, Dart, Haskell,
+  Erlang, Perl, R, Julia, Nim, Crystal, Haxe, PureScript, ReScript, SQLite, Cockroach Labs,
+  Couchbase.
+- **Aucune conversion PDF/EPS/AI** dans ce lot : aucun logo du périmètre n'était publié sous
+  cette forme.
+
+### Marques sans aucune version officielle (15)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| sonarcloud | SonarCloud est présenté comme SonarQube Cloud ; aucun logo SonarCloud spécifique en SVG. |
+| coveralls | Aucun logo de marque SVG ; seuls des badges de couverture. |
+| ffmpeg | Seul `ffmpeg-logo.png` est publié ; aucun SVG dans le site ni le dépôt. |
+| terminal | « Terminal » est un nom générique ; le logo Windows Terminal n'est pas réattribué. |
+| c | WG14 (ISO C) ne publie aucun logo de marque SVG. |
+| cpp | isocpp.org ne publie que `cpp_logo.png`. |
+| clojure | Le site officiel ne propose que des PNG. |
+| lua | Aucun logo de marque SVG sur lua.org. |
+| gleam | Aucun logo de marque SVG sur le site ni le dépôt du site. |
+| webassembly | Aucun logo de marque SVG sur webassembly.org ni WebAssembly/design. |
+| markdown | La page officielle ne publie pas de logo Markdown SVG. |
+| json | json.org ne publie aucun logo de marque SVG. |
+| yaml | Seul un PNG et un favicon SVG ; pas de logo de marque SVG. |
+| elm | Aucun logo Elm SVG sur le site ni le dépôt. |
+| cassandra | Seul un PNG ; les `logo.svg` du dépôt sont un visuel « NoEqual », pas Cassandra. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou
+recomposé.
+
+### Vérifications du Lot 4
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | 1 032 logos · **3 870 fichiers** · 1 032 composants · 0 exclu · 6 à revoir |
+| `npm run check` (dans `logos-data/`) | **Vert** — 1 032 logos, 3 870 fichiers |
+| `npx vitest run` (dans `site/`) | **15 fichiers, 97 tests — tous verts** |
+
+Les 68 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
+aucun code du site n'a été modifié.

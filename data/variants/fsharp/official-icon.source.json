@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "F#",
+  "origin": "official-github",
+  "page": "https://github.com/dotnet/brand/tree/main/logo/language-icons",
+  "pageTitle": "dotnet/brand — .NET and language logos",
+  "file": "https://raw.githubusercontent.com/dotnet/brand/main/logo/language-icons/fsharp-72.svg",
+  "fileLabel": "fsharp-72.svg",
+  "retrieved": "2026-12-02",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://github.com/dotnet/brand/blob/main/LICENSE",
+  "conditions": "Icône F# du dépôt officiel dotnet/brand ; le dépôt est sous CC0 1.0 ; F# reste une marque de Microsoft.",
+  "termsQuote": "CC0 1.0 Universal",
+  "transformation": "none",
+  "sha256": "782af27d3fd5cbd1be19dc8e91e9cc1ba1cd067167fa0d63c16f8572d7105603",
+  "bytes": 2534,
+  "notes": "Icône F# 72×72 (hexagone violet) du dépôt officiel dotnet/brand."
+}

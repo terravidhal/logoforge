@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mintlify",
+  "origin": "official-site",
+  "page": "https://www.mintlify.com/",
+  "pageTitle": "Mintlify - The documentation platform for agents",
+  "file": "https://www.mintlify.com/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mintlify.com/legal/terms",
+  "conditions": "Marque Mintlify (favicon officiel) ; le nom et le logo sont des marques de Mintlify.",
+  "termsQuote": "Mintlify respects the intellectual property rights of others and expects its users to do the same.",
+  "transformation": "none",
+  "sha256": "edc8f628b04ed3b38529f794d0fbd4e18698d8ec6c1bc66b689295b23f479c8b",
+  "bytes": 1648,
+  "notes": "Icône Mintlify (feuille verte) servie comme favicon officiel du site."
+}

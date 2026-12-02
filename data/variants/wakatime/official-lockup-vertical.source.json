@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "WakaTime",
+  "origin": "official-site",
+  "page": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "pageTitle": "Logos and Trademark Usage - WakaTime",
+  "file": "https://wakatime.com/static/WakaTime-logos.zip",
+  "fileLabel": "WakaTime-logos/Logo + Text Vertical.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wakatime.com/legal/logos-and-trademark-usage",
+  "conditions": "Logos WakaTime du ZIP officiel ; usage autorisé pour intégrations et articles, sans modification du logo.",
+  "termsQuote": "Create a modified version of the WakaTime logo",
+  "transformation": "none",
+  "sha256": "d7ac274669da2373f58a58ae8203293497a7761c27b590f323538ab93f830934",
+  "bytes": 11947,
+  "notes": "Extrait du ZIP officiel WakaTime-logos.zip : lockup vertical."
+}

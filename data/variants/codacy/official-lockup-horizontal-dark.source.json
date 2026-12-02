@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Codacy",
+  "origin": "official-site",
+  "page": "https://www.codacy.com/",
+  "pageTitle": "Codacy | Code Quality & Security for AI-Assisted Engineering",
+  "file": "https://cdn.prod.website-files.com/696e13606c58a2cfbf96ace3/697f916aad157a7db622607e_Codacylogo.svg",
+  "fileLabel": "Codacylogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.codacy.com/terms",
+  "conditions": "Logo Codacy servi par le site officiel ; usage d'identification uniquement, marque de Codacy.",
+  "termsQuote": "All rights not expressly granted by Codacy in this Agreement are reserved.",
+  "transformation": "none",
+  "sha256": "4daeccd24dfd236629b4ad157b22f84001d50576ebd22206c4921d7f76fc805f",
+  "bytes": 3973,
+  "notes": "Lockup horizontal Codacy en encre blanche pour fond sombre, servi par codacy.com."
+}

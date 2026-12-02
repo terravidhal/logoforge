@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "haskell",
+  "checked": [
+    {
+      "page": "https://www.haskell.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne propose que haskell-logo.svg, un lockup horizontal ; aucune icône seule, lockup vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Haskell ne publie qu'un lockup horizontal."
+}

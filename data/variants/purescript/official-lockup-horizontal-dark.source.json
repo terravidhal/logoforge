@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "PureScript",
+  "origin": "official-site",
+  "page": "https://www.purescript.org/",
+  "pageTitle": "PureScript",
+  "file": "https://www.purescript.org/img/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.purescript.org/",
+  "conditions": "Logo PureScript publié sur le site officiel sous licence Creative Commons Attribution 4.0, crédité à Gareth Hughes.",
+  "termsQuote": "The PureScript logo by Gareth Hughes is used under the terms of the Creative Commons Attribution 4.0 license.",
+  "transformation": "none",
+  "sha256": "78f3ac01738a2ab4027618b461a39ae04aefd5762bd5b63f96d5ca9b71c3e45c",
+  "bytes": 4647,
+  "notes": "Lockup horizontal PureScript (symbole + texte) en encre claire, pour fond sombre."
+}

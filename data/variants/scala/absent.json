@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "scala",
+  "checked": [
+    {
+      "page": "https://github.com/scala/scala-lang/tree/master/resources/img",
+      "date": "2026-12-02",
+      "result": "Les ressources du site officiel ne contiennent que le symbole Scala (couleur et blanc) ; aucun lockup horizontal/vertical ni wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Scala ne publie que son symbole ; le wordmark et les lockups sont absents."
+}

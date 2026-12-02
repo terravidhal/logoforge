@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Dart",
+  "origin": "official-site",
+  "page": "https://dart.dev/",
+  "pageTitle": "Dart programming language",
+  "file": "https://dart.dev/assets/images/branding/dart/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dart.dev/",
+  "conditions": "Logo Dart publié dans les assets officiels de dart.dev ; le logo et le nom Dart sont des marques de Google ; la licence du site ne concède pas les droits de marque.",
+  "termsQuote": "Except as otherwise noted, this site is licensed under a Creative Commons Attribution 4.0 International License, and code samples are licensed under the 3-Clause BSD License.",
+  "transformation": "none",
+  "sha256": "f56021f03f95c46f1f2bcefab7de3926c82efa88a80afdd6ff797a5d3865c7a0",
+  "bytes": 1631,
+  "notes": "Icône Dart (éclair bleu) des assets de branding officiels dart.dev."
+}

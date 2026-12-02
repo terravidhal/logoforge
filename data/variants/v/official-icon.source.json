@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "V",
+  "origin": "official-github",
+  "page": "https://github.com/vlang/v",
+  "pageTitle": "vlang/v — The V programming language",
+  "file": "https://raw.githubusercontent.com/vlang/v/master/examples/veb/veb_assets/assets/v-logo.svg",
+  "fileLabel": "v-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/vlang/v/blob/master/LICENSE",
+  "conditions": "Logo V du dépôt officiel vlang/v ; dépôt sous MIT ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "0e96db6b96391b9b42ae16ed688c9331931e1be2f4dfce8842bc2b362cba85fe",
+  "bytes": 671,
+  "notes": "Icône V bleue, asset du dépôt officiel vlang/v."
+}

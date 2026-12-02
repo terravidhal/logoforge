@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Reason ML",
+  "origin": "official-github",
+  "page": "https://github.com/reasonml/reasonml.github.io/tree/master/img",
+  "pageTitle": "reasonml/reasonml.github.io — img",
+  "file": "https://raw.githubusercontent.com/reasonml/reasonml.github.io/master/img/reason.svg",
+  "fileLabel": "reason.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/reasonml/reasonml.github.io/blob/master/LICENSE",
+  "conditions": "Logo Reason du dépôt officiel du site reasonml.github.io ; dépôt sous MIT ; Reason reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "b26af154d0eca9d086fa91d5c5cdaee19648b3e73da2522341ead105338a934d",
+  "bytes": 2516,
+  "notes": "Lockup horizontal Reason (bloc rouge + REASON), fichier du site officiel."
+}

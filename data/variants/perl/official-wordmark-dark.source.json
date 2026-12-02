@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Perl",
+  "origin": "official-site",
+  "page": "https://www.perl.org/",
+  "pageTitle": "The Perl Programming Language - www.perl.org",
+  "file": "https://cdn.perl.org/perlweb/images/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.perl.org/",
+  "conditions": "Wordmark Perl servi par cdn.perl.org, CDN officiel de perl.org ; marque de The Perl and Raku Foundation.",
+  "termsQuote": "© 2002-2026 Perl.org",
+  "transformation": "none",
+  "sha256": "ef19f97bf9c63e15743b103374302fed4ff8db62808817dbcba584e7efe270c7",
+  "bytes": 4784,
+  "notes": "Wordmark « Perl » en blanc, servi par le CDN officiel de perl.org."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "assemblyscript",
+  "checked": [
+    {
+      "page": "https://github.com/assemblyscript/website/tree/master/src/.vuepress/public/images",
+      "date": "2026-12-02",
+      "result": "Le dossier public/images contient l'icône et le lockup horizontal ; aucun lockup vertical ni wordmark séparé.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : AssemblyScript publie icône et lockup horizontal."
+}

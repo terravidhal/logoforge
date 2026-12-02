@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "JSON Schema",
+  "origin": "official-site",
+  "page": "https://json-schema.org/",
+  "pageTitle": "JSON Schema",
+  "file": "https://json-schema.org/img/logos/logo-blue.svg",
+  "fileLabel": "logo-blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://json-schema.org/",
+  "conditions": "Logo et nom JSON Schema publiés sur le site officiel json-schema.org ; aucune licence de marque explicite n'est accordée.",
+  "termsQuote": "Copyright © 2026 JSON Schema. All rights reserved.",
+  "transformation": "none",
+  "sha256": "287228001951270ade1db56fb05220dccbbc4873e92ff4c27d33bff444ba35a5",
+  "bytes": 15820,
+  "notes": "Lockup horizontal couleur (accolades + JSON Schema), servi par json-schema.org."
+}

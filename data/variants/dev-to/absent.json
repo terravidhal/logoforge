@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dev-to",
+  "checked": [
+    {
+      "page": "https://dev.to/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand publie les badges DEV (classique et rainbow) et des visuels écosystème ; aucun lockup horizontal/vertical ni wordmark seul en SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : dev.to publie ses badges SVG ; le wordmark et les lockups ne sont pas fournis séparément."
+}

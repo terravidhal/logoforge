@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Code Climate",
+  "origin": "official-site",
+  "page": "https://codeclimate.com/",
+  "pageTitle": "Code Climate | From question to decision before your next meeting",
+  "file": "https://cdn.prod.website-files.com/68c08a9a4d22a6857bdf3ef6/69fb7d14bb0fde128328ca65_code-climate-logosvg.svg",
+  "fileLabel": "code-climate-logosvg.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://codeclimate.com/terms",
+  "conditions": "Lockup Code Climate servi par le site officiel ; marque de Code Climate.",
+  "termsQuote": "Code Climate reserves all rights not expressly granted in this Agreement.",
+  "transformation": "none",
+  "sha256": "b929cd4266d6e74ede565f17f48702187319d8194e6d7a200eed1e6fa4a8bd99",
+  "bytes": 5934,
+  "notes": "Lockup horizontal CODE CLIMATE (petit symbole + texte), servi par codeclimate.com."
+}

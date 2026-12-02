@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "webassembly",
+  "checked": [
+    {
+      "page": "https://webassembly.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne contient aucun SVG de logo de marque sur sa page d'accueil.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/WebAssembly/design",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel WebAssembly/design ne contient aucun SVG de logo de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun logo WebAssembly SVG officiel n'est publié."
+}

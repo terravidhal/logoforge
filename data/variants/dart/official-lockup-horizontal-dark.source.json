@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Dart",
+  "origin": "official-site",
+  "page": "https://dart.dev/",
+  "pageTitle": "Dart programming language",
+  "file": "https://dart.dev/assets/img/logo/logo-white-text.svg",
+  "fileLabel": "logo-white-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://dart.dev/",
+  "conditions": "Logo Dart publié dans les assets officiels de dart.dev ; le logo et le nom Dart sont des marques de Google ; la licence du site ne concède pas les droits de marque.",
+  "termsQuote": "Except as otherwise noted, this site is licensed under a Creative Commons Attribution 4.0 International License, and code samples are licensed under the 3-Clause BSD License.",
+  "transformation": "none",
+  "sha256": "e71fb382ad5229792cc704b3ee7a88f8013e986d6e34f0956d89c453b454d0a5",
+  "bytes": 4204,
+  "notes": "Lockup horizontal Dart à texte blanc pour fond sombre."
+}

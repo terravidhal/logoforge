@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Haskell",
+  "origin": "official-site",
+  "page": "https://www.haskell.org/",
+  "pageTitle": "Haskell Language",
+  "file": "https://www.haskell.org/img/haskell-logo.svg",
+  "fileLabel": "haskell-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.haskell.org/",
+  "conditions": "Logo Haskell publié sur le site officiel ; marque de la communauté Haskell.",
+  "termsQuote": "© 2014–2026 haskell.org",
+  "transformation": "none",
+  "sha256": "29c536590207cf6877599aac2bc10401ef73b545750a5f80ac0876c6b487d162",
+  "bytes": 3038,
+  "notes": "Lockup horizontal Haskell (lambda + texte), servi par haskell.org."
+}

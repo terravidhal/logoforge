@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Julia",
+  "origin": "official-site",
+  "page": "https://julialang.org/",
+  "pageTitle": "The Julia Programming Language",
+  "file": "https://julialang.org/assets/infra/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://julialang.org/",
+  "conditions": "Le contenu du site julialang.org est publié sous licence MIT ; le nom et le logo Julia restent des marques.",
+  "termsQuote": "The content on this website is made available under the MIT license.",
+  "transformation": "none",
+  "sha256": "0aebe374f37e79c13e08bdf1b287eb59540bf69750380ac50b97b8c2054f511b",
+  "bytes": 6932,
+  "notes": "Logo Julia (mot « julia » avec points colorés), servi par julialang.org."
+}

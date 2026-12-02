@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Zig",
+  "origin": "official-github",
+  "page": "https://github.com/ziglang/www.ziglang.org/tree/master/assets",
+  "pageTitle": "ziglang/www.ziglang.org — website assets",
+  "file": "https://raw.githubusercontent.com/ziglang/www.ziglang.org/master/assets/zig-logo-dark.svg",
+  "fileLabel": "zig-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/ziglang/www.ziglang.org/blob/master/LICENSE",
+  "conditions": "Assets du dépôt officiel du site ziglang.org ; dépôt sous licence MIT ; le nom et le logo Zig restent des marques de la Zig Software Foundation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "2baa12a8e473ebcbcdef16b4a8b0ae3ea6803edade550d9ac4cc7cb45dbf214e",
+  "bytes": 1580,
+  "notes": "Lockup horizontal Zig à texte noir, pour fond clair."
+}

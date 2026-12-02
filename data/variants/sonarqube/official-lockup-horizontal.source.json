@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "SonarQube",
+  "origin": "official-site",
+  "page": "https://www.sonarsource.com/",
+  "pageTitle": "AI Code Review & Verification Tools | Code Security | Sonar",
+  "file": "https://assets-eu-01.kc-usercontent.com/ef593040-b591-0198-9506-ed88b30bc023/ef33fdb9-db25-4f29-98b8-9fa4973e3133/SonarQube.svg",
+  "fileLabel": "SonarQube.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.sonarsource.com/",
+  "conditions": "Logo SonarQube publié sur le site officiel SonarSource ; marque de SonarSource.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "20e81f94b4cae8ddddb975acf71db3de35c9d63f8e90a822683443835bdd60e3",
+  "bytes": 12864,
+  "notes": "Lockup horizontal SonarQube (vortex + texte), servi par sonarsource.com."
+}
