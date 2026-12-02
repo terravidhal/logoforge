@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Arch Linux",
+  "origin": "official-site",
+  "page": "https://archlinux.org/art/",
+  "pageTitle": "Arch Linux - Artwork",
+  "file": "https://archlinux.org/static/logos/archlinux-logo-dark-scalable.svg",
+  "fileLabel": "archlinux-logo-dark-scalable.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://archlinux.org/art/",
+  "conditions": "Logos Arch Linux pour la presse, soumis à la trademark policy ; ne pas modifier le tracé ni les couleurs.",
+  "termsQuote": "The Arch Linux name and logo are recognized trademarks.",
+  "transformation": "none",
+  "sha256": "a7f37c9c87f0e0e37454b47ec1221b61416aa9e319cc46a1f0b5b70c4a1dcb6e",
+  "bytes": 9758,
+  "notes": "Lockup horizontal encre foncée de la page Artwork."
+}

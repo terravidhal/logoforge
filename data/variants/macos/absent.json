@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "macos",
+  "checked": [
+    {
+      "page": "https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html",
+      "date": "2026-12-02",
+      "result": "Les guidelines Apple ne proposent aucun SVG du logo macOS ; seuls les badges App Store sont fournis en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://developer.apple.com/app-store/marketing/guidelines/",
+      "date": "2026-12-02",
+      "result": "La page marketing App Store publie les badges App Store en SVG, pas le logo macOS.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Apple ne publie pas de logo macOS en SVG ; seuls des badges App Store sont disponibles."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Auth0",
+  "origin": "official-site",
+  "page": "https://auth0.com/",
+  "pageTitle": "Auth0",
+  "file": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/auth0.svg",
+  "fileLabel": "auth0.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://auth0.com/terms",
+  "conditions": "Logo et icône Auth0 officiels ; Auth0 est une marque d'Okta, Inc. ; usage descriptif sans modification.",
+  "termsQuote": "Auth0 is a trademark of Okta, Inc.",
+  "transformation": "none",
+  "sha256": "8eee262563f2061340698ce9e00e960ff80a5c47f18f909b6f15cbf170aaa6f7",
+  "bytes": 5387,
+  "notes": "Lockup Auth0 officiel de l'en-tête du groupe Okta."
+}

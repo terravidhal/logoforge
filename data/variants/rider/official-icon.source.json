@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Rider",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/Rider_icon.svg",
+  "fileLabel": "Rider_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Icône et lockup officiels Rider. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+  "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+  "transformation": "none",
+  "sha256": "a2aa2fb8b735e4552f98a48d28e3ecacdab16fca4d04e551354d8f61c6c3a01c",
+  "bytes": 2868,
+  "notes": "SVG officiel servi par resources.jetbrains.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Carrd",
+  "origin": "official-site",
+  "page": "https://carrd.co/",
+  "pageTitle": "Carrd",
+  "file": "https://carrd.co/",
+  "fileLabel": "SVG inline (icône)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://carrd.co/",
+  "conditions": "Icône Carrd officielle du favicon ; marque de Carrd, Inc. ; usage descriptif sans modification.",
+  "termsQuote": "Carrd is a trademark of Carrd, Inc.",
+  "transformation": "symbol-extraction",
+  "sha256": "453275deb773515ee8deec5148ee42d4099dd30e1f069458fe68e21d4eaf4c62",
+  "bytes": 1266,
+  "notes": "Symbole officiel icon-carrd extrait du SVG inline de carrd.co sans redessin."
+}

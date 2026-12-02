@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Rocky Linux",
+  "origin": "official-site",
+  "page": "https://rockylinux.org/about",
+  "pageTitle": "About - Rocky Linux",
+  "file": "https://rockylinux.org/about",
+  "fileLabel": "SVG inline (en-tête)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rockylinux.org/legal/trademarks",
+  "conditions": "Logo Rocky Linux officiel ; marque de la Rocky Enterprise Software Foundation ; sans modification.",
+  "termsQuote": "Rocky Linux is a trademark of the Rocky Enterprise Software Foundation.",
+  "transformation": "symbol-extraction",
+  "sha256": "9bedeadf27f3efbc398e3d94a8d7a5139657e07e5422822cf591ceca5205ec6a",
+  "bytes": 3322,
+  "notes": "SVG inline officiel de l'en-tête de rockylinux.org extrait sans redessin."
+}

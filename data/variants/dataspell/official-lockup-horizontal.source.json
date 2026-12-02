@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "DataSpell",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/DataSpell.svg",
+  "fileLabel": "DataSpell.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Icône et lockup officiels DataSpell. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+  "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+  "transformation": "none",
+  "sha256": "0259101430969e82e279a26d93095c88a970a77fdf294a81b5ff9ea2397bb627",
+  "bytes": 10514,
+  "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+}

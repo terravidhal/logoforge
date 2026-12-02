@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Helix",
+  "origin": "official-github",
+  "page": "https://github.com/helix-editor/helix",
+  "pageTitle": "helix-editor/helix — logo",
+  "file": "https://raw.githubusercontent.com/helix-editor/helix/master/book/theme/favicon.svg",
+  "fileLabel": "book/theme/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+  "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+  "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+  "transformation": "none",
+  "sha256": "d5706b9466c27e47d884866e43d7830600e8a21ba9fe043d559ca711ead4a9c6",
+  "bytes": 2848,
+  "notes": "Icône Helix du dépôt officiel."
+}

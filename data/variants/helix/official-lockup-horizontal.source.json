@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Helix",
+  "origin": "official-github",
+  "page": "https://github.com/helix-editor/helix",
+  "pageTitle": "helix-editor/helix — logo",
+  "file": "https://raw.githubusercontent.com/helix-editor/helix/master/logo_light.svg",
+  "fileLabel": "logo_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+  "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+  "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+  "transformation": "none",
+  "sha256": "9b07822ecfdeaa97d4dd9c53431dc87996910dc3e651ea9352327d577c3bd9d6",
+  "bytes": 2981,
+  "notes": "Lockup horizontal pour fonds clairs, dépôt officiel."
+}

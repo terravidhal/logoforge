@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "hCaptcha",
+  "origin": "official-site",
+  "page": "https://www.hcaptcha.com/",
+  "pageTitle": "hCaptcha",
+  "file": "https://www.hcaptcha.com/images/64da82f6bf67de1b127890b5_hcaptcha-logo-landscape.svg",
+  "fileLabel": "hcaptcha-logo-landscape.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.hcaptcha.com/trademarks",
+  "conditions": "Logo paysage hCaptcha officiel ; hCaptcha est une marque d'Intuition Machines, Inc. ; sans modification.",
+  "termsQuote": "©2026 Intuition Machines, Inc.",
+  "transformation": "none",
+  "sha256": "81af69593511f3ab10bf6b5e477cc88438ec67b7a207c2a7bf196788861ba354",
+  "bytes": 6103,
+  "notes": "Logo paysage hCaptcha officiel."
+}

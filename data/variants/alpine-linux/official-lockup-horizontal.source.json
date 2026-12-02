@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Alpine Linux",
+  "origin": "official-site",
+  "page": "https://alpinelinux.org/",
+  "pageTitle": "Alpine Linux",
+  "file": "https://alpinelinux.org/alpinelinux-logo.svg",
+  "fileLabel": "alpinelinux-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://alpinelinux.org/",
+  "conditions": "Logo Alpine Linux officiel ; marque de l'Alpine Linux Development Team ; usage descriptif sans modification.",
+  "termsQuote": "Alpine Linux is a trademark of the Alpine Linux Development Team.",
+  "transformation": "none",
+  "sha256": "2c713d1a851915fc68f28b2f4df12726c70f8837b62eb87b05ec091bdf7f4349",
+  "bytes": 3343,
+  "notes": "Lockup horizontal officiel d'alpinelinux.org."
+}

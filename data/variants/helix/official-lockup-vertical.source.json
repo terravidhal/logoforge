@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Helix",
+  "origin": "official-site",
+  "page": "https://helix-editor.com/",
+  "pageTitle": "Helix",
+  "file": "https://helix-editor.com/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+  "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+  "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+  "transformation": "none",
+  "sha256": "55555c5e231e7d1a4ffeb69678a937931e5f8876f777895ff11eb36b6977d918",
+  "bytes": 2884,
+  "notes": "Lockup vertical servi par helix-editor.com."
+}

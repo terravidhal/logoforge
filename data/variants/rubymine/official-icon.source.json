@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "RubyMine",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/RubyMine_icon.svg",
+  "fileLabel": "RubyMine_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Icône et lockup officiels RubyMine. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+  "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+  "transformation": "none",
+  "sha256": "c7e121060160b86eb5a353f06d9e111970ae0fd4dd124c9fc59246e9b0b87f35",
+  "bytes": 2479,
+  "notes": "SVG officiel servi par resources.jetbrains.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "WorkOS",
+  "origin": "official-site",
+  "page": "https://workos.com/brand",
+  "pageTitle": "Brand Guidelines — WorkOS",
+  "file": "https://workos.com/brand/workos-vertical-black.svg",
+  "fileLabel": "workos-vertical-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://workos.com/brand",
+  "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+  "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+  "transformation": "none",
+  "sha256": "d19fabb49d5c43d3e8ab40b7e4332827c0635a28b261c511115a282007d5d4ed",
+  "bytes": 3440,
+  "notes": "Lockup vertical WorkOS noir officiel."
+}

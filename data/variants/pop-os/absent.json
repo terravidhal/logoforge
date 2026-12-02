@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pop-os",
+  "checked": [
+    {
+      "page": "https://system76.com/pop",
+      "date": "2026-12-02",
+      "result": "La page ne charge que le logo System76 (SVG) et des visuels PNG ; aucun SVG du logo Pop!_OS.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://pop-os.org/",
+      "date": "2026-12-02",
+      "result": "Le domaine redirige vers la page System76 Pop!_OS, sans fichier SVG Pop!_OS.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Pop!_OS n'a pas de fichier logo SVG public sur ses pages officielles."
+}

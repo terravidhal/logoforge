@@ -27,7 +27,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -41,10 +42,40 @@
           "file": "https://static.1c.ru/files/guideline/logo1c.zip",
           "url": "https://1c.ru/rus/partners/guideline.jsp",
           "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://1c.ru/fav.svg",
+          "url": "https://1c.ru/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://1c.ru/",
+          "pageTitle": "Фирма «1С»",
+          "file": "https://1c.ru/fav.svg",
+          "fileLabel": "fav.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://1c.ru/",
+          "conditions": "Icône 1C officielle servie par 1c.ru ; marque de 1C Company ; usage descriptif sans modification.",
+          "termsQuote": "1C and the 1C logo are trademarks of 1C Company.",
+          "transformation": "none",
+          "sha256": "602ea120eb79d8774a9c9094f019d96366178c9981560544e0a211f465aab7b8",
+          "bytes": 2901,
+          "notes": "Icône 1C officielle servie par 1c.ru."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "1password",
@@ -58,7 +89,10 @@
       "guidelines": "https://1password.com/press",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -72,10 +106,85 @@
           "file": "1password.svg",
           "url": "https://1password.com/press",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://1password.com/favicon/icon-v2-light.svg",
+          "url": "https://1password.com/press/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://1password.com/favicon/icon-v2.svg",
+          "url": "https://1password.com/press/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://images.ctfassets.net/2h488pz7kgfv/4rqwpt3FlpOV8FLnsAZP1D/55b55585418645e5d298be37655bbdd8/1Password_Logo.svg",
+          "url": "https://1password.com/press/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://1password.com/press/",
+          "pageTitle": "Press Kit and Media Assets | 1Password",
+          "file": "https://1password.com/favicon/icon-v2-light.svg",
+          "fileLabel": "icon-v2-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://1password.com/legal/terms-of-service/",
+          "conditions": "Icône et logo 1Password officiels du press kit ; 1Password et le logo 1Password sont des marques d'AgileBits Inc. ; sans modification.",
+          "termsQuote": "1Password and the 1Password logo are trademarks of AgileBits Inc.",
+          "transformation": "none",
+          "sha256": "dd97abf77e860980e50e3e4c899cc29cbc3a0146630b81b1342e3be78b5c7696",
+          "bytes": 1103,
+          "notes": "Icône 1Password claire officielle pour fonds sombres."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://1password.com/press/",
+          "pageTitle": "Press Kit and Media Assets | 1Password",
+          "file": "https://1password.com/favicon/icon-v2.svg",
+          "fileLabel": "icon-v2.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://1password.com/legal/terms-of-service/",
+          "conditions": "Icône et logo 1Password officiels du press kit ; 1Password et le logo 1Password sont des marques d'AgileBits Inc. ; sans modification.",
+          "termsQuote": "1Password and the 1Password logo are trademarks of AgileBits Inc.",
+          "transformation": "none",
+          "sha256": "d97aaa5d344196b5fb08bcac4b60e25d4364be221719a9987de44d65439d16aa",
+          "bytes": 1156,
+          "notes": "Icône 1Password officielle."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://1password.com/press/",
+          "pageTitle": "Press Kit and Media Assets | 1Password",
+          "file": "https://images.ctfassets.net/2h488pz7kgfv/4rqwpt3FlpOV8FLnsAZP1D/55b55585418645e5d298be37655bbdd8/1Password_Logo.svg",
+          "fileLabel": "1Password_Logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://1password.com/legal/terms-of-service/",
+          "conditions": "Icône et logo 1Password officiels du press kit ; 1Password et le logo 1Password sont des marques d'AgileBits Inc. ; sans modification.",
+          "termsQuote": "1Password and the 1Password logo are trademarks of AgileBits Inc.",
+          "transformation": "none",
+          "sha256": "9e3b990f76c1d0cb849861881a9fd756264380fc40f4291909b084dd145574a2",
+          "bytes": 7687,
+          "notes": "Lockup 1Password officiel du press kit."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "adobe",
@@ -1095,7 +1204,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -1115,10 +1226,62 @@
           "file": "alpinelinux.svg",
           "url": "https://alpinelinux.org",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://alpinelinux.org/favicon.svg",
+          "url": "https://alpinelinux.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://alpinelinux.org/alpinelinux-logo.svg",
+          "url": "https://alpinelinux.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://alpinelinux.org/",
+          "pageTitle": "Alpine Linux",
+          "file": "https://alpinelinux.org/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://alpinelinux.org/",
+          "conditions": "Logo Alpine Linux officiel ; marque de l'Alpine Linux Development Team ; usage descriptif sans modification.",
+          "termsQuote": "Alpine Linux is a trademark of the Alpine Linux Development Team.",
+          "transformation": "none",
+          "sha256": "68a34ebbf6757fa24e59da4ca29a598f02e0834d72e3642383110a83430c18d4",
+          "bytes": 630,
+          "notes": "Icône Alpine Linux officielle du site."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://alpinelinux.org/",
+          "pageTitle": "Alpine Linux",
+          "file": "https://alpinelinux.org/alpinelinux-logo.svg",
+          "fileLabel": "alpinelinux-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://alpinelinux.org/",
+          "conditions": "Logo Alpine Linux officiel ; marque de l'Alpine Linux Development Team ; usage descriptif sans modification.",
+          "termsQuote": "Alpine Linux is a trademark of the Alpine Linux Development Team.",
+          "transformation": "none",
+          "sha256": "2c713d1a851915fc68f28b2f4df12726c70f8837b62eb87b05ec091bdf7f4349",
+          "bytes": 3343,
+          "notes": "Lockup horizontal officiel d'alpinelinux.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "alpinejs",
@@ -1217,7 +1380,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -1243,10 +1407,40 @@
           "file": "amd.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/amd.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+          "url": "https://www.amd.com/en/legal/trademarks.html",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.amd.com/en/legal/trademarks.html",
+          "pageTitle": "AMD Trademarks",
+          "file": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+          "fileLabel": "amd-header-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.amd.com/en/legal/trademarks.html",
+          "conditions": "Logo AMD officiel ; AMD, le logo AMD Arrow et leurs combinaisons sont des marques d'Advanced Micro Devices, Inc. ; sans modification.",
+          "termsQuote": "AMD, the AMD Arrow logo, and combinations thereof are trademarks of Advanced Micro Devices, Inc.",
+          "transformation": "none",
+          "sha256": "637d36ef706c905033ec2de7023b78918bfd2c4e740ad108e2c34461fa17b820",
+          "bytes": 924,
+          "notes": "Wordmark AMD officiel de l'en-tête d'amd.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "amex",
@@ -3019,7 +3213,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -3033,10 +3228,40 @@
           "file": "appstore.svg",
           "url": "https://developer.apple.com/app-store",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg",
+          "url": "https://developer.apple.com/app-store/marketing/guidelines/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/app-store/marketing/guidelines/",
+          "pageTitle": "Marketing Resources and Identity Guidelines - App Store",
+          "file": "https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg",
+          "fileLabel": "download-on-the-app-store.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/app-store/marketing/guidelines/",
+          "conditions": "Badge App Store officiel fourni par Apple ; Apple, le logo Apple et App Store sont des marques d'Apple Inc. ; respecter les guidelines marketing.",
+          "termsQuote": "Apple, the Apple logo, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.",
+          "transformation": "none",
+          "sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f",
+          "bytes": 10804,
+          "notes": "Badge App Store officiel fourni par Apple ; aucun logo « App Store » isolé n'est publié en SVG."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "appveyor",
@@ -3351,7 +3576,10 @@
       "guidelines": "https://wiki.archlinux.org/index.php/DeveloperWiki:TrademarkPolicy#Logo_Usage_Guidelines",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -3365,10 +3593,86 @@
           "file": "archlinux.svg",
           "url": "https://www.archlinux.org/art",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://archlinux.org/static/logos/archlinux-logo-white-scalable.svg",
+          "url": "https://archlinux.org/art/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://archlinux.org/static/logos/archlinux-logo-black-scalable.svg",
+          "url": "https://archlinux.org/art/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://archlinux.org/static/logos/archlinux-logo-dark-scalable.svg",
+          "url": "https://archlinux.org/art/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://archlinux.org/art/",
+          "pageTitle": "Arch Linux - Artwork",
+          "file": "https://archlinux.org/static/logos/archlinux-logo-white-scalable.svg",
+          "fileLabel": "archlinux-logo-white-scalable.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://archlinux.org/art/",
+          "conditions": "Logos Arch Linux pour la presse, soumis à la trademark policy ; ne pas modifier le tracé ni les couleurs.",
+          "termsQuote": "The Arch Linux name and logo are recognized trademarks.",
+          "transformation": "none",
+          "sha256": "80ed897a3d1d5ad709147a97572d062abcdc61487d3d1f8882b8b1373943fe15",
+          "bytes": 9726,
+          "notes": "Lockup horizontal blanc pour fonds sombres."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://archlinux.org/art/",
+          "pageTitle": "Arch Linux - Artwork",
+          "file": "https://archlinux.org/static/logos/archlinux-logo-black-scalable.svg",
+          "fileLabel": "archlinux-logo-black-scalable.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://archlinux.org/art/",
+          "conditions": "Logos Arch Linux pour la presse, soumis à la trademark policy ; ne pas modifier le tracé ni les couleurs.",
+          "termsQuote": "The Arch Linux name and logo are recognized trademarks.",
+          "transformation": "none",
+          "sha256": "a5810f620783ad5aaedfdfcb96d84dbc51a9b1abeb0fea2419bff6cc80d85efd",
+          "bytes": 9598,
+          "notes": "Lockup horizontal monochrome noir."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://archlinux.org/art/",
+          "pageTitle": "Arch Linux - Artwork",
+          "file": "https://archlinux.org/static/logos/archlinux-logo-dark-scalable.svg",
+          "fileLabel": "archlinux-logo-dark-scalable.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://archlinux.org/art/",
+          "conditions": "Logos Arch Linux pour la presse, soumis à la trademark policy ; ne pas modifier le tracé ni les couleurs.",
+          "termsQuote": "The Arch Linux name and logo are recognized trademarks.",
+          "transformation": "none",
+          "sha256": "a7f37c9c87f0e0e37454b47ec1221b61416aa9e319cc46a1f0b5b70c4a1dcb6e",
+          "bytes": 9758,
+          "notes": "Lockup horizontal encre foncée de la page Artwork."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "arduino",
@@ -3413,7 +3717,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "argo",
@@ -3557,7 +3867,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -3577,10 +3889,63 @@
           "file": "arm.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/arm.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://www.arm.com/-/media/global/logos/arm-logo/corporate%20logo%20guidelines-2025/arm-logos-2025.zip",
+          "url": "https://www.arm.com/company/policies/trademarks",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.arm.com/-/media/global/logos/arm-logo/corporate%20logo%20guidelines-2025/arm-logos-2025.zip",
+          "url": "https://www.arm.com/company/policies/trademarks",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark-dark",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://www.arm.com/company/policies/trademarks",
+          "pageTitle": "Trademarks – Arm",
+          "file": "https://www.arm.com/-/media/global/logos/arm-logo/corporate%20logo%20guidelines-2025/arm-logos-2025.zip",
+          "fileLabel": "RGB/SVG/ARM LOGO - 2025 SILICON WHITE.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.arm.com/company/policies/trademarks",
+          "conditions": "Logos Arm officiels du kit 2025 ; Arm et le logo Arm sont des marques déposées d'Arm Limited ; usage selon les trademark guidelines.",
+          "termsQuote": "Arm's trademarks are among the company's most valuable intellectual property assets.",
+          "transformation": "none",
+          "sha256": "cbd1a54e9c8606e49d0149747b6ac4464be8f28251fb174b588b2c82c21c3e85",
+          "bytes": 1560,
+          "notes": "Wordmark Arm blanc extrait du ZIP officiel."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.arm.com/company/policies/trademarks",
+          "pageTitle": "Trademarks – Arm",
+          "file": "https://www.arm.com/-/media/global/logos/arm-logo/corporate%20logo%20guidelines-2025/arm-logos-2025.zip",
+          "fileLabel": "RGB/SVG/ARM LOGO - 2025 INK_RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.arm.com/company/policies/trademarks",
+          "conditions": "Logos Arm officiels du kit 2025 ; Arm et le logo Arm sont des marques déposées d'Arm Limited ; usage selon les trademark guidelines.",
+          "termsQuote": "Arm's trademarks are among the company's most valuable intellectual property assets.",
+          "transformation": "none",
+          "sha256": "60444c3f48e049cce219ca668c1e6ae77ad4de0394af9e2fe7611407e8d59f72",
+          "bytes": 1541,
+          "notes": "SVG extrait du ZIP officiel arm-logos-2025.zip."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "asana",
@@ -4189,7 +4554,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -4221,10 +4588,62 @@
           "file": "auth0.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/auth0.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cdn.auth0.com/website/website/favicons/auth0-favicon.svg",
+          "url": "https://auth0.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/auth0.svg",
+          "url": "https://auth0.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://auth0.com/",
+          "pageTitle": "Auth0",
+          "file": "https://cdn.auth0.com/website/website/favicons/auth0-favicon.svg",
+          "fileLabel": "auth0-favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://auth0.com/terms",
+          "conditions": "Logo et icône Auth0 officiels ; Auth0 est une marque d'Okta, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "Auth0 is a trademark of Okta, Inc.",
+          "transformation": "none",
+          "sha256": "79a15cffa5267cf7acf8d036e7f406a8225fa84e19d4c68dbbcf90e697a1eed1",
+          "bytes": 1288,
+          "notes": "Icône Auth0 officielle."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://auth0.com/",
+          "pageTitle": "Auth0",
+          "file": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/auth0.svg",
+          "fileLabel": "auth0.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://auth0.com/terms",
+          "conditions": "Logo et icône Auth0 officiels ; Auth0 est une marque d'Okta, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "Auth0 is a trademark of Okta, Inc.",
+          "transformation": "none",
+          "sha256": "8eee262563f2061340698ce9e00e960ff80a5c47f18f909b6f15cbf170aaa6f7",
+          "bytes": 5387,
+          "notes": "Lockup Auth0 officiel de l'en-tête du groupe Okta."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "authentik",
@@ -4238,7 +4657,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -4252,10 +4673,62 @@
           "file": "authentik.svg",
           "url": "https://github.com/goauthentik/authentik/blob/2c64f72ebc57dad9789c1fb799dd7cd39003d043/web/icons/icon.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://goauthentik.io/img/icon.svg",
+          "url": "https://goauthentik.io/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://goauthentik.io/img/icon_left_brand.svg",
+          "url": "https://goauthentik.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://goauthentik.io/",
+          "pageTitle": "Welcome | authentik",
+          "file": "https://goauthentik.io/img/icon.svg",
+          "fileLabel": "icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://goauthentik.io/legal/",
+          "conditions": "Icône et lockup authentik officiels ; authentik est une marque d'Authentik Security, Inc. ; sans modification.",
+          "termsQuote": "authentik is a trademark of Authentik Security, Inc.",
+          "transformation": "none",
+          "sha256": "3332dc8584a2cf40769a954c1d9b2c31a5fcbdaced6aa8850139c862fbc44c6d",
+          "bytes": 1054,
+          "notes": "Icône authentik officielle."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://goauthentik.io/",
+          "pageTitle": "Welcome | authentik",
+          "file": "https://goauthentik.io/img/icon_left_brand.svg",
+          "fileLabel": "icon_left_brand.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://goauthentik.io/legal/",
+          "conditions": "Icône et lockup authentik officiels ; authentik est une marque d'Authentik Security, Inc. ; sans modification.",
+          "termsQuote": "authentik is a trademark of Authentik Security, Inc.",
+          "transformation": "none",
+          "sha256": "9f5a5715e38507d9dbe533818ab85d229df956750b4187c6d1ff660fe714ec9a",
+          "bytes": 8325,
+          "notes": "Lockup horizontal authentik officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "authy",
@@ -6428,7 +6901,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -6448,10 +6922,40 @@
           "file": "betterauth.svg",
           "url": "https://github.com/better-auth/better-auth/blob/fd62eba1d0ec71b3abb17ece92a4aae0c3c85270/docs/public/branding/better-auth-logo-light.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.better-auth.com/",
+          "url": "https://www.better-auth.com/",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.better-auth.com/",
+          "pageTitle": "Better Auth",
+          "file": "https://www.better-auth.com/",
+          "fileLabel": "SVG inline (en-tête)",
+          "retrieved": "2026-12-02",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/better-auth/better-auth/blob/main/LICENSE",
+          "conditions": "Logo Better Auth extrait de la page officielle ; le projet est distribué sous licence MIT ; ne pas modifier le tracé.",
+          "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction.",
+          "transformation": "symbol-extraction",
+          "sha256": "2193d73436ca54b27eb8e02972683ac788003df53202d090012e764ec22ff3c7",
+          "bytes": 3449,
+          "notes": "SVG inline officiel de l'en-tête de better-auth.com extrait sans redessin."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "better-stack",
@@ -7003,7 +7507,14 @@
       "guidelines": "https://bitwarden.com/brand",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-inverse",
+        "official-icon-square",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -7017,10 +7528,176 @@
           "file": "bitwarden.svg",
           "url": "https://bitwarden.com/brand",
           "license": "CC0-1.0"
+        },
+        "official-icon-inverse": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/icon-inverse.svg",
+          "url": "https://github.com/bitwarden/brand",
+          "license": "trademark"
+        },
+        "official-icon-square": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/icons/icon-square.svg",
+          "url": "https://github.com/bitwarden/brand",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/icon.svg",
+          "url": "https://github.com/bitwarden/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-horizontal-white.svg",
+          "url": "https://github.com/bitwarden/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-horizontal.svg",
+          "url": "https://github.com/bitwarden/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-vertical-white.svg",
+          "url": "https://github.com/bitwarden/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-vertical.svg",
+          "url": "https://github.com/bitwarden/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-inverse",
+        "official-icon-square",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-github",
+          "page": "https://github.com/bitwarden/brand",
+          "pageTitle": "bitwarden/brand",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/icon-inverse.svg",
+          "fileLabel": "logos/icon-inverse.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitwarden.com/brand/",
+          "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+          "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+          "transformation": "none",
+          "sha256": "0c098c9cd82eef4a4b4971bd3bf22a66454edff6fb22f543cfeea0ac313071a1",
+          "bytes": 1589,
+          "notes": "Icône Bitwarden inverse du dépôt officiel."
+        },
+        "official-icon-square": {
+          "origin": "official-github",
+          "page": "https://github.com/bitwarden/brand",
+          "pageTitle": "bitwarden/brand",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/icons/icon-square.svg",
+          "fileLabel": "icons/icon-square.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitwarden.com/brand/",
+          "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+          "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+          "transformation": "none",
+          "sha256": "a4fe1a218f9ddc1921a0532a12fed1ed17ffbe19f1d708b1700d58cadd78781d",
+          "bytes": 1185,
+          "notes": "Icône carrée Bitwarden du dépôt officiel."
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/bitwarden/brand",
+          "pageTitle": "bitwarden/brand",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/icon.svg",
+          "fileLabel": "logos/icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitwarden.com/brand/",
+          "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+          "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+          "transformation": "none",
+          "sha256": "cc62b8c5575a65aec323d11004ffa3792606f5aa89a377894cfa02afa2aaa3a9",
+          "bytes": 1570,
+          "notes": "Icône Bitwarden du dépôt officiel bitwarden/brand."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/bitwarden/brand",
+          "pageTitle": "bitwarden/brand",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-horizontal-white.svg",
+          "fileLabel": "logos/logo-horizontal-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitwarden.com/brand/",
+          "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+          "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+          "transformation": "none",
+          "sha256": "49b8eebc07df3138e35b40062f67e29deb5557d41d2bc88833834d315bbb8d09",
+          "bytes": 8771,
+          "notes": "Lockup horizontal blanc Bitwarden."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/bitwarden/brand",
+          "pageTitle": "bitwarden/brand",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-horizontal.svg",
+          "fileLabel": "logos/logo-horizontal.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitwarden.com/brand/",
+          "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+          "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+          "transformation": "none",
+          "sha256": "29f6bdba4fd1d425ec44eca5116225dc05c8754f6054ac433a9b2c22b3343c9f",
+          "bytes": 8771,
+          "notes": "Lockup horizontal Bitwarden du dépôt officiel."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/bitwarden/brand",
+          "pageTitle": "bitwarden/brand",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-vertical-white.svg",
+          "fileLabel": "logos/logo-vertical-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitwarden.com/brand/",
+          "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+          "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+          "transformation": "none",
+          "sha256": "1eb10fef9d2d50e1e8b50dfd48aaddae4e1cae74723c34311058419b30198de8",
+          "bytes": 8747,
+          "notes": "Lockup vertical blanc Bitwarden."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-github",
+          "page": "https://github.com/bitwarden/brand",
+          "pageTitle": "bitwarden/brand",
+          "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-vertical.svg",
+          "fileLabel": "logos/logo-vertical.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitwarden.com/brand/",
+          "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+          "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+          "transformation": "none",
+          "sha256": "332dddd0d31673a5d78fb359729bc62707d0de011802234dc0a087127f163f89",
+          "bytes": 8740,
+          "notes": "Lockup vertical Bitwarden."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "blender",
@@ -7456,7 +8133,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -7476,10 +8154,40 @@
           "file": "brackets.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/brackets.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://brackets.io/img/brackets.svg",
+          "url": "https://brackets.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://brackets.io/",
+          "pageTitle": "Brackets — Now Phoenix Code",
+          "file": "https://brackets.io/img/brackets.svg",
+          "fileLabel": "brackets.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://brackets.io/",
+          "conditions": "Logo Brackets officiel ; marque d'Adobe ; usage descriptif sans modification.",
+          "termsQuote": "Brackets is a trademark of Adobe Systems Incorporated.",
+          "transformation": "none",
+          "sha256": "085f2fa77df099f667538170f63fdf04b3ed119a6eba2be061a749a2eb13ef0f",
+          "bytes": 1507,
+          "notes": "Icône Brackets officielle servie par brackets.io."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "braintree",
@@ -9012,7 +9720,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -9026,10 +9735,40 @@
           "file": "carrd.svg",
           "url": "https://carrd.co/docs/general/brand-assets",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://carrd.co/",
+          "url": "https://carrd.co/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://carrd.co/",
+          "pageTitle": "Carrd",
+          "file": "https://carrd.co/",
+          "fileLabel": "SVG inline (icône)",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://carrd.co/",
+          "conditions": "Icône Carrd officielle du favicon ; marque de Carrd, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "Carrd is a trademark of Carrd, Inc.",
+          "transformation": "symbol-extraction",
+          "sha256": "453275deb773515ee8deec5148ee42d4099dd30e1f069458fe68e21d4eaf4c62",
+          "bytes": 1266,
+          "notes": "Symbole officiel icon-carrd extrait du SVG inline de carrd.co sans redessin."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "cartesia",
@@ -9266,7 +10005,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -9286,10 +10027,63 @@
           "file": "centos.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/centos.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.centos.org/assets/img/centos-symbol.svg",
+          "url": "https://www.centos.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.centos.org/assets/img/centos-whitelogo.svg",
+          "url": "https://www.centos.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.centos.org/",
+          "pageTitle": "The CentOS Project",
+          "file": "https://www.centos.org/assets/img/centos-symbol.svg",
+          "fileLabel": "centos-symbol.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.centos.org/legal/",
+          "conditions": "Logo CentOS officiel ; marque du projet CentOS/Red Hat ; usage descriptif sans modification.",
+          "termsQuote": "Copyright © 2026 The CentOS Project",
+          "transformation": "none",
+          "sha256": "56c9de98c7b78263bf0fc39198a80799574e7bc0e2d95b30bf0f778d14dd7189",
+          "bytes": 1706,
+          "notes": "Symbole CentOS officiel."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.centos.org/",
+          "pageTitle": "The CentOS Project",
+          "file": "https://www.centos.org/assets/img/centos-whitelogo.svg",
+          "fileLabel": "centos-whitelogo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.centos.org/legal/",
+          "conditions": "Logo CentOS officiel ; marque du projet CentOS/Red Hat ; usage descriptif sans modification.",
+          "termsQuote": "Copyright © 2026 The CentOS Project",
+          "transformation": "none",
+          "sha256": "edbaec7c8edbe3ad091af8d1252a6c2a7010cd0851d1e873811b0fbc69be339d",
+          "bytes": 3659,
+          "notes": "Lockup CentOS blanc officiel pour fonds sombres."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "certbot",
@@ -10249,7 +11043,13 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -10263,10 +11063,154 @@
           "file": "clerk.svg",
           "url": "https://clerk.com",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://clerk.com/v2/downloads/symbol-dark.svg",
+          "url": "https://clerk.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://clerk.com/v2/downloads/symbol-light.svg",
+          "url": "https://clerk.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://clerk.com/v2/downloads/symbol-primary.svg",
+          "url": "https://clerk.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://clerk.com/v2/downloads/logotype-full-primary-dark.svg",
+          "url": "https://clerk.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://clerk.com/v2/downloads/logotype-full-primary-light.svg",
+          "url": "https://clerk.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://clerk.com/v2/downloads/logotype-full-primary.svg",
+          "url": "https://clerk.com/brand-assets",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://clerk.com/brand-assets",
+          "pageTitle": "Brand Assets",
+          "file": "https://clerk.com/v2/downloads/symbol-dark.svg",
+          "fileLabel": "symbol-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clerk.com/brand-assets",
+          "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+          "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+          "transformation": "none",
+          "sha256": "5f18840eeee617e24abc1930ab78f2fe58e4d753e18e590b014bfdab1f7be39e",
+          "bytes": 1167,
+          "notes": "Symbole Clerk clair officiel."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://clerk.com/brand-assets",
+          "pageTitle": "Brand Assets",
+          "file": "https://clerk.com/v2/downloads/symbol-light.svg",
+          "fileLabel": "symbol-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clerk.com/brand-assets",
+          "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+          "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+          "transformation": "none",
+          "sha256": "5195e4389ca03abf686fc9e9e8319c3eee8158c1bcf6f94594dfe2712d261471",
+          "bytes": 1152,
+          "notes": "Symbole Clerk monochrome officiel."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://clerk.com/brand-assets",
+          "pageTitle": "Brand Assets",
+          "file": "https://clerk.com/v2/downloads/symbol-primary.svg",
+          "fileLabel": "symbol-primary.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clerk.com/brand-assets",
+          "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+          "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+          "transformation": "none",
+          "sha256": "e176af85b4fbdece5352ed2fb641bf6f8cb591ad84f72d605d283a829e3c12a1",
+          "bytes": 1139,
+          "notes": "Symbole Clerk officiel de la page Brand Assets."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://clerk.com/brand-assets",
+          "pageTitle": "Brand Assets",
+          "file": "https://clerk.com/v2/downloads/logotype-full-primary-dark.svg",
+          "fileLabel": "logotype-full-primary-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clerk.com/brand-assets",
+          "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+          "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+          "transformation": "none",
+          "sha256": "b243b17771666a7fe30bcf3ab7a1819c5a4bd2ea46c66f0fe8e09445f8b7926c",
+          "bytes": 4840,
+          "notes": "Logotype complet Clerk clair officiel."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://clerk.com/brand-assets",
+          "pageTitle": "Brand Assets",
+          "file": "https://clerk.com/v2/downloads/logotype-full-primary-light.svg",
+          "fileLabel": "logotype-full-primary-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clerk.com/brand-assets",
+          "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+          "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+          "transformation": "none",
+          "sha256": "aec84de4d8a81e61cc3da26980871ca7927b9cbb4e56ebff1941b8251f9c20a9",
+          "bytes": 4815,
+          "notes": "Logotype complet Clerk monochrome officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://clerk.com/brand-assets",
+          "pageTitle": "Brand Assets",
+          "file": "https://clerk.com/v2/downloads/logotype-full-primary.svg",
+          "fileLabel": "logotype-full-primary.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clerk.com/brand-assets",
+          "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+          "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+          "transformation": "none",
+          "sha256": "6f37c6c95c729d90f5e5ae3648fb5f05a42a1626839b17dbae7af10bcd946aef",
+          "bytes": 4812,
+          "notes": "Logotype complet Clerk officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "clickhouse",
@@ -10495,7 +11439,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -10515,10 +11461,62 @@
           "file": "clion.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/clion.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/CLion_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/CLion.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/CLion_icon.svg",
+          "fileLabel": "CLion_icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels CLion. Toute utilisation doit renvoyer à jetbrains.com avec l'attribution de marque fournie ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "753ff563d5203476a3051b7f6bf5523404199794524d9781cd81e45ce1155eea",
+          "bytes": 2707,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/CLion.svg",
+          "fileLabel": "CLion.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels CLion. Toute utilisation doit renvoyer à jetbrains.com avec l'attribution de marque fournie ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "f7ecffa6726e9b01994233d444979155f289cebc3b85f3065e7cd8b0dbbd3b18",
+          "bytes": 7350,
+          "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "clojure",
@@ -14580,7 +15578,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -14612,10 +15611,40 @@
           "file": "dashlane.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/dashlane.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.dashlane.com/",
+          "url": "https://www.dashlane.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.dashlane.com/",
+          "pageTitle": "Dashlane",
+          "file": "https://www.dashlane.com/",
+          "fileLabel": "SVG inline (en-tête)",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.dashlane.com/legal",
+          "conditions": "Logo Dashlane officiel de l'en-tête ; Dashlane et le logo Dashlane sont des marques de Dashlane SAS ; sans modification.",
+          "termsQuote": "Dashlane and the Dashlane logo are trademarks of Dashlane SAS, registered in the U.S.",
+          "transformation": "symbol-extraction",
+          "sha256": "d43edf6c322854b7f97c295b69e41d954da371783a4586bcce792372b01bda2a",
+          "bytes": 4946,
+          "notes": "SVG inline officiel de l'en-tête de dashlane.com extrait sans redessin."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "databricks",
@@ -15010,7 +16039,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -15024,10 +16055,62 @@
           "file": "dataspell.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/dataspell.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/DataSpell_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/DataSpell.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/DataSpell_icon.svg",
+          "fileLabel": "DataSpell_icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels DataSpell. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "4695f16f9a25ca02b2db1afbe488b6527953230cefa605483001037123f6a232",
+          "bytes": 3515,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/DataSpell.svg",
+          "fileLabel": "DataSpell.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels DataSpell. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "0259101430969e82e279a26d93095c88a970a77fdf294a81b5ff9ea2397bb627",
+          "bytes": 10514,
+          "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "datocms",
@@ -20650,7 +21733,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -20670,10 +21755,63 @@
           "file": "fedora.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/fedora.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://fedoraproject.org/assets/images/logos/fedora-logo-white-official.svg",
+          "url": "https://fedoraproject.org/wiki/Logo",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://fedoraproject.org/assets/images/logos/fedora-logo-official.svg",
+          "url": "https://fedoraproject.org/wiki/Logo",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://fedoraproject.org/wiki/Logo",
+          "pageTitle": "Logo - Fedora Project Wiki",
+          "file": "https://fedoraproject.org/assets/images/logos/fedora-logo-white-official.svg",
+          "fileLabel": "fedora-logo-white-official.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://fedoraproject.org/wiki/Legal:Trademark_guidelines",
+          "conditions": "Le logo Fedora est une marque déposée de Red Hat ; son usage est restreint par les trademark guidelines.",
+          "termsQuote": "The Fedora logo is a registered trademark used worldwide by Red Hat, Inc.",
+          "transformation": "none",
+          "sha256": "74a9b5204495a4adbfe39d1a2be06dd32200f4af55a394a6c0c136de0480f15f",
+          "bytes": 11430,
+          "notes": "Icône Fedora blanche pour fonds sombres."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://fedoraproject.org/wiki/Logo",
+          "pageTitle": "Logo - Fedora Project Wiki",
+          "file": "https://fedoraproject.org/assets/images/logos/fedora-logo-official.svg",
+          "fileLabel": "fedora-logo-official.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://fedoraproject.org/wiki/Legal:Trademark_guidelines",
+          "conditions": "Le logo Fedora est une marque déposée de Red Hat ; son usage est restreint par les trademark guidelines.",
+          "termsQuote": "The Fedora logo is a registered trademark used worldwide by Red Hat, Inc.",
+          "transformation": "none",
+          "sha256": "2cc05e3061011bf5b7d3b52e4918b9795babdfab3de91e06d1be5d24abfb19ae",
+          "bytes": 11427,
+          "notes": "Icône Fedora officielle servie par fedoraproject.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ffmpeg",
@@ -22241,7 +23379,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -22261,10 +23401,62 @@
           "file": "freebsd.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/freebsd.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.freebsd.org/images/beastie-right.svg",
+          "url": "https://www.freebsd.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.freebsd.org/images/FreeBSD-monochromatic.svg",
+          "url": "https://www.freebsd.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.freebsd.org/",
+          "pageTitle": "The FreeBSD Project",
+          "file": "https://www.freebsd.org/images/beastie-right.svg",
+          "fileLabel": "beastie-right.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.freebsd.org/copyright/",
+          "conditions": "Logo et mascotte FreeBSD officiels ; FreeBSD est une marque de The FreeBSD Foundation ; usage descriptif.",
+          "termsQuote": "FreeBSD is a registered trademark of The FreeBSD Foundation.",
+          "transformation": "none",
+          "sha256": "aa8f3f3c986a2e992f926ff9aeda540d758ebd5d3671caca9913325d210c8087",
+          "bytes": 71676,
+          "notes": "Mascotte Beastie officielle de freebsd.org."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.freebsd.org/",
+          "pageTitle": "The FreeBSD Project",
+          "file": "https://www.freebsd.org/images/FreeBSD-monochromatic.svg",
+          "fileLabel": "FreeBSD-monochromatic.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.freebsd.org/copyright/",
+          "conditions": "Logo et mascotte FreeBSD officiels ; FreeBSD est une marque de The FreeBSD Foundation ; usage descriptif.",
+          "termsQuote": "FreeBSD is a registered trademark of The FreeBSD Foundation.",
+          "transformation": "none",
+          "sha256": "552ec3ff1d99b68b7a7d8938f37b31ddee695c1be1f16d39da217e990b7e97c6",
+          "bytes": 11007,
+          "notes": "Logo FreeBSD monochrome officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "fresh",
@@ -23787,7 +24979,13 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -23819,10 +25017,153 @@
           "file": "gnome.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/gnome.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "url": "https://brand.gnome.org/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "url": "https://brand.gnome.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "url": "https://brand.gnome.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "url": "https://brand.gnome.org/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "url": "https://brand.gnome.org/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "url": "https://brand.gnome.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://brand.gnome.org/",
+          "pageTitle": "GNOME Brand",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "fileLabel": "gnome_brandmark_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+          "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+          "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+          "transformation": "none",
+          "sha256": "ff92c10bb5d87e4153c7669d644cf341fb545cf2de1b225073898b7c6ffeb67d",
+          "bytes": 5227,
+          "notes": "SVG clair extrait du ZIP officiel gnome-logos.zip."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://brand.gnome.org/",
+          "pageTitle": "GNOME Brand",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "fileLabel": "gnome_brandmark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+          "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+          "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+          "transformation": "none",
+          "sha256": "cfcc840d30cdd86f07e441bbaf921943623f38cdbfcf5f9287d1a1b81f2b4505",
+          "bytes": 5227,
+          "notes": "SVG extrait du ZIP officiel gnome-logos.zip."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://brand.gnome.org/",
+          "pageTitle": "GNOME Brand",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "fileLabel": "gnome_horizontal_lockup_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+          "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+          "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+          "transformation": "none",
+          "sha256": "f641da15d3f6a124766d5937d9ebe2d3a8a5e7aa73418f603d3e7349de34f64f",
+          "bytes": 8589,
+          "notes": "Lockup horizontal clair extrait du ZIP officiel GNOME."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://brand.gnome.org/",
+          "pageTitle": "GNOME Brand",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "fileLabel": "gnome_horizontal_lockup.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+          "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+          "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+          "transformation": "none",
+          "sha256": "dce688f0bb2ef5c781b33a1a24f5e6e67f90bdf58d98d949789f9d10a6ba4fc9",
+          "bytes": 8612,
+          "notes": "Lockup horizontal extrait du ZIP officiel GNOME."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://brand.gnome.org/",
+          "pageTitle": "GNOME Brand",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "fileLabel": "gnome_vertical_lockup_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+          "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+          "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+          "transformation": "none",
+          "sha256": "91197a3e59ffd62ab0d1182ad7da18414d7acf7f99983039aa6b8de865d75d7e",
+          "bytes": 8583,
+          "notes": "Lockup vertical clair extrait du ZIP officiel GNOME."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://brand.gnome.org/",
+          "pageTitle": "GNOME Brand",
+          "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+          "fileLabel": "gnome_vertical_lockup.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+          "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+          "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+          "transformation": "none",
+          "sha256": "c5632478a022c477c502a21831f993c7e31b9c8f1d91ebe4facc7593c13e45d5",
+          "bytes": 8613,
+          "notes": "Lockup vertical extrait du ZIP officiel GNOME."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "go",
@@ -24459,7 +25800,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -24479,10 +25822,62 @@
           "file": "goland.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/goland.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/GoLand_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/GoLand.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/GoLand_icon.svg",
+          "fileLabel": "GoLand_icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels GoLand. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "a95e70d35c3cb0b5172ff65c48601489c89a1f8714dfe2cd8bd1db75188234b1",
+          "bytes": 3611,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/GoLand.svg",
+          "fileLabel": "GoLand.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels GoLand. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "97417e0180aeb55cc75d7718e647866e10e0bc6398b737960a996da8fb331dfb",
+          "bytes": 9366,
+          "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google",
@@ -25455,7 +26850,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -25475,10 +26872,63 @@
           "file": "google-play.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/google-play.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://developer.android.com/static/images/brand/play_prism.svg",
+          "url": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://developer.android.com/static/images/logos/google-play.svg",
+          "url": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-mono",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "pageTitle": "Brand guidelines | Android Developers",
+          "file": "https://developer.android.com/static/images/brand/play_prism.svg",
+          "fileLabel": "play_prism.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "conditions": "Logo Google Play officiel ; Google Play et le logo Google Play sont des marques de Google LLC ; sans modification.",
+          "termsQuote": "Google Play and the Google Play logo are trademarks of Google LLC.",
+          "transformation": "none",
+          "sha256": "36b45375e213a2a9df3d7281dd7634d367c1e8ac50adb854ad50c55d9cd46273",
+          "bytes": 710,
+          "notes": "Prisme Google Play monochrome officiel."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "pageTitle": "Brand guidelines | Android Developers",
+          "file": "https://developer.android.com/static/images/logos/google-play.svg",
+          "fileLabel": "google-play.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+          "conditions": "Logo Google Play officiel ; Google Play et le logo Google Play sont des marques de Google LLC ; sans modification.",
+          "termsQuote": "Google Play and the Google Play logo are trademarks of Google LLC.",
+          "transformation": "none",
+          "sha256": "cfa4545a1d6eb5440c6dc3eb9daaae6dea88acf75261f0e5ecc4846d0de0cfd3",
+          "bytes": 761,
+          "notes": "Icône Google Play couleur officielle."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "googlesheets",
@@ -27638,7 +29088,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -27664,10 +29115,40 @@
           "file": "hcaptcha.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/hcaptcha.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.hcaptcha.com/images/64da82f6bf67de1b127890b5_hcaptcha-logo-landscape.svg",
+          "url": "https://www.hcaptcha.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.hcaptcha.com/",
+          "pageTitle": "hCaptcha",
+          "file": "https://www.hcaptcha.com/images/64da82f6bf67de1b127890b5_hcaptcha-logo-landscape.svg",
+          "fileLabel": "hcaptcha-logo-landscape.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.hcaptcha.com/trademarks",
+          "conditions": "Logo paysage hCaptcha officiel ; hCaptcha est une marque d'Intuition Machines, Inc. ; sans modification.",
+          "termsQuote": "©2026 Intuition Machines, Inc.",
+          "transformation": "none",
+          "sha256": "81af69593511f3ab10bf6b5e477cc88438ec67b7a207c2a7bf196788861ba354",
+          "bytes": 6103,
+          "notes": "Logo paysage hCaptcha officiel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "headlessui",
@@ -27810,7 +29291,11 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -27830,10 +29315,107 @@
           "file": "helix.svg",
           "url": "https://helix-editor.com",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/helix-editor/helix/master/book/theme/favicon.svg",
+          "url": "https://github.com/helix-editor/helix",
+          "license": "other"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/helix-editor/helix/master/logo_dark.svg",
+          "url": "https://github.com/helix-editor/helix",
+          "license": "other"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/helix-editor/helix/master/logo_light.svg",
+          "url": "https://github.com/helix-editor/helix",
+          "license": "other"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://helix-editor.com/logo.svg",
+          "url": "https://helix-editor.com/",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/helix-editor/helix",
+          "pageTitle": "helix-editor/helix — logo",
+          "file": "https://raw.githubusercontent.com/helix-editor/helix/master/book/theme/favicon.svg",
+          "fileLabel": "book/theme/favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+          "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+          "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+          "transformation": "none",
+          "sha256": "d5706b9466c27e47d884866e43d7830600e8a21ba9fe043d559ca711ead4a9c6",
+          "bytes": 2848,
+          "notes": "Icône Helix du dépôt officiel."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/helix-editor/helix",
+          "pageTitle": "helix-editor/helix — logo",
+          "file": "https://raw.githubusercontent.com/helix-editor/helix/master/logo_dark.svg",
+          "fileLabel": "logo_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+          "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+          "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+          "transformation": "none",
+          "sha256": "418dabaed98cdf95c8678235c8c84f58ccaa70ab2b783279ba54258b273b177a",
+          "bytes": 3073,
+          "notes": "Lockup horizontal pour fonds sombres, dépôt officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/helix-editor/helix",
+          "pageTitle": "helix-editor/helix — logo",
+          "file": "https://raw.githubusercontent.com/helix-editor/helix/master/logo_light.svg",
+          "fileLabel": "logo_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+          "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+          "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+          "transformation": "none",
+          "sha256": "9b07822ecfdeaa97d4dd9c53431dc87996910dc3e651ea9352327d577c3bd9d6",
+          "bytes": 2981,
+          "notes": "Lockup horizontal pour fonds clairs, dépôt officiel."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://helix-editor.com/",
+          "pageTitle": "Helix",
+          "file": "https://helix-editor.com/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+          "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+          "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+          "transformation": "none",
+          "sha256": "55555c5e231e7d1a4ffeb69678a937931e5f8876f777895ff11eb36b6977d918",
+          "bytes": 2884,
+          "notes": "Lockup vertical servi par helix-editor.com."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "helm",
@@ -28556,7 +30138,11 @@
       "guidelines": "https://design.home-assistant.io/#brand/logo",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -28570,10 +30156,107 @@
           "file": "homeassistant.svg",
           "url": "https://github.com/home-assistant/assets/blob/0f69676da79c3881e7dfca6d6c0a5739f88273d8/logo/home-assistant-logo.zip",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.home-assistant.io/images/favicon.svg",
+          "url": "https://www.home-assistant.io/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.home-assistant.io/images/home-assistant-logo-white.svg",
+          "url": "https://www.home-assistant.io/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.home-assistant.io/images/home-assistant-logo.svg",
+          "url": "https://www.home-assistant.io/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://raw.githubusercontent.com/home-assistant/home-assistant.io/current/source/images/home-assistant-logo-vertical.svg",
+          "url": "https://www.home-assistant.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.home-assistant.io/",
+          "pageTitle": "Home Assistant",
+          "file": "https://www.home-assistant.io/images/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.home-assistant.io/trademark/",
+          "conditions": "Logos Home Assistant officiels ; Home Assistant est une marque de Nabu Casa, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "Home Assistant is a trademark of Nabu Casa, Inc.",
+          "transformation": "none",
+          "sha256": "47fe7a74b836716b8a577543d29efadf227a2a0c9bb02075b5881d151b950811",
+          "bytes": 1321,
+          "notes": "Icône Home Assistant officielle."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.home-assistant.io/",
+          "pageTitle": "Home Assistant",
+          "file": "https://www.home-assistant.io/images/home-assistant-logo-white.svg",
+          "fileLabel": "home-assistant-logo-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.home-assistant.io/trademark/",
+          "conditions": "Logos Home Assistant officiels ; Home Assistant est une marque de Nabu Casa, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "Home Assistant is a trademark of Nabu Casa, Inc.",
+          "transformation": "none",
+          "sha256": "9a533bbec785e5b1bce8ecf24aa6cf245b05f5a2a52feb39d820039b601e51b9",
+          "bytes": 11513,
+          "notes": "Lockup horizontal blanc officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.home-assistant.io/",
+          "pageTitle": "Home Assistant",
+          "file": "https://www.home-assistant.io/images/home-assistant-logo.svg",
+          "fileLabel": "home-assistant-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.home-assistant.io/trademark/",
+          "conditions": "Logos Home Assistant officiels ; Home Assistant est une marque de Nabu Casa, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "Home Assistant is a trademark of Nabu Casa, Inc.",
+          "transformation": "none",
+          "sha256": "543bdc6530ddd24a89bdc5e27c050117399f65a96466e7bcffa105ad24ef1b2f",
+          "bytes": 11793,
+          "notes": "Lockup horizontal officiel."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://www.home-assistant.io/",
+          "pageTitle": "Home Assistant",
+          "file": "https://raw.githubusercontent.com/home-assistant/home-assistant.io/current/source/images/home-assistant-logo-vertical.svg",
+          "fileLabel": "source/images/home-assistant-logo-vertical.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.home-assistant.io/trademark/",
+          "conditions": "Logos Home Assistant officiels ; Home Assistant est une marque de Nabu Casa, Inc. ; usage descriptif sans modification.",
+          "termsQuote": "Home Assistant is a trademark of Nabu Casa, Inc.",
+          "transformation": "none",
+          "sha256": "3df1d0f2b4d4b3b95657b763067934627e61a659b6ecf0c5f1d31fd1e7297f0f",
+          "bytes": 5870,
+          "notes": "Lockup vertical du dépôt officiel home-assistant/home-assistant.io."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "homebrew",
@@ -30292,7 +31975,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "intellij-idea",
@@ -32888,7 +34577,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "keras",
@@ -34328,7 +36023,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "launchdarkly",
@@ -35564,7 +37265,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -35578,10 +37281,63 @@
           "file": "linuxmint.svg",
           "url": "https://github.com/linuxmint/brand-logo/blob/540ac3b08e987866d77a340f557f994c988ac2ae/ring-mono-green.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://linuxmint.com/web/img/logo-mono.svg",
+          "url": "https://linuxmint.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://linuxmint.com/web/img/logo.svg",
+          "url": "https://linuxmint.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://linuxmint.com/",
+          "pageTitle": "Linux Mint",
+          "file": "https://linuxmint.com/web/img/logo-mono.svg",
+          "fileLabel": "logo-mono.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://linuxmint.com/",
+          "conditions": "Logo Linux Mint officiel ; marque déposée via le Linux Mark Institute ; sans modification.",
+          "termsQuote": "Linux Mint is copyrighted since 2006 and trademarked through the Linux Mark Institute.",
+          "transformation": "none",
+          "sha256": "982a786163cd23871854ef4888d8645be3a5edef87ffd40df893829fa2021122",
+          "bytes": 8491,
+          "notes": "Lockup horizontal monochrome officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://linuxmint.com/",
+          "pageTitle": "Linux Mint",
+          "file": "https://linuxmint.com/web/img/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://linuxmint.com/",
+          "conditions": "Logo Linux Mint officiel ; marque déposée via le Linux Mark Institute ; sans modification.",
+          "termsQuote": "Linux Mint is copyrighted since 2006 and trademarked through the Linux Mark Institute.",
+          "transformation": "none",
+          "sha256": "7131869c7f9a19a0d0059f64e3a9094f256b96a494264d6290b211f7bfda6841",
+          "bytes": 8471,
+          "notes": "Lockup horizontal officiel de linuxmint.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "lit",
@@ -36470,7 +38226,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "lucide",
@@ -36643,7 +38405,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "mailchimp",
@@ -36837,7 +38605,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -36851,10 +38620,40 @@
           "file": "manjaro.svg",
           "url": "https://manjaro.org",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://manjaro.org/logo.svg",
+          "url": "https://manjaro.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://manjaro.org/",
+          "pageTitle": "Manjaro",
+          "file": "https://manjaro.org/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://manjaro.org/",
+          "conditions": "Logo Manjaro officiel ; marque de Manjaro GmbH & Co. KG ; usage descriptif sans modification.",
+          "termsQuote": "© Copyright 2026 Manjaro GmbH & Co.",
+          "transformation": "none",
+          "sha256": "adb4088f1be9267be1a94c6affd76684352d44a1ded6ebd06a3c1a576c270102",
+          "bytes": 2116,
+          "notes": "Icône Manjaro officielle du site."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "mantine",
@@ -39219,7 +41018,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "midjourney",
@@ -41430,7 +43235,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -41450,10 +43257,62 @@
           "file": "netbeans.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/netbeans.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://netbeans.apache.org/_/images/fav/safari-pinned-tab.svg",
+          "url": "https://netbeans.apache.org/",
+          "license": "Apache-2.0"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://netbeans.apache.org/_/images/apache-netbeans.svg",
+          "url": "https://netbeans.apache.org/",
+          "license": "Apache-2.0"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://netbeans.apache.org/",
+          "pageTitle": "Welcome to Apache NetBeans",
+          "file": "https://netbeans.apache.org/_/images/fav/safari-pinned-tab.svg",
+          "fileLabel": "safari-pinned-tab.svg",
+          "retrieved": "2026-12-02",
+          "license": "Apache-2.0",
+          "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+          "conditions": "Logo Apache NetBeans, marque de The Apache Software Foundation ; usage selon la licence Apache 2.0 et les règles de marque.",
+          "termsQuote": "Licensed under the Apache license, version 2.0 Apache, Apache NetBeans, NetBeans, the Apache feather logo and the Apache NetBeans logo are trademarks of The Apache Software Foundation.",
+          "transformation": "none",
+          "sha256": "a69e0bb432c81c5731552cc2fe051c04181cc9e2a85f77bbe4f1947d12930bd5",
+          "bytes": 959,
+          "notes": "Icône Apache NetBeans servie par netbeans.apache.org."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://netbeans.apache.org/",
+          "pageTitle": "Welcome to Apache NetBeans",
+          "file": "https://netbeans.apache.org/_/images/apache-netbeans.svg",
+          "fileLabel": "apache-netbeans.svg",
+          "retrieved": "2026-12-02",
+          "license": "Apache-2.0",
+          "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+          "conditions": "Logo Apache NetBeans, marque de The Apache Software Foundation ; usage selon la licence Apache 2.0 et les règles de marque.",
+          "termsQuote": "Licensed under the Apache license, version 2.0 Apache, Apache NetBeans, NetBeans, the Apache feather logo and the Apache NetBeans logo are trademarks of The Apache Software Foundation.",
+          "transformation": "none",
+          "sha256": "098f3f1b5095450e32a3ff9ed35dbb524d4eda94905c1af3d9e06a5e4e8471a1",
+          "bytes": 1847,
+          "notes": "Lockup vertical officiel du site Apache NetBeans."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "netflix",
@@ -43479,7 +45338,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "obsidian",
@@ -43842,7 +45707,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -43874,10 +45740,40 @@
           "file": "okta.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/okta.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/okta.svg",
+          "url": "https://www.okta.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.okta.com/",
+          "pageTitle": "Okta",
+          "file": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/okta.svg",
+          "fileLabel": "okta.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.okta.com/legal/",
+          "conditions": "Logo Okta officiel de l'en-tête ; Okta et le logo Okta sont des marques déposées d'Okta, Inc. ; sans modification.",
+          "termsQuote": "Okta and the Okta logo are registered trademarks of Okta, Inc.",
+          "transformation": "none",
+          "sha256": "32bafe3e66f9fbebca3a11f6799c024cb102f6c8c2a07f74a0e91e7297af663f",
+          "bytes": 7025,
+          "notes": "Lockup Okta officiel de l'en-tête d'okta.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ollama",
@@ -45646,7 +47542,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon",
+        "official-wordmark-inverse",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -45666,10 +47565,85 @@
           "file": "ory.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/ory.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.ory.com/icon.svg",
+          "url": "https://www.ory.com/brand",
+          "license": "trademark"
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/images/33xluxe1/production/dbf343d447935b5c762c01cf68a844abbb701117-44x17.svg",
+          "url": "https://www.ory.com/brand",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/images/33xluxe1/production/4a74c3284448077b67e1b52b47b92b67217781cb-44x16.svg",
+          "url": "https://www.ory.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark-inverse",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.ory.com/brand",
+          "pageTitle": "Brand Guidelines | Ory",
+          "file": "https://www.ory.com/icon.svg",
+          "fileLabel": "icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.ory.com/brand",
+          "conditions": "Icône et wordmark Ory officiels ; Ory et ses marques doivent être utilisés selon les brand guidelines, sans modification.",
+          "termsQuote": "These guidelines are here to help customers, partners, resellers, developers, and other third parties understand how to properly use and display Ory and its trademarks.",
+          "transformation": "none",
+          "sha256": "e1b148f3ba50ee687aebd2039aad30fa5b2dba459fab820bc81ea99ab44da466",
+          "bytes": 611,
+          "notes": "Icône Ory officielle."
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://www.ory.com/brand",
+          "pageTitle": "Brand Guidelines | Ory",
+          "file": "https://cdn.sanity.io/images/33xluxe1/production/dbf343d447935b5c762c01cf68a844abbb701117-44x17.svg",
+          "fileLabel": "44x17.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.ory.com/brand",
+          "conditions": "Icône et wordmark Ory officiels ; Ory et ses marques doivent être utilisés selon les brand guidelines, sans modification.",
+          "termsQuote": "These guidelines are here to help customers, partners, resellers, developers, and other third parties understand how to properly use and display Ory and its trademarks.",
+          "transformation": "none",
+          "sha256": "964b6ff93ee9b5418471036a87b4f20b791dc9f173aa2668f4e80d0713ae31ba",
+          "bytes": 1180,
+          "notes": "Wordmark Ory blanc officiel."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.ory.com/brand",
+          "pageTitle": "Brand Guidelines | Ory",
+          "file": "https://cdn.sanity.io/images/33xluxe1/production/4a74c3284448077b67e1b52b47b92b67217781cb-44x16.svg",
+          "fileLabel": "44x16.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.ory.com/brand",
+          "conditions": "Icône et wordmark Ory officiels ; Ory et ses marques doivent être utilisés selon les brand guidelines, sans modification.",
+          "termsQuote": "These guidelines are here to help customers, partners, resellers, developers, and other third parties understand how to properly use and display Ory and its trademarks.",
+          "transformation": "none",
+          "sha256": "b3d44c71ba73d7e80130e436bd4dcd3e56922600ca8773110483f1f57f1fd897",
+          "bytes": 1019,
+          "notes": "Wordmark Ory officiel de la page Brand Guidelines."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "outline",
@@ -46487,7 +48461,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -46513,10 +48489,63 @@
           "file": "passbolt.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/passbolt.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.passbolt.com/images/logo/logo_white.svg",
+          "url": "https://www.passbolt.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.passbolt.com/images/logo/logo.svg",
+          "url": "https://www.passbolt.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.passbolt.com/",
+          "pageTitle": "Passbolt",
+          "file": "https://www.passbolt.com/images/logo/logo_white.svg",
+          "fileLabel": "logo_white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.passbolt.com/legal/terms",
+          "conditions": "Logos Passbolt officiels ; Passbolt est une marque déposée de Passbolt SA ; sans modification.",
+          "termsQuote": "Passbolt is a registered trademark of Passbolt SA.",
+          "transformation": "none",
+          "sha256": "3e0332f6d51fec87d83dbf708938647825f4c6b2494feea472215c2f6472a59b",
+          "bytes": 4133,
+          "notes": "Lockup Passbolt blanc officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.passbolt.com/",
+          "pageTitle": "Passbolt",
+          "file": "https://www.passbolt.com/images/logo/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.passbolt.com/legal/terms",
+          "conditions": "Logos Passbolt officiels ; Passbolt est une marque déposée de Passbolt SA ; sans modification.",
+          "termsQuote": "Passbolt is a registered trademark of Passbolt SA.",
+          "transformation": "none",
+          "sha256": "adae6327475b45a97eaa9af37ea359e435d3c48d95144363de01790d089bd79c",
+          "bytes": 9419,
+          "notes": "Lockup Passbolt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "passport",
@@ -46530,7 +48559,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -46544,10 +48574,40 @@
           "file": "passport.svg",
           "url": "https://www.passportjs.org",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.passportjs.org/images/PassportJS.svg",
+          "url": "https://www.passportjs.org/",
+          "license": "MIT"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.passportjs.org/",
+          "pageTitle": "Passport.js",
+          "file": "https://www.passportjs.org/images/PassportJS.svg",
+          "fileLabel": "PassportJS.svg",
+          "retrieved": "2026-12-02",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/jaredhanson/passport/blob/master/LICENSE",
+          "conditions": "Logo Passport officiel du site du projet ; projet distribué sous licence MIT ; ne pas modifier le tracé.",
+          "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction.",
+          "transformation": "none",
+          "sha256": "2d1fd0b19d06b3a90b449e447bd05847218598e3002ed603a9ba881a67a38307",
+          "bytes": 4380,
+          "notes": "Lockup Passport officiel du site du projet."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "patreon",
@@ -48716,7 +50776,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "portainer",
@@ -49802,7 +51868,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -49816,10 +51883,40 @@
           "file": "protonvpn.svg",
           "url": "https://proton.me/media/kit",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=image/upload/v1776940263/static/logos/vpn/vpn-badge.svg",
+          "url": "https://proton.me/media",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://proton.me/media",
+          "pageTitle": "Proton news, press, and media materials | Proton",
+          "file": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=image/upload/v1776940263/static/logos/vpn/vpn-badge.svg",
+          "fileLabel": "vpn-badge.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://proton.me/legal/terms",
+          "conditions": "Icône Proton VPN officielle du kit média Proton ; Proton VPN est une marque de Proton AG ; sans modification.",
+          "termsQuote": "Proton VPN is a trademark of Proton AG.",
+          "transformation": "none",
+          "sha256": "66b1db4df4e00707c7e87df9b56e1ffdf7b376fa1eafae1f3c238ebc31d00994",
+          "bytes": 1275,
+          "notes": "Icône Proton VPN officielle du kit média Proton."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "protractor",
@@ -51097,7 +53194,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "quarkus",
@@ -52011,7 +54114,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "raycast",
@@ -52720,7 +54829,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "recoil",
@@ -52889,7 +55004,11 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -52921,10 +55040,108 @@
           "file": "redhat.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/redhat.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.redhat.com/rhdc/managed-files/Image-BrandStandards-RedHatLogo-LogoVariationsClearSpace-Hat-RH-ryawilli.svg",
+          "url": "https://www.redhat.com/en/about/brand/standards/logo",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_color_on-black.svg",
+          "url": "https://www.redhat.com/en/about/brand/standards/logo",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_one-color_on-white.svg",
+          "url": "https://www.redhat.com/en/about/brand/standards/logo",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.redhat.com/cms/managed-files/Brand_Standars-Red_Hat-_color_on-white.svg",
+          "url": "https://www.redhat.com/en/about/brand/standards/logo",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.redhat.com/en/about/brand/standards/logo",
+          "pageTitle": "Red Hat logo standards",
+          "file": "https://www.redhat.com/rhdc/managed-files/Image-BrandStandards-RedHatLogo-LogoVariationsClearSpace-Hat-RH-ryawilli.svg",
+          "fileLabel": "Hat variation",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.redhat.com/en/about/brand/standards/logo",
+          "conditions": "Logos Red Hat officiels ; respecter les brand standards, ne pas modifier le tracé ni les couleurs.",
+          "termsQuote": "Aside from the Red Hat logo, our trademarks include the Red Hat wordmark and the names of certain products, services, and technologies.",
+          "transformation": "none",
+          "sha256": "1e419bb7ec87361449cf156681ab8380993e8a492f6ff4b7f78d85408ab3d8d0",
+          "bytes": 22103,
+          "notes": "Marque du chapeau Red Hat issue des variations officielles du logo."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.redhat.com/en/about/brand/standards/logo",
+          "pageTitle": "Red Hat logo standards",
+          "file": "https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_color_on-black.svg",
+          "fileLabel": "Brand_Standars-Red_Hat-_color_on-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.redhat.com/en/about/brand/standards/logo",
+          "conditions": "Logos Red Hat officiels ; respecter les brand standards, ne pas modifier le tracé ni les couleurs.",
+          "termsQuote": "Aside from the Red Hat logo, our trademarks include the Red Hat wordmark and the names of certain products, services, and technologies.",
+          "transformation": "none",
+          "sha256": "f0f586847ed8d2e804e3822b9a7f736edc90e5ca32e89c3269ee04066acf5042",
+          "bytes": 4155,
+          "notes": "Lockup couleur officiel pour fonds sombres."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://www.redhat.com/en/about/brand/standards/logo",
+          "pageTitle": "Red Hat logo standards",
+          "file": "https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_one-color_on-white.svg",
+          "fileLabel": "Brand_Standars-Red_Hat-_one-color_on-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.redhat.com/en/about/brand/standards/logo",
+          "conditions": "Logos Red Hat officiels ; respecter les brand standards, ne pas modifier le tracé ni les couleurs.",
+          "termsQuote": "Aside from the Red Hat logo, our trademarks include the Red Hat wordmark and the names of certain products, services, and technologies.",
+          "transformation": "none",
+          "sha256": "7f6f571672ce04ffe818eddc3fb6ab109baf7f5febfd62cde500ccde9099ba7b",
+          "bytes": 7191,
+          "notes": "Lockup une couleur officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.redhat.com/en/about/brand/standards/logo",
+          "pageTitle": "Red Hat logo standards",
+          "file": "https://www.redhat.com/cms/managed-files/Brand_Standars-Red_Hat-_color_on-white.svg",
+          "fileLabel": "Brand_Standars-Red_Hat-_color_on-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.redhat.com/en/about/brand/standards/logo",
+          "conditions": "Logos Red Hat officiels ; respecter les brand standards, ne pas modifier le tracé ni les couleurs.",
+          "termsQuote": "Aside from the Red Hat logo, our trademarks include the Red Hat wordmark and the names of certain products, services, and technologies.",
+          "transformation": "none",
+          "sha256": "03cab782385b9b3a9c62388625b6e8589aa6ea52360ab7b1b1491f8ae4d2741f",
+          "bytes": 4051,
+          "notes": "Lockup couleur officiel pour fonds clairs."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "redis",
@@ -54191,7 +56408,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -54211,10 +56430,62 @@
           "file": "rider.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rider.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/Rider_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/Rider.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/Rider_icon.svg",
+          "fileLabel": "Rider_icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels Rider. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "a2aa2fb8b735e4552f98a48d28e3ecacdab16fca4d04e551354d8f61c6c3a01c",
+          "bytes": 2868,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/Rider.svg",
+          "fileLabel": "Rider.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels Rider. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "fddc3ec0340ec90bac155330cd5a629c29d709ac34f887f72a56f9adce8d1ccb",
+          "bytes": 7717,
+          "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "riotjs",
@@ -54534,7 +56805,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -54560,10 +56832,40 @@
           "file": "rocky-linux.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rocky-linux.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://rockylinux.org/about",
+          "url": "https://rockylinux.org/about",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://rockylinux.org/about",
+          "pageTitle": "About - Rocky Linux",
+          "file": "https://rockylinux.org/about",
+          "fileLabel": "SVG inline (en-tête)",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rockylinux.org/legal/trademarks",
+          "conditions": "Logo Rocky Linux officiel ; marque de la Rocky Enterprise Software Foundation ; sans modification.",
+          "termsQuote": "Rocky Linux is a trademark of the Rocky Enterprise Software Foundation.",
+          "transformation": "symbol-extraction",
+          "sha256": "9bedeadf27f3efbc398e3d94a8d7a5139657e07e5422822cf591ceca5205ec6a",
+          "bytes": 3322,
+          "notes": "SVG inline officiel de l'en-tête de rockylinux.org extrait sans redessin."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "rollbar",
@@ -55021,7 +57323,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -55041,10 +57345,62 @@
           "file": "rubymine.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rubymine.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/RubyMine_icon.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/RubyMine.svg",
+          "url": "https://www.jetbrains.com/company/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/RubyMine_icon.svg",
+          "fileLabel": "RubyMine_icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels RubyMine. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "c7e121060160b86eb5a353f06d9e111970ae0fd4dd124c9fc59246e9b0b87f35",
+          "bytes": 2479,
+          "notes": "SVG officiel servi par resources.jetbrains.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.jetbrains.com/company/brand/",
+          "pageTitle": "JetBrains Brand Assets",
+          "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/RubyMine.svg",
+          "fileLabel": "RubyMine.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.jetbrains.com/company/brand/",
+          "conditions": "Icône et lockup officiels RubyMine. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+          "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+          "transformation": "none",
+          "sha256": "a2b5dc1ae6933b874614fc28f17607e8048a14d6476673df87b654af52a50bba",
+          "bytes": 8479,
+          "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "rush",
@@ -55311,7 +57667,10 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-wordmark-inverse",
+        "official-wordmark-mono",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -55343,10 +57702,86 @@
           "file": "samsung.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/samsung.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "file": "https://images.samsung.com/is/content/samsung/assets/global/about-us/resource/Samsung_lettermark.zip",
+          "url": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "license": "trademark"
+        },
+        "official-wordmark-mono": {
+          "origin": "official-site",
+          "file": "https://images.samsung.com/is/content/samsung/assets/global/about-us/resource/Samsung_lettermark.zip",
+          "url": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://images.samsung.com/is/content/samsung/assets/global/about-us/resource/Samsung_lettermark.zip",
+          "url": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark-inverse",
+        "official-wordmark-mono",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark-inverse": {
+          "origin": "official-site",
+          "page": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "pageTitle": "Brand Identity | Logo | Samsung US",
+          "file": "https://images.samsung.com/is/content/samsung/assets/global/about-us/resource/Samsung_lettermark.zip",
+          "fileLabel": "White/Samsung_Orig_Wordmark_WHITE_RGB.ai",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "conditions": "Wordmark Samsung officiel du kit lettermark ; Samsung et Samsung Galaxy sont des marques de Samsung Electronics Co., Ltd. ; sans modification.",
+          "termsQuote": "Samsung and Samsung Galaxy are trademarks of Samsung Electronics Co., Ltd.",
+          "transformation": "vector-conversion",
+          "sha256": "54c452d0fd5c92934bdc089e8097bb9e8826775124c93d88dd4be1e921ea6d59",
+          "bytes": 5018,
+          "notes": "AI officiel extrait du ZIP Samsung_lettermark.zip, converti sans perte en SVG avec pdftocairo -svg."
+        },
+        "official-wordmark-mono": {
+          "origin": "official-site",
+          "page": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "pageTitle": "Brand Identity | Logo | Samsung US",
+          "file": "https://images.samsung.com/is/content/samsung/assets/global/about-us/resource/Samsung_lettermark.zip",
+          "fileLabel": "Black/Samsung_Orig_Wordmark_BLACK_RGB.ai",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "conditions": "Wordmark Samsung officiel du kit lettermark ; Samsung et Samsung Galaxy sont des marques de Samsung Electronics Co., Ltd. ; sans modification.",
+          "termsQuote": "Samsung and Samsung Galaxy are trademarks of Samsung Electronics Co., Ltd.",
+          "transformation": "vector-conversion",
+          "sha256": "30a75016681095387f86a3a2ad85e2948c6703321ea4855749c9a7f94b3e51ff",
+          "bytes": 5012,
+          "notes": "AI officiel extrait du ZIP Samsung_lettermark.zip, converti sans perte en SVG avec pdftocairo -svg."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "pageTitle": "Brand Identity | Logo | Samsung US",
+          "file": "https://images.samsung.com/is/content/samsung/assets/global/about-us/resource/Samsung_lettermark.zip",
+          "fileLabel": "Blue/Samsung_Orig_Wordmark_BLUE_RGB.ai",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+          "conditions": "Wordmark Samsung officiel du kit lettermark ; Samsung et Samsung Galaxy sont des marques de Samsung Electronics Co., Ltd. ; sans modification.",
+          "termsQuote": "Samsung and Samsung Galaxy are trademarks of Samsung Electronics Co., Ltd.",
+          "transformation": "vector-conversion",
+          "sha256": "31217e0a8e5a528b5352cbe0649dc3a968d5e2f32acc15f8228db1c955a4e3c4",
+          "bytes": 5035,
+          "notes": "AI officiel extrait du ZIP Samsung_lettermark.zip, converti sans perte en SVG avec pdftocairo -svg."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "sanity",
@@ -59329,7 +61764,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "stenciljs",
@@ -60446,7 +62887,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -60466,10 +62909,62 @@
           "file": "stytch.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/stytch.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/images/3jwyzebk/production/2fafa67b8cd20e55eb91764f3bd14f5fdab529cb-32x32.svg",
+          "url": "https://stytch.com/brand-assets",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/images/3jwyzebk/production/e2684cdf72432e35972b956e3bde56bccab4cd3c-111x48.svg",
+          "url": "https://stytch.com/brand-assets",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://stytch.com/brand-assets",
+          "pageTitle": "Stytch",
+          "file": "https://cdn.sanity.io/images/3jwyzebk/production/2fafa67b8cd20e55eb91764f3bd14f5fdab529cb-32x32.svg",
+          "fileLabel": "32x32.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://stytch.com/brand-assets",
+          "conditions": "Logos Stytch officiels de la page brand assets ; Stytch est une marque de Stytch, Inc. ; sans modification.",
+          "termsQuote": "Stytch is a trademark of Stytch, Inc.",
+          "transformation": "none",
+          "sha256": "3fcfc8ba9c88832f0a444899a99afd4a042ed290f57e547b1d02894178c74b7e",
+          "bytes": 5188,
+          "notes": "Icône Stytch officielle de la page brand assets."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://stytch.com/brand-assets",
+          "pageTitle": "Stytch",
+          "file": "https://cdn.sanity.io/images/3jwyzebk/production/e2684cdf72432e35972b956e3bde56bccab4cd3c-111x48.svg",
+          "fileLabel": "111x48.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://stytch.com/brand-assets",
+          "conditions": "Logos Stytch officiels de la page brand assets ; Stytch est une marque de Stytch, Inc. ; sans modification.",
+          "termsQuote": "Stytch is a trademark of Stytch, Inc.",
+          "transformation": "none",
+          "sha256": "da8faf37285ffdf65dae5ec03e59fcf558c7d37aa9109205d8bc3cf9ac27d244",
+          "bytes": 4557,
+          "notes": "Lockup Stytch officiel de la page brand assets."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "sublimetext",
@@ -60924,7 +63419,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "surge",
@@ -61134,7 +63635,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -61166,10 +63668,41 @@
           "file": "suse.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/suse.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.suse.com/contentassets/0930538af48946f1b5d336ea20d7523d/suse-white-logo-green.svg",
+          "url": "https://www.suse.com/company/about/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.suse.com/company/about/",
+          "pageTitle": "About Us | SUSE",
+          "file": "https://www.suse.com/contentassets/0930538af48946f1b5d336ea20d7523d/suse-white-logo-green.svg",
+          "fileLabel": "suse-white-logo-green.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.suse.com/company/legal/",
+          "conditions": "Logo SUSE officiel ; marque de SUSE LLC ; usage descriptif sans modification.",
+          "termsQuote": "© 2026 SUSE, All Rights Reserved",
+          "transformation": "none",
+          "sha256": "37a7e86c701b664611d36cd0f1712b254f8dc3863f3249b426751220db9b2116",
+          "bytes": 7932,
+          "notes": "Lockup SUSE blanc/vert officiel pour fonds sombres."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "svelte",
@@ -70050,7 +72583,13 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -70076,10 +72615,153 @@
           "file": "workos.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/workos.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://workos.com/brand/workos-logomark-white.svg",
+          "url": "https://workos.com/brand",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://workos.com/brand/workos-logomark-black.svg",
+          "url": "https://workos.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://workos.com/brand/workos-lockup-white.svg",
+          "url": "https://workos.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://workos.com/brand/workos-lockup-black.svg",
+          "url": "https://workos.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://workos.com/brand/workos-vertical-white.svg",
+          "url": "https://workos.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://workos.com/brand/workos-vertical-black.svg",
+          "url": "https://workos.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://workos.com/brand",
+          "pageTitle": "Brand Guidelines — WorkOS",
+          "file": "https://workos.com/brand/workos-logomark-white.svg",
+          "fileLabel": "workos-logomark-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://workos.com/brand",
+          "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+          "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+          "transformation": "none",
+          "sha256": "19bae7daaae81986611ffbb42d8592b0c66d673e91bef80ec0a578c0b54262f0",
+          "bytes": 811,
+          "notes": "Logomark WorkOS blanc officiel."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://workos.com/brand",
+          "pageTitle": "Brand Guidelines — WorkOS",
+          "file": "https://workos.com/brand/workos-logomark-black.svg",
+          "fileLabel": "workos-logomark-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://workos.com/brand",
+          "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+          "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+          "transformation": "none",
+          "sha256": "81c372fad4dc11f5a06a7c35ada2bda550371d7c26068d36ec899d032c801b72",
+          "bytes": 811,
+          "notes": "Logomark WorkOS noir officiel."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://workos.com/brand",
+          "pageTitle": "Brand Guidelines — WorkOS",
+          "file": "https://workos.com/brand/workos-lockup-white.svg",
+          "fileLabel": "workos-lockup-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://workos.com/brand",
+          "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+          "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+          "transformation": "none",
+          "sha256": "2485ac270a819e79907cc9249b3cf7fd4177952d580a0d0a04b5616dc11d554e",
+          "bytes": 3332,
+          "notes": "Lockup horizontal WorkOS blanc officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://workos.com/brand",
+          "pageTitle": "Brand Guidelines — WorkOS",
+          "file": "https://workos.com/brand/workos-lockup-black.svg",
+          "fileLabel": "workos-lockup-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://workos.com/brand",
+          "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+          "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+          "transformation": "none",
+          "sha256": "0c8abeeb33a2af025c13f21ffc5b45da7fbf0c71f6f9ec05430acf3fd06e7a9d",
+          "bytes": 3332,
+          "notes": "Lockup horizontal WorkOS noir officiel."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://workos.com/brand",
+          "pageTitle": "Brand Guidelines — WorkOS",
+          "file": "https://workos.com/brand/workos-vertical-white.svg",
+          "fileLabel": "workos-vertical-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://workos.com/brand",
+          "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+          "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+          "transformation": "none",
+          "sha256": "a142a10f149a9c3225b81db94c539e70af97cc373e7a92acdc94a5ddcf53de54",
+          "bytes": 3440,
+          "notes": "Lockup vertical WorkOS blanc officiel."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://workos.com/brand",
+          "pageTitle": "Brand Guidelines — WorkOS",
+          "file": "https://workos.com/brand/workos-vertical-black.svg",
+          "fileLabel": "workos-vertical-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://workos.com/brand",
+          "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+          "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+          "transformation": "none",
+          "sha256": "d19fabb49d5c43d3e8ab40b7e4332827c0635a28b261c511115a282007d5d4ed",
+          "bytes": 3440,
+          "notes": "Lockup vertical WorkOS noir officiel."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "wpengine",
@@ -71392,7 +74074,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -71412,10 +74095,40 @@
           "file": "zedindustries.svg",
           "url": "https://github.com/zed-industries/zed/blob/ccc939124fa2f366b3029926447fd0a0c46a85c7/assets/icons/logo_96.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/images/zed_logo.svg",
+          "url": "https://github.com/zed-industries/zed/tree/main/assets/images",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/zed-industries/zed/tree/main/assets/images",
+          "pageTitle": "zed-industries/zed — assets/images",
+          "file": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/images/zed_logo.svg",
+          "fileLabel": "zed_logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://zed.dev/brand",
+          "conditions": "Logo Zed publié dans le dépôt officiel zed-industries/zed ; usage selon la page brand, sans modification.",
+          "termsQuote": "Zed and the Zed logo are trademarks of Zed Industries, Inc.",
+          "transformation": "none",
+          "sha256": "c6f6b6b78dbab2d730cb56df7949a9720aa5b80bc2c01cfacdd3674f7f0c4a00",
+          "bytes": 861,
+          "notes": "SVG officiel du dépôt zed-industries/zed, chemin assets/images/zed_logo.svg."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "zen-browser",

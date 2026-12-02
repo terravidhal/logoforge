@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "microsoft-windows",
+  "checked": [
+    {
+      "page": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "date": "2026-12-02",
+      "result": "La page publie des visuels PNG et des PDF de guidelines (Windows_Trademark_Guidelines_2026.pdf) ; aucun SVG unitaire du logo Windows n'est proposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Microsoft publie les règles de marque et des visuels raster/PDF, mais aucun SVG téléchargeable du logo Windows ; rien n'est vectorisé ni recomposé."
+}

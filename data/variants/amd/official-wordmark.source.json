@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "AMD",
+  "origin": "official-site",
+  "page": "https://www.amd.com/en/legal/trademarks.html",
+  "pageTitle": "AMD Trademarks",
+  "file": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+  "fileLabel": "amd-header-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.amd.com/en/legal/trademarks.html",
+  "conditions": "Logo AMD officiel ; AMD, le logo AMD Arrow et leurs combinaisons sont des marques d'Advanced Micro Devices, Inc. ; sans modification.",
+  "termsQuote": "AMD, the AMD Arrow logo, and combinations thereof are trademarks of Advanced Micro Devices, Inc.",
+  "transformation": "none",
+  "sha256": "637d36ef706c905033ec2de7023b78918bfd2c4e740ad108e2c34461fa17b820",
+  "bytes": 924,
+  "notes": "Wordmark AMD officiel de l'en-tête d'amd.com."
+}

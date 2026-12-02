@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Better Auth",
+  "origin": "official-site",
+  "page": "https://www.better-auth.com/",
+  "pageTitle": "Better Auth",
+  "file": "https://www.better-auth.com/",
+  "fileLabel": "SVG inline (en-tête)",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/better-auth/better-auth/blob/main/LICENSE",
+  "conditions": "Logo Better Auth extrait de la page officielle ; le projet est distribué sous licence MIT ; ne pas modifier le tracé.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction.",
+  "transformation": "symbol-extraction",
+  "sha256": "2193d73436ca54b27eb8e02972683ac788003df53202d090012e764ec22ff3c7",
+  "bytes": 3449,
+  "notes": "SVG inline officiel de l'en-tête de better-auth.com extrait sans redessin."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "CLion",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/CLion.svg",
+  "fileLabel": "CLion.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Icône et lockup officiels CLion. Toute utilisation doit renvoyer à jetbrains.com avec l'attribution de marque fournie ; aucune altération hors redimensionnement proportionnel.",
+  "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+  "transformation": "none",
+  "sha256": "f7ecffa6726e9b01994233d444979155f289cebc3b85f3065e7cd8b0dbbd3b18",
+  "bytes": 7350,
+  "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+}

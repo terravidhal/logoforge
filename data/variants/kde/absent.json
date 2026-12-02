@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "kde",
+  "checked": [
+    {
+      "page": "https://kde.org/stuff/clipart/",
+      "date": "2026-12-02",
+      "result": "La page Press Kit liste l'artwork KDE mais ne relie aucun SVG unitaire téléchargeable ; les fichiers proposés sont raster/PDF.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la page clipart officielle KDE ne fournit pas de SVG unitaire du logo KDE."
+}

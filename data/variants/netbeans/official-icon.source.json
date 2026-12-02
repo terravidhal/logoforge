@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Apache NetBeans",
+  "origin": "official-site",
+  "page": "https://netbeans.apache.org/",
+  "pageTitle": "Welcome to Apache NetBeans",
+  "file": "https://netbeans.apache.org/_/images/fav/safari-pinned-tab.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+  "conditions": "Logo Apache NetBeans, marque de The Apache Software Foundation ; usage selon la licence Apache 2.0 et les règles de marque.",
+  "termsQuote": "Licensed under the Apache license, version 2.0 Apache, Apache NetBeans, NetBeans, the Apache feather logo and the Apache NetBeans logo are trademarks of The Apache Software Foundation.",
+  "transformation": "none",
+  "sha256": "a69e0bb432c81c5731552cc2fe051c04181cc9e2a85f77bbe4f1947d12930bd5",
+  "bytes": 959,
+  "notes": "Icône Apache NetBeans servie par netbeans.apache.org."
+}

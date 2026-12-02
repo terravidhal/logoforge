@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Proton VPN",
+  "origin": "official-site",
+  "page": "https://proton.me/media",
+  "pageTitle": "Proton news, press, and media materials | Proton",
+  "file": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=image/upload/v1776940263/static/logos/vpn/vpn-badge.svg",
+  "fileLabel": "vpn-badge.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://proton.me/legal/terms",
+  "conditions": "Icône Proton VPN officielle du kit média Proton ; Proton VPN est une marque de Proton AG ; sans modification.",
+  "termsQuote": "Proton VPN is a trademark of Proton AG.",
+  "transformation": "none",
+  "sha256": "66b1db4df4e00707c7e87df9b56e1ffdf7b376fa1eafae1f3c238ebc31d00994",
+  "bytes": 1275,
+  "notes": "Icône Proton VPN officielle du kit média Proton."
+}

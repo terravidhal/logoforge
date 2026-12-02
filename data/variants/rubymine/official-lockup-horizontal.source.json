@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "RubyMine",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/RubyMine.svg",
+  "fileLabel": "RubyMine.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Icône et lockup officiels RubyMine. Lien vers jetbrains.com et attribution obligatoires ; aucune altération hors redimensionnement proportionnel.",
+  "termsQuote": "Copyright © 2026 JetBrains s.r.o. [JETBRAINS PRODUCT NAME - e.g PyCharm] and the [PyCharm] logo are trademarks of JetBrains s.r.o.",
+  "transformation": "none",
+  "sha256": "a2b5dc1ae6933b874614fc28f17607e8048a14d6476673df87b654af52a50bba",
+  "bytes": 8479,
+  "notes": "Lockup horizontal officiel servi par resources.jetbrains.com."
+}

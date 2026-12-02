@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Fedora",
+  "origin": "official-site",
+  "page": "https://fedoraproject.org/wiki/Logo",
+  "pageTitle": "Logo - Fedora Project Wiki",
+  "file": "https://fedoraproject.org/assets/images/logos/fedora-logo-white-official.svg",
+  "fileLabel": "fedora-logo-white-official.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://fedoraproject.org/wiki/Legal:Trademark_guidelines",
+  "conditions": "Le logo Fedora est une marque déposée de Red Hat ; son usage est restreint par les trademark guidelines.",
+  "termsQuote": "The Fedora logo is a registered trademark used worldwide by Red Hat, Inc.",
+  "transformation": "none",
+  "sha256": "74a9b5204495a4adbfe39d1a2be06dd32200f4af55a394a6c0c136de0480f15f",
+  "bytes": 11430,
+  "notes": "Icône Fedora blanche pour fonds sombres."
+}

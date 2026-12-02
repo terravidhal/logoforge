@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "App Store",
+  "origin": "official-site",
+  "page": "https://developer.apple.com/app-store/marketing/guidelines/",
+  "pageTitle": "Marketing Resources and Identity Guidelines - App Store",
+  "file": "https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg",
+  "fileLabel": "download-on-the-app-store.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developer.apple.com/app-store/marketing/guidelines/",
+  "conditions": "Badge App Store officiel fourni par Apple ; Apple, le logo Apple et App Store sont des marques d'Apple Inc. ; respecter les guidelines marketing.",
+  "termsQuote": "Apple, the Apple logo, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.",
+  "transformation": "none",
+  "sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f",
+  "bytes": 10804,
+  "notes": "Badge App Store officiel fourni par Apple ; aucun logo « App Store » isolé n'est publié en SVG."
+}

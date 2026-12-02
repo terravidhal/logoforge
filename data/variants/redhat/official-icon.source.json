@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Red Hat",
+  "origin": "official-site",
+  "page": "https://www.redhat.com/en/about/brand/standards/logo",
+  "pageTitle": "Red Hat logo standards",
+  "file": "https://www.redhat.com/rhdc/managed-files/Image-BrandStandards-RedHatLogo-LogoVariationsClearSpace-Hat-RH-ryawilli.svg",
+  "fileLabel": "Hat variation",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.redhat.com/en/about/brand/standards/logo",
+  "conditions": "Logos Red Hat officiels ; respecter les brand standards, ne pas modifier le tracé ni les couleurs.",
+  "termsQuote": "Aside from the Red Hat logo, our trademarks include the Red Hat wordmark and the names of certain products, services, and technologies.",
+  "transformation": "none",
+  "sha256": "1e419bb7ec87361449cf156681ab8380993e8a492f6ff4b7f78d85408ab3d8d0",
+  "bytes": 22103,
+  "notes": "Marque du chapeau Red Hat issue des variations officielles du logo."
+}

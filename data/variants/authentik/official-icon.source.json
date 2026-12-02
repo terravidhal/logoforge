@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "authentik",
+  "origin": "official-site",
+  "page": "https://goauthentik.io/",
+  "pageTitle": "Welcome | authentik",
+  "file": "https://goauthentik.io/img/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://goauthentik.io/legal/",
+  "conditions": "Icône et lockup authentik officiels ; authentik est une marque d'Authentik Security, Inc. ; sans modification.",
+  "termsQuote": "authentik is a trademark of Authentik Security, Inc.",
+  "transformation": "none",
+  "sha256": "3332dc8584a2cf40769a954c1d9b2c31a5fcbdaced6aa8850139c862fbc44c6d",
+  "bytes": 1054,
+  "notes": "Icône authentik officielle."
+}

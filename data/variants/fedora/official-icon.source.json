@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Fedora",
+  "origin": "official-site",
+  "page": "https://fedoraproject.org/wiki/Logo",
+  "pageTitle": "Logo - Fedora Project Wiki",
+  "file": "https://fedoraproject.org/assets/images/logos/fedora-logo-official.svg",
+  "fileLabel": "fedora-logo-official.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://fedoraproject.org/wiki/Legal:Trademark_guidelines",
+  "conditions": "Le logo Fedora est une marque déposée de Red Hat ; son usage est restreint par les trademark guidelines.",
+  "termsQuote": "The Fedora logo is a registered trademark used worldwide by Red Hat, Inc.",
+  "transformation": "none",
+  "sha256": "2cc05e3061011bf5b7d3b52e4918b9795babdfab3de91e06d1be5d24abfb19ae",
+  "bytes": 11427,
+  "notes": "Icône Fedora officielle servie par fedoraproject.org."
+}

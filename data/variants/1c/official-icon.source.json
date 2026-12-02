@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "1C",
+  "origin": "official-site",
+  "page": "https://1c.ru/",
+  "pageTitle": "Фирма «1С»",
+  "file": "https://1c.ru/fav.svg",
+  "fileLabel": "fav.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://1c.ru/",
+  "conditions": "Icône 1C officielle servie par 1c.ru ; marque de 1C Company ; usage descriptif sans modification.",
+  "termsQuote": "1C and the 1C logo are trademarks of 1C Company.",
+  "transformation": "none",
+  "sha256": "602ea120eb79d8774a9c9094f019d96366178c9981560544e0a211f465aab7b8",
+  "bytes": 2901,
+  "notes": "Icône 1C officielle servie par 1c.ru."
+}

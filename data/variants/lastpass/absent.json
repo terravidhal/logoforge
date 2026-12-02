@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "lastpass",
+  "checked": [
+    {
+      "page": "https://www.lastpass.com/",
+      "date": "2026-12-02",
+      "result": "Le logo d'en-tête est servi en bitmap ; les rares SVG inline sont des icônes d'interface.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.lastpass.com/company/press-kit",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucun kit de presse accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG unitaire du logo LastPass n'est publié sur le site ou son press kit."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Stytch",
+  "origin": "official-site",
+  "page": "https://stytch.com/brand-assets",
+  "pageTitle": "Stytch",
+  "file": "https://cdn.sanity.io/images/3jwyzebk/production/e2684cdf72432e35972b956e3bde56bccab4cd3c-111x48.svg",
+  "fileLabel": "111x48.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://stytch.com/brand-assets",
+  "conditions": "Logos Stytch officiels de la page brand assets ; Stytch est une marque de Stytch, Inc. ; sans modification.",
+  "termsQuote": "Stytch is a trademark of Stytch, Inc.",
+  "transformation": "none",
+  "sha256": "da8faf37285ffdf65dae5ec03e59fcf558c7d37aa9109205d8bc3cf9ac27d244",
+  "bytes": 4557,
+  "notes": "Lockup Stytch officiel de la page brand assets."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "CentOS",
+  "origin": "official-site",
+  "page": "https://www.centos.org/",
+  "pageTitle": "The CentOS Project",
+  "file": "https://www.centos.org/assets/img/centos-symbol.svg",
+  "fileLabel": "centos-symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.centos.org/legal/",
+  "conditions": "Logo CentOS officiel ; marque du projet CentOS/Red Hat ; usage descriptif sans modification.",
+  "termsQuote": "Copyright © 2026 The CentOS Project",
+  "transformation": "none",
+  "sha256": "56c9de98c7b78263bf0fc39198a80799574e7bc0e2d95b30bf0f778d14dd7189",
+  "bytes": 1706,
+  "notes": "Symbole CentOS officiel."
+}

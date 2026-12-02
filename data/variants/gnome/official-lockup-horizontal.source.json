@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "GNOME",
+  "origin": "official-site",
+  "page": "https://brand.gnome.org/",
+  "pageTitle": "GNOME Brand",
+  "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+  "fileLabel": "gnome_horizontal_lockup.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+  "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+  "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+  "transformation": "none",
+  "sha256": "dce688f0bb2ef5c781b33a1a24f5e6e67f90bdf58d98d949789f9d10a6ba4fc9",
+  "bytes": 8612,
+  "notes": "Lockup horizontal extrait du ZIP officiel GNOME."
+}

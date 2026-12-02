@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Ory",
+  "origin": "official-site",
+  "page": "https://www.ory.com/brand",
+  "pageTitle": "Brand Guidelines | Ory",
+  "file": "https://cdn.sanity.io/images/33xluxe1/production/4a74c3284448077b67e1b52b47b92b67217781cb-44x16.svg",
+  "fileLabel": "44x16.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.ory.com/brand",
+  "conditions": "Icône et wordmark Ory officiels ; Ory et ses marques doivent être utilisés selon les brand guidelines, sans modification.",
+  "termsQuote": "These guidelines are here to help customers, partners, resellers, developers, and other third parties understand how to properly use and display Ory and its trademarks.",
+  "transformation": "none",
+  "sha256": "b3d44c71ba73d7e80130e436bd4dcd3e56922600ca8773110483f1f57f1fd897",
+  "bytes": 1019,
+  "notes": "Wordmark Ory officiel de la page Brand Guidelines."
+}

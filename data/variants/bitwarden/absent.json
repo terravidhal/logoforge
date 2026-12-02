@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "bitwarden",
+  "checked": [
+    {
+      "page": "https://github.com/bitwarden/brand",
+      "date": "2026-12-02",
+      "result": "La page officielle publie les versions listées sur cette fiche (official-icon, official-icon-inverse, official-icon-square, official-lockup-horizontal, official-lockup-horizontal-dark, official-lockup-vertical, official-lockup-vertical-dark) ; les variantes canoniques absentes ne sont pas proposées en SVG téléchargeable.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-wordmark absent(s) des fichiers officiels de la marque ; rien n'est recomposé."
+}

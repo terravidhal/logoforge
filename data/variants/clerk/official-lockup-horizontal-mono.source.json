@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Clerk",
+  "origin": "official-site",
+  "page": "https://clerk.com/brand-assets",
+  "pageTitle": "Brand Assets",
+  "file": "https://clerk.com/v2/downloads/logotype-full-primary-light.svg",
+  "fileLabel": "logotype-full-primary-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://clerk.com/brand-assets",
+  "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+  "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+  "transformation": "none",
+  "sha256": "aec84de4d8a81e61cc3da26980871ca7927b9cbb4e56ebff1941b8251f9c20a9",
+  "bytes": 4815,
+  "notes": "Logotype complet Clerk monochrome officiel."
+}

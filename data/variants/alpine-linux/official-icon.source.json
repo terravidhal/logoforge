@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Alpine Linux",
+  "origin": "official-site",
+  "page": "https://alpinelinux.org/",
+  "pageTitle": "Alpine Linux",
+  "file": "https://alpinelinux.org/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://alpinelinux.org/",
+  "conditions": "Logo Alpine Linux officiel ; marque de l'Alpine Linux Development Team ; usage descriptif sans modification.",
+  "termsQuote": "Alpine Linux is a trademark of the Alpine Linux Development Team.",
+  "transformation": "none",
+  "sha256": "68a34ebbf6757fa24e59da4ca29a598f02e0834d72e3642383110a83430c18d4",
+  "bytes": 630,
+  "notes": "Icône Alpine Linux officielle du site."
+}

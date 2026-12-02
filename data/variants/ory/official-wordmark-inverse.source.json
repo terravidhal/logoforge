@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-inverse",
+  "brand": "Ory",
+  "origin": "official-site",
+  "page": "https://www.ory.com/brand",
+  "pageTitle": "Brand Guidelines | Ory",
+  "file": "https://cdn.sanity.io/images/33xluxe1/production/dbf343d447935b5c762c01cf68a844abbb701117-44x17.svg",
+  "fileLabel": "44x17.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.ory.com/brand",
+  "conditions": "Icône et wordmark Ory officiels ; Ory et ses marques doivent être utilisés selon les brand guidelines, sans modification.",
+  "termsQuote": "These guidelines are here to help customers, partners, resellers, developers, and other third parties understand how to properly use and display Ory and its trademarks.",
+  "transformation": "none",
+  "sha256": "964b6ff93ee9b5418471036a87b4f20b791dc9f173aa2668f4e80d0713ae31ba",
+  "bytes": 1180,
+  "notes": "Wordmark Ory blanc officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "WorkOS",
+  "origin": "official-site",
+  "page": "https://workos.com/brand",
+  "pageTitle": "Brand Guidelines — WorkOS",
+  "file": "https://workos.com/brand/workos-logomark-black.svg",
+  "fileLabel": "workos-logomark-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://workos.com/brand",
+  "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+  "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+  "transformation": "none",
+  "sha256": "81c372fad4dc11f5a06a7c35ada2bda550371d7c26068d36ec899d032c801b72",
+  "bytes": 811,
+  "notes": "Logomark WorkOS noir officiel."
+}

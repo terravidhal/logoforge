@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Home Assistant",
+  "origin": "official-site",
+  "page": "https://www.home-assistant.io/",
+  "pageTitle": "Home Assistant",
+  "file": "https://www.home-assistant.io/images/home-assistant-logo.svg",
+  "fileLabel": "home-assistant-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.home-assistant.io/trademark/",
+  "conditions": "Logos Home Assistant officiels ; Home Assistant est une marque de Nabu Casa, Inc. ; usage descriptif sans modification.",
+  "termsQuote": "Home Assistant is a trademark of Nabu Casa, Inc.",
+  "transformation": "none",
+  "sha256": "543bdc6530ddd24a89bdc5e27c050117399f65a96466e7bcffa105ad24ef1b2f",
+  "bytes": 11793,
+  "notes": "Lockup horizontal officiel."
+}

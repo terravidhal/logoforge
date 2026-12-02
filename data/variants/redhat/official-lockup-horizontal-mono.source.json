@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Red Hat",
+  "origin": "official-site",
+  "page": "https://www.redhat.com/en/about/brand/standards/logo",
+  "pageTitle": "Red Hat logo standards",
+  "file": "https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_one-color_on-white.svg",
+  "fileLabel": "Brand_Standars-Red_Hat-_one-color_on-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.redhat.com/en/about/brand/standards/logo",
+  "conditions": "Logos Red Hat officiels ; respecter les brand standards, ne pas modifier le tracé ni les couleurs.",
+  "termsQuote": "Aside from the Red Hat logo, our trademarks include the Red Hat wordmark and the names of certain products, services, and technologies.",
+  "transformation": "none",
+  "sha256": "7f6f571672ce04ffe818eddc3fb6ab109baf7f5febfd62cde500ccde9099ba7b",
+  "bytes": 7191,
+  "notes": "Lockup une couleur officiel."
+}

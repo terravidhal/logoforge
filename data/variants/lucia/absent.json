@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "lucia",
+  "checked": [
+    {
+      "page": "https://lucia-auth.com/",
+      "date": "2026-12-02",
+      "result": "La page ne publie aucun asset de logo ; aucun SVG ni PNG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : lucia-auth.com ne publie aucun asset de logo."
+}

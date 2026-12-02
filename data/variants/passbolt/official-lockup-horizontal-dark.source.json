@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Passbolt",
+  "origin": "official-site",
+  "page": "https://www.passbolt.com/",
+  "pageTitle": "Passbolt",
+  "file": "https://www.passbolt.com/images/logo/logo_white.svg",
+  "fileLabel": "logo_white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.passbolt.com/legal/terms",
+  "conditions": "Logos Passbolt officiels ; Passbolt est une marque déposée de Passbolt SA ; sans modification.",
+  "termsQuote": "Passbolt is a registered trademark of Passbolt SA.",
+  "transformation": "none",
+  "sha256": "3e0332f6d51fec87d83dbf708938647825f4c6b2494feea472215c2f6472a59b",
+  "bytes": 4133,
+  "notes": "Lockup Passbolt blanc officiel."
+}

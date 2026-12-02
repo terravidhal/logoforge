@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Play",
+  "origin": "official-site",
+  "page": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+  "pageTitle": "Brand guidelines | Android Developers",
+  "file": "https://developer.android.com/static/images/logos/google-play.svg",
+  "fileLabel": "google-play.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+  "conditions": "Logo Google Play officiel ; Google Play et le logo Google Play sont des marques de Google LLC ; sans modification.",
+  "termsQuote": "Google Play and the Google Play logo are trademarks of Google LLC.",
+  "transformation": "none",
+  "sha256": "cfa4545a1d6eb5440c6dc3eb9daaae6dea88acf75261f0e5ecc4846d0de0cfd3",
+  "bytes": 761,
+  "notes": "Icône Google Play couleur officielle."
+}

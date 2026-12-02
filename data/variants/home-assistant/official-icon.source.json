@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Home Assistant",
+  "origin": "official-site",
+  "page": "https://www.home-assistant.io/",
+  "pageTitle": "Home Assistant",
+  "file": "https://www.home-assistant.io/images/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.home-assistant.io/trademark/",
+  "conditions": "Logos Home Assistant officiels ; Home Assistant est une marque de Nabu Casa, Inc. ; usage descriptif sans modification.",
+  "termsQuote": "Home Assistant is a trademark of Nabu Casa, Inc.",
+  "transformation": "none",
+  "sha256": "47fe7a74b836716b8a577543d29efadf227a2a0c9bb02075b5881d151b950811",
+  "bytes": 1321,
+  "notes": "Icône Home Assistant officielle."
+}

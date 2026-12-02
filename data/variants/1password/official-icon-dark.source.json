@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "1Password",
+  "origin": "official-site",
+  "page": "https://1password.com/press/",
+  "pageTitle": "Press Kit and Media Assets | 1Password",
+  "file": "https://1password.com/favicon/icon-v2-light.svg",
+  "fileLabel": "icon-v2-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://1password.com/legal/terms-of-service/",
+  "conditions": "Icône et logo 1Password officiels du press kit ; 1Password et le logo 1Password sont des marques d'AgileBits Inc. ; sans modification.",
+  "termsQuote": "1Password and the 1Password logo are trademarks of AgileBits Inc.",
+  "transformation": "none",
+  "sha256": "dd97abf77e860980e50e3e4c899cc29cbc3a0146630b81b1342e3be78b5c7696",
+  "bytes": 1103,
+  "notes": "Icône 1Password claire officielle pour fonds sombres."
+}

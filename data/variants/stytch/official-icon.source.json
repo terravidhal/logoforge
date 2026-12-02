@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Stytch",
+  "origin": "official-site",
+  "page": "https://stytch.com/brand-assets",
+  "pageTitle": "Stytch",
+  "file": "https://cdn.sanity.io/images/3jwyzebk/production/2fafa67b8cd20e55eb91764f3bd14f5fdab529cb-32x32.svg",
+  "fileLabel": "32x32.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://stytch.com/brand-assets",
+  "conditions": "Logos Stytch officiels de la page brand assets ; Stytch est une marque de Stytch, Inc. ; sans modification.",
+  "termsQuote": "Stytch is a trademark of Stytch, Inc.",
+  "transformation": "none",
+  "sha256": "3fcfc8ba9c88832f0a444899a99afd4a042ed290f57e547b1d02894178c74b7e",
+  "bytes": 5188,
+  "notes": "Icône Stytch officielle de la page brand assets."
+}

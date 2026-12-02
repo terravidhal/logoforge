@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Clerk",
+  "origin": "official-site",
+  "page": "https://clerk.com/brand-assets",
+  "pageTitle": "Brand Assets",
+  "file": "https://clerk.com/v2/downloads/logotype-full-primary.svg",
+  "fileLabel": "logotype-full-primary.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://clerk.com/brand-assets",
+  "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+  "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+  "transformation": "none",
+  "sha256": "6f37c6c95c729d90f5e5ae3648fb5f05a42a1626839b17dbae7af10bcd946aef",
+  "bytes": 4812,
+  "notes": "Logotype complet Clerk officiel."
+}

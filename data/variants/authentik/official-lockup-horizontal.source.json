@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "authentik",
+  "origin": "official-site",
+  "page": "https://goauthentik.io/",
+  "pageTitle": "Welcome | authentik",
+  "file": "https://goauthentik.io/img/icon_left_brand.svg",
+  "fileLabel": "icon_left_brand.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://goauthentik.io/legal/",
+  "conditions": "Icône et lockup authentik officiels ; authentik est une marque d'Authentik Security, Inc. ; sans modification.",
+  "termsQuote": "authentik is a trademark of Authentik Security, Inc.",
+  "transformation": "none",
+  "sha256": "9f5a5715e38507d9dbe533818ab85d229df956750b4187c6d1ff660fe714ec9a",
+  "bytes": 8325,
+  "notes": "Lockup horizontal authentik officiel."
+}

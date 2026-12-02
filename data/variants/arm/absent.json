@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "arm",
+  "checked": [
+    {
+      "page": "https://www.arm.com/company/policies/trademarks",
+      "date": "2026-12-02",
+      "result": "La page officielle publie les versions listées sur cette fiche (official-wordmark, official-wordmark-dark) ; les variantes canoniques absentes ne sont pas proposées en SVG téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-lockup-horizontal, official-lockup-vertical absent(s) des fichiers officiels de la marque ; rien n'est recomposé."
+}

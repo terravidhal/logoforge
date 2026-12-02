@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "supertokens",
+  "checked": [
+    {
+      "page": "https://supertokens.com/",
+      "date": "2026-12-02",
+      "result": "Le logo d'en-tête est un PNG ; les SVG inline de la page sont des logos de clients (trusted companies).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : SuperTokens ne publie pas de SVG de marque ; seul un PNG d'en-tête est disponible."
+}

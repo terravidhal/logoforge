@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Arm",
+  "origin": "official-site",
+  "page": "https://www.arm.com/company/policies/trademarks",
+  "pageTitle": "Trademarks – Arm",
+  "file": "https://www.arm.com/-/media/global/logos/arm-logo/corporate%20logo%20guidelines-2025/arm-logos-2025.zip",
+  "fileLabel": "RGB/SVG/ARM LOGO - 2025 SILICON WHITE.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.arm.com/company/policies/trademarks",
+  "conditions": "Logos Arm officiels du kit 2025 ; Arm et le logo Arm sont des marques déposées d'Arm Limited ; usage selon les trademark guidelines.",
+  "termsQuote": "Arm's trademarks are among the company's most valuable intellectual property assets.",
+  "transformation": "none",
+  "sha256": "cbd1a54e9c8606e49d0149747b6ac4464be8f28251fb174b588b2c82c21c3e85",
+  "bytes": 1560,
+  "notes": "Wordmark Arm blanc extrait du ZIP officiel."
+}

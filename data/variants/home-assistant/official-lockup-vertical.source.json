@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Home Assistant",
+  "origin": "official-site",
+  "page": "https://www.home-assistant.io/",
+  "pageTitle": "Home Assistant",
+  "file": "https://raw.githubusercontent.com/home-assistant/home-assistant.io/current/source/images/home-assistant-logo-vertical.svg",
+  "fileLabel": "source/images/home-assistant-logo-vertical.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.home-assistant.io/trademark/",
+  "conditions": "Logos Home Assistant officiels ; Home Assistant est une marque de Nabu Casa, Inc. ; usage descriptif sans modification.",
+  "termsQuote": "Home Assistant is a trademark of Nabu Casa, Inc.",
+  "transformation": "none",
+  "sha256": "3df1d0f2b4d4b3b95657b763067934627e61a659b6ecf0c5f1d31fd1e7297f0f",
+  "bytes": 5870,
+  "notes": "Lockup vertical du dépôt officiel home-assistant/home-assistant.io."
+}

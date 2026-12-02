@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "FreeBSD",
+  "origin": "official-site",
+  "page": "https://www.freebsd.org/",
+  "pageTitle": "The FreeBSD Project",
+  "file": "https://www.freebsd.org/images/beastie-right.svg",
+  "fileLabel": "beastie-right.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.freebsd.org/copyright/",
+  "conditions": "Logo et mascotte FreeBSD officiels ; FreeBSD est une marque de The FreeBSD Foundation ; usage descriptif.",
+  "termsQuote": "FreeBSD is a registered trademark of The FreeBSD Foundation.",
+  "transformation": "none",
+  "sha256": "aa8f3f3c986a2e992f926ff9aeda540d758ebd5d3671caca9913325d210c8087",
+  "bytes": 71676,
+  "notes": "Mascotte Beastie officielle de freebsd.org."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "CentOS",
+  "origin": "official-site",
+  "page": "https://www.centos.org/",
+  "pageTitle": "The CentOS Project",
+  "file": "https://www.centos.org/assets/img/centos-whitelogo.svg",
+  "fileLabel": "centos-whitelogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.centos.org/legal/",
+  "conditions": "Logo CentOS officiel ; marque du projet CentOS/Red Hat ; usage descriptif sans modification.",
+  "termsQuote": "Copyright © 2026 The CentOS Project",
+  "transformation": "none",
+  "sha256": "edbaec7c8edbe3ad091af8d1252a6c2a7010cd0851d1e873811b0fbc69be339d",
+  "bytes": 3659,
+  "notes": "Lockup CentOS blanc officiel pour fonds sombres."
+}

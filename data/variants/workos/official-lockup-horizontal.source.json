@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "WorkOS",
+  "origin": "official-site",
+  "page": "https://workos.com/brand",
+  "pageTitle": "Brand Guidelines — WorkOS",
+  "file": "https://workos.com/brand/workos-lockup-black.svg",
+  "fileLabel": "workos-lockup-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://workos.com/brand",
+  "conditions": "Logos WorkOS officiels de la page brand ; WorkOS est une marque déposée de WorkOS, Inc. ; sans modification.",
+  "termsQuote": "WorkOS is a registered trademark of WorkOS, Inc.",
+  "transformation": "none",
+  "sha256": "0c8abeeb33a2af025c13f21ffc5b45da7fbf0c71f6f9ec05430acf3fd06e7a9d",
+  "bytes": 3332,
+  "notes": "Lockup horizontal WorkOS noir officiel."
+}

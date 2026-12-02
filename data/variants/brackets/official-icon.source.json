@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Brackets",
+  "origin": "official-site",
+  "page": "https://brackets.io/",
+  "pageTitle": "Brackets — Now Phoenix Code",
+  "file": "https://brackets.io/img/brackets.svg",
+  "fileLabel": "brackets.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://brackets.io/",
+  "conditions": "Logo Brackets officiel ; marque d'Adobe ; usage descriptif sans modification.",
+  "termsQuote": "Brackets is a trademark of Adobe Systems Incorporated.",
+  "transformation": "none",
+  "sha256": "085f2fa77df099f667538170f63fdf04b3ed119a6eba2be061a749a2eb13ef0f",
+  "bytes": 1507,
+  "notes": "Icône Brackets officielle servie par brackets.io."
+}

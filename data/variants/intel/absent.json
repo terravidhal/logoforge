@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "intel",
+  "checked": [
+    {
+      "page": "https://www.intel.com/content/www/us/en/legal/trademarks.html",
+      "date": "2026-12-02",
+      "result": "HTTP 403 Access Denied ; aucun SVG accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la page trademark Intel renvoie 403 ; aucun SVG public vérifié."
+}

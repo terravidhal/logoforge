@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Dashlane",
+  "origin": "official-site",
+  "page": "https://www.dashlane.com/",
+  "pageTitle": "Dashlane",
+  "file": "https://www.dashlane.com/",
+  "fileLabel": "SVG inline (en-tête)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.dashlane.com/legal",
+  "conditions": "Logo Dashlane officiel de l'en-tête ; Dashlane et le logo Dashlane sont des marques de Dashlane SAS ; sans modification.",
+  "termsQuote": "Dashlane and the Dashlane logo are trademarks of Dashlane SAS, registered in the U.S.",
+  "transformation": "symbol-extraction",
+  "sha256": "d43edf6c322854b7f97c295b69e41d954da371783a4586bcce792372b01bda2a",
+  "bytes": 4946,
+  "notes": "SVG inline officiel de l'en-tête de dashlane.com extrait sans redessin."
+}

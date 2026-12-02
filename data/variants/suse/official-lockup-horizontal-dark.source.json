@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "SUSE",
+  "origin": "official-site",
+  "page": "https://www.suse.com/company/about/",
+  "pageTitle": "About Us | SUSE",
+  "file": "https://www.suse.com/contentassets/0930538af48946f1b5d336ea20d7523d/suse-white-logo-green.svg",
+  "fileLabel": "suse-white-logo-green.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.suse.com/company/legal/",
+  "conditions": "Logo SUSE officiel ; marque de SUSE LLC ; usage descriptif sans modification.",
+  "termsQuote": "© 2026 SUSE, All Rights Reserved",
+  "transformation": "none",
+  "sha256": "37a7e86c701b664611d36cd0f1712b254f8dc3863f3249b426751220db9b2116",
+  "bytes": 7932,
+  "notes": "Lockup SUSE blanc/vert officiel pour fonds sombres."
+}

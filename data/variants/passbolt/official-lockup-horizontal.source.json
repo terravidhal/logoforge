@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Passbolt",
+  "origin": "official-site",
+  "page": "https://www.passbolt.com/",
+  "pageTitle": "Passbolt",
+  "file": "https://www.passbolt.com/images/logo/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.passbolt.com/legal/terms",
+  "conditions": "Logos Passbolt officiels ; Passbolt est une marque déposée de Passbolt SA ; sans modification.",
+  "termsQuote": "Passbolt is a registered trademark of Passbolt SA.",
+  "transformation": "none",
+  "sha256": "adae6327475b45a97eaa9af37ea359e435d3c48d95144363de01790d089bd79c",
+  "bytes": 9419,
+  "notes": "Lockup Passbolt officiel."
+}

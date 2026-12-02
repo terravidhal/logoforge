@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "GNOME",
+  "origin": "official-site",
+  "page": "https://brand.gnome.org/",
+  "pageTitle": "GNOME Brand",
+  "file": "https://brand.gnome.org/logos/gnome-logos.zip",
+  "fileLabel": "gnome_brandmark_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://foundation.gnome.org/trademark-and-logo",
+  "conditions": "Logos GNOME officiels du brand kit ; GNOME est une marque de la GNOME Foundation ; suivre le document Logo & Trademarks.",
+  "termsQuote": "Refer to Logo & Trademarks document regarding the use of the Logo.",
+  "transformation": "none",
+  "sha256": "ff92c10bb5d87e4153c7669d644cf341fb545cf2de1b225073898b7c6ffeb67d",
+  "bytes": 5227,
+  "notes": "SVG clair extrait du ZIP officiel gnome-logos.zip."
+}

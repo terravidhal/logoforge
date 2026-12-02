@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "qualcomm",
+  "checked": [
+    {
+      "page": "https://www.qualcomm.com/company/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucun kit de marque public accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.qualcomm.com/company/brand-assets",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucun asset de marque public.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Qualcomm ne publie pas de page brand accessible ni de SVG public."
+}

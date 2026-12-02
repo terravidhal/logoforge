@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Linux Mint",
+  "origin": "official-site",
+  "page": "https://linuxmint.com/",
+  "pageTitle": "Linux Mint",
+  "file": "https://linuxmint.com/web/img/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://linuxmint.com/",
+  "conditions": "Logo Linux Mint officiel ; marque déposée via le Linux Mark Institute ; sans modification.",
+  "termsQuote": "Linux Mint is copyrighted since 2006 and trademarked through the Linux Mark Institute.",
+  "transformation": "none",
+  "sha256": "7131869c7f9a19a0d0059f64e3a9094f256b96a494264d6290b211f7bfda6841",
+  "bytes": 8471,
+  "notes": "Lockup horizontal officiel de linuxmint.com."
+}

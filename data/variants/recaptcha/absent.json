@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "recaptcha",
+  "checked": [
+    {
+      "page": "https://www.google.com/recaptcha/about/",
+      "date": "2026-12-02",
+      "result": "La page ne propose aucun SVG du logo reCAPTCHA ; seuls des visuels et icônes d'interface sont présents.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel du logo reCAPTCHA sur la page produit Google."
+}

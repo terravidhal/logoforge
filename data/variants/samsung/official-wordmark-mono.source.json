@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-mono",
+  "brand": "Samsung",
+  "origin": "official-site",
+  "page": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+  "pageTitle": "Brand Identity | Logo | Samsung US",
+  "file": "https://images.samsung.com/is/content/samsung/assets/global/about-us/resource/Samsung_lettermark.zip",
+  "fileLabel": "Black/Samsung_Orig_Wordmark_BLACK_RGB.ai",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+  "conditions": "Wordmark Samsung officiel du kit lettermark ; Samsung et Samsung Galaxy sont des marques de Samsung Electronics Co., Ltd. ; sans modification.",
+  "termsQuote": "Samsung and Samsung Galaxy are trademarks of Samsung Electronics Co., Ltd.",
+  "transformation": "vector-conversion",
+  "sha256": "30a75016681095387f86a3a2ad85e2948c6703321ea4855749c9a7f94b3e51ff",
+  "bytes": 5012,
+  "notes": "AI officiel extrait du ZIP Samsung_lettermark.zip, converti sans perte en SVG avec pdftocairo -svg."
+}

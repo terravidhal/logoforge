@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bitwarden",
+  "origin": "official-github",
+  "page": "https://github.com/bitwarden/brand",
+  "pageTitle": "bitwarden/brand",
+  "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/icon.svg",
+  "fileLabel": "logos/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bitwarden.com/brand/",
+  "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+  "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+  "transformation": "none",
+  "sha256": "cc62b8c5575a65aec323d11004ffa3792606f5aa89a377894cfa02afa2aaa3a9",
+  "bytes": 1570,
+  "notes": "Icône Bitwarden du dépôt officiel bitwarden/brand."
+}

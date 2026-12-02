@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Auth0",
+  "origin": "official-site",
+  "page": "https://auth0.com/",
+  "pageTitle": "Auth0",
+  "file": "https://cdn.auth0.com/website/website/favicons/auth0-favicon.svg",
+  "fileLabel": "auth0-favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://auth0.com/terms",
+  "conditions": "Logo et icône Auth0 officiels ; Auth0 est une marque d'Okta, Inc. ; usage descriptif sans modification.",
+  "termsQuote": "Auth0 is a trademark of Okta, Inc.",
+  "transformation": "none",
+  "sha256": "79a15cffa5267cf7acf8d036e7f406a8225fa84e19d4c68dbbcf90e697a1eed1",
+  "bytes": 1288,
+  "notes": "Icône Auth0 officielle."
+}

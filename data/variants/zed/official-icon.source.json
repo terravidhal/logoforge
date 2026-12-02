@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Zed",
+  "origin": "official-github",
+  "page": "https://github.com/zed-industries/zed/tree/main/assets/images",
+  "pageTitle": "zed-industries/zed — assets/images",
+  "file": "https://raw.githubusercontent.com/zed-industries/zed/main/assets/images/zed_logo.svg",
+  "fileLabel": "zed_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://zed.dev/brand",
+  "conditions": "Logo Zed publié dans le dépôt officiel zed-industries/zed ; usage selon la page brand, sans modification.",
+  "termsQuote": "Zed and the Zed logo are trademarks of Zed Industries, Inc.",
+  "transformation": "none",
+  "sha256": "c6f6b6b78dbab2d730cb56df7949a9720aa5b80bc2c01cfacdd3674f7f0c4a00",
+  "bytes": 861,
+  "notes": "SVG officiel du dépôt zed-industries/zed, chemin assets/images/zed_logo.svg."
+}

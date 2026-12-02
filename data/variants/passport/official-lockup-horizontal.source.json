@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Passport",
+  "origin": "official-site",
+  "page": "https://www.passportjs.org/",
+  "pageTitle": "Passport.js",
+  "file": "https://www.passportjs.org/images/PassportJS.svg",
+  "fileLabel": "PassportJS.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/jaredhanson/passport/blob/master/LICENSE",
+  "conditions": "Logo Passport officiel du site du projet ; projet distribué sous licence MIT ; ne pas modifier le tracé.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction.",
+  "transformation": "none",
+  "sha256": "2d1fd0b19d06b3a90b449e447bd05847218598e3002ed603a9ba881a67a38307",
+  "bytes": 4380,
+  "notes": "Lockup Passport officiel du site du projet."
+}

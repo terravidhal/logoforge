@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Bitwarden",
+  "origin": "official-github",
+  "page": "https://github.com/bitwarden/brand",
+  "pageTitle": "bitwarden/brand",
+  "file": "https://raw.githubusercontent.com/bitwarden/brand/main/logos/logo-horizontal-white.svg",
+  "fileLabel": "logos/logo-horizontal-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bitwarden.com/brand/",
+  "conditions": "Logos Bitwarden publiés dans le dépôt officiel bitwarden/brand ; Bitwarden est une marque déposée de Bitwarden Inc. ; sans modification.",
+  "termsQuote": "Trademark Notice \"Bitwarden\" is a registered trademark of Bitwarden Inc.",
+  "transformation": "none",
+  "sha256": "49b8eebc07df3138e35b40062f67e29deb5557d41d2bc88833834d315bbb8d09",
+  "bytes": 8771,
+  "notes": "Lockup horizontal blanc Bitwarden."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Helix",
+  "origin": "official-github",
+  "page": "https://github.com/helix-editor/helix",
+  "pageTitle": "helix-editor/helix — logo",
+  "file": "https://raw.githubusercontent.com/helix-editor/helix/master/logo_dark.svg",
+  "fileLabel": "logo_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+  "conditions": "Logos Helix publiés dans le dépôt officiel sous licence MPL-2.0 ; conserver le tracé et les couleurs.",
+  "termsQuote": "This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.",
+  "transformation": "none",
+  "sha256": "418dabaed98cdf95c8678235c8c84f58ccaa70ab2b783279ba54258b273b177a",
+  "bytes": 3073,
+  "notes": "Lockup horizontal pour fonds sombres, dépôt officiel."
+}

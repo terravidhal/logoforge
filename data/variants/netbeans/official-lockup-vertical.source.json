@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Apache NetBeans",
+  "origin": "official-site",
+  "page": "https://netbeans.apache.org/",
+  "pageTitle": "Welcome to Apache NetBeans",
+  "file": "https://netbeans.apache.org/_/images/apache-netbeans.svg",
+  "fileLabel": "apache-netbeans.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+  "conditions": "Logo Apache NetBeans, marque de The Apache Software Foundation ; usage selon la licence Apache 2.0 et les règles de marque.",
+  "termsQuote": "Licensed under the Apache license, version 2.0 Apache, Apache NetBeans, NetBeans, the Apache feather logo and the Apache NetBeans logo are trademarks of The Apache Software Foundation.",
+  "transformation": "none",
+  "sha256": "098f3f1b5095450e32a3ff9ed35dbb524d4eda94905c1af3d9e06a5e4e8471a1",
+  "bytes": 1847,
+  "notes": "Lockup vertical officiel du site Apache NetBeans."
+}

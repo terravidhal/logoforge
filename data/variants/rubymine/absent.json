@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rubymine",
+  "checked": [
+    {
+      "page": "https://www.jetbrains.com/company/brand/",
+      "date": "2026-12-02",
+      "result": "La page officielle publie les versions listées sur cette fiche (official-icon, official-lockup-horizontal) ; les variantes canoniques absentes ne sont pas proposées en SVG téléchargeable.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-lockup-vertical, official-wordmark absent(s) des fichiers officiels de la marque ; rien n'est recomposé."
+}

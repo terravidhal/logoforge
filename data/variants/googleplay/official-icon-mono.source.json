@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Google Play",
+  "origin": "official-site",
+  "page": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+  "pageTitle": "Brand guidelines | Android Developers",
+  "file": "https://developer.android.com/static/images/brand/play_prism.svg",
+  "fileLabel": "play_prism.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developer.android.com/distribute/marketing-tools/brand-guidelines",
+  "conditions": "Logo Google Play officiel ; Google Play et le logo Google Play sont des marques de Google LLC ; sans modification.",
+  "termsQuote": "Google Play and the Google Play logo are trademarks of Google LLC.",
+  "transformation": "none",
+  "sha256": "36b45375e213a2a9df3d7281dd7634d367c1e8ac50adb854ad50c55d9cd46273",
+  "bytes": 710,
+  "notes": "Prisme Google Play monochrome officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Manjaro",
+  "origin": "official-site",
+  "page": "https://manjaro.org/",
+  "pageTitle": "Manjaro",
+  "file": "https://manjaro.org/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://manjaro.org/",
+  "conditions": "Logo Manjaro officiel ; marque de Manjaro GmbH & Co. KG ; usage descriptif sans modification.",
+  "termsQuote": "© Copyright 2026 Manjaro GmbH & Co.",
+  "transformation": "none",
+  "sha256": "adb4088f1be9267be1a94c6affd76684352d44a1ded6ebd06a3c1a576c270102",
+  "bytes": 2116,
+  "notes": "Icône Manjaro officielle du site."
+}

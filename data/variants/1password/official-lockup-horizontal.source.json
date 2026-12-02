@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "1Password",
+  "origin": "official-site",
+  "page": "https://1password.com/press/",
+  "pageTitle": "Press Kit and Media Assets | 1Password",
+  "file": "https://images.ctfassets.net/2h488pz7kgfv/4rqwpt3FlpOV8FLnsAZP1D/55b55585418645e5d298be37655bbdd8/1Password_Logo.svg",
+  "fileLabel": "1Password_Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://1password.com/legal/terms-of-service/",
+  "conditions": "Icône et logo 1Password officiels du press kit ; 1Password et le logo 1Password sont des marques d'AgileBits Inc. ; sans modification.",
+  "termsQuote": "1Password and the 1Password logo are trademarks of AgileBits Inc.",
+  "transformation": "none",
+  "sha256": "9e3b990f76c1d0cb849861881a9fd756264380fc40f4291909b084dd145574a2",
+  "bytes": 7687,
+  "notes": "Lockup 1Password officiel du press kit."
+}

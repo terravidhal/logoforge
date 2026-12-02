@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Arm",
+  "origin": "official-site",
+  "page": "https://www.arm.com/company/policies/trademarks",
+  "pageTitle": "Trademarks – Arm",
+  "file": "https://www.arm.com/-/media/global/logos/arm-logo/corporate%20logo%20guidelines-2025/arm-logos-2025.zip",
+  "fileLabel": "RGB/SVG/ARM LOGO - 2025 INK_RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.arm.com/company/policies/trademarks",
+  "conditions": "Logos Arm officiels du kit 2025 ; Arm et le logo Arm sont des marques déposées d'Arm Limited ; usage selon les trademark guidelines.",
+  "termsQuote": "Arm's trademarks are among the company's most valuable intellectual property assets.",
+  "transformation": "none",
+  "sha256": "60444c3f48e049cce219ca668c1e6ae77ad4de0394af9e2fe7611407e8d59f72",
+  "bytes": 1541,
+  "notes": "SVG extrait du ZIP officiel arm-logos-2025.zip."
+}

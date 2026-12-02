@@ -1303,3 +1303,85 @@ aucun code du site n'a été modifié.
 | 568 | `atom` | Atom | 0 | — | icon, H, V, WM | github.com/atom/atom |
 | 569 | `sublimetext` | Sublime Text | 1 | H | icon, V, WM | www.sublimetext.com/ |
 | 570 | `phpstorm` | PhpStorm | 1 | icon | H, V, WM | www.jetbrains.com/company/brand/ |
+
+## Lot 11 — #571–627
+
+> Vérifié le 2026-12-02. Une ligne par logo ; les variantes de ton (`-dark`, `-mono`, `-inverse`, `-square`) sont des extras.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 571 | `clion` | CLion | 2 | icon, H | V, WM | www.jetbrains.com/company/brand |
+| 572 | `goland` | GoLand | 2 | icon, H | V, WM | www.jetbrains.com/company/brand |
+| 573 | `rider` | Rider | 2 | icon, H | V, WM | www.jetbrains.com/company/brand |
+| 574 | `rubymine` | RubyMine | 2 | icon, H | V, WM | www.jetbrains.com/company/brand |
+| 575 | `dataspell` | DataSpell | 2 | icon, H | V, WM | www.jetbrains.com/company/brand |
+| 576 | `zed` | Zed Industries | 1 | icon | H, V, WM | github.com/zed-industries/zed/tree/main/assets/images |
+| 577 | `helix` | Helix | 4 | icon, H-dark, H, V | WM | github.com/helix-editor/helix |
+| 578 | `netbeans` | Netbeans | 2 | icon, V | H, WM | netbeans.apache.org |
+| 579 | `brackets` | Brackets | 1 | icon | H, V, WM | brackets.io |
+| 580 | `microsoft-windows` | Microsoft Windows | 0 | — | icon, H, V, WM | www.microsoft.com/en-us/legal/intellectualproperty/trademarks |
+| 581 | `macos` | macOS | 0 | — | icon, H, V, WM | www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html |
+| 582 | `archlinux` | Arch Linux | 3 | H-dark, H-mono, H | icon, V, WM | archlinux.org/art |
+| 583 | `fedora` | fedora | 2 | icon-dark, icon | H, V, WM | fedoraproject.org/wiki/Logo |
+| 584 | `centos` | CentOS | 2 | icon, H-dark | H, V, WM | www.centos.org |
+| 585 | `redhat` | Red Hat | 4 | icon, H-dark, H-mono, H | V, WM | www.redhat.com/en/about/brand/standards/logo |
+| 586 | `alpine-linux` | Alpine Linux | 2 | icon, H | V, WM | alpinelinux.org |
+| 587 | `freebsd` | FreeBSD | 2 | icon, H | V, WM | www.freebsd.org |
+| 588 | `linux-mint` | Linux Mint | 2 | H-mono, H | icon, V, WM | linuxmint.com |
+| 589 | `manjaro` | Manjaro | 1 | icon | H, V, WM | manjaro.org |
+| 590 | `pop-os` | Pop!_OS | 0 | — | icon, H, V, WM | system76.com/pop |
+| 591 | `rocky-linux` | Rocky Linux | 1 | H | icon, V, WM | rockylinux.org/about |
+| 592 | `suse` | SUSE | 1 | H-dark | icon, H, V, WM | www.suse.com/company/about |
+| 593 | `gnome` | GNOME | 6 | icon-dark, icon, H-dark, H, V-dark, V | WM | brand.gnome.org |
+| 594 | `kde` | KDE | 0 | — | icon, H, V, WM | kde.org/stuff/clipart |
+| 595 | `arduino` | Arduino | 0 | — | icon, H, V, WM | www.arduino.cc/en/trademark |
+| 596 | `raspberry-pi` | Raspberry Pi | 0 | — | icon, H, V, WM | www.raspberrypi.com/trademarks |
+| 597 | `arm` | Arm | 2 | WM-dark, WM | icon, H, V | www.arm.com/company/policies/trademarks |
+| 598 | `intel` | Intel | 0 | — | icon, H, V, WM | www.intel.com/content/www/us/en/legal/trademarks.html |
+| 599 | `amd` | AMD | 1 | WM | icon, H, V | www.amd.com/en/legal/trademarks.html |
+| 600 | `qualcomm` | Qualcomm | 0 | — | icon, H, V, WM | www.qualcomm.com/company/brand |
+| 601 | `samsung` | Samsung | 3 | WM-inverse, WM-mono, WM | icon, H, V | www.samsung.com/us/about-us/brand-identity/logo |
+| 602 | `home-assistant` | Home Assistant | 4 | icon, H-dark, H, V | WM | www.home-assistant.io |
+| 603 | `appstore` | App Store | 1 | H | icon, V, WM | developer.apple.com/app-store/marketing/guidelines |
+| 604 | `googleplay` | Google Play | 2 | icon-mono, icon | H, V, WM | developer.android.com/distribute/marketing-tools/brand-guidelines |
+| 605 | `steam-deck` | Steam Deck | 0 | — | icon, H, V, WM | www.steamdeck.com/en/press |
+| 606 | `1c` | 1C | 1 | icon | H, V, WM | 1c.ru |
+| 607 | `carrd` | Carrd | 1 | icon | H, V, WM | carrd.co |
+| 608 | `okta` | Okta | 1 | H | icon, V, WM | www.okta.com |
+| 609 | `auth0` | Auth0 | 2 | icon, H | V, WM | auth0.com |
+| 610 | `bitwarden` | Bitwarden | 7 | icon-inverse, icon-square, icon, H-dark, H, V-dark, V | WM | github.com/bitwarden/brand |
+| 611 | `1password` | 1Password | 3 | icon-dark, icon, H | V, WM | 1password.com/press |
+| 612 | `lastpass` | LastPass | 0 | — | icon, H, V, WM | www.lastpass.com |
+| 613 | `dashlane` | Dashlane | 1 | H | icon, V, WM | www.dashlane.com |
+| 614 | `oauth` | OAuth | 0 | — | icon, H, V, WM | oauth.net |
+| 615 | `recaptcha` | reCAPTCHA | 0 | — | icon, H, V, WM | www.google.com/recaptcha/about |
+| 616 | `hcaptcha` | hCaptcha | 1 | H | icon, V, WM | www.hcaptcha.com |
+| 617 | `clerk` | Clerk | 6 | icon-dark, icon-mono, icon, H-dark, H-mono, H | V, WM | clerk.com/brand-assets |
+| 618 | `workos` | WorkOS | 6 | icon-dark, icon, H-dark, H, V-dark, V | WM | workos.com/brand |
+| 619 | `stytch` | Stytch | 2 | icon, H | V, WM | stytch.com/brand-assets |
+| 620 | `supertokens` | SuperTokens | 0 | — | icon, H, V, WM | supertokens.com |
+| 621 | `lucia` | Lucia | 0 | — | icon, H, V, WM | lucia-auth.com |
+| 622 | `better-auth` | Better Auth | 1 | H | icon, V, WM | www.better-auth.com |
+| 623 | `passport` | Passport | 1 | H | icon, V, WM | www.passportjs.org |
+| 624 | `ory` | Ory | 3 | icon, WM-inverse, WM | H, V | www.ory.com/brand |
+| 625 | `authentik` | Authentik | 2 | icon, H | V, WM | goauthentik.io |
+| 626 | `passbolt` | Passbolt | 2 | H-dark, H | icon, V, WM | www.passbolt.com |
+| 627 | `protonvpn` | Proton VPN | 1 | icon | H, V, WM | proton.me/media |
+
+### Bilan du Lot 11
+
+- **43 / 57** marques ont au moins une version officielle ; **14** restent sans aucune version et sont documentées dans `absent.json`.
+- **98 fichiers SVG** officiels ajoutés pour le lot (extras inclus).
+- Sources : pages brand/press officielles, dépôts GitHub officiels, kits ZIP ouverts (GNOME, Arm, Samsung), SVG inline extraits sans redessin (Rocky Linux, Better Auth, Dashlane, Carrd).
+- Un AI officiel Samsung a été converti sans perte en SVG avec `pdftocairo -svg` (`vector-conversion`) ; les SVG des ZIP GNOME et Arm sont repris tels quels.
+- Aucun site tiers, aucune vectorisation d'image, aucune recomposition : les marques sans SVG unitaire (Microsoft Windows, macOS, Pop!_OS, KDE, Arduino, Raspberry Pi, Intel, Qualcomm, Steam Deck, OAuth, reCAPTCHA, Lucia, SuperTokens, LastPass) sont en `absent` avec les pages vérifiées.
+
+### Vérifications du Lot 11
+
+| Commande | Résultat |
+|---|---|
+| `npm run import` | `1032 logos · 4465 fichiers · 1032 composants · 0 exclu · 6 à revoir` |
+| `npm run check` | **Vert** — `1032 logos, 4465 files — all checks passed` |
+| `npx vitest run` (site) | **Vert** — `15 files, 97 tests` |
+
+État global dérivé de `data/logos.json` après import : **588** marques avec au moins une version officielle, **1229** fichiers officiels au total.

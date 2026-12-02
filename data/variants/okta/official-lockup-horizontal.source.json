@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Okta",
+  "origin": "official-site",
+  "page": "https://www.okta.com/",
+  "pageTitle": "Okta",
+  "file": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/okta.svg",
+  "fileLabel": "okta.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.okta.com/legal/",
+  "conditions": "Logo Okta officiel de l'en-tête ; Okta et le logo Okta sont des marques déposées d'Okta, Inc. ; sans modification.",
+  "termsQuote": "Okta and the Okta logo are registered trademarks of Okta, Inc.",
+  "transformation": "none",
+  "sha256": "32bafe3e66f9fbebca3a11f6799c024cb102f6c8c2a07f74a0e91e7297af663f",
+  "bytes": 7025,
+  "notes": "Lockup Okta officiel de l'en-tête d'okta.com."
+}

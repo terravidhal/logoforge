@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Clerk",
+  "origin": "official-site",
+  "page": "https://clerk.com/brand-assets",
+  "pageTitle": "Brand Assets",
+  "file": "https://clerk.com/v2/downloads/symbol-light.svg",
+  "fileLabel": "symbol-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://clerk.com/brand-assets",
+  "conditions": "Logos Clerk officiels de la page Brand Assets ; Clerk et le logo Clerk sont des marques de Clerk, Inc. ; sans modification.",
+  "termsQuote": "Clerk and the Clerk logo are trademarks of Clerk, Inc.",
+  "transformation": "none",
+  "sha256": "5195e4389ca03abf686fc9e9e8319c3eee8158c1bcf6f94594dfe2712d261471",
+  "bytes": 1152,
+  "notes": "Symbole Clerk monochrome officiel."
+}
