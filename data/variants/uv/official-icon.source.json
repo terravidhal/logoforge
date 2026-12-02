@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "uv",
+  "origin": "official-site",
+  "page": "https://docs.astral.sh/uv/",
+  "pageTitle": "uv",
+  "file": "https://docs.astral.sh/uv/assets/logo-letter.svg",
+  "fileLabel": "logo-letter.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://docs.astral.sh/uv/",
+  "conditions": "Logo officiel uv publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "uv",
+  "transformation": "none",
+  "sha256": "fc5aeabf925cbdaba99f4e86635eeef2d47a5ecd715d7994490ef9082fd12bfb",
+  "bytes": 532,
+  "notes": "Icône lettre uv de la documentation officielle."
+}

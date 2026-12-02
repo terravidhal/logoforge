@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Commitizen",
+  "origin": "official-github",
+  "page": "https://github.com/commitizen/cz-cli/tree/master/logo",
+  "pageTitle": "cz-cli/logo at master · commitizen/cz-cli · GitHub",
+  "file": "https://raw.githubusercontent.com/commitizen/cz-cli/master/logo/commitizen-logo-color.svg",
+  "fileLabel": "commitizen-logo-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/commitizen/cz-cli",
+  "conditions": "Logo officiel Commitizen publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "cz-cli/logo at master · commitizen/cz-cli · GitHub",
+  "transformation": "none",
+  "sha256": "36b088109ea408d7b9aea95dcfc932f7841badc70ef2bf09c1f5f1a925e7b4f7",
+  "bytes": 14394,
+  "notes": "Icône Commitizen du dépôt officiel cz-cli."
+}

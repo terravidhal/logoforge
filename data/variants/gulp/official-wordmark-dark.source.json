@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "gulp",
+  "origin": "official-site",
+  "page": "https://gulpjs.com/",
+  "pageTitle": "gulp.js",
+  "file": "https://gulpjs.com/img/gulp.svg",
+  "fileLabel": "gulp.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gulpjs.com/",
+  "conditions": "Logo officiel gulp publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "gulp.js",
+  "transformation": "none",
+  "sha256": "808e440e910c32c0a8f3877133e042a9680ab249e6089b34030e52d7a2a11e56",
+  "bytes": 5551,
+  "notes": "Wordmark gulp blanc publié par le site officiel."
+}

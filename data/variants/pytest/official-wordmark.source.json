@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Pytest",
+  "origin": "official-github",
+  "page": "https://github.com/pytest-dev/pytest/tree/main/doc/en/img",
+  "pageTitle": "pytest/doc/en/img at main · pytest-dev/pytest · GitHub",
+  "file": "https://raw.githubusercontent.com/pytest-dev/pytest/main/doc/en/img/pytest_logo_curves.svg",
+  "fileLabel": "pytest_logo_curves.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/pytest-dev/pytest",
+  "conditions": "Logo officiel Pytest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "pytest/doc/en/img at main · pytest-dev/pytest · GitHub",
+  "transformation": "none",
+  "sha256": "207bfa71c4f6053f439c58e40b47cca81e6126b51a6b7222f1e7d7fd9c7b0b5f",
+  "bytes": 7833,
+  "notes": "Wordmark pytest du dépôt officiel pytest-dev/pytest."
+}

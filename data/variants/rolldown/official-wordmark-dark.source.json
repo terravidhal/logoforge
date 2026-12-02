@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Rolldown",
+  "origin": "official-site",
+  "page": "https://rolldown.rs/",
+  "pageTitle": "Rolldown",
+  "file": "https://rolldown.rs/assets/rolldown-light.CgGa0HQi.svg",
+  "fileLabel": "rolldown-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rolldown.rs/",
+  "conditions": "Logo officiel Rolldown publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Rolldown",
+  "transformation": "none",
+  "sha256": "d60edab1c8ec88b9ddc2520a7a0e7d4eb1b135209c6a6224b8bfe8c349a04c90",
+  "bytes": 9901,
+  "notes": "Wordmark Rolldown à encre claire pour fond sombre."
+}

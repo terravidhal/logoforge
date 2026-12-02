@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "rollup.js",
+  "origin": "official-site",
+  "page": "https://rollupjs.org/",
+  "pageTitle": "Rollup",
+  "file": "https://rollupjs.org/rollup-logo.svg",
+  "fileLabel": "rollup-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rollupjs.org/",
+  "conditions": "Logo officiel rollup.js publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Rollup",
+  "transformation": "none",
+  "sha256": "8601b458d01cd91ba69247018999508a6940d920742638b19096029faf39f8d6",
+  "bytes": 3800,
+  "notes": "Icône Rollup servie par le site officiel."
+}

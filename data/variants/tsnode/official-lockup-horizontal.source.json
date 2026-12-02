@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "ts-node",
+  "origin": "official-github",
+  "page": "https://github.com/TypeStrong/ts-node",
+  "pageTitle": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+  "file": "https://raw.githubusercontent.com/TypeStrong/ts-node/main/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/TypeStrong/ts-node",
+  "conditions": "Logo officiel ts-node publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+  "transformation": "none",
+  "sha256": "04547bb2413e2a6e53b0bb09582636f9f2856bea5dc89de4f4e72557a6e6473d",
+  "bytes": 11464,
+  "notes": "Lockup horizontal ts-node du dépôt officiel."
+}

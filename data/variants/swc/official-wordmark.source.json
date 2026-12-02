@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "SWC",
+  "origin": "official-site",
+  "page": "https://swc.rs/",
+  "pageTitle": "Rust-based platform for the Web - SWC",
+  "file": "https://swc.rs/favicon/safari-pinned-tab.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://swc.rs/",
+  "conditions": "Logo officiel SWC publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Rust-based platform for the Web - SWC",
+  "transformation": "none",
+  "sha256": "5dd629393e0ac230ed18ce179dd65096720a984732aa502014ad71ce3ce45489",
+  "bytes": 2826,
+  "notes": "Wordmark SWC publié comme icône de site (tracé noir)."
+}

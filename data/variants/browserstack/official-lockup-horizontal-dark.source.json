@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "BrowserStack",
+  "origin": "official-site",
+  "page": "https://www.browserstack.com/press",
+  "pageTitle": "Press | BrowserStack",
+  "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/White_master.svg",
+  "fileLabel": "White_master.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.browserstack.com/press",
+  "conditions": "Logo officiel BrowserStack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Press | BrowserStack",
+  "transformation": "none",
+  "sha256": "352dfe68e66276547248c4c8cb12ce2c6f57664f25119362f6aa070868ee3956",
+  "bytes": 5874,
+  "notes": "Lockup horizontal BrowserStack blanc extrait du kit média officiel."
+}

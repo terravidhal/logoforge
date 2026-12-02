@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Gradle",
+  "origin": "official-site",
+  "page": "https://gradle.org/",
+  "pageTitle": "Gradle by Develocity",
+  "file": "https://gradle.org/assets/icon/safari-pinned-tab.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gradle.org/",
+  "conditions": "Logo officiel Gradle publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Gradle by Develocity",
+  "transformation": "none",
+  "sha256": "a53799367ce6970d365b400da901d92a0d00f021ecb8c764afba2a8bbe6429d1",
+  "bytes": 1277,
+  "notes": "Icône Gradle (éléphant) publiée par le site officiel."
+}

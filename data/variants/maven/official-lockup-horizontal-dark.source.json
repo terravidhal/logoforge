@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Apache Maven",
+  "origin": "official-site",
+  "page": "https://maven.apache.org/",
+  "pageTitle": "Welcome to Apache Maven – Maven",
+  "file": "https://maven.apache.org/images/apache-maven-project-dark-theme.svg",
+  "fileLabel": "apache-maven-project-dark-theme.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://maven.apache.org/",
+  "conditions": "Logo officiel Apache Maven publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Welcome to Apache Maven – Maven",
+  "transformation": "none",
+  "sha256": "2fd286ccb35aca36160d53ecd77965e671f0bed2b404e3517d09b6eb38d2f4ff",
+  "bytes": 25453,
+  "notes": "Lockup horizontal Apache Maven pour fond sombre."
+}

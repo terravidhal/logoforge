@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Protractor",
+  "origin": "official-github",
+  "page": "https://github.com/angular/protractor/blob/master/logo.svg",
+  "pageTitle": "protractor/logo.svg at master · angular/protractor · GitHub",
+  "file": "https://raw.githubusercontent.com/angular/protractor/master/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/angular/protractor",
+  "conditions": "Logo officiel Protractor publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "protractor/logo.svg at master · angular/protractor · GitHub",
+  "transformation": "none",
+  "sha256": "3263730b87ec742af6f5e0066a1748224b36ffaa709c4dbef2fbfc25703cf2e4",
+  "bytes": 26673,
+  "notes": "Lockup horizontal Protractor du dépôt officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "WebdriverIO",
+  "origin": "official-github",
+  "page": "https://github.com/webdriverio/webdriverio/tree/main/website/static/img",
+  "pageTitle": "webdriverio/website/static/img at main · webdriverio/webdriverio · GitHub",
+  "file": "https://raw.githubusercontent.com/webdriverio/webdriverio/main/website/static/img/logo-webdriver-io.svg",
+  "fileLabel": "logo-webdriver-io.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/webdriverio/webdriverio",
+  "conditions": "Logo officiel WebdriverIO publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "webdriverio/website/static/img at main · webdriverio/webdriverio · GitHub",
+  "transformation": "none",
+  "sha256": "dc83fe8640ff8a2f156c094504dec814e6ee7bba20bdc69ba51abf5ddd329f02",
+  "bytes": 862,
+  "notes": "Icône WebdriverIO du dépôt officiel."
+}

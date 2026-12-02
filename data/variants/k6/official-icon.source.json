@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "k6",
+  "origin": "official-github",
+  "page": "https://github.com/grafana/k6/tree/master/assets",
+  "pageTitle": "k6/assets at master · grafana/k6 · GitHub",
+  "file": "https://raw.githubusercontent.com/grafana/k6/master/assets/logo.svg",
+  "fileLabel": "assets/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/grafana/k6",
+  "conditions": "Logo officiel k6 publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "k6/assets at master · grafana/k6 · GitHub",
+  "transformation": "none",
+  "sha256": "36136e114b6418cea0fc289915b2920e252084cd507e01b5d09c1513e09391de",
+  "bytes": 2445,
+  "notes": "Icône k6 du dépôt officiel grafana/k6."
+}

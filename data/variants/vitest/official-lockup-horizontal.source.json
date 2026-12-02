@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Vitest",
+  "origin": "official-site",
+  "page": "https://vitest.dev/",
+  "pageTitle": "Vitest | Next Generation testing framework",
+  "file": "https://vitest.dev/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vitest.dev/",
+  "conditions": "Logo officiel Vitest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vitest | Next Generation testing framework",
+  "transformation": "none",
+  "sha256": "b2f9ebd9aa52a5c35a91ea14198272602d4cec122030267b560335bcc8d11623",
+  "bytes": 4333,
+  "notes": "Lockup horizontal Vitest du site officiel."
+}

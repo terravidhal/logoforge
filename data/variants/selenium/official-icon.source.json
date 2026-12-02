@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Selenium",
+  "origin": "official-github",
+  "page": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+  "pageTitle": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+  "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-mark-green.svg",
+  "fileLabel": "selenium-mark-green.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/SeleniumHQ/seleniumhq.github.io",
+  "conditions": "Logo officiel Selenium publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+  "transformation": "none",
+  "sha256": "0cb29616e5f40a54902d7664f92a182945d58e86caf3bf04bba1528b2ae6ae85",
+  "bytes": 4182,
+  "notes": "Marque Selenium verte du dépôt officiel du site."
+}

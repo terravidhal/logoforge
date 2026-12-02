@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Conda",
+  "origin": "official-github",
+  "page": "https://github.com/conda/conda/blob/main/docs/source/_static/img/conda_logo.svg",
+  "pageTitle": "conda/docs/source/_static/img/conda_logo.svg at main · conda/conda · GitHub",
+  "file": "https://raw.githubusercontent.com/conda/conda/main/docs/source/_static/img/conda_logo.svg",
+  "fileLabel": "conda_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/conda/conda/blob/main/LICENSE",
+  "conditions": "Logo officiel Conda publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "conda/docs/source/_static/img/conda_logo.svg at main · conda/conda · GitHub",
+  "transformation": "none",
+  "sha256": "b351af12bb4ba9f0a1901e8033896c40ba4be8bd0143b3cdf9454846a04673da",
+  "bytes": 5764,
+  "notes": "Icône Conda du dépôt officiel conda/conda."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Karma",
+  "origin": "official-github",
+  "page": "https://github.com/karma-runner/karma/tree/master/logo",
+  "pageTitle": "karma/logo at master · karma-runner/karma · GitHub",
+  "file": "https://raw.githubusercontent.com/karma-runner/karma/master/logo/logo.svg",
+  "fileLabel": "logo/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/karma-runner/karma",
+  "conditions": "Logo officiel Karma publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "karma/logo at master · karma-runner/karma · GitHub",
+  "transformation": "metadata-strip",
+  "sha256": "5983196fede19934eb0bce216c5dff49f6fb898186a851588dee96f8980cb02d",
+  "bytes": 3876,
+  "notes": "Icône Karma du dépôt officiel ; viewBox ajouté à partir des dimensions du fichier, tracé inchangé."
+}

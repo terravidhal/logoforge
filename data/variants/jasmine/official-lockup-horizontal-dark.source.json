@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Jasmine",
+  "origin": "official-site",
+  "page": "https://jasmine.github.io/",
+  "pageTitle": "Jasmine Documentation",
+  "file": "https://jasmine.github.io/images/jasmine-white-horizontal.svg",
+  "fileLabel": "jasmine-white-horizontal.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://jasmine.github.io/",
+  "conditions": "Logo officiel Jasmine publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Jasmine Documentation",
+  "transformation": "none",
+  "sha256": "a8ce8f7e33fb8578c65efa0361255edb4641187bc19e76df57bde4675f54ae7b",
+  "bytes": 9840,
+  "notes": "Lockup horizontal Jasmine blanc du site officiel."
+}

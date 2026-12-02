@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rush",
+  "checked": [
+    {
+      "page": "https://rushjs.io/",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie pas : official-icon, official-wordmark.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-wordmark restent absentes des sources officielles."
+}

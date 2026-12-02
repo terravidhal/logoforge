@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Turborepo",
+  "origin": "official-site",
+  "page": "https://vercel.com/geist/brands",
+  "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turborepo-logotype-color-light.1lbc0o1gzh15b.svg",
+  "fileLabel": "turborepo-logotype-color-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/geist/brands",
+  "conditions": "Logo officiel Turborepo publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "transformation": "none",
+  "sha256": "bbcec119e695fac7f1645b4a53612807cbec6a8b502c746ba8dbd01e1bc67671",
+  "bytes": 2589,
+  "notes": "Lockup horizontal Turborepo du kit Vercel Geist."
+}

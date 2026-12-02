@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "TestCafe",
+  "origin": "official-site",
+  "page": "https://testcafe.io/",
+  "pageTitle": "Cross-Browser End-to-End Testing Framework | TestСafe",
+  "file": "https://testcafe.io/img/testcafe-logo.svg",
+  "fileLabel": "testcafe-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://testcafe.io/",
+  "conditions": "Logo officiel TestCafe publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Cross-Browser End-to-End Testing Framework | TestСafe",
+  "transformation": "none",
+  "sha256": "1ac6b395230b15b937b472c547c7230d84fcafa82c52333075ac63ee01a0c48e",
+  "bytes": 6617,
+  "notes": "Lockup horizontal TestCafe du site officiel."
+}

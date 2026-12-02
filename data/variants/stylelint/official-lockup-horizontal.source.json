@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "stylelint",
+  "origin": "official-site",
+  "page": "https://stylelint.io/",
+  "pageTitle": "Stylelint",
+  "file": "https://stylelint.io/_astro/light.B9Y-oPnn.svg",
+  "fileLabel": "light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://stylelint.io/",
+  "conditions": "Logo officiel stylelint publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Stylelint",
+  "transformation": "none",
+  "sha256": "a7d230b796378e5905f07850f4491f977b7e1ca06f9ec3d34ce2765e0f55a9a4",
+  "bytes": 6514,
+  "notes": "Lockup horizontal stylelint à encre foncée."
+}

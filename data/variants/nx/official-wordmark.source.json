@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Nx",
+  "origin": "official-github",
+  "page": "https://github.com/nrwl/nx/tree/master/images",
+  "pageTitle": "nx/images at master · nrwl/nx · GitHub",
+  "file": "https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.svg",
+  "fileLabel": "nx-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/nrwl/nx",
+  "conditions": "Logo officiel Nx publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "nx/images at master · nrwl/nx · GitHub",
+  "transformation": "none",
+  "sha256": "2c3a09aad01bf8bc6937a6398cf8403174e8c713bd39f9ce9358d9b72d9693f2",
+  "bytes": 1529,
+  "notes": "Wordmark Nx du dépôt officiel nrwl/nx."
+}

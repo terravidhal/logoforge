@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Terser",
+  "origin": "official-site",
+  "page": "https://terser.org/",
+  "pageTitle": "Terser",
+  "file": "https://terser.org/img/terser-square-logo.svg",
+  "fileLabel": "terser-square-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://terser.org/",
+  "conditions": "Logo officiel Terser publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Terser",
+  "transformation": "none",
+  "sha256": "72dbcd5b4fce8ba6841a1b4f61581879fba312074045f9742f6fb453d52a83a9",
+  "bytes": 758,
+  "notes": "Icône carrée Terser du site officiel."
+}

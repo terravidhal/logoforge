@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "RubyGems",
+  "origin": "official-site",
+  "page": "https://rubygems.org/",
+  "pageTitle": "RubyGems.org | your community gem host",
+  "file": "https://rubygems.org/rubygems_logo.svg",
+  "fileLabel": "rubygems_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rubygems.org/",
+  "conditions": "Logo officiel RubyGems publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "RubyGems.org | your community gem host",
+  "transformation": "none",
+  "sha256": "bae5ef85e46d43efc9b4a61996d13d95a88936eb33127854d6f73003f7e6df1d",
+  "bytes": 315,
+  "notes": "Icône RubyGems du site officiel."
+}

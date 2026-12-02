@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Turborepo",
+  "origin": "official-site",
+  "page": "https://vercel.com/geist/brands",
+  "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbo-color-dark.1wpzumckhdizy.svg",
+  "fileLabel": "turbo-color-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/geist/brands",
+  "conditions": "Logo officiel Turborepo publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "transformation": "none",
+  "sha256": "87a91b2c1ebbfee74fde276936623435c6f0515311a2ff5497ca25de2195baf5",
+  "bytes": 1022,
+  "notes": "Icône Turborepo blanche du kit Vercel Geist."
+}

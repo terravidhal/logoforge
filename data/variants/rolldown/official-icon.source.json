@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Rolldown",
+  "origin": "official-site",
+  "page": "https://rolldown.rs/",
+  "pageTitle": "Rolldown",
+  "file": "https://rolldown.rs/logo-without-border.svg",
+  "fileLabel": "logo-without-border.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rolldown.rs/",
+  "conditions": "Logo officiel Rolldown publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Rolldown",
+  "transformation": "none",
+  "sha256": "b7f694cbf04eac5332d3518922e3580e766b238db67cabbe2b9a9e2e56cbce9e",
+  "bytes": 6983,
+  "notes": "Icône Rolldown du site officiel."
+}

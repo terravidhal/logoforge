@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "EditorConfig",
+  "origin": "official-github",
+  "page": "https://github.com/editorconfig/editorconfig/tree/master/assets",
+  "pageTitle": "editorconfig/assets at master · editorconfig/editorconfig · GitHub",
+  "file": "https://raw.githubusercontent.com/editorconfig/editorconfig/master/assets/EditorConfig_Logo.svg",
+  "fileLabel": "EditorConfig_Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/editorconfig/editorconfig",
+  "conditions": "Logo officiel EditorConfig publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "editorconfig/assets at master · editorconfig/editorconfig · GitHub",
+  "transformation": "none",
+  "sha256": "bbc0e83dd6dddb57dc5fb8d86ec9ccebf11406e02c1be6cf00af418e2410d466",
+  "bytes": 5519,
+  "notes": "Icône EditorConfig du dépôt officiel."
+}

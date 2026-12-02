@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Apache Maven",
+  "origin": "official-site",
+  "page": "https://maven.apache.org/images/",
+  "pageTitle": "Index of /images",
+  "file": "https://maven.apache.org/images/logos/MavenLogoLeaf.svg",
+  "fileLabel": "MavenLogoLeaf.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://maven.apache.org/",
+  "conditions": "Logo officiel Apache Maven publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Index of /images",
+  "transformation": "none",
+  "sha256": "77810f3c07c543130ad2c5f45a04f107710b476a3bd77608c1ce10bd24b76553",
+  "bytes": 14835,
+  "notes": "Wordmark Maven avec feuille officielle."
+}

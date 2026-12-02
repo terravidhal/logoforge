@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Parcel",
+  "origin": "official-github",
+  "page": "https://github.com/parcel-bundler/website",
+  "pageTitle": "GitHub - parcel-bundler/website: 🌎 Parcel website · GitHub",
+  "file": "https://raw.githubusercontent.com/parcel-bundler/website/master/src/assets/logo.svg",
+  "fileLabel": "src/assets/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/parcel-bundler/website",
+  "conditions": "Logo officiel Parcel publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "GitHub - parcel-bundler/website: 🌎 Parcel website · GitHub",
+  "transformation": "none",
+  "sha256": "83c8c3c0b3c31de42be982d3384393240db05ebb713161c4789a78a7f32b92cb",
+  "bytes": 3249,
+  "notes": "Logo Parcel du dépôt officiel du site parceljs.org."
+}

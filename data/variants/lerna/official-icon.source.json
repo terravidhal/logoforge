@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Lerna",
+  "origin": "official-site",
+  "page": "https://lerna.js.org/",
+  "pageTitle": "Documentation | Lerna",
+  "file": "https://lerna.js.org/images/lerna-logo-light.svg",
+  "fileLabel": "lerna-logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lerna.js.org/",
+  "conditions": "Logo officiel Lerna publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Documentation | Lerna",
+  "transformation": "none",
+  "sha256": "0ac9be692635f3b32cf23bb60d9fdaf79adcbae1e1a52a259bd223f0c20a7ab8",
+  "bytes": 227839,
+  "notes": "Icône Lerna du site officiel."
+}

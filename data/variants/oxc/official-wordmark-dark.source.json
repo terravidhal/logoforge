@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "oxc",
+  "origin": "official-site",
+  "page": "https://oxc.rs/",
+  "pageTitle": "The JavaScript Oxidation Compiler",
+  "file": "https://oxc.rs/assets/oxc-light.Bj9AWGSR.svg",
+  "fileLabel": "oxc-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://oxc.rs/",
+  "conditions": "Logo officiel oxc publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "The JavaScript Oxidation Compiler",
+  "transformation": "none",
+  "sha256": "2c8035cb007f1e967cf71fb778616f7ad8667dca229879d61ee66381aac5e175",
+  "bytes": 12725,
+  "notes": "Wordmark oxc à encre claire pour fond sombre."
+}

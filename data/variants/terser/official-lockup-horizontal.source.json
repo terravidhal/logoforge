@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Terser",
+  "origin": "official-site",
+  "page": "https://terser.org/",
+  "pageTitle": "Terser",
+  "file": "https://terser.org/img/terser-banner-logo.svg",
+  "fileLabel": "terser-banner-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://terser.org/",
+  "conditions": "Logo officiel Terser publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Terser",
+  "transformation": "none",
+  "sha256": "546d7520664258e960f88489b04401e052a535220e7a3ef3e558e5fdc22d040a",
+  "bytes": 2060,
+  "notes": "Lockup horizontal Terser du site officiel."
+}

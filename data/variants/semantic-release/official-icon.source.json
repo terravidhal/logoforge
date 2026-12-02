@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "semantic-release",
+  "origin": "official-github",
+  "page": "https://github.com/semantic-release/semantic-release/tree/master/media",
+  "pageTitle": "semantic-release/media at master · semantic-release/semantic-release · GitHub",
+  "file": "https://raw.githubusercontent.com/semantic-release/semantic-release/master/media/semantic-release-logo.svg",
+  "fileLabel": "semantic-release-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/semantic-release/semantic-release",
+  "conditions": "Logo officiel semantic-release publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "semantic-release/media at master · semantic-release/semantic-release · GitHub",
+  "transformation": "none",
+  "sha256": "e8db5e2d773b7f570a72a99a50539f541e38d052437c55d64649f35a699b9437",
+  "bytes": 715,
+  "notes": "Icône semantic-release du dépôt officiel."
+}

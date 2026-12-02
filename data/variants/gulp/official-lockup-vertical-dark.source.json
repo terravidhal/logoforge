@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "gulp",
+  "origin": "official-site",
+  "page": "https://gulpjs.com/",
+  "pageTitle": "gulp.js",
+  "file": "https://gulpjs.com/img/gulp-white-logo.svg",
+  "fileLabel": "gulp-white-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gulpjs.com/",
+  "conditions": "Logo officiel gulp publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "gulp.js",
+  "transformation": "none",
+  "sha256": "e108ba0e8c9b322265964cacd964fc4117d752f7e9c168c5d1ffff9a5b32654b",
+  "bytes": 2181,
+  "notes": "Lockup vertical gulp blanc (verre + nom) du site officiel."
+}

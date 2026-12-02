@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "MSW",
+  "origin": "official-site",
+  "page": "https://mswjs.io/",
+  "pageTitle": "Mock Service Worker - API mocking library for browser and Node.js",
+  "file": "https://mswjs.io/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mswjs.io/",
+  "conditions": "Logo officiel MSW publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Mock Service Worker - API mocking library for browser and Node.js",
+  "transformation": "none",
+  "sha256": "9b926ddb557ba4f324626733cb6ce862fb1d5df6a7b5c875e1e195ddebbdb1de",
+  "bytes": 2346,
+  "notes": "Icône MSW du site officiel."
+}

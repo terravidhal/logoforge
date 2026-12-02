@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "nodemon",
+  "origin": "official-site",
+  "page": "https://nodemon.io/",
+  "pageTitle": "nodemon",
+  "file": "https://nodemon.io/nodemon.svg",
+  "fileLabel": "nodemon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://nodemon.io/",
+  "conditions": "Logo officiel nodemon publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "nodemon",
+  "transformation": "none",
+  "sha256": "ab137e90fbbbbd6f8f7c0acf89eb07af1623da5e505ca1f6df37fb07f16c725a",
+  "bytes": 1213,
+  "notes": "Icône nodemon du site officiel."
+}

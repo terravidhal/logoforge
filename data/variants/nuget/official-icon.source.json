@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "NuGet",
+  "origin": "official-github",
+  "page": "https://github.com/NuGet/Media/tree/main/Images/MainLogo/Vector",
+  "pageTitle": "Media/Images/MainLogo/Vector at main · NuGet/Media · GitHub",
+  "file": "https://raw.githubusercontent.com/NuGet/Media/main/Images/MainLogo/Vector/nuget.svg",
+  "fileLabel": "nuget.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/NuGet/Media",
+  "conditions": "Logo officiel NuGet publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Media/Images/MainLogo/Vector at main · NuGet/Media · GitHub",
+  "transformation": "none",
+  "sha256": "10b26790266ccb45d89f5af201ace89c69d3c258225bf6d6de996f800d1759e5",
+  "bytes": 2280,
+  "notes": "Icône NuGet du dépôt officiel NuGet/Media."
+}

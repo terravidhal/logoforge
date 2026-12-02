@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Mocha",
+  "origin": "official-site",
+  "page": "https://mochajs.org/",
+  "pageTitle": "Mocha | Classic, reliable, trusted. ☕",
+  "file": "https://mochajs.org/_astro/icon-dark.DfedUq3L.svg",
+  "fileLabel": "icon-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mochajs.org/",
+  "conditions": "Logo officiel Mocha publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Mocha | Classic, reliable, trusted. ☕",
+  "transformation": "none",
+  "sha256": "d346f2491de394901181c98d9488a4e2fc63ebb4fc88cb5413244c6a2c8039d7",
+  "bytes": 1686,
+  "notes": "Icône Mocha (tasse) pour fond sombre."
+}

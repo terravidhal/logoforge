@@ -808,3 +808,142 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 
 Les 110 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
 aucun code du site n'a été modifié.
+
+## Lot 7 (#343–399) — Gradle à MSW
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des
+> fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP
+> officiels ouverts ; SVG inline officiels extraits sans redessin. Aucun site tiers, aucune
+> vectorisation d'image, aucune recomposition icône + texte.
+
+### Bilan
+
+- **57 logos** traités.
+- **46 marques** ont reçu au moins un fichier officiel ; **11 marques** restent sans aucune
+  version et sont documentées dans `absent.json`.
+- **86 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/logos.json` avant/après `npm run logos:import` : **365 → 411**
+  marques avec ≥ 1 version officielle, **831 → 917** fichiers officiels.
+- Les variantes de ton (`-dark`, `-mono`) sont des extras et ne comptent pas comme canoniques
+  manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 343 | `gradle` | Gradle | 2 | icon, lockup-horizontal | V, WM | gradle.org |
+| 344 | `maven` | Maven | 3 | lockup-horizontal-dark, lockup-horizontal, wordmark | icon, V | maven.apache.org |
+| 345 | `esbuild` | esbuild | 3 | icon, wordmark-dark, wordmark | H, V | github.com/evanw/esbuild/tree/main/images |
+| 346 | `rollup` | rollup.js | 1 | icon | H, V, WM | rollupjs.org |
+| 347 | `swc` | SWC | 1 | wordmark | icon, H, V | swc.rs |
+| 348 | `parcel` | Parcel | 1 | lockup-horizontal | icon, V, WM | github.com/parcel-bundler/website |
+| 349 | `turbopack` | Turbopack | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | V, WM | vercel.com/geist/brands |
+| 350 | `turborepo` | Turborepo | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | V, WM | vercel.com/geist/brands |
+| 351 | `nx` | Nx | 1 | wordmark | icon, H, V | github.com/nrwl/nx/tree/master/images |
+| 352 | `lerna` | Lerna | 1 | icon | H, V, WM | lerna.js.org |
+| 353 | `rush` | Rush | 2 | lockup-horizontal, lockup-vertical | icon, WM | rushjs.io |
+| 354 | `bower` | Bower | 1 | icon | H, V, WM | bower.io |
+| 355 | `browserify` | Browserify | 0 | — | icon, H, V, WM | browserify.org |
+| 356 | `cocoapods` | CocoaPods | 0 | — | icon, H, V, WM | cocoapods.org |
+| 357 | `composer` | Composer | 0 | — | icon, H, V, WM | getcomposer.org |
+| 358 | `conda` | Conda | 2 | icon, lockup-horizontal | V, WM | github.com/conda/conda/blob/main/docs/source/_static/img/conda_logo.svg |
+| 359 | `poetry` | Poetry | 0 | — | icon, H, V, WM | python-poetry.org |
+| 360 | `pypi` | PyPI | 2 | icon, lockup-horizontal | V, WM | pypi.org |
+| 361 | `rubygems` | RubyGems | 1 | icon | H, V, WM | rubygems.org |
+| 362 | `nuget` | NuGet | 2 | icon, lockup-horizontal-dark | H, V, WM | github.com/NuGet/Media/tree/main/Images/MainLogo/Vector |
+| 363 | `gulp` | gulp | 2 | lockup-vertical-dark, wordmark-dark | icon, H, V, WM | gulpjs.com |
+| 364 | `grunt` | Grunt | 1 | icon | H, V, WM | gruntjs.com |
+| 365 | `jspm` | JSPM | 0 | — | icon, H, V, WM | jspm.org |
+| 366 | `nodemon` | Nodemon | 1 | icon | H, V, WM | nodemon.io |
+| 367 | `tsnode` | ts-node | 2 | icon, lockup-horizontal | V, WM | github.com/TypeStrong/ts-node |
+| 368 | `biomejs` | Biome | 2 | icon-dark, icon | H, V, WM | biomejs.dev |
+| 369 | `oxc` | Oxc | 3 | icon, wordmark-dark, wordmark | H, V | oxc.rs |
+| 370 | `rolldown` | Rolldown | 3 | icon, wordmark-dark, wordmark | H, V | rolldown.rs |
+| 371 | `snowpack` | Snowpack | 0 | — | icon, H, V, WM | www.snowpack.dev |
+| 372 | `stylelint` | stylelint | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | V, WM | github.com/stylelint/stylelint/tree/main/identity |
+| 373 | `commitizen` | Commitizen | 1 | icon | H, V, WM | github.com/commitizen/cz-cli/tree/master/logo |
+| 374 | `semantic-release` | semantic-release | 1 | icon | H, V, WM | github.com/semantic-release/semantic-release/tree/master/media |
+| 375 | `terser` | Terser | 2 | icon, lockup-horizontal | V, WM | terser.org |
+| 376 | `editorconfig` | EditorConfig | 1 | icon | H, V, WM | github.com/editorconfig/editorconfig/tree/master/assets |
+| 377 | `uv` | uv | 1 | icon | H, V, WM | docs.astral.sh/uv |
+| 378 | `selenium` | Selenium | 4 | icon-dark, icon, lockup-horizontal-dark, lockup-horizontal | V, WM | github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos |
+| 379 | `puppeteer` | Puppeteer | 0 | — | icon, H, V, WM | pptr.dev |
+| 380 | `vitest` | Vitest | 4 | icon, lockup-horizontal, wordmark-dark, wordmark | V | vitest.dev |
+| 381 | `mocha` | Mocha | 3 | icon-dark, icon-square, icon | H, V, WM | mochajs.org |
+| 382 | `jasmine` | Jasmine | 3 | icon, lockup-horizontal-dark, lockup-horizontal | V, WM | jasmine.github.io |
+| 383 | `ava` | Ava | 1 | wordmark | icon, H, V | github.com/avajs/ava/tree/main/media |
+| 384 | `chai` | Chai | 0 | — | icon, H, V, WM | www.chaijs.com |
+| 385 | `karma` | Karma | 1 | icon | H, V, WM | github.com/karma-runner/karma/tree/master/logo |
+| 386 | `browserstack` | BrowserStack | 4 | icon, lockup-horizontal-dark, lockup-horizontal-mono, lockup-horizontal | V, WM | www.browserstack.com/press |
+| 387 | `saucelabs` | Sauce Labs | 1 | lockup-horizontal | icon, V, WM | saucelabs.com/company/news |
+| 388 | `testcafe` | TestCafe | 1 | lockup-horizontal | icon, V, WM | testcafe.io |
+| 389 | `webdriverio` | WebdriverIO | 1 | icon | H, V, WM | github.com/webdriverio/webdriverio/tree/main/website/static/img |
+| 390 | `appium` | Appium | 0 | — | icon, H, V, WM | appium.io |
+| 391 | `nightwatch` | Nightwatch.js | 0 | — | icon, H, V, WM | nightwatchjs.org |
+| 392 | `protractor` | Protractor | 1 | lockup-horizontal | icon, V, WM | github.com/angular/protractor/blob/master/logo.svg |
+| 393 | `junit` | JUnit5 | 1 | lockup-horizontal | icon, V, WM | junit.org |
+| 394 | `pytest` | Pytest | 1 | wordmark | icon, H, V | github.com/pytest-dev/pytest/tree/main/doc/en/img |
+| 395 | `codeception` | Codeception | 0 | — | icon, H, V, WM | codeception.com |
+| 396 | `cucumber` | Cucumber | 1 | icon | H, V, WM | cucumber.io |
+| 397 | `k6` | k6 | 1 | icon | H, V, WM | github.com/grafana/k6/tree/master/assets |
+| 398 | `lighthouse` | Lighthouse | 1 | icon | H, V, WM | github.com/GoogleChrome/lighthouse/tree/main/assets |
+| 399 | `msw` | MSW | 2 | icon-square, icon | H, V, WM | mswjs.io |
+
+### Ce que ce lot a réellement ajouté
+
+- **Kit ZIP officiel ouvert** : **BrowserStack** — `BrowserStack_Logo_and_Guidelines.zip`
+  (`browserstack.com/press`) : icône mnemonic, lockup maître noir, lockup blanc et lockup
+  monochrome. Les SVG sont extraits tels quels du kit.
+- **Kit de marques Vercel Geist** : **Turbopack** et **Turborepo** — icônes et lockups
+  horizontaux dans leurs colorways clair et sombre, servis par `vercel.com/geist/brands`.
+- **Dépôts GitHub officiels** : esbuild (`evanw/esbuild`), Parcel (`parcel-bundler/website`),
+  Nx (`nrwl/nx`), Conda (`conda/conda`), NuGet (`NuGet/Media`), ts-node (`TypeStrong/ts-node`),
+  stylelint (`stylelint/stylelint`), Commitizen (`commitizen/cz-cli`), semantic-release,
+  EditorConfig, Selenium (`SeleniumHQ/seleniumhq.github.io`), Ava, Karma, WebdriverIO,
+  Protractor, pytest, k6 et Lighthouse. Les licences de code (MIT, Apache-2.0, etc.) sont
+  notées dans les `source.json` ; le nom et le logo restent des marques de leurs propriétaires.
+- **Pages Brand / sites officiels** : Gradle, Maven, Rollup, SWC, Lerna, Rush, Bower, PyPI,
+  RubyGems, gulp, Grunt, nodemon, Biome, oxc, Rolldown, Terser, uv, Vitest, Mocha, Jasmine,
+  Sauce Labs, TestCafe, JUnit, Cucumber et MSW.
+- **Normalisation technique** : les SVG Karma et Lighthouse ne portaient pas de `viewBox` ; il a
+  été ajouté à partir de leurs dimensions officielles, sans changer le tracé
+  (`transformation: "metadata-strip"`).
+- **Aucune conversion PDF/EPS/AI** dans ce lot : aucun logo du périmètre n'était publié sous
+  cette forme. Aucune vectorisation d'image et aucune recomposition.
+
+### Marques sans aucune version officielle (11)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| browserify | Le site ne publie que `images/browserify.png` ; le dépôt du site ne contient qu'un sprite d'icônes, pas le logo. |
+| cocoapods | Ni le site ni le dépôt officiel `CocoaPods/CocoaPods` ne publient de logo SVG. |
+| composer | Le site publie un logo PNG ; le dépôt officiel ne contient aucun SVG de marque. |
+| poetry | Le site n'expose pas de logo SVG autonome (le SVG inline repéré est le glyphe GitHub) ; le dépôt n'en contient pas. |
+| jspm | Le site ne publie que `jspm.png` ; le dépôt officiel du site ne contient qu'un sprite d'icônes. |
+| snowpack | Le site et le dépôt `withastro/snowpack` ne publient pas de logo de marque SVG (gabarits et favicons seulement). |
+| puppeteer | Ni `pptr.dev` ni `puppeteer/puppeteer` ne publient de logo SVG (seul un schéma de documentation). |
+| chai | Le site et le dépôt `chaijs/chai` ne publient pas de logo SVG ; aucun fichier autonome exploitable. |
+| appium | `appium.io` et `appium/appium.io` ne contiennent pas de logo de marque SVG. |
+| nightwatch | Le site et le dépôt officiel ne publient que des assets raster, pas de logo SVG. |
+| codeception | Les seuls SVG officiels (`logo_footer.svg`, `favicon.svg`) dépendent d'un remplissage CSS (`fill="none"`) et ne sont pas autonomes. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou
+recomposé.
+
+### Vérifications du Lot 7
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | 1 032 logos · **4 153 fichiers** · 1 032 composants · 0 exclu · 6 à revoir |
+| `npm run check` (dans `logos-data/`) | **Vert** — 1 032 logos, 4 153 fichiers |
+| `npx vitest run` (dans `site/`) | **15 fichiers, 97 tests — tous verts** |
+
+Les 86 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
+aucun code du site n'a été modifié.

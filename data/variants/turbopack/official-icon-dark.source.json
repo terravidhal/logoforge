@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Turbopack",
+  "origin": "official-site",
+  "page": "https://vercel.com/geist/brands",
+  "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-color-dark.0ikzu7dppvupt.svg",
+  "fileLabel": "turbopack-color-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/geist/brands",
+  "conditions": "Logo officiel Turbopack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "transformation": "none",
+  "sha256": "7af44e1456d8fbd0f7feb2459b9a15fec9231a7f9e40aa62b358f43f6f9f28f2",
+  "bytes": 1177,
+  "notes": "Icône Turbopack blanche du kit Vercel Geist."
+}

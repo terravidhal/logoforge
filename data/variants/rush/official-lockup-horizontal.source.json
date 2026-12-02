@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Rush",
+  "origin": "official-site",
+  "page": "https://rushjs.io/",
+  "pageTitle": "Rush",
+  "file": "https://rushjs.io/images/rush-horiz.svg",
+  "fileLabel": "rush-horiz.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rushjs.io/",
+  "conditions": "Logo officiel Rush publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Rush",
+  "transformation": "none",
+  "sha256": "b7987fd614683aa0ed4caf7420a293b018f0ad8d95ee3ccb9df56b67b96ba9d8",
+  "bytes": 10602,
+  "notes": "Lockup horizontal Rush du site officiel."
+}

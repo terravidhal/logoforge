@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Conda",
+  "origin": "official-site",
+  "page": "https://docs.conda.io/en/latest/",
+  "pageTitle": "Conda Documentation &#8212; conda-docs documentation",
+  "file": "https://docs.conda.io/en/latest/_static/conda_logo_full.svg",
+  "fileLabel": "conda_logo_full.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://docs.conda.io/",
+  "conditions": "Logo officiel Conda publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Conda Documentation &#8212; conda-docs documentation",
+  "transformation": "none",
+  "sha256": "5214a7eec20d84e18e5055cd3cd5c39546328603fab1c124afc246435b610436",
+  "bytes": 18271,
+  "notes": "Lockup horizontal Conda de la documentation officielle."
+}

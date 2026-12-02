@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Lighthouse",
+  "origin": "official-github",
+  "page": "https://github.com/GoogleChrome/lighthouse/tree/main/assets",
+  "pageTitle": "lighthouse/assets at main · GoogleChrome/lighthouse · GitHub",
+  "file": "https://raw.githubusercontent.com/GoogleChrome/lighthouse/main/assets/lighthouse-logo.svg",
+  "fileLabel": "assets/lighthouse-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/GoogleChrome/lighthouse",
+  "conditions": "Logo officiel Lighthouse publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "lighthouse/assets at main · GoogleChrome/lighthouse · GitHub",
+  "transformation": "metadata-strip",
+  "sha256": "7a78d6bff8361e316e460ec2f73a3e431801a41c1b3004d3980f548f5038454d",
+  "bytes": 1621,
+  "notes": "Icône Lighthouse du dépôt officiel ; viewBox ajouté à partir des dimensions du fichier, tracé inchangé."
+}

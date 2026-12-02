@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "ts-node",
+  "origin": "official-github",
+  "page": "https://github.com/TypeStrong/ts-node",
+  "pageTitle": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+  "file": "https://raw.githubusercontent.com/TypeStrong/ts-node/main/logo-icon.svg",
+  "fileLabel": "logo-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/TypeStrong/ts-node",
+  "conditions": "Logo officiel ts-node publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+  "transformation": "none",
+  "sha256": "2b34139688d1ccdfa056bea5c7e9bd82cc02c237efc410edf235e0455c2038b7",
+  "bytes": 11477,
+  "notes": "Icône ts-node du dépôt officiel TypeStrong/ts-node."
+}

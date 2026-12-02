@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Jasmine",
+  "origin": "official-site",
+  "page": "https://jasmine.github.io/",
+  "pageTitle": "Jasmine Documentation",
+  "file": "https://jasmine.github.io/images/jasmine-white-circle.svg",
+  "fileLabel": "jasmine-white-circle.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://jasmine.github.io/",
+  "conditions": "Logo officiel Jasmine publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Jasmine Documentation",
+  "transformation": "none",
+  "sha256": "cc0ae9088e24cf32407701ae3e6823953b14311e07edf3ea9081ed2e6e3117d1",
+  "bytes": 3315,
+  "notes": "Icône Jasmine circulaire du site officiel."
+}

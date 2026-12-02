@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Biome",
+  "origin": "official-site",
+  "page": "https://biomejs.dev/",
+  "pageTitle": "Biome, toolchain of the web",
+  "file": "https://biomejs.dev/_astro/logo-light-transparent.D6kueihD.svg",
+  "fileLabel": "logo-light-transparent.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://biomejs.dev/",
+  "conditions": "Logo officiel Biome publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Biome, toolchain of the web",
+  "transformation": "none",
+  "sha256": "af99d7ab9c23345d4d0395f6387f676581d368f2d9985eff12ec08e0f5dd09a4",
+  "bytes": 3243,
+  "notes": "Icône Biome du site officiel."
+}

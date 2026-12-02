@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Grunt",
+  "origin": "official-site",
+  "page": "https://gruntjs.com/",
+  "pageTitle": "Grunt: The JavaScript Task Runner",
+  "file": "https://gruntjs.com/img/favicons/safari-pinned-tab.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gruntjs.com/",
+  "conditions": "Logo officiel Grunt publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Grunt: The JavaScript Task Runner",
+  "transformation": "none",
+  "sha256": "a131486d276fef1227c0c2bc8446797120165367735babef39d3425a69a16015",
+  "bytes": 8275,
+  "notes": "Icône Grunt (silhouette) du site officiel."
+}

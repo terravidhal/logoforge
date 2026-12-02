@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pytest",
+  "checked": [
+    {
+      "page": "https://github.com/pytest-dev/pytest/tree/main/doc/en/img",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-lockup-horizontal, official-lockup-vertical restent absentes des sources officielles."
+}

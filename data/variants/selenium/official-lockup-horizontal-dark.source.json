@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Selenium",
+  "origin": "official-github",
+  "page": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+  "pageTitle": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+  "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-logo-white.svg",
+  "fileLabel": "selenium-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/SeleniumHQ/seleniumhq.github.io",
+  "conditions": "Logo officiel Selenium publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+  "transformation": "none",
+  "sha256": "51d422cd25171b9acd5cd08fb1a749a3feb9b93d685511905a0c7b01513c9548",
+  "bytes": 4369,
+  "notes": "Lockup horizontal Selenium blanc du dépôt officiel."
+}

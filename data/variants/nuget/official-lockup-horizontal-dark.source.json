@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "NuGet",
+  "origin": "official-github",
+  "page": "https://github.com/NuGet/Media/tree/main/Images/MainLogo/Other%20Formats",
+  "pageTitle": "Media/Images/MainLogo/Other Formats at main · NuGet/Media · GitHub",
+  "file": "https://raw.githubusercontent.com/NuGet/Media/main/Images/MainLogo/Other%20Formats/nuget-extended.svg",
+  "fileLabel": "nuget-extended.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/NuGet/Media",
+  "conditions": "Logo officiel NuGet publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Media/Images/MainLogo/Other Formats at main · NuGet/Media · GitHub",
+  "transformation": "none",
+  "sha256": "c80b5174d2baf243f4ad60b57bd46d0eb835e956acbadd83121b53514ca1bb0a",
+  "bytes": 823,
+  "notes": "Lockup horizontal NuGet à encre claire (fichier officiel NuGet/Media)."
+}

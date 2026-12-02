@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-square",
+  "brand": "Mocha",
+  "origin": "official-site",
+  "page": "https://mochajs.org/",
+  "pageTitle": "Mocha | Classic, reliable, trusted. ☕",
+  "file": "https://mochajs.org/_astro/mocha-logo.C_cqp8Oe_Z2cSJ4R.svg",
+  "fileLabel": "mocha-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mochajs.org/",
+  "conditions": "Logo officiel Mocha publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Mocha | Classic, reliable, trusted. ☕",
+  "transformation": "none",
+  "sha256": "3a09344d53b86f519b26fd969efb8025c73414948abd26705f88f3dea3c23807",
+  "bytes": 7016,
+  "notes": "Badge carré Mocha du site officiel."
+}

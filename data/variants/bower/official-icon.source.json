@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bower",
+  "origin": "official-site",
+  "page": "https://bower.io/",
+  "pageTitle": "Bower — a package manager for the web",
+  "file": "https://bower.io/img/bower-logo.svg",
+  "fileLabel": "bower-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bower.io/",
+  "conditions": "Logo officiel Bower publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Bower — a package manager for the web",
+  "transformation": "none",
+  "sha256": "c0145c38f940b7706ed5f154909631226a3420f85543b4cd00d1b192245983fb",
+  "bytes": 4645,
+  "notes": "Icône Bower du site officiel."
+}

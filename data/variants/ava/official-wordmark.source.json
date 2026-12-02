@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Ava",
+  "origin": "official-github",
+  "page": "https://github.com/avajs/ava/tree/main/media",
+  "pageTitle": "ava/media at main · avajs/ava · GitHub",
+  "file": "https://raw.githubusercontent.com/avajs/ava/main/media/logo.svg",
+  "fileLabel": "media/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/avajs/ava",
+  "conditions": "Logo officiel Ava publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "ava/media at main · avajs/ava · GitHub",
+  "transformation": "none",
+  "sha256": "8b4a893ffc8d4651021a9e6fc61a61088cf90fd0f4cbf8f9ee616be83f150251",
+  "bytes": 3612,
+  "notes": "Wordmark AVA du dépôt officiel avajs/ava."
+}

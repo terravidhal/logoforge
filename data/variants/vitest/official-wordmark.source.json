@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Vitest",
+  "origin": "official-site",
+  "page": "https://vitest.dev/",
+  "pageTitle": "Vitest | Next Generation testing framework",
+  "file": "https://vitest.dev/assets/vitest-dark.BVx57gsK.svg",
+  "fileLabel": "vitest-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vitest.dev/",
+  "conditions": "Logo officiel Vitest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vitest | Next Generation testing framework",
+  "transformation": "none",
+  "sha256": "330dd22bde4895bf6533ef3efdedc99f9486b8fbeaf5edefc5033f27580cfbf7",
+  "bytes": 5825,
+  "notes": "Wordmark Vitest à encre foncée."
+}

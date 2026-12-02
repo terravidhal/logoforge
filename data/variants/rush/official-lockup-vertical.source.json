@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Rush",
+  "origin": "official-site",
+  "page": "https://rushjs.io/",
+  "pageTitle": "Rush",
+  "file": "https://rushjs.io/images/rush.svg",
+  "fileLabel": "rush.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://rushjs.io/",
+  "conditions": "Logo officiel Rush publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Rush",
+  "transformation": "none",
+  "sha256": "cb4c937a5717fc81e200ff08c94b6a7f4ec0c65d9c1c3442c6aa31f2b78efd65",
+  "bytes": 18612,
+  "notes": "Lockup vertical Rush (moto + nom) du site officiel."
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rolldown",
+  "checked": [
+    {
+      "page": "https://rolldown.rs/",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie pas : official-lockup-horizontal, official-lockup-vertical.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-lockup-horizontal, official-lockup-vertical restent absentes des sources officielles."
+}

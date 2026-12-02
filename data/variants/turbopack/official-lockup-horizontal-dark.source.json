@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Turbopack",
+  "origin": "official-site",
+  "page": "https://vercel.com/geist/brands",
+  "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-logotype-color-dark.3hb-wba3lwgj5.svg",
+  "fileLabel": "turbopack-logotype-color-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/geist/brands",
+  "conditions": "Logo officiel Turbopack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "transformation": "none",
+  "sha256": "61f2cf299cc8fdb91e8c875f49532509eb1a1c746faeb58329e8814dd72bce56",
+  "bytes": 2691,
+  "notes": "Lockup horizontal Turbopack clair pour fond sombre."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "esbuild",
+  "origin": "official-github",
+  "page": "https://github.com/evanw/esbuild/tree/main/images",
+  "pageTitle": "esbuild/images at main · evanw/esbuild · GitHub",
+  "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+  "conditions": "Logo officiel esbuild publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "esbuild/images at main · evanw/esbuild · GitHub",
+  "transformation": "none",
+  "sha256": "ea34d6ebf2f5134a776243cb83a2ca7180e2f8132ef45cf10192af9d21a50219",
+  "bytes": 241,
+  "notes": "Icône esbuild du dépôt officiel evanw/esbuild."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "stylelint",
+  "origin": "official-site",
+  "page": "https://stylelint.io/",
+  "pageTitle": "Stylelint",
+  "file": "https://stylelint.io/_astro/dark.CGaOfEXk.svg",
+  "fileLabel": "dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://stylelint.io/",
+  "conditions": "Logo officiel stylelint publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Stylelint",
+  "transformation": "none",
+  "sha256": "3f429136e8d499432db00e781e405776fda81e8b03c5a59da74c6d803629b595",
+  "bytes": 6514,
+  "notes": "Lockup horizontal stylelint à encre claire pour fond sombre."
+}

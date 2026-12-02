@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Gradle",
+  "origin": "official-site",
+  "page": "https://gradle.org/",
+  "pageTitle": "Gradle by Develocity",
+  "file": "https://gradle.org/assets/images/logos/gradle-logo-light.svg",
+  "fileLabel": "gradle-logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gradle.org/",
+  "conditions": "Logo officiel Gradle publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Gradle by Develocity",
+  "transformation": "none",
+  "sha256": "1b5cae358c6dc9cabcf9374053c5a7a9b50819813cd251ee948fb7cb2855cf3e",
+  "bytes": 2465,
+  "notes": "Lockup horizontal Gradle du site officiel."
+}

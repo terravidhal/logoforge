@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Sauce Labs",
+  "origin": "official-site",
+  "page": "https://saucelabs.com/company/news",
+  "pageTitle": "Sauce Labs | News",
+  "file": "https://cdn.prod.website-files.com/6a23c6059a4ce400627c8a99/6a38fb25907d3c6af1a92426_saucelabs-logo.svg",
+  "fileLabel": "saucelabs-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://saucelabs.com/company/news",
+  "conditions": "Logo officiel Sauce Labs publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Sauce Labs | News",
+  "transformation": "none",
+  "sha256": "083c62e1e0e31597f38f859f7c5ae0d99d1b0b58ae16a26a3ca5c0ae9b4945f0",
+  "bytes": 8759,
+  "notes": "Logo Sauce Labs servi par le CDN du site officiel (webflow)."
+}

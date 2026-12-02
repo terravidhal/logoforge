@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "stylelint",
+  "origin": "official-github",
+  "page": "https://github.com/stylelint/stylelint/tree/main/identity",
+  "pageTitle": "stylelint/identity at main · stylelint/stylelint · GitHub",
+  "file": "https://raw.githubusercontent.com/stylelint/stylelint/main/identity/stylelint-icon-black.svg",
+  "fileLabel": "stylelint-icon-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/stylelint/stylelint",
+  "conditions": "Logo officiel stylelint publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "stylelint/identity at main · stylelint/stylelint · GitHub",
+  "transformation": "none",
+  "sha256": "2ccbde42f9da0ab2704e7bdfe922c29b9fece59ba39ed3421dd9909e65013566",
+  "bytes": 1290,
+  "notes": "Icône stylelint noire du dépôt officiel."
+}

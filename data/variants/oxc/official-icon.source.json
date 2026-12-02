@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "oxc",
+  "origin": "official-site",
+  "page": "https://oxc.rs/",
+  "pageTitle": "The JavaScript Oxidation Compiler",
+  "file": "https://oxc.rs/logo-without-border.svg",
+  "fileLabel": "logo-without-border.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://oxc.rs/",
+  "conditions": "Logo officiel oxc publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "The JavaScript Oxidation Compiler",
+  "transformation": "none",
+  "sha256": "de80ce084bc8786e3e9ac04506046346c716742d9851e26d7dfdc567de484cae",
+  "bytes": 10350,
+  "notes": "Icône oxc du site officiel."
+}

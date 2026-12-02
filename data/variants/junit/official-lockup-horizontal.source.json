@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "JUnit5",
+  "origin": "official-site",
+  "page": "https://junit.org/",
+  "pageTitle": "JUnit",
+  "file": "https://junit.org/assets/img/junit-logo.svg",
+  "fileLabel": "junit-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://junit.org/",
+  "conditions": "Logo officiel JUnit5 publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "JUnit",
+  "transformation": "none",
+  "sha256": "cfe70c3398c8a525c0d934ae3d7b026508bd86e8f1863d1f41a58b0f75961a45",
+  "bytes": 2613,
+  "notes": "Lockup horizontal JUnit du site officiel."
+}

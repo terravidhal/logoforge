@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mocha",
+  "origin": "official-site",
+  "page": "https://mochajs.org/",
+  "pageTitle": "Mocha | Classic, reliable, trusted. ☕",
+  "file": "https://mochajs.org/_astro/icon-light.DOkOPX82.svg",
+  "fileLabel": "icon-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mochajs.org/",
+  "conditions": "Logo officiel Mocha publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Mocha | Classic, reliable, trusted. ☕",
+  "transformation": "none",
+  "sha256": "2bd7e3f9a47792f70b3ddad5bceb1c75d0d1c62a866a7bdd4af47092f0f5ca71",
+  "bytes": 1686,
+  "notes": "Icône Mocha (tasse) à encre foncée."
+}

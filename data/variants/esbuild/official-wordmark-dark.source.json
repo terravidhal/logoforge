@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "esbuild",
+  "origin": "official-github",
+  "page": "https://github.com/evanw/esbuild/tree/main/images",
+  "pageTitle": "esbuild/images at main · evanw/esbuild · GitHub",
+  "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/wordmark-light.svg",
+  "fileLabel": "wordmark-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+  "conditions": "Logo officiel esbuild publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "esbuild/images at main · evanw/esbuild · GitHub",
+  "transformation": "none",
+  "sha256": "d481e38634005ea3c4469a9563e0a637812a82bd1c239fd302be2e8428f6433e",
+  "bytes": 485,
+  "notes": "Wordmark esbuild à encre claire pour fond sombre."
+}

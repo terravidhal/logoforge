@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "PyPI",
+  "origin": "official-site",
+  "page": "https://pypi.org/",
+  "pageTitle": "PyPI · The Python Package Index",
+  "file": "https://pypi.org/static/images/logo-large.516e776d.svg",
+  "fileLabel": "logo-large.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://pypi.org/",
+  "conditions": "Logo officiel PyPI publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "PyPI · The Python Package Index",
+  "transformation": "none",
+  "sha256": "bdeaf436bf80d73c70a11daef68ba1d4ba86ff6d9d4385e0ffa3c51300174dc9",
+  "bytes": 14791,
+  "notes": "Lockup horizontal PyPI servie par pypi.org."
+}

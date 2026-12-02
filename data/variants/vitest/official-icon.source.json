@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Vitest",
+  "origin": "official-site",
+  "page": "https://vitest.dev/",
+  "pageTitle": "Vitest | Next Generation testing framework",
+  "file": "https://vitest.dev/logo-without-border.svg",
+  "fileLabel": "logo-without-border.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vitest.dev/",
+  "conditions": "Logo officiel Vitest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vitest | Next Generation testing framework",
+  "transformation": "none",
+  "sha256": "4c300851030cb8fe2742447b8da3a48d2e8da7c94485c2e096517c92ba631bb4",
+  "bytes": 3960,
+  "notes": "Icône Vitest du site officiel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Turbopack",
+  "origin": "official-site",
+  "page": "https://vercel.com/geist/brands",
+  "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-logotype-color-light.09o-j7mb307x8.svg",
+  "fileLabel": "turbopack-logotype-color-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/geist/brands",
+  "conditions": "Logo officiel Turbopack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+  "transformation": "none",
+  "sha256": "0ea1d643e70d2c64f5dfe64fd6d84b764eec323144d4b37a448a414acf9fc9c5",
+  "bytes": 2691,
+  "notes": "Lockup horizontal Turbopack du kit Vercel Geist."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "BrowserStack",
+  "origin": "official-site",
+  "page": "https://www.browserstack.com/press",
+  "pageTitle": "Press | BrowserStack",
+  "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/Dark+Ligh_mnemonic.svg",
+  "fileLabel": "Dark+Ligh_mnemonic.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.browserstack.com/press",
+  "conditions": "Logo officiel BrowserStack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Press | BrowserStack",
+  "transformation": "none",
+  "sha256": "4560f5016f45a36a5c82ccbfbcd340d818934d182c3a15531952749894dcb1bf",
+  "bytes": 854,
+  "notes": "Icône BrowserStack extraite du kit média officiel BrowserStack_Logo_and_Guidelines.zip."
+}

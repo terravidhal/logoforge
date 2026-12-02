@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Cucumber",
+  "origin": "official-site",
+  "page": "https://cucumber.io/",
+  "pageTitle": "Cucumber",
+  "file": "https://cucumber.io/img/logo.svg",
+  "fileLabel": "img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cucumber.io/",
+  "conditions": "Logo officiel Cucumber publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+  "termsQuote": "Cucumber",
+  "transformation": "none",
+  "sha256": "cf8da60dd1b7d291331971c553a3d86d80428346dd1bbbe589c02ae4d40a93c3",
+  "bytes": 1707,
+  "notes": "Icône Cucumber du site officiel."
+}

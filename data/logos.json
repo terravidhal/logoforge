@@ -2584,7 +2584,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "apple",
@@ -4091,7 +4097,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -4111,10 +4118,40 @@
           "file": "ava.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/ava.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/avajs/ava/main/media/logo.svg",
+          "url": "https://github.com/avajs/ava/tree/main/media",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-github",
+          "page": "https://github.com/avajs/ava/tree/main/media",
+          "pageTitle": "ava/media at main · avajs/ava · GitHub",
+          "file": "https://raw.githubusercontent.com/avajs/ava/main/media/logo.svg",
+          "fileLabel": "media/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/avajs/ava",
+          "conditions": "Logo officiel Ava publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "ava/media at main · avajs/ava · GitHub",
+          "transformation": "none",
+          "sha256": "8b4a893ffc8d4651021a9e6fc61a61088cf90fd0f4cbf8f9ee616be83f150251",
+          "bytes": 3612,
+          "notes": "Wordmark AVA du dépôt officiel avajs/ava."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "aws",
@@ -6265,7 +6302,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -6291,10 +6330,63 @@
           "file": "biomejs.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/biomejs.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://biomejs.dev/_astro/logo-dark-transparent.CVDDMyul.svg",
+          "url": "https://biomejs.dev/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://biomejs.dev/_astro/logo-light-transparent.D6kueihD.svg",
+          "url": "https://biomejs.dev/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://biomejs.dev/",
+          "pageTitle": "Biome, toolchain of the web",
+          "file": "https://biomejs.dev/_astro/logo-dark-transparent.CVDDMyul.svg",
+          "fileLabel": "logo-dark-transparent.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://biomejs.dev/",
+          "conditions": "Logo officiel Biome publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Biome, toolchain of the web",
+          "transformation": "none",
+          "sha256": "2d3c23521793cb840bff439021647bfb4dc7b1fc51c0bc04c2153f5262e5d70d",
+          "bytes": 3243,
+          "notes": "Icône Biome pour fond sombre."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://biomejs.dev/",
+          "pageTitle": "Biome, toolchain of the web",
+          "file": "https://biomejs.dev/_astro/logo-light-transparent.D6kueihD.svg",
+          "fileLabel": "logo-light-transparent.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://biomejs.dev/",
+          "conditions": "Logo officiel Biome publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Biome, toolchain of the web",
+          "transformation": "none",
+          "sha256": "af99d7ab9c23345d4d0395f6387f676581d368f2d9985eff12ec08e0f5dd09a4",
+          "bytes": 3243,
+          "notes": "Icône Biome du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "bitbucket",
@@ -6838,7 +6930,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -6858,10 +6951,40 @@
           "file": "bower.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/bower.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://bower.io/img/bower-logo.svg",
+          "url": "https://bower.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://bower.io/",
+          "pageTitle": "Bower — a package manager for the web",
+          "file": "https://bower.io/img/bower-logo.svg",
+          "fileLabel": "bower-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bower.io/",
+          "conditions": "Logo officiel Bower publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Bower — a package manager for the web",
+          "transformation": "none",
+          "sha256": "c0145c38f940b7706ed5f154909631226a3420f85543b4cd00d1b192245983fb",
+          "bytes": 4645,
+          "notes": "Icône Bower du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "box",
@@ -7075,7 +7198,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "browserstack",
@@ -7090,7 +7219,11 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -7110,10 +7243,108 @@
           "file": "browserstack.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/browserstack.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/Dark+Ligh_mnemonic.svg",
+          "url": "https://www.browserstack.com/press",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/White_master.svg",
+          "url": "https://www.browserstack.com/press",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/Dark_B&W.svg",
+          "url": "https://www.browserstack.com/press",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/Black_master.svg",
+          "url": "https://www.browserstack.com/press",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.browserstack.com/press",
+          "pageTitle": "Press | BrowserStack",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/Dark+Ligh_mnemonic.svg",
+          "fileLabel": "Dark+Ligh_mnemonic.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.browserstack.com/press",
+          "conditions": "Logo officiel BrowserStack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Press | BrowserStack",
+          "transformation": "none",
+          "sha256": "4560f5016f45a36a5c82ccbfbcd340d818934d182c3a15531952749894dcb1bf",
+          "bytes": 854,
+          "notes": "Icône BrowserStack extraite du kit média officiel BrowserStack_Logo_and_Guidelines.zip."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.browserstack.com/press",
+          "pageTitle": "Press | BrowserStack",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/White_master.svg",
+          "fileLabel": "White_master.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.browserstack.com/press",
+          "conditions": "Logo officiel BrowserStack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Press | BrowserStack",
+          "transformation": "none",
+          "sha256": "352dfe68e66276547248c4c8cb12ce2c6f57664f25119362f6aa070868ee3956",
+          "bytes": 5874,
+          "notes": "Lockup horizontal BrowserStack blanc extrait du kit média officiel."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://www.browserstack.com/press",
+          "pageTitle": "Press | BrowserStack",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/Dark_B&W.svg",
+          "fileLabel": "Dark_B&W.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.browserstack.com/press",
+          "conditions": "Logo officiel BrowserStack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Press | BrowserStack",
+          "transformation": "none",
+          "sha256": "63ff3748819d24f32c4c4660c89fea3739974fb7542062636b29b7d74298f1b5",
+          "bytes": 5565,
+          "notes": "Lockup horizontal BrowserStack monochrome extrait du kit média officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.browserstack.com/press",
+          "pageTitle": "Press | BrowserStack",
+          "file": "https://static-assets.browserstack.com/largeStaticAssets/a11y/BrowserStack_Logo_and_Guidelines.zip#BrowserStack_Logo_Guidelines/SVG/Black_master.svg",
+          "fileLabel": "Black_master.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.browserstack.com/press",
+          "conditions": "Logo officiel BrowserStack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Press | BrowserStack",
+          "transformation": "none",
+          "sha256": "e48f06b9dcbff663cc386a441ed6f0bd5ac7d47c34427ddb98a5975739d5f736",
+          "bytes": 5876,
+          "notes": "Lockup horizontal BrowserStack noir extrait du kit média officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "bruno",
@@ -8528,7 +8759,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "chainlink",
@@ -9852,7 +10089,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "coda",
@@ -10216,7 +10459,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "codeclimate",
@@ -11044,7 +11293,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -11058,10 +11308,40 @@
           "file": "commitizen.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/commitizen.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/commitizen/cz-cli/master/logo/commitizen-logo-color.svg",
+          "url": "https://github.com/commitizen/cz-cli/tree/master/logo",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/commitizen/cz-cli/tree/master/logo",
+          "pageTitle": "cz-cli/logo at master · commitizen/cz-cli · GitHub",
+          "file": "https://raw.githubusercontent.com/commitizen/cz-cli/master/logo/commitizen-logo-color.svg",
+          "fileLabel": "commitizen-logo-color.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/commitizen/cz-cli",
+          "conditions": "Logo officiel Commitizen publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "cz-cli/logo at master · commitizen/cz-cli · GitHub",
+          "transformation": "none",
+          "sha256": "36b088109ea408d7b9aea95dcfc932f7841badc70ef2bf09c1f5f1a925e7b4f7",
+          "bytes": 14394,
+          "notes": "Icône Commitizen du dépôt officiel cz-cli."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "compose-multiplatform",
@@ -11160,7 +11440,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "concourse",
@@ -11237,7 +11523,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -11251,10 +11539,62 @@
           "file": "conda.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/conda.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/conda/conda/main/docs/source/_static/img/conda_logo.svg",
+          "url": "https://github.com/conda/conda/blob/main/docs/source/_static/img/conda_logo.svg",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://docs.conda.io/en/latest/_static/conda_logo_full.svg",
+          "url": "https://docs.conda.io/en/latest/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/conda/conda/blob/main/docs/source/_static/img/conda_logo.svg",
+          "pageTitle": "conda/docs/source/_static/img/conda_logo.svg at main · conda/conda · GitHub",
+          "file": "https://raw.githubusercontent.com/conda/conda/main/docs/source/_static/img/conda_logo.svg",
+          "fileLabel": "conda_logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/conda/conda/blob/main/LICENSE",
+          "conditions": "Logo officiel Conda publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "conda/docs/source/_static/img/conda_logo.svg at main · conda/conda · GitHub",
+          "transformation": "none",
+          "sha256": "b351af12bb4ba9f0a1901e8033896c40ba4be8bd0143b3cdf9454846a04673da",
+          "bytes": 5764,
+          "notes": "Icône Conda du dépôt officiel conda/conda."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://docs.conda.io/en/latest/",
+          "pageTitle": "Conda Documentation &#8212; conda-docs documentation",
+          "file": "https://docs.conda.io/en/latest/_static/conda_logo_full.svg",
+          "fileLabel": "conda_logo_full.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.conda.io/",
+          "conditions": "Logo officiel Conda publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Conda Documentation &#8212; conda-docs documentation",
+          "transformation": "none",
+          "sha256": "5214a7eec20d84e18e5055cd3cd5c39546328603fab1c124afc246435b610436",
+          "bytes": 18271,
+          "notes": "Lockup horizontal Conda de la documentation officielle."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "confluence",
@@ -12449,7 +12789,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -12469,10 +12810,40 @@
           "file": "cucumber.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/cucumber.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cucumber.io/img/logo.svg",
+          "url": "https://cucumber.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://cucumber.io/",
+          "pageTitle": "Cucumber",
+          "file": "https://cucumber.io/img/logo.svg",
+          "fileLabel": "img/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cucumber.io/",
+          "conditions": "Logo officiel Cucumber publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Cucumber",
+          "transformation": "none",
+          "sha256": "cf8da60dd1b7d291331971c553a3d86d80428346dd1bbbe589c02ae4d40a93c3",
+          "bytes": 1707,
+          "notes": "Icône Cucumber du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "curl",
@@ -16387,7 +16758,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -16407,10 +16779,40 @@
           "file": "editorconfig.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/editorconfig.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/editorconfig/editorconfig/master/assets/EditorConfig_Logo.svg",
+          "url": "https://github.com/editorconfig/editorconfig/tree/master/assets",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/editorconfig/editorconfig/tree/master/assets",
+          "pageTitle": "editorconfig/assets at master · editorconfig/editorconfig · GitHub",
+          "file": "https://raw.githubusercontent.com/editorconfig/editorconfig/master/assets/EditorConfig_Logo.svg",
+          "fileLabel": "EditorConfig_Logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/editorconfig/editorconfig",
+          "conditions": "Logo officiel EditorConfig publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "editorconfig/assets at master · editorconfig/editorconfig · GitHub",
+          "transformation": "none",
+          "sha256": "bbc0e83dd6dddb57dc5fb8d86ec9ccebf11406e02c1be6cf00af418e2410d466",
+          "bytes": 5519,
+          "notes": "Icône EditorConfig du dépôt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "edx",
@@ -17494,7 +17896,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -17514,10 +17919,85 @@
           "file": "esbuild.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/esbuild.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/logo.svg",
+          "url": "https://github.com/evanw/esbuild/tree/main/images",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/wordmark-light.svg",
+          "url": "https://github.com/evanw/esbuild/tree/main/images",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/wordmark-dark.svg",
+          "url": "https://github.com/evanw/esbuild/tree/main/images",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark-dark",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/evanw/esbuild/tree/main/images",
+          "pageTitle": "esbuild/images at main · evanw/esbuild · GitHub",
+          "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+          "conditions": "Logo officiel esbuild publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "esbuild/images at main · evanw/esbuild · GitHub",
+          "transformation": "none",
+          "sha256": "ea34d6ebf2f5134a776243cb83a2ca7180e2f8132ef45cf10192af9d21a50219",
+          "bytes": 241,
+          "notes": "Icône esbuild du dépôt officiel evanw/esbuild."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/evanw/esbuild/tree/main/images",
+          "pageTitle": "esbuild/images at main · evanw/esbuild · GitHub",
+          "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/wordmark-light.svg",
+          "fileLabel": "wordmark-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+          "conditions": "Logo officiel esbuild publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "esbuild/images at main · evanw/esbuild · GitHub",
+          "transformation": "none",
+          "sha256": "d481e38634005ea3c4469a9563e0a637812a82bd1c239fd302be2e8428f6433e",
+          "bytes": 485,
+          "notes": "Wordmark esbuild à encre claire pour fond sombre."
+        },
+        "official-wordmark": {
+          "origin": "official-github",
+          "page": "https://github.com/evanw/esbuild/tree/main/images",
+          "pageTitle": "esbuild/images at main · evanw/esbuild · GitHub",
+          "file": "https://raw.githubusercontent.com/evanw/esbuild/main/images/wordmark-dark.svg",
+          "fileLabel": "wordmark-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/evanw/esbuild/blob/main/LICENSE.md",
+          "conditions": "Logo officiel esbuild publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "esbuild/images at main · evanw/esbuild · GitHub",
+          "transformation": "none",
+          "sha256": "746bf5eb85f86fa12ae45b1c6bb43b665f66245baeb5adf81a7650c66c3b145a",
+          "bytes": 515,
+          "notes": "Wordmark esbuild à encre foncée."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "eslint",
@@ -23530,7 +24010,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -23550,10 +24032,62 @@
           "file": "gradle.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/gradle.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://gradle.org/assets/icon/safari-pinned-tab.svg",
+          "url": "https://gradle.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://gradle.org/assets/images/logos/gradle-logo-light.svg",
+          "url": "https://gradle.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://gradle.org/",
+          "pageTitle": "Gradle by Develocity",
+          "file": "https://gradle.org/assets/icon/safari-pinned-tab.svg",
+          "fileLabel": "safari-pinned-tab.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://gradle.org/",
+          "conditions": "Logo officiel Gradle publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Gradle by Develocity",
+          "transformation": "none",
+          "sha256": "a53799367ce6970d365b400da901d92a0d00f021ecb8c764afba2a8bbe6429d1",
+          "bytes": 1277,
+          "notes": "Icône Gradle (éléphant) publiée par le site officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://gradle.org/",
+          "pageTitle": "Gradle by Develocity",
+          "file": "https://gradle.org/assets/images/logos/gradle-logo-light.svg",
+          "fileLabel": "gradle-logo-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://gradle.org/",
+          "conditions": "Logo officiel Gradle publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Gradle by Develocity",
+          "transformation": "none",
+          "sha256": "1b5cae358c6dc9cabcf9374053c5a7a9b50819813cd251ee948fb7cb2855cf3e",
+          "bytes": 2465,
+          "notes": "Lockup horizontal Gradle du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "grafana",
@@ -24144,7 +24678,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -24164,10 +24699,40 @@
           "file": "grunt.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/grunt.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://gruntjs.com/img/favicons/safari-pinned-tab.svg",
+          "url": "https://gruntjs.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://gruntjs.com/",
+          "pageTitle": "Grunt: The JavaScript Task Runner",
+          "file": "https://gruntjs.com/img/favicons/safari-pinned-tab.svg",
+          "fileLabel": "safari-pinned-tab.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://gruntjs.com/",
+          "conditions": "Logo officiel Grunt publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Grunt: The JavaScript Task Runner",
+          "transformation": "none",
+          "sha256": "a131486d276fef1227c0c2bc8446797120165367735babef39d3425a69a16015",
+          "bytes": 8275,
+          "notes": "Icône Grunt (silhouette) du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "gsap",
@@ -24228,7 +24793,9 @@
       "guidelines": "https://github.com/gulpjs/artwork",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-vertical-dark",
+        "official-wordmark-dark"
       ],
       "sources": {
         "icon": {
@@ -24242,10 +24809,64 @@
           "file": "gulp.svg",
           "url": "https://github.com/gulpjs/artwork/blob/4e14158817ac88e9a5c02b3b307e6f630fe222fb/gulp-white-text.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://gulpjs.com/img/gulp-white-logo.svg",
+          "url": "https://gulpjs.com/",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://gulpjs.com/img/gulp.svg",
+          "url": "https://gulpjs.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-vertical-dark",
+        "official-wordmark-dark"
+      ],
+      "officialSources": {
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://gulpjs.com/",
+          "pageTitle": "gulp.js",
+          "file": "https://gulpjs.com/img/gulp-white-logo.svg",
+          "fileLabel": "gulp-white-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://gulpjs.com/",
+          "conditions": "Logo officiel gulp publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "gulp.js",
+          "transformation": "none",
+          "sha256": "e108ba0e8c9b322265964cacd964fc4117d752f7e9c168c5d1ffff9a5b32654b",
+          "bytes": 2181,
+          "notes": "Lockup vertical gulp blanc (verre + nom) du site officiel."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://gulpjs.com/",
+          "pageTitle": "gulp.js",
+          "file": "https://gulpjs.com/img/gulp.svg",
+          "fileLabel": "gulp.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://gulpjs.com/",
+          "conditions": "Logo officiel gulp publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "gulp.js",
+          "transformation": "none",
+          "sha256": "808e440e910c32c0a8f3877133e042a9680ab249e6089b34030e52d7a2a11e56",
+          "bytes": 5551,
+          "notes": "Wordmark gulp blanc publié par le site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "gumroad",
@@ -28042,7 +28663,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -28062,10 +28686,85 @@
           "file": "jasmine.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/jasmine.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://jasmine.github.io/images/jasmine-white-circle.svg",
+          "url": "https://jasmine.github.io/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://jasmine.github.io/images/jasmine-white-horizontal.svg",
+          "url": "https://jasmine.github.io/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://jasmine.github.io/images/jasmine-purple-horizontal.svg",
+          "url": "https://jasmine.github.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://jasmine.github.io/",
+          "pageTitle": "Jasmine Documentation",
+          "file": "https://jasmine.github.io/images/jasmine-white-circle.svg",
+          "fileLabel": "jasmine-white-circle.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://jasmine.github.io/",
+          "conditions": "Logo officiel Jasmine publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Jasmine Documentation",
+          "transformation": "none",
+          "sha256": "cc0ae9088e24cf32407701ae3e6823953b14311e07edf3ea9081ed2e6e3117d1",
+          "bytes": 3315,
+          "notes": "Icône Jasmine circulaire du site officiel."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://jasmine.github.io/",
+          "pageTitle": "Jasmine Documentation",
+          "file": "https://jasmine.github.io/images/jasmine-white-horizontal.svg",
+          "fileLabel": "jasmine-white-horizontal.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://jasmine.github.io/",
+          "conditions": "Logo officiel Jasmine publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Jasmine Documentation",
+          "transformation": "none",
+          "sha256": "a8ce8f7e33fb8578c65efa0361255edb4641187bc19e76df57bde4675f54ae7b",
+          "bytes": 9840,
+          "notes": "Lockup horizontal Jasmine blanc du site officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://jasmine.github.io/",
+          "pageTitle": "Jasmine Documentation",
+          "file": "https://jasmine.github.io/images/jasmine-purple-horizontal.svg",
+          "fileLabel": "jasmine-purple-horizontal.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://jasmine.github.io/",
+          "conditions": "Logo officiel Jasmine publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Jasmine Documentation",
+          "transformation": "none",
+          "sha256": "186fc3553fe504fc89600194cd049cf0794b4b4bef8150e636c9f425924d0578",
+          "bytes": 9389,
+          "notes": "Lockup horizontal Jasmine violet du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "java",
@@ -29069,7 +29768,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "julia",
@@ -29159,7 +29864,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -29173,10 +29879,40 @@
           "file": "junit5.svg",
           "url": "https://github.com/junit-team/junit5/blob/86465f4f491219ad0c0cf9c64eddca7b0edeb86f/assets/img/junit5-logo.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://junit.org/assets/img/junit-logo.svg",
+          "url": "https://junit.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://junit.org/",
+          "pageTitle": "JUnit",
+          "file": "https://junit.org/assets/img/junit-logo.svg",
+          "fileLabel": "junit-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://junit.org/",
+          "conditions": "Logo officiel JUnit5 publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "JUnit",
+          "transformation": "none",
+          "sha256": "cfe70c3398c8a525c0d934ae3d7b026508bd86e8f1863d1f41a58b0f75961a45",
+          "bytes": 2613,
+          "notes": "Lockup horizontal JUnit du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "jupyter",
@@ -29415,7 +30151,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -29429,10 +30166,40 @@
           "file": "k6.svg",
           "url": "https://commons.wikimedia.org/wiki/File:K6-logo.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/grafana/k6/master/assets/logo.svg",
+          "url": "https://github.com/grafana/k6/tree/master/assets",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/grafana/k6/tree/master/assets",
+          "pageTitle": "k6/assets at master · grafana/k6 · GitHub",
+          "file": "https://raw.githubusercontent.com/grafana/k6/master/assets/logo.svg",
+          "fileLabel": "assets/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/grafana/k6",
+          "conditions": "Logo officiel k6 publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "k6/assets at master · grafana/k6 · GitHub",
+          "transformation": "none",
+          "sha256": "36136e114b6418cea0fc289915b2920e252084cd507e01b5d09c1513e09391de",
+          "bytes": 2445,
+          "notes": "Icône k6 du dépôt officiel grafana/k6."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "kafka",
@@ -29584,7 +30351,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -29598,10 +30366,40 @@
           "file": "karma.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/karma.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/karma-runner/karma/master/logo/logo.svg",
+          "url": "https://github.com/karma-runner/karma/tree/master/logo",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/karma-runner/karma/tree/master/logo",
+          "pageTitle": "karma/logo at master · karma-runner/karma · GitHub",
+          "file": "https://raw.githubusercontent.com/karma-runner/karma/master/logo/logo.svg",
+          "fileLabel": "logo/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/karma-runner/karma",
+          "conditions": "Logo officiel Karma publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "karma/logo at master · karma-runner/karma · GitHub",
+          "transformation": "metadata-strip",
+          "sha256": "5983196fede19934eb0bce216c5dff49f6fb898186a851588dee96f8980cb02d",
+          "bytes": 3876,
+          "notes": "Icône Karma du dépôt officiel ; viewBox ajouté à partir des dimensions du fichier, tracé inchangé."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "katalon",
@@ -31115,7 +31913,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -31135,10 +31934,40 @@
           "file": "lerna.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/lerna.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://lerna.js.org/images/lerna-logo-light.svg",
+          "url": "https://lerna.js.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://lerna.js.org/",
+          "pageTitle": "Documentation | Lerna",
+          "file": "https://lerna.js.org/images/lerna-logo-light.svg",
+          "fileLabel": "lerna-logo-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://lerna.js.org/",
+          "conditions": "Logo officiel Lerna publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Documentation | Lerna",
+          "transformation": "none",
+          "sha256": "0ac9be692635f3b32cf23bb60d9fdaf79adcbae1e1a52a259bd223f0c20a7ab8",
+          "bytes": 227839,
+          "notes": "Icône Lerna du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "less",
@@ -31417,7 +32246,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -31437,10 +32267,40 @@
           "file": "lighthouse.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/lighthouse.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/GoogleChrome/lighthouse/main/assets/lighthouse-logo.svg",
+          "url": "https://github.com/GoogleChrome/lighthouse/tree/main/assets",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/GoogleChrome/lighthouse/tree/main/assets",
+          "pageTitle": "lighthouse/assets at main · GoogleChrome/lighthouse · GitHub",
+          "file": "https://raw.githubusercontent.com/GoogleChrome/lighthouse/main/assets/lighthouse-logo.svg",
+          "fileLabel": "assets/lighthouse-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/GoogleChrome/lighthouse",
+          "conditions": "Logo officiel Lighthouse publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "lighthouse/assets at main · GoogleChrome/lighthouse · GitHub",
+          "transformation": "metadata-strip",
+          "sha256": "7a78d6bff8361e316e460ec2f73a3e431801a41c1b3004d3980f548f5038454d",
+          "bytes": 1621,
+          "notes": "Icône Lighthouse du dépôt officiel ; viewBox ajouté à partir des dimensions du fichier, tracé inchangé."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "lightstep",
@@ -33761,7 +34621,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -33781,10 +34644,85 @@
           "file": "maven.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/maven.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://maven.apache.org/images/apache-maven-project-dark-theme.svg",
+          "url": "https://maven.apache.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://maven.apache.org/images/apache-maven-project-light-theme.svg",
+          "url": "https://maven.apache.org/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://maven.apache.org/images/logos/MavenLogoLeaf.svg",
+          "url": "https://maven.apache.org/images/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://maven.apache.org/",
+          "pageTitle": "Welcome to Apache Maven – Maven",
+          "file": "https://maven.apache.org/images/apache-maven-project-dark-theme.svg",
+          "fileLabel": "apache-maven-project-dark-theme.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://maven.apache.org/",
+          "conditions": "Logo officiel Apache Maven publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Welcome to Apache Maven – Maven",
+          "transformation": "none",
+          "sha256": "2fd286ccb35aca36160d53ecd77965e671f0bed2b404e3517d09b6eb38d2f4ff",
+          "bytes": 25453,
+          "notes": "Lockup horizontal Apache Maven pour fond sombre."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://maven.apache.org/",
+          "pageTitle": "Welcome to Apache Maven – Maven",
+          "file": "https://maven.apache.org/images/apache-maven-project-light-theme.svg",
+          "fileLabel": "apache-maven-project-light-theme.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://maven.apache.org/",
+          "conditions": "Logo officiel Apache Maven publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Welcome to Apache Maven – Maven",
+          "transformation": "none",
+          "sha256": "cdd4f6e2f0c05a3617b8cee6e5ab02fd96ba1efdd873edcc261e899a81be59d2",
+          "bytes": 25462,
+          "notes": "Lockup horizontal Apache Maven pour fond clair."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://maven.apache.org/images/",
+          "pageTitle": "Index of /images",
+          "file": "https://maven.apache.org/images/logos/MavenLogoLeaf.svg",
+          "fileLabel": "MavenLogoLeaf.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://maven.apache.org/",
+          "conditions": "Logo officiel Apache Maven publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Index of /images",
+          "transformation": "none",
+          "sha256": "77810f3c07c543130ad2c5f45a04f107710b476a3bd77608c1ce10bd24b76553",
+          "bytes": 14835,
+          "notes": "Wordmark Maven avec feuille officielle."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "mcp",
@@ -35540,7 +36478,10 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-dark",
+        "official-icon-square",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -35554,10 +36495,86 @@
           "file": "mocha.svg",
           "url": "https://mochajs.org",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://mochajs.org/_astro/icon-dark.DfedUq3L.svg",
+          "url": "https://mochajs.org/",
+          "license": "trademark"
+        },
+        "official-icon-square": {
+          "origin": "official-site",
+          "file": "https://mochajs.org/_astro/mocha-logo.C_cqp8Oe_Z2cSJ4R.svg",
+          "url": "https://mochajs.org/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://mochajs.org/_astro/icon-light.DOkOPX82.svg",
+          "url": "https://mochajs.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon-square",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://mochajs.org/",
+          "pageTitle": "Mocha | Classic, reliable, trusted. ☕",
+          "file": "https://mochajs.org/_astro/icon-dark.DfedUq3L.svg",
+          "fileLabel": "icon-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://mochajs.org/",
+          "conditions": "Logo officiel Mocha publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Mocha | Classic, reliable, trusted. ☕",
+          "transformation": "none",
+          "sha256": "d346f2491de394901181c98d9488a4e2fc63ebb4fc88cb5413244c6a2c8039d7",
+          "bytes": 1686,
+          "notes": "Icône Mocha (tasse) pour fond sombre."
+        },
+        "official-icon-square": {
+          "origin": "official-site",
+          "page": "https://mochajs.org/",
+          "pageTitle": "Mocha | Classic, reliable, trusted. ☕",
+          "file": "https://mochajs.org/_astro/mocha-logo.C_cqp8Oe_Z2cSJ4R.svg",
+          "fileLabel": "mocha-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://mochajs.org/",
+          "conditions": "Logo officiel Mocha publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Mocha | Classic, reliable, trusted. ☕",
+          "transformation": "none",
+          "sha256": "3a09344d53b86f519b26fd969efb8025c73414948abd26705f88f3dea3c23807",
+          "bytes": 7016,
+          "notes": "Badge carré Mocha du site officiel."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://mochajs.org/",
+          "pageTitle": "Mocha | Classic, reliable, trusted. ☕",
+          "file": "https://mochajs.org/_astro/icon-light.DOkOPX82.svg",
+          "fileLabel": "icon-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://mochajs.org/",
+          "conditions": "Logo officiel Mocha publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Mocha | Classic, reliable, trusted. ☕",
+          "transformation": "none",
+          "sha256": "2bd7e3f9a47792f70b3ddad5bceb1c75d0d1c62a866a7bdd4af47092f0f5ca71",
+          "bytes": 1686,
+          "notes": "Icône Mocha (tasse) à encre foncée."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "momentjs",
@@ -35948,7 +36965,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-square",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -35968,10 +36987,63 @@
           "file": "msw-icon.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/msw-icon.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-square": {
+          "origin": "official-site",
+          "file": "https://mswjs.io/logo.svg",
+          "url": "https://mswjs.io/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://mswjs.io/icon.svg",
+          "url": "https://mswjs.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-square",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-square": {
+          "origin": "official-site",
+          "page": "https://mswjs.io/",
+          "pageTitle": "Mock Service Worker - API mocking library for browser and Node.js",
+          "file": "https://mswjs.io/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://mswjs.io/",
+          "conditions": "Logo officiel MSW publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Mock Service Worker - API mocking library for browser and Node.js",
+          "transformation": "none",
+          "sha256": "637bca3c5c327521da685a7bff4b9b27325da62e8300ea51c7b2bcedaecded57",
+          "bytes": 2563,
+          "notes": "Icône carrée MSW du site officiel."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://mswjs.io/",
+          "pageTitle": "Mock Service Worker - API mocking library for browser and Node.js",
+          "file": "https://mswjs.io/icon.svg",
+          "fileLabel": "icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://mswjs.io/",
+          "conditions": "Logo officiel MSW publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Mock Service Worker - API mocking library for browser and Node.js",
+          "transformation": "none",
+          "sha256": "9b926ddb557ba4f324626733cb6ce862fb1d5df6a7b5c875e1e195ddebbdb1de",
+          "bytes": 2346,
+          "notes": "Icône MSW du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "mtn",
@@ -37523,7 +38595,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "nim",
@@ -37791,7 +38869,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -37811,10 +38890,40 @@
           "file": "nodemon.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/nodemon.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://nodemon.io/nodemon.svg",
+          "url": "https://nodemon.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://nodemon.io/",
+          "pageTitle": "nodemon",
+          "file": "https://nodemon.io/nodemon.svg",
+          "fileLabel": "nodemon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://nodemon.io/",
+          "conditions": "Logo officiel nodemon publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "nodemon",
+          "transformation": "none",
+          "sha256": "ab137e90fbbbbd6f8f7c0acf89eb07af1623da5e505ca1f6df37fb07f16c725a",
+          "bytes": 1213,
+          "notes": "Icône nodemon du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "nomad",
@@ -38127,7 +39236,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -38147,10 +39258,63 @@
           "file": "nuget.svg",
           "url": "https://github.com/NuGet/Media/blob/89f7c87245e52e8ce91d94c0a47f44c6576e3a0d/Images/MainLogo/Vector/nuget.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/NuGet/Media/main/Images/MainLogo/Vector/nuget.svg",
+          "url": "https://github.com/NuGet/Media/tree/main/Images/MainLogo/Vector",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/NuGet/Media/main/Images/MainLogo/Other%20Formats/nuget-extended.svg",
+          "url": "https://github.com/NuGet/Media/tree/main/Images/MainLogo/Other%20Formats",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/NuGet/Media/tree/main/Images/MainLogo/Vector",
+          "pageTitle": "Media/Images/MainLogo/Vector at main · NuGet/Media · GitHub",
+          "file": "https://raw.githubusercontent.com/NuGet/Media/main/Images/MainLogo/Vector/nuget.svg",
+          "fileLabel": "nuget.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/NuGet/Media",
+          "conditions": "Logo officiel NuGet publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Media/Images/MainLogo/Vector at main · NuGet/Media · GitHub",
+          "transformation": "none",
+          "sha256": "10b26790266ccb45d89f5af201ace89c69d3c258225bf6d6de996f800d1759e5",
+          "bytes": 2280,
+          "notes": "Icône NuGet du dépôt officiel NuGet/Media."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/NuGet/Media/tree/main/Images/MainLogo/Other%20Formats",
+          "pageTitle": "Media/Images/MainLogo/Other Formats at main · NuGet/Media · GitHub",
+          "file": "https://raw.githubusercontent.com/NuGet/Media/main/Images/MainLogo/Other%20Formats/nuget-extended.svg",
+          "fileLabel": "nuget-extended.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/NuGet/Media",
+          "conditions": "Logo officiel NuGet publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Media/Images/MainLogo/Other Formats at main · NuGet/Media · GitHub",
+          "transformation": "none",
+          "sha256": "c80b5174d2baf243f4ad60b57bd46d0eb835e956acbadd83121b53514ca1bb0a",
+          "bytes": 823,
+          "notes": "Lockup horizontal NuGet à encre claire (fichier officiel NuGet/Media)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "numpy",
@@ -38451,7 +39615,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -38483,10 +39648,40 @@
           "file": "nx.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/nx.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.svg",
+          "url": "https://github.com/nrwl/nx/tree/master/images",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-github",
+          "page": "https://github.com/nrwl/nx/tree/master/images",
+          "pageTitle": "nx/images at master · nrwl/nx · GitHub",
+          "file": "https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.svg",
+          "fileLabel": "nx-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/nrwl/nx",
+          "conditions": "Logo officiel Nx publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "nx/images at master · nrwl/nx · GitHub",
+          "transformation": "none",
+          "sha256": "2c3a09aad01bf8bc6937a6398cf8403174e8c713bd39f9ce9358d9b72d9693f2",
+          "bytes": 1529,
+          "notes": "Wordmark Nx du dépôt officiel nrwl/nx."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "o2switch",
@@ -40556,7 +41751,10 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -40588,10 +41786,85 @@
           "file": "oxc.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/oxc.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://oxc.rs/logo-without-border.svg",
+          "url": "https://oxc.rs/",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://oxc.rs/assets/oxc-light.Bj9AWGSR.svg",
+          "url": "https://oxc.rs/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://oxc.rs/assets/oxc-dark.CUw-fM3A.svg",
+          "url": "https://oxc.rs/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark-dark",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://oxc.rs/",
+          "pageTitle": "The JavaScript Oxidation Compiler",
+          "file": "https://oxc.rs/logo-without-border.svg",
+          "fileLabel": "logo-without-border.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://oxc.rs/",
+          "conditions": "Logo officiel oxc publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "The JavaScript Oxidation Compiler",
+          "transformation": "none",
+          "sha256": "de80ce084bc8786e3e9ac04506046346c716742d9851e26d7dfdc567de484cae",
+          "bytes": 10350,
+          "notes": "Icône oxc du site officiel."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://oxc.rs/",
+          "pageTitle": "The JavaScript Oxidation Compiler",
+          "file": "https://oxc.rs/assets/oxc-light.Bj9AWGSR.svg",
+          "fileLabel": "oxc-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://oxc.rs/",
+          "conditions": "Logo officiel oxc publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "The JavaScript Oxidation Compiler",
+          "transformation": "none",
+          "sha256": "2c8035cb007f1e967cf71fb778616f7ad8667dca229879d61ee66381aac5e175",
+          "bytes": 12725,
+          "notes": "Wordmark oxc à encre claire pour fond sombre."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://oxc.rs/",
+          "pageTitle": "The JavaScript Oxidation Compiler",
+          "file": "https://oxc.rs/assets/oxc-dark.CUw-fM3A.svg",
+          "fileLabel": "oxc-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://oxc.rs/",
+          "conditions": "Logo officiel oxc publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "The JavaScript Oxidation Compiler",
+          "transformation": "none",
+          "sha256": "70991a74fe7d5cc133929afc906efb0d5f44ec001c0f97e3be104effc948a532",
+          "bytes": 12731,
+          "notes": "Wordmark oxc à encre foncée."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "p5js",
@@ -40880,7 +42153,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -40906,10 +42180,40 @@
           "file": "parcel-icon.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/parcel-icon.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/parcel-bundler/website/master/src/assets/logo.svg",
+          "url": "https://github.com/parcel-bundler/website",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/parcel-bundler/website",
+          "pageTitle": "GitHub - parcel-bundler/website: 🌎 Parcel website · GitHub",
+          "file": "https://raw.githubusercontent.com/parcel-bundler/website/master/src/assets/logo.svg",
+          "fileLabel": "src/assets/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/parcel-bundler/website",
+          "conditions": "Logo officiel Parcel publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "GitHub - parcel-bundler/website: 🌎 Parcel website · GitHub",
+          "transformation": "none",
+          "sha256": "83c8c3c0b3c31de42be982d3384393240db05ebb713161c4789a78a7f32b92cb",
+          "bytes": 3249,
+          "notes": "Logo Parcel du dépôt officiel du site parceljs.org."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "passbolt",
@@ -42738,7 +44042,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "polars",
@@ -43988,7 +45298,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -44002,10 +45313,40 @@
           "file": "protractor.svg",
           "url": "https://github.com/angular/protractor/blob/4bc80d1a459542d883ea9200e4e1f48d265d0fda/logo.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/angular/protractor/master/logo.svg",
+          "url": "https://github.com/angular/protractor/blob/master/logo.svg",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/angular/protractor/blob/master/logo.svg",
+          "pageTitle": "protractor/logo.svg at master · angular/protractor · GitHub",
+          "file": "https://raw.githubusercontent.com/angular/protractor/master/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/angular/protractor",
+          "conditions": "Logo officiel Protractor publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "protractor/logo.svg at master · angular/protractor · GitHub",
+          "transformation": "none",
+          "sha256": "3263730b87ec742af6f5e0066a1748224b36ffaa709c4dbef2fbfc25703cf2e4",
+          "bytes": 26673,
+          "notes": "Lockup horizontal Protractor du dépôt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "pulumi",
@@ -44248,7 +45589,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "purescript",
@@ -44546,7 +45893,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -44566,10 +45915,62 @@
           "file": "pypi.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/pypi.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://pypi.org/static/images/logo-small.0e0855d0.svg",
+          "url": "https://pypi.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://pypi.org/static/images/logo-large.516e776d.svg",
+          "url": "https://pypi.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://pypi.org/",
+          "pageTitle": "PyPI · The Python Package Index",
+          "file": "https://pypi.org/static/images/logo-small.0e0855d0.svg",
+          "fileLabel": "logo-small.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://pypi.org/",
+          "conditions": "Logo officiel PyPI publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "PyPI · The Python Package Index",
+          "transformation": "none",
+          "sha256": "17c269ec01755e8aa727aad1cec8278527367fb04586e3756b4fdd46ea0f4e59",
+          "bytes": 53047,
+          "notes": "Icône PyPI servie par pypi.org."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://pypi.org/",
+          "pageTitle": "PyPI · The Python Package Index",
+          "file": "https://pypi.org/static/images/logo-large.516e776d.svg",
+          "fileLabel": "logo-large.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://pypi.org/",
+          "conditions": "Logo officiel PyPI publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "PyPI · The Python Package Index",
+          "transformation": "none",
+          "sha256": "bdeaf436bf80d73c70a11daef68ba1d4ba86ff6d9d4385e0ffa3c51300174dc9",
+          "bytes": 14791,
+          "notes": "Lockup horizontal PyPI servie par pypi.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "pyscript",
@@ -44668,7 +46069,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -44682,10 +46084,40 @@
           "file": "pytest.svg",
           "url": "https://github.com/pytest-dev/design/blob/081f06cd2d6cd742e68f593560a2e8c1802feb7c/pytest_logo/pytest_logo.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/pytest-dev/pytest/main/doc/en/img/pytest_logo_curves.svg",
+          "url": "https://github.com/pytest-dev/pytest/tree/main/doc/en/img",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-github",
+          "page": "https://github.com/pytest-dev/pytest/tree/main/doc/en/img",
+          "pageTitle": "pytest/doc/en/img at main · pytest-dev/pytest · GitHub",
+          "file": "https://raw.githubusercontent.com/pytest-dev/pytest/main/doc/en/img/pytest_logo_curves.svg",
+          "fileLabel": "pytest_logo_curves.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/pytest-dev/pytest",
+          "conditions": "Logo officiel Pytest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "pytest/doc/en/img at main · pytest-dev/pytest · GitHub",
+          "transformation": "none",
+          "sha256": "207bfa71c4f6053f439c58e40b47cca81e6126b51a6b7222f1e7d7fd9c7b0b5f",
+          "bytes": 7833,
+          "notes": "Wordmark pytest du dépôt officiel pytest-dev/pytest."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "python",
@@ -48287,7 +49719,10 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -48319,10 +49754,85 @@
           "file": "rolldown.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rolldown.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://rolldown.rs/logo-without-border.svg",
+          "url": "https://rolldown.rs/",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://rolldown.rs/assets/rolldown-light.CgGa0HQi.svg",
+          "url": "https://rolldown.rs/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://rolldown.rs/assets/rolldown-dark.D8yxRnXu.svg",
+          "url": "https://rolldown.rs/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark-dark",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://rolldown.rs/",
+          "pageTitle": "Rolldown",
+          "file": "https://rolldown.rs/logo-without-border.svg",
+          "fileLabel": "logo-without-border.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rolldown.rs/",
+          "conditions": "Logo officiel Rolldown publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Rolldown",
+          "transformation": "none",
+          "sha256": "b7f694cbf04eac5332d3518922e3580e766b238db67cabbe2b9a9e2e56cbce9e",
+          "bytes": 6983,
+          "notes": "Icône Rolldown du site officiel."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://rolldown.rs/",
+          "pageTitle": "Rolldown",
+          "file": "https://rolldown.rs/assets/rolldown-light.CgGa0HQi.svg",
+          "fileLabel": "rolldown-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rolldown.rs/",
+          "conditions": "Logo officiel Rolldown publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Rolldown",
+          "transformation": "none",
+          "sha256": "d60edab1c8ec88b9ddc2520a7a0e7d4eb1b135209c6a6224b8bfe8c349a04c90",
+          "bytes": 9901,
+          "notes": "Wordmark Rolldown à encre claire pour fond sombre."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://rolldown.rs/",
+          "pageTitle": "Rolldown",
+          "file": "https://rolldown.rs/assets/rolldown-dark.D8yxRnXu.svg",
+          "fileLabel": "rolldown-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rolldown.rs/",
+          "conditions": "Logo officiel Rolldown publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Rolldown",
+          "transformation": "none",
+          "sha256": "32f534ce2ae87df177c4d979016dbba3ba0cb68fb604e06e7fd6bcda5cb11d9f",
+          "bytes": 9907,
+          "notes": "Wordmark Rolldown à encre foncée."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "rollup",
@@ -48336,7 +49846,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -48350,10 +49861,40 @@
           "file": "rollupdotjs.svg",
           "url": "https://rollupjs.org",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://rollupjs.org/rollup-logo.svg",
+          "url": "https://rollupjs.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://rollupjs.org/",
+          "pageTitle": "Rollup",
+          "file": "https://rollupjs.org/rollup-logo.svg",
+          "fileLabel": "rollup-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rollupjs.org/",
+          "conditions": "Logo officiel rollup.js publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Rollup",
+          "transformation": "none",
+          "sha256": "8601b458d01cd91ba69247018999508a6940d920742638b19096029faf39f8d6",
+          "bytes": 3800,
+          "notes": "Icône Rollup servie par le site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ruby",
@@ -48499,7 +50040,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -48519,10 +50061,40 @@
           "file": "rubygems.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rubygems.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://rubygems.org/rubygems_logo.svg",
+          "url": "https://rubygems.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://rubygems.org/",
+          "pageTitle": "RubyGems.org | your community gem host",
+          "file": "https://rubygems.org/rubygems_logo.svg",
+          "fileLabel": "rubygems_logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rubygems.org/",
+          "conditions": "Logo officiel RubyGems publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "RubyGems.org | your community gem host",
+          "transformation": "none",
+          "sha256": "bae5ef85e46d43efc9b4a61996d13d95a88936eb33127854d6f73003f7e6df1d",
+          "bytes": 315,
+          "notes": "Icône RubyGems du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "rubymine",
@@ -48577,7 +50149,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -48609,10 +50183,62 @@
           "file": "rush.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/rush.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://rushjs.io/images/rush-horiz.svg",
+          "url": "https://rushjs.io/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://rushjs.io/images/rush.svg",
+          "url": "https://rushjs.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://rushjs.io/",
+          "pageTitle": "Rush",
+          "file": "https://rushjs.io/images/rush-horiz.svg",
+          "fileLabel": "rush-horiz.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rushjs.io/",
+          "conditions": "Logo officiel Rush publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Rush",
+          "transformation": "none",
+          "sha256": "b7987fd614683aa0ed4caf7420a293b018f0ad8d95ee3ccb9df56b67b96ba9d8",
+          "bytes": 10602,
+          "notes": "Lockup horizontal Rush du site officiel."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://rushjs.io/",
+          "pageTitle": "Rush",
+          "file": "https://rushjs.io/images/rush.svg",
+          "fileLabel": "rush.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://rushjs.io/",
+          "conditions": "Logo officiel Rush publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Rush",
+          "transformation": "none",
+          "sha256": "cb4c937a5717fc81e200ff08c94b6a7f4ec0c65d9c1c3442c6aa31f2b78efd65",
+          "bytes": 18612,
+          "notes": "Lockup vertical Rush (moto + nom) du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "rust",
@@ -48884,7 +50510,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -48898,10 +50525,40 @@
           "file": "saucelabs.svg",
           "url": "https://saucelabs.com",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://cdn.prod.website-files.com/6a23c6059a4ce400627c8a99/6a38fb25907d3c6af1a92426_saucelabs-logo.svg",
+          "url": "https://saucelabs.com/company/news",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://saucelabs.com/company/news",
+          "pageTitle": "Sauce Labs | News",
+          "file": "https://cdn.prod.website-files.com/6a23c6059a4ce400627c8a99/6a38fb25907d3c6af1a92426_saucelabs-logo.svg",
+          "fileLabel": "saucelabs-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://saucelabs.com/company/news",
+          "conditions": "Logo officiel Sauce Labs publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Sauce Labs | News",
+          "transformation": "none",
+          "sha256": "083c62e1e0e31597f38f859f7c5ae0d99d1b0b58ae16a26a3ca5c0ae9b4945f0",
+          "bytes": 8759,
+          "notes": "Logo Sauce Labs servi par le CDN du site officiel (webflow)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "scala",
@@ -49236,7 +50893,11 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -49250,10 +50911,108 @@
           "file": "selenium.svg",
           "url": "https://github.com/SeleniumHQ/heroku-selenium/blob/2f66891ba030d3aa1f36ab1748c52ba4fb4e057d/selenium-green.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-mark-white.svg",
+          "url": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-mark-green.svg",
+          "url": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-logo-white.svg",
+          "url": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-logo-green.svg",
+          "url": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "pageTitle": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-mark-white.svg",
+          "fileLabel": "selenium-mark-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/SeleniumHQ/seleniumhq.github.io",
+          "conditions": "Logo officiel Selenium publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "transformation": "none",
+          "sha256": "c05b3f907b4c8e527053d1dc20045cac61f177df39f20f7092ff2ee889b509ef",
+          "bytes": 4368,
+          "notes": "Marque Selenium blanche du dépôt officiel du site."
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "pageTitle": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-mark-green.svg",
+          "fileLabel": "selenium-mark-green.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/SeleniumHQ/seleniumhq.github.io",
+          "conditions": "Logo officiel Selenium publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "transformation": "none",
+          "sha256": "0cb29616e5f40a54902d7664f92a182945d58e86caf3bf04bba1528b2ae6ae85",
+          "bytes": 4182,
+          "notes": "Marque Selenium verte du dépôt officiel du site."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "pageTitle": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-logo-white.svg",
+          "fileLabel": "selenium-logo-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/SeleniumHQ/seleniumhq.github.io",
+          "conditions": "Logo officiel Selenium publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "transformation": "none",
+          "sha256": "51d422cd25171b9acd5cd08fb1a749a3feb9b93d685511905a0c7b01513c9548",
+          "bytes": 4369,
+          "notes": "Lockup horizontal Selenium blanc du dépôt officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/SeleniumHQ/seleniumhq.github.io/tree/trunk/website_and_docs/static/images/logos",
+          "pageTitle": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "file": "https://raw.githubusercontent.com/SeleniumHQ/seleniumhq.github.io/trunk/website_and_docs/static/images/logos/selenium-logo-green.svg",
+          "fileLabel": "selenium-logo-green.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/SeleniumHQ/seleniumhq.github.io",
+          "conditions": "Logo officiel Selenium publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "seleniumhq.github.io/website_and_docs/static/images/logos at trunk · SeleniumHQ/seleniumhq.github.io · GitHub",
+          "transformation": "none",
+          "sha256": "46b2ef7beb467d7187c28cdd91144431b2757a35c9c461600c52f4dc6632515b",
+          "bytes": 4183,
+          "notes": "Lockup horizontal Selenium vert du dépôt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "semantic-release",
@@ -49268,7 +51027,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -49288,10 +51048,40 @@
           "file": "semantic-release.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/semantic-release.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/semantic-release/semantic-release/master/media/semantic-release-logo.svg",
+          "url": "https://github.com/semantic-release/semantic-release/tree/master/media",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/semantic-release/semantic-release/tree/master/media",
+          "pageTitle": "semantic-release/media at master · semantic-release/semantic-release · GitHub",
+          "file": "https://raw.githubusercontent.com/semantic-release/semantic-release/master/media/semantic-release-logo.svg",
+          "fileLabel": "semantic-release-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/semantic-release/semantic-release",
+          "conditions": "Logo officiel semantic-release publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "semantic-release/media at master · semantic-release/semantic-release · GitHub",
+          "transformation": "none",
+          "sha256": "e8db5e2d773b7f570a72a99a50539f541e38d052437c55d64649f35a699b9437",
+          "bytes": 715,
+          "notes": "Icône semantic-release du dépôt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "semantic-ui",
@@ -50434,7 +52224,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "snyk",
@@ -53100,7 +54896,11 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -53120,10 +54920,108 @@
           "file": "stylelint.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/stylelint.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/stylelint/stylelint/main/identity/stylelint-icon-white.svg",
+          "url": "https://github.com/stylelint/stylelint/tree/main/identity",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/stylelint/stylelint/main/identity/stylelint-icon-black.svg",
+          "url": "https://github.com/stylelint/stylelint/tree/main/identity",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://stylelint.io/_astro/dark.CGaOfEXk.svg",
+          "url": "https://stylelint.io/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://stylelint.io/_astro/light.B9Y-oPnn.svg",
+          "url": "https://stylelint.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-github",
+          "page": "https://github.com/stylelint/stylelint/tree/main/identity",
+          "pageTitle": "stylelint/identity at main · stylelint/stylelint · GitHub",
+          "file": "https://raw.githubusercontent.com/stylelint/stylelint/main/identity/stylelint-icon-white.svg",
+          "fileLabel": "stylelint-icon-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/stylelint/stylelint",
+          "conditions": "Logo officiel stylelint publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "stylelint/identity at main · stylelint/stylelint · GitHub",
+          "transformation": "none",
+          "sha256": "63b6af6dc5a0064cf82aa53c5b048d5272bab3540a7d0c28bb9851a6e2ecc77c",
+          "bytes": 1351,
+          "notes": "Icône stylelint blanche du dépôt officiel."
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/stylelint/stylelint/tree/main/identity",
+          "pageTitle": "stylelint/identity at main · stylelint/stylelint · GitHub",
+          "file": "https://raw.githubusercontent.com/stylelint/stylelint/main/identity/stylelint-icon-black.svg",
+          "fileLabel": "stylelint-icon-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/stylelint/stylelint",
+          "conditions": "Logo officiel stylelint publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "stylelint/identity at main · stylelint/stylelint · GitHub",
+          "transformation": "none",
+          "sha256": "2ccbde42f9da0ab2704e7bdfe922c29b9fece59ba39ed3421dd9909e65013566",
+          "bytes": 1290,
+          "notes": "Icône stylelint noire du dépôt officiel."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://stylelint.io/",
+          "pageTitle": "Stylelint",
+          "file": "https://stylelint.io/_astro/dark.CGaOfEXk.svg",
+          "fileLabel": "dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://stylelint.io/",
+          "conditions": "Logo officiel stylelint publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Stylelint",
+          "transformation": "none",
+          "sha256": "3f429136e8d499432db00e781e405776fda81e8b03c5a59da74c6d803629b595",
+          "bytes": 6514,
+          "notes": "Lockup horizontal stylelint à encre claire pour fond sombre."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://stylelint.io/",
+          "pageTitle": "Stylelint",
+          "file": "https://stylelint.io/_astro/light.B9Y-oPnn.svg",
+          "fileLabel": "light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://stylelint.io/",
+          "conditions": "Logo officiel stylelint publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Stylelint",
+          "transformation": "none",
+          "sha256": "a7d230b796378e5905f07850f4491f977b7e1ca06f9ec3d34ce2765e0f55a9a4",
+          "bytes": 6514,
+          "notes": "Lockup horizontal stylelint à encre foncée."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "stylex",
@@ -54234,7 +56132,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -54254,10 +56153,40 @@
           "file": "swc.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/swc.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://swc.rs/favicon/safari-pinned-tab.svg",
+          "url": "https://swc.rs/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://swc.rs/",
+          "pageTitle": "Rust-based platform for the Web - SWC",
+          "file": "https://swc.rs/favicon/safari-pinned-tab.svg",
+          "fileLabel": "safari-pinned-tab.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://swc.rs/",
+          "conditions": "Logo officiel SWC publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Rust-based platform for the Web - SWC",
+          "transformation": "none",
+          "sha256": "5dd629393e0ac230ed18ce179dd65096720a984732aa502014ad71ce3ce45489",
+          "bytes": 2826,
+          "notes": "Wordmark SWC publié comme icône de site (tracé noir)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "swift",
@@ -55657,7 +57586,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -55689,10 +57620,62 @@
           "file": "terser.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/terser.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://terser.org/img/terser-square-logo.svg",
+          "url": "https://terser.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://terser.org/img/terser-banner-logo.svg",
+          "url": "https://terser.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://terser.org/",
+          "pageTitle": "Terser",
+          "file": "https://terser.org/img/terser-square-logo.svg",
+          "fileLabel": "terser-square-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://terser.org/",
+          "conditions": "Logo officiel Terser publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Terser",
+          "transformation": "none",
+          "sha256": "72dbcd5b4fce8ba6841a1b4f61581879fba312074045f9742f6fb453d52a83a9",
+          "bytes": 758,
+          "notes": "Icône carrée Terser du site officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://terser.org/",
+          "pageTitle": "Terser",
+          "file": "https://terser.org/img/terser-banner-logo.svg",
+          "fileLabel": "terser-banner-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://terser.org/",
+          "conditions": "Logo officiel Terser publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Terser",
+          "transformation": "none",
+          "sha256": "546d7520664258e960f88489b04401e052a535220e7a3ef3e558e5fdc22d040a",
+          "bytes": 2060,
+          "notes": "Lockup horizontal Terser du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "testcafe",
@@ -55708,7 +57691,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -55734,10 +57718,40 @@
           "file": "testcafe.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/testcafe.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://testcafe.io/img/testcafe-logo.svg",
+          "url": "https://testcafe.io/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://testcafe.io/",
+          "pageTitle": "Cross-Browser End-to-End Testing Framework | TestСafe",
+          "file": "https://testcafe.io/img/testcafe-logo.svg",
+          "fileLabel": "testcafe-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://testcafe.io/",
+          "conditions": "Logo officiel TestCafe publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Cross-Browser End-to-End Testing Framework | TestСafe",
+          "transformation": "none",
+          "sha256": "1ac6b395230b15b937b472c547c7230d84fcafa82c52333075ac63ee01a0c48e",
+          "bytes": 6617,
+          "notes": "Lockup horizontal TestCafe du site officiel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "testing-library",
@@ -56833,7 +58847,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -56859,10 +58875,62 @@
           "file": "tsnode.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/tsnode.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/TypeStrong/ts-node/main/logo-icon.svg",
+          "url": "https://github.com/TypeStrong/ts-node",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/TypeStrong/ts-node/main/logo.svg",
+          "url": "https://github.com/TypeStrong/ts-node",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/TypeStrong/ts-node",
+          "pageTitle": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+          "file": "https://raw.githubusercontent.com/TypeStrong/ts-node/main/logo-icon.svg",
+          "fileLabel": "logo-icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/TypeStrong/ts-node",
+          "conditions": "Logo officiel ts-node publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+          "transformation": "none",
+          "sha256": "2b34139688d1ccdfa056bea5c7e9bd82cc02c237efc410edf235e0455c2038b7",
+          "bytes": 11477,
+          "notes": "Icône ts-node du dépôt officiel TypeStrong/ts-node."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/TypeStrong/ts-node",
+          "pageTitle": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+          "file": "https://raw.githubusercontent.com/TypeStrong/ts-node/main/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/TypeStrong/ts-node",
+          "conditions": "Logo officiel ts-node publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "GitHub - TypeStrong/ts-node: TypeScript execution and REPL for node.js · GitHub",
+          "transformation": "none",
+          "sha256": "04547bb2413e2a6e53b0bb09582636f9f2856bea5dc89de4f4e72557a6e6473d",
+          "bytes": 11464,
+          "notes": "Lockup horizontal ts-node du dépôt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "turbopack",
@@ -56879,7 +58947,11 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -56911,10 +58983,108 @@
           "file": "turbopack.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/turbopack.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-color-dark.0ikzu7dppvupt.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-color-light.2ryvurqhv5qv_.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-logotype-color-dark.3hb-wba3lwgj5.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-logotype-color-light.09o-j7mb307x8.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-color-dark.0ikzu7dppvupt.svg",
+          "fileLabel": "turbopack-color-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turbopack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "7af44e1456d8fbd0f7feb2459b9a15fec9231a7f9e40aa62b358f43f6f9f28f2",
+          "bytes": 1177,
+          "notes": "Icône Turbopack blanche du kit Vercel Geist."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-color-light.2ryvurqhv5qv_.svg",
+          "fileLabel": "turbopack-color-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turbopack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "2f1f6fc1a274c0444b2b095bd33a2913f4737066b549f455135c9d330fe2fd98",
+          "bytes": 1177,
+          "notes": "Icône Turbopack du kit de marques Vercel Geist."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-logotype-color-dark.3hb-wba3lwgj5.svg",
+          "fileLabel": "turbopack-logotype-color-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turbopack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "61f2cf299cc8fdb91e8c875f49532509eb1a1c746faeb58329e8814dd72bce56",
+          "bytes": 2691,
+          "notes": "Lockup horizontal Turbopack clair pour fond sombre."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbopack-logotype-color-light.09o-j7mb307x8.svg",
+          "fileLabel": "turbopack-logotype-color-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turbopack publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "0ea1d643e70d2c64f5dfe64fd6d84b764eec323144d4b37a448a414acf9fc9c5",
+          "bytes": 2691,
+          "notes": "Lockup horizontal Turbopack du kit Vercel Geist."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "turborepo",
@@ -56931,7 +59101,11 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -56963,10 +59137,108 @@
           "file": "turborepo.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/turborepo.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbo-color-dark.1wpzumckhdizy.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbo-color-light.2val6dc8qst2_.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turborepo-logotype-color-dark.3htbpapuu8oyc.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turborepo-logotype-color-light.1lbc0o1gzh15b.svg",
+          "url": "https://vercel.com/geist/brands",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbo-color-dark.1wpzumckhdizy.svg",
+          "fileLabel": "turbo-color-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turborepo publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "87a91b2c1ebbfee74fde276936623435c6f0515311a2ff5497ca25de2195baf5",
+          "bytes": 1022,
+          "notes": "Icône Turborepo blanche du kit Vercel Geist."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turbo-color-light.2val6dc8qst2_.svg",
+          "fileLabel": "turbo-color-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turborepo publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "579fe8e9d675ad0f1f0620891707bc7bf61735b1acf7a15c24a15f00a70263fb",
+          "bytes": 1022,
+          "notes": "Icône Turborepo du kit de marques Vercel Geist."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turborepo-logotype-color-dark.3htbpapuu8oyc.svg",
+          "fileLabel": "turborepo-logotype-color-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turborepo publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "c624e94695ca617256dcfc4a96209da41af192ab1d86a86a1fa43d38cd3b7eb7",
+          "bytes": 2589,
+          "notes": "Lockup horizontal Turborepo clair pour fond sombre."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://vercel.com/geist/brands",
+          "pageTitle": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "file": "https://vercel.com/vc-ap-b3331f/_next/static/immutable/media/turborepo-logotype-color-light.1lbc0o1gzh15b.svg",
+          "fileLabel": "turborepo-logotype-color-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/geist/brands",
+          "conditions": "Logo officiel Turborepo publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vercel Brand Guidelines &amp; Logos, including Next.js",
+          "transformation": "none",
+          "sha256": "bbcec119e695fac7f1645b4a53612807cbec6a8b502c746ba8dbd01e1bc67671",
+          "bytes": 2589,
+          "notes": "Lockup horizontal Turborepo du kit Vercel Geist."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "turso",
@@ -58294,7 +60566,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -58308,10 +60581,40 @@
           "file": "uv.svg",
           "url": "https://docs.astral.sh/uv/",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://docs.astral.sh/uv/assets/logo-letter.svg",
+          "url": "https://docs.astral.sh/uv/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://docs.astral.sh/uv/",
+          "pageTitle": "uv",
+          "file": "https://docs.astral.sh/uv/assets/logo-letter.svg",
+          "fileLabel": "logo-letter.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://docs.astral.sh/uv/",
+          "conditions": "Logo officiel uv publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "uv",
+          "transformation": "none",
+          "sha256": "fc5aeabf925cbdaba99f4e86635eeef2d47a5ecd715d7994490ef9082fd12bfb",
+          "bytes": 532,
+          "notes": "Icône lettre uv de la documentation officielle."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "v",
@@ -59520,7 +61823,11 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -59534,10 +61841,107 @@
           "file": "vitest.svg",
           "url": "https://github.com/voidzero-dev/community-design-resources/blob/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vitest/vitest-icon-color-bracketless.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://vitest.dev/logo-without-border.svg",
+          "url": "https://vitest.dev/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://vitest.dev/logo.svg",
+          "url": "https://vitest.dev/",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://vitest.dev/assets/vitest-light.fqspNQ2H.svg",
+          "url": "https://vitest.dev/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://vitest.dev/assets/vitest-dark.BVx57gsK.svg",
+          "url": "https://vitest.dev/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-wordmark-dark",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://vitest.dev/",
+          "pageTitle": "Vitest | Next Generation testing framework",
+          "file": "https://vitest.dev/logo-without-border.svg",
+          "fileLabel": "logo-without-border.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vitest.dev/",
+          "conditions": "Logo officiel Vitest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vitest | Next Generation testing framework",
+          "transformation": "none",
+          "sha256": "4c300851030cb8fe2742447b8da3a48d2e8da7c94485c2e096517c92ba631bb4",
+          "bytes": 3960,
+          "notes": "Icône Vitest du site officiel."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://vitest.dev/",
+          "pageTitle": "Vitest | Next Generation testing framework",
+          "file": "https://vitest.dev/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vitest.dev/",
+          "conditions": "Logo officiel Vitest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vitest | Next Generation testing framework",
+          "transformation": "none",
+          "sha256": "b2f9ebd9aa52a5c35a91ea14198272602d4cec122030267b560335bcc8d11623",
+          "bytes": 4333,
+          "notes": "Lockup horizontal Vitest du site officiel."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://vitest.dev/",
+          "pageTitle": "Vitest | Next Generation testing framework",
+          "file": "https://vitest.dev/assets/vitest-light.fqspNQ2H.svg",
+          "fileLabel": "vitest-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vitest.dev/",
+          "conditions": "Logo officiel Vitest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vitest | Next Generation testing framework",
+          "transformation": "none",
+          "sha256": "99e731e93d5d70470c2917922fda05ab696875346e64c25ec5a720a4e9229c10",
+          "bytes": 5819,
+          "notes": "Wordmark Vitest à encre claire pour fond sombre."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://vitest.dev/",
+          "pageTitle": "Vitest | Next Generation testing framework",
+          "file": "https://vitest.dev/assets/vitest-dark.BVx57gsK.svg",
+          "fileLabel": "vitest-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vitest.dev/",
+          "conditions": "Logo officiel Vitest publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "Vitest | Next Generation testing framework",
+          "transformation": "none",
+          "sha256": "330dd22bde4895bf6533ef3efdedc99f9486b8fbeaf5edefc5033f27580cfbf7",
+          "bytes": 5825,
+          "notes": "Wordmark Vitest à encre foncée."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "vivaldi",
@@ -60510,7 +62914,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -60536,10 +62941,40 @@
           "file": "webdriverio.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/webdriverio.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/webdriverio/webdriverio/main/website/static/img/logo-webdriver-io.svg",
+          "url": "https://github.com/webdriverio/webdriverio/tree/main/website/static/img",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/webdriverio/webdriverio/tree/main/website/static/img",
+          "pageTitle": "webdriverio/website/static/img at main · webdriverio/webdriverio · GitHub",
+          "file": "https://raw.githubusercontent.com/webdriverio/webdriverio/main/website/static/img/logo-webdriver-io.svg",
+          "fileLabel": "logo-webdriver-io.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/webdriverio/webdriverio",
+          "conditions": "Logo officiel WebdriverIO publié par la marque ; usage d'identification uniquement, ne pas modifier.",
+          "termsQuote": "webdriverio/website/static/img at main · webdriverio/webdriverio · GitHub",
+          "transformation": "none",
+          "sha256": "dc83fe8640ff8a2f156c094504dec814e6ee7bba20bdc69ba51abf5ddd329f02",
+          "bytes": 862,
+          "notes": "Icône WebdriverIO du dépôt officiel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "webflow",
