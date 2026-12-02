@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "TON",
+  "origin": "official-site",
+  "page": "https://ton.org/",
+  "pageTitle": "TON",
+  "file": "https://ton.org/assets/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ton.org/",
+  "conditions": "TON mark served by ton.org; do not modify or recolor the mark.",
+  "termsQuote": "TON",
+  "transformation": "none",
+  "sha256": "5359da625dfd94a718a190203dd9e03032e1fcfc03fb69652088d6fc45b870e9",
+  "bytes": 521,
+  "notes": "TON favicon mark served by ton.org."
+}

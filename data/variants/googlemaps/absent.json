@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "googlemaps",
+  "checked": [
+    {
+      "page": "https://www.google.com/maps/about/",
+      "date": "2026-12-02",
+      "result": "Page accessible ; seul le logo Google générique est servi en SVG, pas le logo Google Maps.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.gstatic.com/images/branding/productlogos/maps_2026/v2/web/192px.svg",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; plusieurs chemins productlogos/maps testés répondent 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG du logo Google Maps n'a été trouvé sur les pages officielles testées ; rien n'est recomposé."
+}

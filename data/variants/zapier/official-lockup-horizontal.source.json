@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Zapier",
+  "origin": "official-site",
+  "page": "https://zapier.com/",
+  "pageTitle": "Zapier",
+  "file": "https://zapier.com/#zapier-logo",
+  "fileLabel": "Zapier logo (inline SVG)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://brand.zapier.com/",
+  "conditions": "Zapier logo extracted from the official site header without redrawing; do not modify or recolor it.",
+  "termsQuote": "© 2026 Zapier Inc.",
+  "transformation": "symbol-extraction",
+  "sha256": "8a9258f321cb099f07377374597112ae5128d638ab009dbd75b678b33a32db6c",
+  "bytes": 4985,
+  "notes": "Zapier lockup extracted from the inline SVG in the official site header without redrawing."
+}

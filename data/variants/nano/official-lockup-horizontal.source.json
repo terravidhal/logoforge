@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Nano",
+  "origin": "official-site",
+  "page": "https://nano.org/",
+  "pageTitle": "Nano Brand Assets",
+  "file": "https://nano.org/assets/nano-logo-white.svg",
+  "fileLabel": "nano-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://nano.org/",
+  "conditions": "Nano symbol and logo served by nano.org; keep the artwork unchanged.",
+  "termsQuote": "Brand assets",
+  "transformation": "none",
+  "sha256": "b0c5957f639f96aec2ca35f98c8411e6e0c73aa310f1bb7da53aee5a9c8ab39e",
+  "bytes": 1842,
+  "notes": "Nano horizontal logo, white colorway, served by nano.org."
+}

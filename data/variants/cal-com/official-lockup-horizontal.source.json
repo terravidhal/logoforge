@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Cal.com",
+  "origin": "official-site",
+  "page": "https://cal.com/brand",
+  "pageTitle": "Cal.com Brand",
+  "file": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+  "fileLabel": "Cal.com Brand Assets/cal.com-logo-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cal.com/brand",
+  "conditions": "Official Cal.com brand kit. Use the logo where space allows and the icon for tight layouts; do not modify or recolor the files.",
+  "termsQuote": "Cal.com® and Cal® are registered trademarks of Cal.com, Inc.",
+  "transformation": "none",
+  "sha256": "8e0d9e49898f984c596fa33a98f392dd0f1156d0bb7cedb20124ee1671918b2f",
+  "bytes": 2744,
+  "notes": "Cal.com horizontal logo, black version, extracted from the official brand assets ZIP."
+}

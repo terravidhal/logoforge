@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Ethereum",
+  "origin": "official-site",
+  "page": "https://ethereum.org/assets/",
+  "pageTitle": "Ethereum brand assets",
+  "file": "https://ethereum.org/images/assets/svgs/ethereum-wordmark-black.svg",
+  "fileLabel": "ethereum-wordmark-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ethereum.org/assets/",
+  "conditions": "Official Ethereum brand assets. The diamond mark and the horizontal, vertical and wordmark versions are published in black and purple colorways; keep the proportions and colors unchanged.",
+  "termsQuote": "Ethereum brand assets | ethereum.org",
+  "transformation": "none",
+  "sha256": "8f0aca058e8ada7a5559d9922791eb37c73981977c34999cb3a676601fcad151",
+  "bytes": 2640,
+  "notes": "Ethereum wordmark, black colorway."
+}

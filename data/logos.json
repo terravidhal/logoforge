@@ -856,7 +856,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -876,10 +877,40 @@
           "file": "airtable.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/airtable.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://airtable.com/images/favicon/baymax/favicon.svg?v=3",
+          "url": "https://airtable.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://airtable.com/",
+          "pageTitle": "Airtable",
+          "file": "https://airtable.com/images/favicon/baymax/favicon.svg?v=3",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://airtable.com/",
+          "conditions": "Airtable favicon mark served by airtable.com; do not modify or recolor the mark.",
+          "termsQuote": "Airtable",
+          "transformation": "none",
+          "sha256": "b0c1aed38ce90a781cbe56a91317b59782e33b1859823c72d9942d7ba0107475",
+          "bytes": 938,
+          "notes": "Airtable favicon mark served by airtable.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "airtel",
@@ -1074,7 +1105,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -1094,10 +1127,62 @@
           "file": "algorand.svg",
           "url": "https://www.algorand.com/about/media-kit",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://algorand.co/hubfs/raw_assets/public/algorand-co/images/favicon.svg",
+          "url": "https://algorand.co/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://algorand.co/hubfs/Website-2024/Typography/algorand-logo-dark.svg",
+          "url": "https://algorand.co/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://algorand.co/",
+          "pageTitle": "Algorand",
+          "file": "https://algorand.co/hubfs/raw_assets/public/algorand-co/images/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://algorand.co/",
+          "conditions": "The wordmark and favicon are served by algorand.co; do not modify or recolor the artwork.",
+          "termsQuote": "Algorand",
+          "transformation": "none",
+          "sha256": "77896711fa03b0324f62cd5199fad3a75e4f6c9e17545f1d7c6393e5d15f4572",
+          "bytes": 365,
+          "notes": "Algorand favicon mark served by algorand.co."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://algorand.co/",
+          "pageTitle": "Algorand",
+          "file": "https://algorand.co/hubfs/Website-2024/Typography/algorand-logo-dark.svg",
+          "fileLabel": "algorand-logo-dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://algorand.co/",
+          "conditions": "The wordmark and favicon are served by algorand.co; do not modify or recolor the artwork.",
+          "termsQuote": "Algorand",
+          "transformation": "none",
+          "sha256": "287307e60922899edd9593573eeca9143c65a429ce6303fcf8792c61ad87738e",
+          "bytes": 3018,
+          "notes": "Algorand wordmark, dark colorway, served by algorand.co."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "alibaba-cloud",
@@ -3961,7 +4046,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -3987,10 +4074,62 @@
           "file": "asana.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/asana.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://assets.asana.biz/asset/189bef60-cc99-4255-9e8e-1457722873c0/awm.svg",
+          "url": "https://asana.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://asana.com/brand#asana-logo-title",
+          "url": "https://asana.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://asana.com/brand",
+          "pageTitle": "Asana Brand",
+          "file": "https://assets.asana.biz/asset/189bef60-cc99-4255-9e8e-1457722873c0/awm.svg",
+          "fileLabel": "awm.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://asana.com/brand",
+          "conditions": "The horizontal lockup is the primary logo. Asana asks that the symbol not be used alone and that the logo never be recolored, distorted or combined with other marks.",
+          "termsQuote": "Our logo is two-colored: the symbol should always appear in coral, while the wordmark appears in black on white or light grey backgrounds.",
+          "transformation": "none",
+          "sha256": "dcdb509cb6be064ddb45a1c68318edd000f11580ad24de3c4936912bffa8aaac",
+          "bytes": 1940,
+          "notes": "Asana symbol served by the official brand page."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://asana.com/brand",
+          "pageTitle": "Asana Brand",
+          "file": "https://asana.com/brand#asana-logo-title",
+          "fileLabel": "Asana Home (inline SVG)",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://asana.com/brand",
+          "conditions": "The horizontal lockup is the primary logo. Asana asks that the symbol not be used alone and that the logo never be recolored, distorted or combined with other marks.",
+          "termsQuote": "Our logo is two-colored: the symbol should always appear in coral, while the wordmark appears in black on white or light grey backgrounds.",
+          "transformation": "symbol-extraction",
+          "sha256": "c4831c64b1129b722a80839e094023a2ab1dbcea009398678ad62c72cf53e08d",
+          "bytes": 2984,
+          "notes": "Asana horizontal lockup extracted from the inline SVG on asana.com/brand without redrawing."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "assemblyscript",
@@ -4742,7 +4881,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -4756,10 +4896,40 @@
           "file": "authy.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/authy.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.authy.com/#authy-logo",
+          "url": "https://www.authy.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.authy.com/",
+          "pageTitle": "Twilio Authy",
+          "file": "https://www.authy.com/#authy-logo",
+          "fileLabel": "Authy logo (inline SVG)",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://library.twilio.com/guidelines/",
+          "conditions": "Authy is a Twilio product. Use the mark only to refer to Authy and do not modify, recolor or combine it with other marks.",
+          "termsQuote": "Copyright © 2026 Twilio Inc.",
+          "transformation": "symbol-extraction",
+          "sha256": "08730d55c3fbcfa9ed018f31edc6c4cdb14c814170dd8232ec60bdf21818016a",
+          "bytes": 2999,
+          "notes": "Authy lockup extracted from the inline SVG in the official authy.com header without redrawing."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ava",
@@ -6716,7 +6886,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -6748,10 +6919,40 @@
           "file": "basecamp.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/basecamp.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://basecamp.com/assets/images/general/favicon.svg?v=1.6.47",
+          "url": "https://basecamp.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://basecamp.com/",
+          "pageTitle": "Basecamp",
+          "file": "https://basecamp.com/assets/images/general/favicon.svg?v=1.6.47",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://basecamp.com/",
+          "conditions": "Basecamp favicon mark served by basecamp.com; do not modify or recolor the mark.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "351bdc442b9a6f74224b2bce5a26addba0179a131d8b81590d257d68d2cdfa2f",
+          "bytes": 1030,
+          "notes": "Basecamp favicon mark served by basecamp.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "bash",
@@ -7093,7 +7294,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "biomejs",
@@ -7370,7 +7577,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -7384,10 +7592,40 @@
           "file": "bitcoin.svg",
           "url": "https://bitcoin.org",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://bitcoin.org/img/icons/logotop.svg",
+          "url": "https://bitcoin.org/en/press",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://bitcoin.org/en/press",
+          "pageTitle": "Press - Bitcoin",
+          "file": "https://bitcoin.org/img/icons/logotop.svg",
+          "fileLabel": "logotop.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bitcoin.org/en/press",
+          "conditions": "Bitcoin press resources published by bitcoin.org; use the logo only to refer to Bitcoin and do not modify it.",
+          "termsQuote": "Press - Bitcoin",
+          "transformation": "none",
+          "sha256": "785eb928cb63ebe7b8ab71d6930c277c3ad04fa6252ce667a939898bbb8882c6",
+          "bytes": 6259,
+          "notes": "Bitcoin header lockup served by bitcoin.org."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "bitrise",
@@ -8095,7 +8333,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -8115,10 +8354,40 @@
           "file": "box.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/box.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.box.com/themes/custom/box/favicons/favicon.svg?tp2u5n",
+          "url": "https://www.box.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.box.com/",
+          "pageTitle": "Box",
+          "file": "https://www.box.com/themes/custom/box/favicons/favicon.svg?tp2u5n",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.box.com/",
+          "conditions": "Box favicon mark served by box.com; do not modify or recolor the mark.",
+          "termsQuote": "Box",
+          "transformation": "none",
+          "sha256": "df9518490e36fbacd58a4f252558898d2b5822510dd008bd2b60d65f543083b7",
+          "bytes": 3920,
+          "notes": "Box favicon mark served by box.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "brackets",
@@ -9542,7 +9811,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -9562,10 +9833,62 @@
           "file": "caldotcom.svg",
           "url": "https://design.cal.com/assets/logos",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+          "url": "https://cal.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+          "url": "https://cal.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://cal.com/brand",
+          "pageTitle": "Cal.com Brand",
+          "file": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+          "fileLabel": "Cal.com Brand Assets/cal-logo-square-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cal.com/brand",
+          "conditions": "Official Cal.com brand kit. Use the logo where space allows and the icon for tight layouts; do not modify or recolor the files.",
+          "termsQuote": "Cal.com® and Cal® are registered trademarks of Cal.com, Inc.",
+          "transformation": "none",
+          "sha256": "32b037476bc096ebd999fd04a7d0757d397ef578b0439a73ba1880d8b811fcef",
+          "bytes": 1180,
+          "notes": "Cal.com square icon, black version, extracted from the official brand assets ZIP."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://cal.com/brand",
+          "pageTitle": "Cal.com Brand",
+          "file": "https://cal.com/landing/brand/cal-com-brand-assets.zip",
+          "fileLabel": "Cal.com Brand Assets/cal.com-logo-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cal.com/brand",
+          "conditions": "Official Cal.com brand kit. Use the logo where space allows and the icon for tight layouts; do not modify or recolor the files.",
+          "termsQuote": "Cal.com® and Cal® are registered trademarks of Cal.com, Inc.",
+          "transformation": "none",
+          "sha256": "8e0d9e49898f984c596fa33a98f392dd0f1156d0bb7cedb20124ee1671918b2f",
+          "bytes": 2744,
+          "notes": "Cal.com horizontal logo, black version, extracted from the official brand assets ZIP."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "calendly",
@@ -9579,7 +9902,8 @@
       "guidelines": "https://calendly.com/newsroom",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -9593,10 +9917,40 @@
           "file": "calendly.svg",
           "url": "https://calendly.com/newsroom",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://calendly.com/media/favicon/icon.svg",
+          "url": "https://calendly.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://calendly.com/",
+          "pageTitle": "Calendly",
+          "file": "https://calendly.com/media/favicon/icon.svg",
+          "fileLabel": "icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://calendly.com/",
+          "conditions": "Calendly icon served by calendly.com; do not modify or recolor the mark.",
+          "termsQuote": "© Copyright Calendly 2026",
+          "transformation": "none",
+          "sha256": "ef2004d8cc8278f8036e3a0a3f57aa1ce11a28289aa64f16356ae74712b7bcfd",
+          "bytes": 1649,
+          "notes": "Calendly icon served by calendly.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "capacitorjs",
@@ -9671,7 +10025,10 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -9703,10 +10060,84 @@
           "file": "cardano.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/cardano.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cardano.org/downloads/cardano-brand-assets.zip",
+          "url": "https://cardano.org/brand-assets/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://cardano.org/downloads/cardano-brand-assets.zip",
+          "url": "https://cardano.org/brand-assets/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://cardano.org/downloads/cardano-brand-assets.zip",
+          "url": "https://cardano.org/brand-assets/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://cardano.org/brand-assets/",
+          "pageTitle": "Cardano Brand Assets",
+          "file": "https://cardano.org/downloads/cardano-brand-assets.zip",
+          "fileLabel": "cardano_we_logos/SVG/Cardano-RGB_Logo-Icon-Blue.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cardano.org/brand-assets/",
+          "conditions": "Official Cardano brand assets kit. The horizontal logo is the primary version; the starburst is the icon and the stacked logo the vertical lockup. Follow the Cardano Foundation Trademark Policy.",
+          "termsQuote": "The horizontal logo (shown here) is the primary version and should be used as the default version.",
+          "transformation": "none",
+          "sha256": "25e5fb6747e58495c87463df84177cc5626dac2fb4ec14a6fee5df7c045f4f19",
+          "bytes": 3151,
+          "notes": "Cardano starburst icon, blue colorway, extracted from the official brand assets ZIP."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://cardano.org/brand-assets/",
+          "pageTitle": "Cardano Brand Assets",
+          "file": "https://cardano.org/downloads/cardano-brand-assets.zip",
+          "fileLabel": "cardano_we_logos/SVG/Cardano-RGB_Logo-Full-Blue.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cardano.org/brand-assets/",
+          "conditions": "Official Cardano brand assets kit. The horizontal logo is the primary version; the starburst is the icon and the stacked logo the vertical lockup. Follow the Cardano Foundation Trademark Policy.",
+          "termsQuote": "The horizontal logo (shown here) is the primary version and should be used as the default version.",
+          "transformation": "none",
+          "sha256": "94fb110ebb3475a0f3de620fbeaad91ae59a182a0d971eae865c556e1b6aa6e7",
+          "bytes": 4862,
+          "notes": "Cardano horizontal logo, blue colorway, extracted from the official brand assets ZIP."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://cardano.org/brand-assets/",
+          "pageTitle": "Cardano Brand Assets",
+          "file": "https://cardano.org/downloads/cardano-brand-assets.zip",
+          "fileLabel": "cardano_we_logos/SVG/Cardano-RGB_Logo-Stack-Blue.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://cardano.org/brand-assets/",
+          "conditions": "Official Cardano brand assets kit. The horizontal logo is the primary version; the starburst is the icon and the stacked logo the vertical lockup. Follow the Cardano Foundation Trademark Policy.",
+          "termsQuote": "The horizontal logo (shown here) is the primary version and should be used as the default version.",
+          "transformation": "none",
+          "sha256": "d6464ec6ac1f4fd67ffe55d3585e549d2f17f5f0ab169daf31f1f93642b75144",
+          "bytes": 4788,
+          "notes": "Cardano stacked logo, blue colorway, extracted from the official brand assets ZIP."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "carrd",
@@ -9973,7 +10404,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -9987,10 +10419,40 @@
           "file": "https://github.com/cedar-policy/cedar/blob/main/logo.svg",
           "url": "https://www.cedarpolicy.com/",
           "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/cedar-policy/cedar/main/logo.svg",
+          "url": "https://github.com/cedar-policy/cedar",
+          "license": "Apache-2.0"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/cedar-policy/cedar",
+          "pageTitle": "Cedar (official GitHub repository)",
+          "file": "https://raw.githubusercontent.com/cedar-policy/cedar/main/logo.svg",
+          "fileLabel": "logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "Apache-2.0",
+          "licenseUrl": "https://raw.githubusercontent.com/cedar-policy/cedar/main/LICENSE",
+          "conditions": "Logo file from the official cedar-policy/cedar repository (Apache-2.0). The name and logo remain trademarks of their owners.",
+          "termsQuote": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/",
+          "transformation": "none",
+          "sha256": "ca889322c4bbfa5a7ff1efb695b2a89d5c316ee363e719cdca97299106600fa1",
+          "bytes": 5397,
+          "notes": "Cedar logo from the official cedar-policy/cedar repository."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "centos",
@@ -10233,7 +10695,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -10247,10 +10711,62 @@
           "file": "chainlink.svg",
           "url": "https://chain.link/brand-assets",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cdn.prod.website-files.com/5f6b7190899f41fb70882d08/6a9849f95bf2c3b1c26d7353_Chainlink-Logo.zip",
+          "url": "https://chain.link/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://cdn.prod.website-files.com/5f6b7190899f41fb70882d08/6a9849f95bf2c3b1c26d7353_Chainlink-Logo.zip",
+          "url": "https://chain.link/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://chain.link/",
+          "pageTitle": "Chainlink",
+          "file": "https://cdn.prod.website-files.com/5f6b7190899f41fb70882d08/6a9849f95bf2c3b1c26d7353_Chainlink-Logo.zip",
+          "fileLabel": "Chainlink-Logo/SVG/Chainlink-Symbol-Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://chain.link/",
+          "conditions": "Logo and symbol extracted from the official Chainlink-Logo.zip kit; do not modify or recolor the artwork.",
+          "termsQuote": "Chainlink: The Industry-Standard Oracle Platform",
+          "transformation": "none",
+          "sha256": "1928411ba63045ad971cd13a72c3d884c2f208275c7db1d083aa9aa9d200191b",
+          "bytes": 298,
+          "notes": "Chainlink symbol, black colorway, extracted from the official Chainlink-Logo.zip."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://chain.link/",
+          "pageTitle": "Chainlink",
+          "file": "https://cdn.prod.website-files.com/5f6b7190899f41fb70882d08/6a9849f95bf2c3b1c26d7353_Chainlink-Logo.zip",
+          "fileLabel": "Chainlink-Logo/SVG/Chainlink-Logo-Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://chain.link/",
+          "conditions": "Logo and symbol extracted from the official Chainlink-Logo.zip kit; do not modify or recolor the artwork.",
+          "termsQuote": "Chainlink: The Industry-Standard Oracle Platform",
+          "transformation": "none",
+          "sha256": "75159a9d11d721191fa9c0894ca660d037e3e317dd0446cd7c491c565c105769",
+          "bytes": 6125,
+          "notes": "Chainlink horizontal logo, black colorway, extracted from the official Chainlink-Logo.zip."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "chakra-ui",
@@ -11289,7 +11805,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -11315,10 +11833,62 @@
           "file": "clickup.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/clickup.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://clickup.com/assets/brand/v4/Logomark-gradient.svg",
+          "url": "https://clickup.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://clickup.com/assets/brand/v4/Logo-gradient-on-light.svg",
+          "url": "https://clickup.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://clickup.com/brand",
+          "pageTitle": "ClickUp Brand",
+          "file": "https://clickup.com/assets/brand/v4/Logomark-gradient.svg",
+          "fileLabel": "Logomark-gradient.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clickup.com/brand",
+          "conditions": "Use the approved logo files without recoloring, outlining, stretching, rotating or removing the symbol.",
+          "termsQuote": "Reference these guidelines when using the ClickUp identity.",
+          "transformation": "none",
+          "sha256": "a8b08e70df4a7d7c949a423b4f3caa04671e209617c8b73bc24cff846ae2e017",
+          "bytes": 1568,
+          "notes": "ClickUp symbol, gradient colorway, served by clickup.com/brand."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://clickup.com/brand",
+          "pageTitle": "ClickUp Brand",
+          "file": "https://clickup.com/assets/brand/v4/Logo-gradient-on-light.svg",
+          "fileLabel": "Logo-gradient-on-light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://clickup.com/brand",
+          "conditions": "Use the approved logo files without recoloring, outlining, stretching, rotating or removing the symbol.",
+          "termsQuote": "Reference these guidelines when using the ClickUp identity.",
+          "transformation": "none",
+          "sha256": "bdf8298c01f31ead369557b139b477047db4b4ce9c7703d2aab73a43659964f5",
+          "bytes": 4226,
+          "notes": "ClickUp horizontal logo, gradient colorway, served by clickup.com/brand."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "cline",
@@ -11968,7 +12538,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "codacy",
@@ -13072,7 +13648,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "collabora",
@@ -13443,7 +14025,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -13463,10 +14047,62 @@
           "file": "confluence.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/confluence.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/confluence_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/confluence_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/confluence_attribution.zip",
+          "fileLabel": "confluence attribution/SVG/Confluence_attribution_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://atlassian.design/foundations/logos",
+          "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+          "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+          "transformation": "none",
+          "sha256": "39e14567840680535a51b4e9db9dee05bc211d2bcb62b0026ef13711d0136ba0",
+          "bytes": 7927,
+          "notes": "Confluence horizontal attribution lockup extracted from the official Atlassian logo kit."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/confluence_attribution.zip",
+          "fileLabel": "confluence attribution/SVG/Confluence_attribution_center_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://atlassian.design/foundations/logos",
+          "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+          "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+          "transformation": "none",
+          "sha256": "06d82b12db7d6e234913577a64b6b05ab956c9059cb64bc55ae74bf6176bca70",
+          "bytes": 8145,
+          "notes": "Confluence vertical attribution lockup extracted from the official Atlassian logo kit."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "consul",
@@ -17952,7 +18588,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "dokploy",
@@ -18623,7 +19265,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -18637,10 +19280,40 @@
           "file": "dropbox.svg",
           "url": "https://www.dropbox.com/branding",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://fjord.dropboxstatic.com/warp/conversion/dropbox/warp/icons/Dropbox-logo-nav.svg?id=d587e174-e284-42e8-a18c-85c0d8e57e9e",
+          "url": "https://www.dropbox.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.dropbox.com/",
+          "pageTitle": "Dropbox",
+          "file": "https://fjord.dropboxstatic.com/warp/conversion/dropbox/warp/icons/Dropbox-logo-nav.svg?id=d587e174-e284-42e8-a18c-85c0d8e57e9e",
+          "fileLabel": "Dropbox-logo-nav.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.dropbox.com/",
+          "conditions": "Dropbox glyph served by dropbox.com; do not modify or recolor the mark.",
+          "termsQuote": "Dropbox",
+          "transformation": "none",
+          "sha256": "e2c05d2a02b18dad5859a63a72199f6a4e2650790c74013aaf9155dd9a9cd4ce",
+          "bytes": 784,
+          "notes": "Dropbox glyph served by dropbox.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "drupal",
@@ -20775,7 +21448,11 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -20795,10 +21472,104 @@
           "file": "ethereum.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/ethereum.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://ethereum.org/images/assets/svgs/eth-diamond-black.svg",
+          "url": "https://ethereum.org/assets/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://ethereum.org/images/assets/svgs/ethereum-logo-landscape-black.svg",
+          "url": "https://ethereum.org/assets/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://ethereum.org/images/assets/svgs/ethereum-logo-portrait-black.svg",
+          "url": "https://ethereum.org/assets/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://ethereum.org/images/assets/svgs/ethereum-wordmark-black.svg",
+          "url": "https://ethereum.org/assets/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://ethereum.org/assets/",
+          "pageTitle": "Ethereum brand assets",
+          "file": "https://ethereum.org/images/assets/svgs/eth-diamond-black.svg",
+          "fileLabel": "eth-diamond-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://ethereum.org/assets/",
+          "conditions": "Official Ethereum brand assets. The diamond mark and the horizontal, vertical and wordmark versions are published in black and purple colorways; keep the proportions and colors unchanged.",
+          "termsQuote": "Ethereum brand assets | ethereum.org",
+          "transformation": "none",
+          "sha256": "4611f65a00cff2e61dd7815aa59cb1bed0e0a266acca7eafc8212e78c7c7d10e",
+          "bytes": 419,
+          "notes": "Ethereum diamond glyph, black colorway."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://ethereum.org/assets/",
+          "pageTitle": "Ethereum brand assets",
+          "file": "https://ethereum.org/images/assets/svgs/ethereum-logo-landscape-black.svg",
+          "fileLabel": "ethereum-logo-landscape-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://ethereum.org/assets/",
+          "conditions": "Official Ethereum brand assets. The diamond mark and the horizontal, vertical and wordmark versions are published in black and purple colorways; keep the proportions and colors unchanged.",
+          "termsQuote": "Ethereum brand assets | ethereum.org",
+          "transformation": "none",
+          "sha256": "3b4be330fa825e55aa0b7a6e516e5ed1dee731c29ba37198ae4674ba74729bf2",
+          "bytes": 2897,
+          "notes": "Ethereum landscape lockup, black colorway."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://ethereum.org/assets/",
+          "pageTitle": "Ethereum brand assets",
+          "file": "https://ethereum.org/images/assets/svgs/ethereum-logo-portrait-black.svg",
+          "fileLabel": "ethereum-logo-portrait-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://ethereum.org/assets/",
+          "conditions": "Official Ethereum brand assets. The diamond mark and the horizontal, vertical and wordmark versions are published in black and purple colorways; keep the proportions and colors unchanged.",
+          "termsQuote": "Ethereum brand assets | ethereum.org",
+          "transformation": "none",
+          "sha256": "e61a87f64a6ee42094ee5f97d2f9d4a116468145b2474c2a632b0a4c9a5ccb60",
+          "bytes": 2938,
+          "notes": "Ethereum portrait lockup, black colorway."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://ethereum.org/assets/",
+          "pageTitle": "Ethereum brand assets",
+          "file": "https://ethereum.org/images/assets/svgs/ethereum-wordmark-black.svg",
+          "fileLabel": "ethereum-wordmark-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://ethereum.org/assets/",
+          "conditions": "Official Ethereum brand assets. The diamond mark and the horizontal, vertical and wordmark versions are published in black and purple colorways; keep the proportions and colors unchanged.",
+          "termsQuote": "Ethereum brand assets | ethereum.org",
+          "transformation": "none",
+          "sha256": "8f0aca058e8ada7a5559d9922791eb37c73981977c34999cb3a676601fcad151",
+          "bytes": 2640,
+          "notes": "Ethereum wordmark, black colorway."
+        }
+      }
     },
     {
       "slug": "ethers",
@@ -20850,7 +21621,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "evernote",
@@ -20864,7 +21641,9 @@
       "guidelines": "https://evernote.com/about-us",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -20878,10 +21657,62 @@
           "file": "evernote.svg",
           "url": "https://evernote.com/about-us",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://evernote.com/images/evernote-logo-icon.svg",
+          "url": "https://evernote.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://evernote.com/_next/static/media/evernote-logo.86b04f42.svg",
+          "url": "https://evernote.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://evernote.com/",
+          "pageTitle": "Evernote",
+          "file": "https://evernote.com/images/evernote-logo-icon.svg",
+          "fileLabel": "evernote-logo-icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://evernote.com/",
+          "conditions": "Evernote icon and horizontal logo served by evernote.com; keep the files unchanged.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "45cf9159460c6b2308e8211e083b4dc7d6fec21f3f2846900e505e6a78d236ba",
+          "bytes": 1247,
+          "notes": "Evernote icon served by evernote.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://evernote.com/",
+          "pageTitle": "Evernote",
+          "file": "https://evernote.com/_next/static/media/evernote-logo.86b04f42.svg",
+          "fileLabel": "evernote-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://evernote.com/",
+          "conditions": "Evernote icon and horizontal logo served by evernote.com; keep the files unchanged.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "d353dd1b2f7cb209cad1f32f173a7bbb36052527098fe1fa55449b98aeb66516",
+          "bytes": 7585,
+          "notes": "Evernote horizontal logo served by evernote.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "excalidraw",
@@ -26168,7 +26999,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -26182,10 +27014,40 @@
           "file": "googlecalendar.svg",
           "url": "https://fonts.gstatic.com/s/i/productlogos/calendar_2020q4/v8/192px.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/productlogos/calendar_2026/v2/web/192px.svg",
+          "url": "https://workspace.google.com/products/calendar/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://workspace.google.com/products/calendar/",
+          "pageTitle": "Google Calendar — Google Workspace",
+          "file": "https://www.gstatic.com/images/branding/productlogos/calendar_2026/v2/web/192px.svg",
+          "fileLabel": "calendar_2026/v2/web/192px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.google.com/permissions/",
+          "conditions": "Google product icon served by gstatic.com. Follow Google's brand permission guidelines and do not modify the icon.",
+          "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+          "transformation": "none",
+          "sha256": "7f55cd877b2261948168db3d2e9468c0cf3f07766789489e853a0f9931dff8ea",
+          "bytes": 3330,
+          "notes": "Google Calendar product icon served by gstatic.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-classroom",
@@ -26468,7 +27330,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -26488,10 +27351,40 @@
           "file": "google-drive.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/google-drive.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/productlogos/drive_2026/v2/web/192px.svg",
+          "url": "https://workspace.google.com/products/drive/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://workspace.google.com/products/drive/",
+          "pageTitle": "Google Drive — Google Workspace",
+          "file": "https://www.gstatic.com/images/branding/productlogos/drive_2026/v2/web/192px.svg",
+          "fileLabel": "drive_2026/v2/web/192px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.google.com/permissions/",
+          "conditions": "Google product icon served by gstatic.com. Follow Google's brand permission guidelines and do not modify the icon.",
+          "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+          "transformation": "none",
+          "sha256": "60a6496d705d8bf010ce126469be89889db331622b14d8ae1645a38c2aaa23f5",
+          "bytes": 1293,
+          "notes": "Google Drive product icon served by gstatic.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-gemini",
@@ -26556,7 +27449,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -26570,10 +27464,40 @@
           "file": "gmail.svg",
           "url": "https://fonts.gstatic.com/s/i/productlogos/gmail_2020q4/v8/192px.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/productlogos/gmail_2026/v2/web/192px.svg",
+          "url": "https://workspace.google.com/products/gmail/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://workspace.google.com/products/gmail/",
+          "pageTitle": "Gmail — Google Workspace",
+          "file": "https://www.gstatic.com/images/branding/productlogos/gmail_2026/v2/web/192px.svg",
+          "fileLabel": "gmail_2026/v2/web/192px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.google.com/permissions/",
+          "conditions": "Google product icon served by gstatic.com. Follow Google's brand permission guidelines and do not modify the icon.",
+          "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+          "transformation": "none",
+          "sha256": "0a242131424b796a26247a8edd41d66fa294da6d177897526a19b7e81aedfdb8",
+          "bytes": 1298,
+          "notes": "Gmail product icon served by gstatic.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-keep",
@@ -26587,7 +27511,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -26601,10 +27526,40 @@
           "file": "googlekeep.svg",
           "url": "https://about.google/brand-resource-center/logos-list/",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/productlogos/keep_2026/v2/web/192px.svg",
+          "url": "https://workspace.google.com/products/keep/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://workspace.google.com/products/keep/",
+          "pageTitle": "Google Keep — Google Workspace",
+          "file": "https://www.gstatic.com/images/branding/productlogos/keep_2026/v2/web/192px.svg",
+          "fileLabel": "keep_2026/v2/web/192px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.google.com/permissions/",
+          "conditions": "Google product icon served by gstatic.com. Follow Google's brand permission guidelines and do not modify the icon.",
+          "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+          "transformation": "none",
+          "sha256": "e61844731d298e5acf4e10280fbc2f051ba8b8fccf2ee172ddaa32005c88e004",
+          "bytes": 2515,
+          "notes": "Google Keep product icon served by gstatic.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-meet",
@@ -26756,7 +27711,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -26770,10 +27726,40 @@
           "file": "google-workspace.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/google-workspace.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://storage.googleapis.com/gweb-workspace-assets/uploads/7uffzv9dk4sn-3o5OAIAU0V4vxIn3lNLoiB-2c2568f4c76442271ff3a08e323ffbe3-6-Logo_Lockup_Recreated.optimized.svg",
+          "url": "https://workspace.google.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://workspace.google.com/",
+          "pageTitle": "Google Workspace",
+          "file": "https://storage.googleapis.com/gweb-workspace-assets/uploads/7uffzv9dk4sn-3o5OAIAU0V4vxIn3lNLoiB-2c2568f4c76442271ff3a08e323ffbe3-6-Logo_Lockup_Recreated.optimized.svg",
+          "fileLabel": "Logo_Lockup_Recreated.optimized.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.google.com/permissions/",
+          "conditions": "Google Workspace lockup served by the official Workspace asset host. Follow Google's brand permission guidelines and do not modify the lockup.",
+          "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+          "transformation": "none",
+          "sha256": "746626c286f7a2f17661e01c10206020ec70558c26d9b7a0af3ea0f542b2c50b",
+          "bytes": 17293,
+          "notes": "Google Workspace lockup served by the official Workspace asset host."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "googlechat",
@@ -26835,7 +27821,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "googleplay",
@@ -26942,7 +27934,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -26956,10 +27949,40 @@
           "file": "googlesheets.svg",
           "url": "https://sheets.google.com",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/productlogos/sheets_2026q3/v1/web/192px.svg",
+          "url": "https://workspace.google.com/products/sheets/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://workspace.google.com/products/sheets/",
+          "pageTitle": "Google Sheets — Google Workspace",
+          "file": "https://www.gstatic.com/images/branding/productlogos/sheets_2026q3/v1/web/192px.svg",
+          "fileLabel": "sheets_2026q3/v1/web/192px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.google.com/permissions/",
+          "conditions": "Google product icon served by gstatic.com. Follow Google's brand permission guidelines and do not modify the icon.",
+          "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+          "transformation": "none",
+          "sha256": "3dd989706d03cf9ed780beb45af592bb46aa777edcc18543ea0764463ec936d2",
+          "bytes": 1825,
+          "notes": "Google Sheets product icon served by gstatic.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "googleslides",
@@ -26973,7 +27996,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -26987,10 +28011,40 @@
           "file": "googleslides.svg",
           "url": "https://slides.google.com",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.gstatic.com/images/branding/productlogos/slides_2026/v2/web/192px.svg",
+          "url": "https://workspace.google.com/products/slides/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://workspace.google.com/products/slides/",
+          "pageTitle": "Google Slides — Google Workspace",
+          "file": "https://www.gstatic.com/images/branding/productlogos/slides_2026/v2/web/192px.svg",
+          "fileLabel": "slides_2026/v2/web/192px.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.google.com/permissions/",
+          "conditions": "Google product icon served by gstatic.com. Follow Google's brand permission guidelines and do not modify the icon.",
+          "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+          "transformation": "none",
+          "sha256": "3ad971447ab6fc537eb8bb5eae651a0473b137ee70acbbb073a231b84235c0e6",
+          "bytes": 2622,
+          "notes": "Google Slides product icon served by gstatic.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "gradio",
@@ -28298,7 +29352,8 @@
       "guidelines": "https://www.hackthebox.com/contact-us",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-inverse"
       ],
       "sources": {
         "icon": {
@@ -28312,10 +29367,41 @@
           "file": "hackthebox.svg",
           "url": "https://www.hackthebox.com/contact-us",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "file": "https://www.hackthebox.com/hubfs/raw_assets/HackTheBox/60/js_client_assets/assets/nav-logo-3JkQrnNl.svg",
+          "url": "https://www.hackthebox.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-inverse"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-inverse": {
+          "origin": "official-site",
+          "page": "https://www.hackthebox.com/",
+          "pageTitle": "Hack The Box",
+          "file": "https://www.hackthebox.com/hubfs/raw_assets/HackTheBox/60/js_client_assets/assets/nav-logo-3JkQrnNl.svg",
+          "fileLabel": "nav-logo-3JkQrnNl.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.hackthebox.com/",
+          "conditions": "Logo published on the official Hack The Box site; follow the brand guidelines linked in the site navigation.",
+          "termsQuote": "Brand Guidelines",
+          "transformation": "none",
+          "sha256": "1f8738b3ff5cde5fb050348ace2b39e55ad8fa11f15e747d15d1296f1dbe4ddd",
+          "bytes": 9384,
+          "notes": "Hack The Box inverse navigation lockup (white wordmark + green cube) served by hackthebox.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "hackerrank",
@@ -28469,7 +29555,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -28501,10 +29588,40 @@
           "file": "hardhat.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/hardhat.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://hardhat.org/images/hardhat-logo.svg",
+          "url": "https://hardhat.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://hardhat.org/",
+          "pageTitle": "Hardhat",
+          "file": "https://hardhat.org/images/hardhat-logo.svg",
+          "fileLabel": "hardhat-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://hardhat.org/",
+          "conditions": "Hardhat horizontal logo served by hardhat.org; do not modify or recolor it.",
+          "termsQuote": "Hardhat",
+          "transformation": "none",
+          "sha256": "e1cee156da3b657faa401c21184ab5b5fad711932b5c6105cf56f0e2ed03fec3",
+          "bytes": 6803,
+          "notes": "Hardhat horizontal logo served by hardhat.org."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "harness",
@@ -31264,7 +32381,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -31296,10 +32414,40 @@
           "file": "ifttt.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/ifttt.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://web-assets.ifttt.com/builds/assets/favicon-ifttt-ai-C0GYCdIS.svg",
+          "url": "https://ifttt.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://ifttt.com/",
+          "pageTitle": "IFTTT",
+          "file": "https://web-assets.ifttt.com/builds/assets/favicon-ifttt-ai-C0GYCdIS.svg",
+          "fileLabel": "favicon-ifttt-ai-C0GYCdIS.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://ifttt.com/",
+          "conditions": "IFTTT favicon mark served by ifttt.com; do not modify or recolor the mark.",
+          "termsQuote": "IFTTT",
+          "transformation": "none",
+          "sha256": "59a123407d2059de79b79c08b667fa396227cb668244ebe1a83f8c22ac250617",
+          "bytes": 1633,
+          "notes": "IFTTT favicon mark served by ifttt.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "immer",
@@ -32168,7 +33316,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -32200,10 +33350,62 @@
           "file": "internet-computer.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/internet-computer.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://internetcomputer.org/favicon.svg",
+          "url": "https://internetcomputer.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://internetcomputer.org/img/icp-logo-horizontal.svg",
+          "url": "https://internetcomputer.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://internetcomputer.org/",
+          "pageTitle": "Internet Computer",
+          "file": "https://internetcomputer.org/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://internetcomputer.org/",
+          "conditions": "Horizontal lockup and favicon served by internetcomputer.org; keep the files unchanged.",
+          "termsQuote": "Internet Computer",
+          "transformation": "none",
+          "sha256": "64f4576c27dd0ff9815ddd63e9eeb589f1e80d3c81bb5d6baf3c3f537cc46934",
+          "bytes": 2128,
+          "notes": "Internet Computer favicon mark served by internetcomputer.org."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://internetcomputer.org/",
+          "pageTitle": "Internet Computer",
+          "file": "https://internetcomputer.org/img/icp-logo-horizontal.svg",
+          "fileLabel": "icp-logo-horizontal.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://internetcomputer.org/",
+          "conditions": "Horizontal lockup and favicon served by internetcomputer.org; keep the files unchanged.",
+          "termsQuote": "Internet Computer",
+          "transformation": "none",
+          "sha256": "d6d6a45160639e88acefd668eeb5cd79758a926f481b5255bdb8de90c92b2b1b",
+          "bytes": 6186,
+          "notes": "Internet Computer horizontal lockup served by internetcomputer.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "interswitch",
@@ -37457,7 +38659,8 @@
       "guidelines": "https://litecoin-foundation.org/litecoin-branding-guidelines/",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -37471,10 +38674,40 @@
           "file": "litecoin.svg",
           "url": "https://litecoin-foundation.org/litecoin-branding-guidelines/",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://litecoin.org/assets/ltc-DIEMRQHk.svg",
+          "url": "https://litecoin.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://litecoin.org/",
+          "pageTitle": "Litecoin",
+          "file": "https://litecoin.org/assets/ltc-DIEMRQHk.svg",
+          "fileLabel": "ltc-DIEMRQHk.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://litecoin.org/",
+          "conditions": "Litecoin symbol served by litecoin.org; do not modify or recolor the mark.",
+          "termsQuote": "Litecoin",
+          "transformation": "none",
+          "sha256": "9af8334893afd38d21e666f67097cfb156eec29a02bbea4d252970abfec26693",
+          "bytes": 1307,
+          "notes": "Litecoin symbol served by litecoin.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "livekit",
@@ -37900,7 +39133,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -37926,10 +39161,62 @@
           "file": "loom.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/loom.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/loom_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/loom_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/loom_attribution.zip",
+          "fileLabel": "loom attribution/SVG/Loom-Circular_attribution_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://atlassian.design/foundations/logos",
+          "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+          "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+          "transformation": "none",
+          "sha256": "88ae16a5b3ba0690a66005eee34301a556d496690c4f14fc85061b19e217c199",
+          "bytes": 5345,
+          "notes": "Loom horizontal attribution lockup extracted from the official Atlassian logo kit."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/loom_attribution.zip",
+          "fileLabel": "loom attribution/SVG/Loom-Circular_attribution_center_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://atlassian.design/foundations/logos",
+          "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+          "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+          "transformation": "none",
+          "sha256": "641613e4adcf7ea775fbeaf75c55562a8fde6838defb7787a13c1390d7041d38",
+          "bytes": 5330,
+          "notes": "Loom vertical attribution lockup extracted from the official Atlassian logo kit."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "loopback",
@@ -38591,7 +39878,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "manjaro",
@@ -40544,7 +41837,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -40576,10 +41870,40 @@
           "file": "metamask.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/metamask.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/MetaMask/metamask-extension/develop/app/images/logo/metamask-fox.svg",
+          "url": "https://github.com/MetaMask/metamask-extension",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/MetaMask/metamask-extension",
+          "pageTitle": "MetaMask extension (official GitHub repository)",
+          "file": "https://raw.githubusercontent.com/MetaMask/metamask-extension/develop/app/images/logo/metamask-fox.svg",
+          "fileLabel": "app/images/logo/metamask-fox.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://raw.githubusercontent.com/MetaMask/metamask-extension/develop/LICENSE",
+          "conditions": "Fox mark served from the official MetaMask extension repository; the name and fox mark remain MetaMask/ConsenSys trademarks.",
+          "termsQuote": "Copyright ConsenSys Software Inc. 2022. All rights reserved.",
+          "transformation": "none",
+          "sha256": "b855851451c3eb7220bc7331d6cf7f19dad4580ebc35610211f028848ba7fc34",
+          "bytes": 3231,
+          "notes": "MetaMask fox mark from the official metamask-extension repository."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "meteor",
@@ -41441,7 +42765,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "mistral",
@@ -41867,7 +43197,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "monero",
@@ -41882,7 +43218,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -41902,10 +43240,62 @@
           "file": "monero.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/monero.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.getmonero.org/press-kit/symbols/monero-symbol.ai",
+          "url": "https://www.getmonero.org/press-kit/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.getmonero.org/press-kit/logos/monero-logo.ai",
+          "url": "https://www.getmonero.org/press-kit/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.getmonero.org/press-kit/",
+          "pageTitle": "Monero Press Kit",
+          "file": "https://www.getmonero.org/press-kit/symbols/monero-symbol.ai",
+          "fileLabel": "monero-symbol.ai",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.getmonero.org/press-kit/",
+          "conditions": "Official Monero press kit. The symbol and logo are published as .ai files; conversion to SVG keeps the vector artwork unchanged.",
+          "termsQuote": "Press Kit | Monero - secure, private, untraceable",
+          "transformation": "vector-conversion",
+          "sha256": "c204112439445bb36565aa9741c1d34d0c3da7d7e07d11ed161ee566d18021b4",
+          "bytes": 1707,
+          "notes": "Official Monero symbol .ai converted to SVG with pdftocairo -svg (vector conversion, no rasterization)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.getmonero.org/press-kit/",
+          "pageTitle": "Monero Press Kit",
+          "file": "https://www.getmonero.org/press-kit/logos/monero-logo.ai",
+          "fileLabel": "monero-logo.ai",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.getmonero.org/press-kit/",
+          "conditions": "Official Monero press kit. The symbol and logo are published as .ai files; conversion to SVG keeps the vector artwork unchanged.",
+          "termsQuote": "Press Kit | Monero - secure, private, untraceable",
+          "transformation": "vector-conversion",
+          "sha256": "28e3446d3fc7829817df087f7f98f38e0e246387dae05000f4b326b964760838",
+          "bytes": 6369,
+          "notes": "Official Monero logo .ai converted to SVG with pdftocairo -svg (vector conversion, no rasterization)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "mongodb",
@@ -42629,7 +44019,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -42643,10 +44035,62 @@
           "file": "nano.svg",
           "url": "https://nano.org/en/currency",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://nano.org/assets/nano-symbol-blue.svg",
+          "url": "https://nano.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://nano.org/assets/nano-logo-white.svg",
+          "url": "https://nano.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://nano.org/",
+          "pageTitle": "Nano Brand Assets",
+          "file": "https://nano.org/assets/nano-symbol-blue.svg",
+          "fileLabel": "nano-symbol-blue.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://nano.org/",
+          "conditions": "Nano symbol and logo served by nano.org; keep the artwork unchanged.",
+          "termsQuote": "Brand assets",
+          "transformation": "none",
+          "sha256": "59dfb176c9b4d601c5afc86a4e567ef08b02afec8df25e2d8ae1b86b8b6fb8bc",
+          "bytes": 437,
+          "notes": "Nano symbol, blue colorway, served by nano.org."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://nano.org/",
+          "pageTitle": "Nano Brand Assets",
+          "file": "https://nano.org/assets/nano-logo-white.svg",
+          "fileLabel": "nano-logo-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://nano.org/",
+          "conditions": "Nano symbol and logo served by nano.org; keep the artwork unchanged.",
+          "termsQuote": "Brand assets",
+          "transformation": "none",
+          "sha256": "b0c5957f639f96aec2ca35f98c8411e6e0c73aa310f1bb7da53aee5a9c8ab39e",
+          "bytes": 1842,
+          "notes": "Nano horizontal logo, white colorway, served by nano.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "nativescript",
@@ -45360,7 +46804,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -45386,10 +46832,62 @@
           "file": "obsidian-icon.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/obsidian-icon.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://obsidian.md/favicon.svg",
+          "url": "https://obsidian.md/brand",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://obsidian.md/images/obsidian-logo-text-black.svg",
+          "url": "https://obsidian.md/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://obsidian.md/brand",
+          "pageTitle": "Obsidian Brand",
+          "file": "https://obsidian.md/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://obsidian.md/brand",
+          "conditions": "Obsidian asks that the logo and app icon not be edited, distorted, recolored or reconfigured.",
+          "termsQuote": "Please do not edit, change, distort, recolor, or reconfigure the Obsidian logo.",
+          "transformation": "none",
+          "sha256": "70fd49cda1de5b31893331d0966134afca1a25e61057b8bc071c4b033de0b9fe",
+          "bytes": 1361,
+          "notes": "Obsidian mark served by obsidian.md."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://obsidian.md/brand",
+          "pageTitle": "Obsidian Brand",
+          "file": "https://obsidian.md/images/obsidian-logo-text-black.svg",
+          "fileLabel": "obsidian-logo-text-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://obsidian.md/brand",
+          "conditions": "Obsidian asks that the logo and app icon not be edited, distorted, recolored or reconfigured.",
+          "termsQuote": "Please do not edit, change, distort, recolor, or reconfigure the Obsidian logo.",
+          "transformation": "none",
+          "sha256": "5c0e9ed587162bc4760853465138b16fbc1cd83e4636a82a994aea367290b98c",
+          "bytes": 2113,
+          "notes": "Obsidian wordmark served by obsidian.md/brand."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "obsstudio",
@@ -46620,7 +48118,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "opensearch",
@@ -47161,7 +48665,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -47187,10 +48693,62 @@
           "file": "open-zeppelin.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/open-zeppelin.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/images/7gbik6p1/production/0fb5eef167d4b29fd04d5831c502e8b731c7c802-168x170.svg",
+          "url": "https://www.openzeppelin.com/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://cdn.sanity.io/images/7gbik6p1/production/905c05dbb5841f826704f3df7000fb0115bc6ae7-333x26.svg",
+          "url": "https://www.openzeppelin.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.openzeppelin.com/",
+          "pageTitle": "OpenZeppelin",
+          "file": "https://cdn.sanity.io/images/7gbik6p1/production/0fb5eef167d4b29fd04d5831c502e8b731c7c802-168x170.svg",
+          "fileLabel": "0fb5eef167d4b29fd04d5831c502e8b731c7c802-168x170.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.openzeppelin.com/",
+          "conditions": "OpenZeppelin wordmark and square mark served by openzeppelin.com; do not modify or recolor them.",
+          "termsQuote": "OpenZeppelin",
+          "transformation": "none",
+          "sha256": "08a6e3dbee3d84109cf585f23f8d65794c98eb3b7269b2999cb9ffb58781c30c",
+          "bytes": 1359,
+          "notes": "OpenZeppelin square mark served by openzeppelin.com."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.openzeppelin.com/",
+          "pageTitle": "OpenZeppelin",
+          "file": "https://cdn.sanity.io/images/7gbik6p1/production/905c05dbb5841f826704f3df7000fb0115bc6ae7-333x26.svg",
+          "fileLabel": "905c05dbb5841f826704f3df7000fb0115bc6ae7-333x26.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.openzeppelin.com/",
+          "conditions": "OpenZeppelin wordmark and square mark served by openzeppelin.com; do not modify or recolor them.",
+          "termsQuote": "OpenZeppelin",
+          "transformation": "none",
+          "sha256": "7ac5679979947da7bf8c21d4f3af4ac709d7db636b404bdea87ca1caa4cd28c4",
+          "bytes": 16670,
+          "notes": "OpenZeppelin wordmark served by openzeppelin.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "opera",
@@ -50659,7 +52217,8 @@
       "guidelines": "https://polygon.technology/brandguidelines",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -50673,10 +52232,40 @@
           "file": "polygon.svg",
           "url": "https://www.polygon.technology",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://polygon.technology/favicon.svg",
+          "url": "https://polygon.technology/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://polygon.technology/",
+          "pageTitle": "Polygon",
+          "file": "https://polygon.technology/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://polygon.technology/",
+          "conditions": "Polygon mark served by polygon.technology; do not modify or recolor the mark.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "7eda178dc46658f07c55fa47d0d4d51840547f1ff73eab4da28a22923f9baf5b",
+          "bytes": 515,
+          "notes": "Polygon favicon mark served by polygon.technology."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "polymer",
@@ -56320,7 +57909,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -56352,10 +57942,40 @@
           "file": "retool.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/retool.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://dqpcjghenxt8u.cloudfront.net/images/sanity/retool-favicon-light-128x128.svg",
+          "url": "https://retool.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://retool.com/",
+          "pageTitle": "Retool",
+          "file": "https://dqpcjghenxt8u.cloudfront.net/images/sanity/retool-favicon-light-128x128.svg",
+          "fileLabel": "retool-favicon-light-128x128.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://retool.com/",
+          "conditions": "Retool favicon mark served by retool.com; do not modify or recolor the mark.",
+          "termsQuote": "Retool",
+          "transformation": "none",
+          "sha256": "c7896ad3486e1698a2f06131fe041a98aef790b711ca3c44f4b2bcd654473153",
+          "bytes": 1198,
+          "notes": "Retool favicon mark served by retool.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "revolut",
@@ -59971,7 +61591,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "solidity",
@@ -65808,7 +67434,9 @@
       "guidelines": "https://tether.to/branding/",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -65822,10 +67450,62 @@
           "file": "tether.svg",
           "url": "https://tether.to/branding/",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://tether.to/files/logos.zip",
+          "url": "https://tether.to/en/media/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://tether.to/files/logos.zip",
+          "url": "https://tether.to/en/media/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://tether.to/en/media/",
+          "pageTitle": "Tether Media Kit",
+          "file": "https://tether.to/files/logos.zip",
+          "fileLabel": "logoMarkGreen.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://tether.to/en/media/",
+          "conditions": "Tether Marks may only be used to refer to Tether tokens and Tether operations in compliance with the published guidelines; do not alter the files.",
+          "termsQuote": "Tether’s Trademarks may only be used to refer to Tether tokens, Tether Gold tokens, Tether Operations, S.A.",
+          "transformation": "none",
+          "sha256": "10ce2b68ccf23ebabe2d741054a2f22300a46acac8b32b0d0737e642ded454a0",
+          "bytes": 1148,
+          "notes": "Tether mark, green colorway, extracted from the official logos.zip."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://tether.to/en/media/",
+          "pageTitle": "Tether Media Kit",
+          "file": "https://tether.to/files/logos.zip",
+          "fileLabel": "logoGreen.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://tether.to/en/media/",
+          "conditions": "Tether Marks may only be used to refer to Tether tokens and Tether operations in compliance with the published guidelines; do not alter the files.",
+          "termsQuote": "Tether’s Trademarks may only be used to refer to Tether tokens, Tether Gold tokens, Tether Operations, S.A.",
+          "transformation": "none",
+          "sha256": "e398ab879be00752b34b80a4abf709f6d02ff707a297e38f66c36ac042b78eae",
+          "bytes": 4178,
+          "notes": "Tether horizontal logo, green colorway, extracted from the official logos.zip."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "threads",
@@ -66280,7 +67960,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -66300,10 +67982,62 @@
           "file": "todoist.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/todoist.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.todoist.com/brand-assets/todoist-logo.zip",
+          "url": "https://www.todoist.com/press",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.todoist.com/brand-assets/todoist-logo.zip",
+          "url": "https://www.todoist.com/press",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.todoist.com/press",
+          "pageTitle": "Todoist Press",
+          "file": "https://www.todoist.com/brand-assets/todoist-logo.zip",
+          "fileLabel": "todoist-logo/Icon/Color.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.todoist.com/press",
+          "conditions": "Todoist logo kit published on the official press page; keep the icon and standard lockup unchanged.",
+          "termsQuote": "© Todoist Inc.",
+          "transformation": "none",
+          "sha256": "9adff05124fc2e773bcf4c7fff454ce341899d1806782dee543405bd77d53383",
+          "bytes": 3782,
+          "notes": "Todoist icon, color version, extracted from the official logo ZIP."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.todoist.com/press",
+          "pageTitle": "Todoist Press",
+          "file": "https://www.todoist.com/brand-assets/todoist-logo.zip",
+          "fileLabel": "todoist-logo/Standard/Color.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.todoist.com/press",
+          "conditions": "Todoist logo kit published on the official press page; keep the icon and standard lockup unchanged.",
+          "termsQuote": "© Todoist Inc.",
+          "transformation": "none",
+          "sha256": "13801f2f348847f7e3ecaa3e7a4907116f14856f53c996153bd6e8b4e8f2c8cb",
+          "bytes": 12758,
+          "notes": "Todoist standard lockup, color version, extracted from the official logo ZIP."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "tomcat",
@@ -66455,7 +68189,8 @@
       "guidelines": "https://ton.org/en/brand-assets",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -66469,10 +68204,40 @@
           "file": "ton.svg",
           "url": "https://ton.org/en/brand-assets",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://ton.org/assets/favicon.svg",
+          "url": "https://ton.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://ton.org/",
+          "pageTitle": "TON",
+          "file": "https://ton.org/assets/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://ton.org/",
+          "conditions": "TON mark served by ton.org; do not modify or recolor the mark.",
+          "termsQuote": "TON",
+          "transformation": "none",
+          "sha256": "5359da625dfd94a718a190203dd9e03032e1fcfc03fb69652088d6fc45b870e9",
+          "bytes": 521,
+          "notes": "TON favicon mark served by ton.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "tor",
@@ -66748,7 +68513,9 @@
       "guidelines": "https://atlassian.design/foundations/logos",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -66762,10 +68529,62 @@
           "file": "trello.svg",
           "url": "https://atlassian.design/resources/logo-library",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/trello_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/trello_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/trello_attribution.zip",
+          "fileLabel": "trello attribution/SVG/Trello_attribution_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://atlassian.design/foundations/logos",
+          "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+          "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+          "transformation": "none",
+          "sha256": "de3dd289fa1d139a5c6a38dee6d931f3e767031cc83b3b64cacf08c35fece969",
+          "bytes": 5331,
+          "notes": "Trello horizontal attribution lockup extracted from the official Atlassian logo kit."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/trello_attribution.zip",
+          "fileLabel": "trello attribution/SVG/Trello_attribution_center_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://atlassian.design/foundations/logos",
+          "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+          "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+          "transformation": "none",
+          "sha256": "1b47e37a96e08449b2a8cfe3f429a22e012425c75d0c6d57574508cac9ca05b5",
+          "bytes": 5392,
+          "notes": "Trello vertical attribution lockup extracted from the official Atlassian logo kit."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "trpc",
@@ -66912,7 +68731,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "trustpilot",
@@ -67557,7 +69382,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -67589,10 +69415,40 @@
           "file": "typeform.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/typeform.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.typeform.com/#header-typeform-icon-title",
+          "url": "https://www.typeform.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.typeform.com/",
+          "pageTitle": "Typeform",
+          "file": "https://www.typeform.com/#header-typeform-icon-title",
+          "fileLabel": "Typeform Icon (inline SVG)",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.typeform.com/",
+          "conditions": "Typeform mark extracted from the official site header without redrawing; do not modify or recolor it.",
+          "termsQuote": "Typeform",
+          "transformation": "symbol-extraction",
+          "sha256": "958b9449dbe939886df2cf746124aeb12bd3a5e7be5c6152ff08cb9eed710c20",
+          "bytes": 735,
+          "notes": "Typeform mark extracted from the inline SVG in the official site header without redrawing."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "typeorm",
@@ -71359,7 +73215,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -71373,10 +73230,40 @@
           "file": "web3dotjs.svg",
           "url": "https://github.com/ChainSafe/web3.js/blob/fdbda4958cbdbaebe8ed5ea59183582b07fac254/assets/logo/web3js.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/web3/web3.js/4.x/assets/logo/web3js.svg",
+          "url": "https://github.com/web3/web3.js",
+          "license": "other"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/web3/web3.js",
+          "pageTitle": "web3.js (official GitHub repository)",
+          "file": "https://raw.githubusercontent.com/web3/web3.js/4.x/assets/logo/web3js.svg",
+          "fileLabel": "assets/logo/web3js.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://raw.githubusercontent.com/web3/web3.js/4.x/LICENSE",
+          "conditions": "Logo file from the official web3.js repository (LGPL-3.0). The name and logo remain trademarks of their owners.",
+          "termsQuote": "web3.js is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+          "transformation": "none",
+          "sha256": "b654b188a802ed5b47f2ab9167d301b9d3ab26775e688291380b1443330f5a50",
+          "bytes": 2232,
+          "notes": "web3.js logo from the official web3.js repository."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "webassembly",
@@ -73366,7 +75253,10 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -73380,10 +75270,84 @@
           "file": "xrp.svg",
           "url": "https://xrpl.org",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+          "url": "https://xrpl.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+          "url": "https://xrpl.org/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+          "url": "https://xrpl.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://xrpl.org/",
+          "pageTitle": "XRPL Brand Kit",
+          "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+          "fileLabel": "XRP Brand Design System/1. XRPL Logo Kit/svg/Symbol/XRP Ledger - Symbol - Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://xrpl.org/",
+          "conditions": "Files extracted from the official XRPL Brand Kit. Keep the symbol, lockups and wordmark as supplied.",
+          "termsQuote": "XRP Ledger Home | XRPL.org",
+          "transformation": "none",
+          "sha256": "5dba2cb22298eec3ed96a4fd91ca1455993e5454ff1d0b7d1a0ddca26a1692eb",
+          "bytes": 695,
+          "notes": "XRPL symbol, black colorway, extracted from the official XRPL Brand Kit ZIP."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://xrpl.org/",
+          "pageTitle": "XRPL Brand Kit",
+          "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+          "fileLabel": "XRP Brand Design System/1. XRPL Logo Kit/svg/Primary/XRP Ledger - Primary - Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://xrpl.org/",
+          "conditions": "Files extracted from the official XRPL Brand Kit. Keep the symbol, lockups and wordmark as supplied.",
+          "termsQuote": "XRP Ledger Home | XRPL.org",
+          "transformation": "none",
+          "sha256": "44ba8836970622fee993891a78563519788e568674b1d5be90b1677683c52e8d",
+          "bytes": 3143,
+          "notes": "XRPL primary lockup, black colorway, extracted from the official XRPL Brand Kit ZIP."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://xrpl.org/",
+          "pageTitle": "XRPL Brand Kit",
+          "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+          "fileLabel": "XRP Brand Design System/1. XRPL Logo Kit/svg/Secondary/XRP Ledger - Secondary - Vertical - Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://xrpl.org/",
+          "conditions": "Files extracted from the official XRPL Brand Kit. Keep the symbol, lockups and wordmark as supplied.",
+          "termsQuote": "XRP Ledger Home | XRPL.org",
+          "transformation": "none",
+          "sha256": "2e03c9b7c99d7b85460578026368bbf5c8e27493cb11a8c05917ccf45db4961b",
+          "bytes": 3089,
+          "notes": "XRPL secondary vertical lockup, black colorway, extracted from the official XRPL Brand Kit ZIP."
+        }
+      },
+      "officialMissing": [
+        "official-wordmark"
+      ]
     },
     {
       "slug": "xstate",
@@ -74030,7 +75994,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -74056,10 +76021,40 @@
           "file": "zapier.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/zapier.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://zapier.com/#zapier-logo",
+          "url": "https://zapier.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://zapier.com/",
+          "pageTitle": "Zapier",
+          "file": "https://zapier.com/#zapier-logo",
+          "fileLabel": "Zapier logo (inline SVG)",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://brand.zapier.com/",
+          "conditions": "Zapier logo extracted from the official site header without redrawing; do not modify or recolor it.",
+          "termsQuote": "© 2026 Zapier Inc.",
+          "transformation": "symbol-extraction",
+          "sha256": "8a9258f321cb099f07377374597112ae5128d638ab009dbd75b678b33a32db6c",
+          "bytes": 4985,
+          "notes": "Zapier lockup extracted from the inline SVG in the official site header without redrawing."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "zed",

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "XRP",
+  "origin": "official-site",
+  "page": "https://xrpl.org/",
+  "pageTitle": "XRPL Brand Kit",
+  "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+  "fileLabel": "XRP Brand Design System/1. XRPL Logo Kit/svg/Secondary/XRP Ledger - Secondary - Vertical - Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://xrpl.org/",
+  "conditions": "Files extracted from the official XRPL Brand Kit. Keep the symbol, lockups and wordmark as supplied.",
+  "termsQuote": "XRP Ledger Home | XRPL.org",
+  "transformation": "none",
+  "sha256": "2e03c9b7c99d7b85460578026368bbf5c8e27493cb11a8c05917ccf45db4961b",
+  "bytes": 3089,
+  "notes": "XRPL secondary vertical lockup, black colorway, extracted from the official XRPL Brand Kit ZIP."
+}

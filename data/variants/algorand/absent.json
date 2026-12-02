@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "algorand",
+  "checked": [
+    {
+      "page": "https://algorand.co/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; le site publie le wordmark et le favicon, aucun lockup horizontal ou vertical.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-wordmark trouvé(s) et publié(s) tel(s) quel(s) ; official-lockup-horizontal, official-lockup-vertical absent(s) des sources officielles consultées."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Evernote",
+  "origin": "official-site",
+  "page": "https://evernote.com/",
+  "pageTitle": "Evernote",
+  "file": "https://evernote.com/_next/static/media/evernote-logo.86b04f42.svg",
+  "fileLabel": "evernote-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://evernote.com/",
+  "conditions": "Evernote icon and horizontal logo served by evernote.com; keep the files unchanged.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "d353dd1b2f7cb209cad1f32f173a7bbb36052527098fe1fa55449b98aeb66516",
+  "bytes": 7585,
+  "notes": "Evernote horizontal logo served by evernote.com."
+}

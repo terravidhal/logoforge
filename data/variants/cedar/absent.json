@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cedar",
+  "checked": [
+    {
+      "page": "https://github.com/cedar-policy/cedar",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie un seul fichier logo.svg ; aucun symbole seul, lockup vertical ou wordmark séparé n'est exposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-lockup-horizontal trouvé(s) et publié(s) tel(s) quel(s) ; official-icon, official-lockup-vertical, official-wordmark absent(s) des sources officielles consultées."
+}

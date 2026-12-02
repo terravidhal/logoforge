@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ethers",
+  "checked": [
+    {
+      "page": "https://ethers.io/",
+      "date": "2026-12-02",
+      "result": "Page accessible sans SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://ethers.org/",
+      "date": "2026-12-02",
+      "result": "Page accessible sans SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://raw.githubusercontent.com/ethers-io/ethers.js/main/docs/logo.svg",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucun logo SVG trouvé dans les chemins testés du dépôt officiel.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : ni le site ni le dépôt officiel ne publient de logo SVG exploitable."
+}

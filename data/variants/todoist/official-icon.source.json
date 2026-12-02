@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Todoist",
+  "origin": "official-site",
+  "page": "https://www.todoist.com/press",
+  "pageTitle": "Todoist Press",
+  "file": "https://www.todoist.com/brand-assets/todoist-logo.zip",
+  "fileLabel": "todoist-logo/Icon/Color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.todoist.com/press",
+  "conditions": "Todoist logo kit published on the official press page; keep the icon and standard lockup unchanged.",
+  "termsQuote": "© Todoist Inc.",
+  "transformation": "none",
+  "sha256": "9adff05124fc2e773bcf4c7fff454ce341899d1806782dee543405bd77d53383",
+  "bytes": 3782,
+  "notes": "Todoist icon, color version, extracted from the official logo ZIP."
+}

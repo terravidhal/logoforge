@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "opensea",
+  "checked": [
+    {
+      "page": "https://opensea.io/",
+      "date": "2026-12-02",
+      "result": "Page accessible ; les SVG servis sont des images de collections, pas le logo OpenSea.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://opensea.io/brand",
+      "date": "2026-12-02",
+      "result": "Redirige vers /brand/holdings ; aucun logo de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://opensea.io/press",
+      "date": "2026-12-02",
+      "result": "Page accessible sans SVG de marque exploitable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune page officielle ne publie le logo OpenSea en SVG ; rien n'est recomposé."
+}

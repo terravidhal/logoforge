@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cardano",
+  "checked": [
+    {
+      "page": "https://cardano.org/brand-assets/",
+      "date": "2026-12-02",
+      "result": "Le kit publie l'icône, le stacked et l'horizontal ; aucun wordmark séparé.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-lockup-horizontal, official-lockup-vertical trouvé(s) et publié(s) tel(s) quel(s) ; official-wordmark absent(s) des sources officielles consultées."
+}

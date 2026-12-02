@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Bitcoin",
+  "origin": "official-site",
+  "page": "https://bitcoin.org/en/press",
+  "pageTitle": "Press - Bitcoin",
+  "file": "https://bitcoin.org/img/icons/logotop.svg",
+  "fileLabel": "logotop.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bitcoin.org/en/press",
+  "conditions": "Bitcoin press resources published by bitcoin.org; use the logo only to refer to Bitcoin and do not modify it.",
+  "termsQuote": "Press - Bitcoin",
+  "transformation": "none",
+  "sha256": "785eb928cb63ebe7b8ab71d6930c277c3ad04fa6252ce667a939898bbb8882c6",
+  "bytes": 6259,
+  "notes": "Bitcoin header lockup served by bitcoin.org."
+}

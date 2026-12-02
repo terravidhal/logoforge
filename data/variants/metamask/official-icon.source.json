@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "MetaMask",
+  "origin": "official-github",
+  "page": "https://github.com/MetaMask/metamask-extension",
+  "pageTitle": "MetaMask extension (official GitHub repository)",
+  "file": "https://raw.githubusercontent.com/MetaMask/metamask-extension/develop/app/images/logo/metamask-fox.svg",
+  "fileLabel": "app/images/logo/metamask-fox.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://raw.githubusercontent.com/MetaMask/metamask-extension/develop/LICENSE",
+  "conditions": "Fox mark served from the official MetaMask extension repository; the name and fox mark remain MetaMask/ConsenSys trademarks.",
+  "termsQuote": "Copyright ConsenSys Software Inc. 2022. All rights reserved.",
+  "transformation": "none",
+  "sha256": "b855851451c3eb7220bc7331d6cf7f19dad4580ebc35610211f028848ba7fc34",
+  "bytes": 3231,
+  "notes": "MetaMask fox mark from the official metamask-extension repository."
+}

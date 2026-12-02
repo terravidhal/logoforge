@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "xrp",
+  "checked": [
+    {
+      "page": "https://xrpl.org/XRPL_Brand_Kit.zip",
+      "date": "2026-12-02",
+      "result": "Le kit officiel publie le symbole, les lockups horizontal et vertical et un logo Tertiary « XRPL » ; aucun wordmark « XRP LEDGER » seul n'est fourni.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-lockup-horizontal, official-lockup-vertical trouvé(s) et publié(s) tel(s) quel(s) ; official-wordmark absent(s) des sources officielles consultées."
+}

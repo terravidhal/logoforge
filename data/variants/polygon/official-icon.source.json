@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Polygon",
+  "origin": "official-site",
+  "page": "https://polygon.technology/",
+  "pageTitle": "Polygon",
+  "file": "https://polygon.technology/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://polygon.technology/",
+  "conditions": "Polygon mark served by polygon.technology; do not modify or recolor the mark.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "7eda178dc46658f07c55fa47d0d4d51840547f1ff73eab4da28a22923f9baf5b",
+  "bytes": 515,
+  "notes": "Polygon favicon mark served by polygon.technology."
+}

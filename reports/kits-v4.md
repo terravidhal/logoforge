@@ -1385,3 +1385,120 @@ aucun code du site n'a été modifié.
 | `npx vitest run` (site) | **Vert** — `15 files, 97 tests` |
 
 État global dérivé de `data/logos.json` après import : **588** marques avec au moins une version officielle, **1229** fichiers officiels au total.
+
+## Lot 12 — #628–684 — Authy à Coda
+
+> Vérifié le 2026-12-02. Une ligne par logo ; les variantes de ton (`-dark`, `-mono`, `-inverse`, `-square`) sont des extras.
+
+### Bilan
+
+- **57 logos** traités.
+- **45 marques** ont reçu au moins un fichier officiel ; **12 marques** restent sans aucune version et sont documentées dans `absent.json`.
+- **68 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/logos.json` après `npm run logos:import` : **588 → 633** marques avec ≥ 1 version officielle, **1229 → 1297** fichiers officiels. Détail des canoniques : icône 539 → 573 (+34), lockup horizontal 458 → 481 (+23), lockup vertical 96 → 102 (+6), wordmark 126 → 130 (+4) ; s'y ajoute un lockup horizontal inversé (Hack The Box).
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical, **WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 628 | `authy` | Authy | 1 | H | icon, V, WM | authy.com (inline) |
+| 629 | `cedar` | Cedar | 1 | H | icon, V, WM | github.com/cedar-policy/cedar |
+| 630 | `hack-the-box` | Hack The Box | 1 | H-inverse | icon, H, V, WM | hackthebox.com |
+| 631 | `bitcoin` | Bitcoin | 1 | H | icon, V, WM | bitcoin.org/en/press |
+| 632 | `ethereum` | Ethereum | 4 | icon, H, V, WM | — | ethereum.org/assets |
+| 633 | `solana` | Solana | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 634 | `binance` | Binance | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 635 | `coinbase` | Coinbase | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 636 | `metamask` | MetaMask | 1 | icon | H, V, WM | github.com/MetaMask/metamask-extension |
+| 637 | `polygon` | Polygon | 1 | icon | H, V, WM | polygon.technology |
+| 638 | `cardano` | Cardano | 3 | icon, H, V | WM | cardano.org/brand-assets (ZIP) |
+| 639 | `xrp` | XRP | 3 | icon, H, V | WM | xrpl.org (ZIP) |
+| 640 | `dogecoin` | Dogecoin | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 641 | `tether` | Tether | 2 | icon, H | V, WM | tether.to/en/media (ZIP) |
+| 642 | `litecoin` | Litecoin | 1 | icon | H, V, WM | litecoin.org |
+| 643 | `monero` | Monero | 2 | icon, H | V, WM | getmonero.org/press-kit (.ai → SVG) |
+| 644 | `chainlink` | Chainlink | 2 | icon, H | V, WM | chain.link (ZIP) |
+| 645 | `algorand` | Algorand | 2 | icon, WM | H, V | algorand.co |
+| 646 | `internetcomputer` | Internet Computer | 2 | icon, H | V, WM | internetcomputer.org |
+| 647 | `ton` | TON | 1 | icon | H, V, WM | ton.org |
+| 648 | `nano` | Nano | 2 | icon, H | V, WM | nano.org |
+| 649 | `opensea` | OpenSea | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 650 | `hardhat` | Hardhat | 1 | H | icon, V, WM | hardhat.org |
+| 651 | `ethers` | Ethers | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 652 | `web3js` | web3.js | 1 | H | icon, V, WM | github.com/web3/web3.js |
+| 653 | `truffle` | Truffle | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 654 | `openzeppelin` | OpenZeppelin | 2 | icon, WM | H, V | openzeppelin.com |
+| 655 | `asana` | Asana | 2 | icon, H | V, WM | asana.com/brand (inline) |
+| 656 | `trello` | Trello | 2 | H, V | icon, WM | atlassian.design/foundations/logos (ZIP) |
+| 657 | `monday` | Monday | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 658 | `clickup` | ClickUp | 2 | icon, H | V, WM | clickup.com/brand |
+| 659 | `airtable` | Airtable | 1 | icon | H, V, WM | airtable.com |
+| 660 | `miro` | Miro | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 661 | `obsidian` | Obsidian | 2 | icon, WM | H, V | obsidian.md/brand |
+| 662 | `evernote` | Evernote | 2 | icon, H | V, WM | evernote.com |
+| 663 | `dropbox` | Dropbox | 1 | icon | H, V, WM | dropbox.com |
+| 664 | `google-drive` | Google Drive | 1 | icon | H, V, WM | workspace.google.com/products/drive |
+| 665 | `google-gmail` | Gmail | 1 | icon | H, V, WM | workspace.google.com/products/gmail |
+| 666 | `google-calendar` | Google Calendar | 1 | icon | H, V, WM | workspace.google.com/products/calendar |
+| 667 | `google-workspace` | Google Workspace | 1 | H | icon, V, WM | workspace.google.com |
+| 668 | `googlemaps` | Google Maps | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 669 | `googlesheets` | Google Sheets | 1 | icon | H, V, WM | workspace.google.com/products/sheets |
+| 670 | `googleslides` | Google Slides | 1 | icon | H, V, WM | workspace.google.com/products/slides |
+| 671 | `google-keep` | Google Keep | 1 | icon | H, V, WM | workspace.google.com/products/keep |
+| 672 | `zapier` | Zapier | 1 | H | icon, V, WM | zapier.com (inline) |
+| 673 | `make` | Make | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 674 | `ifttt` | IFTTT | 1 | icon | H, V, WM | ifttt.com |
+| 675 | `retool` | Retool | 1 | icon | H, V, WM | retool.com |
+| 676 | `confluence` | Confluence | 2 | H, V | icon, WM | atlassian.design/foundations/logos (ZIP) |
+| 677 | `basecamp` | Basecamp | 1 | icon | H, V, WM | basecamp.com |
+| 678 | `todoist` | Todoist | 2 | icon, H | V, WM | todoist.com/press (ZIP) |
+| 679 | `typeform` | Typeform | 1 | icon | H, V, WM | typeform.com (inline) |
+| 680 | `calendly` | Calendly | 1 | icon | H, V, WM | calendly.com |
+| 681 | `cal-com` | Cal.com | 2 | icon, H | V, WM | cal.com/brand (ZIP) |
+| 682 | `loom` | Loom | 2 | H, V | icon, WM | atlassian.design/foundations/logos (ZIP) |
+| 683 | `box` | Box | 1 | icon | H, V, WM | box.com |
+| 684 | `coda` | Coda | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+
+### Ce que ce lot a réellement ajouté
+
+- **Kits ZIP officiels ouverts** : Cardano (`cardano-brand-assets.zip`), XRP (`XRPL_Brand_Kit.zip`), Tether (`logos.zip`), Chainlink (`Chainlink-Logo.zip`), Todoist (`todoist-logo.zip`), Cal.com (`cal-com-brand-assets.zip`) et Atlassian Design (`confluence_attribution.zip`, `trello_attribution.zip`, `loom_attribution.zip`).
+- **Conversions vectorielles sans perte** : les fichiers officiels Monero `monero-symbol.ai` et `monero-logo.ai` ont été convertis en SVG avec `pdftocairo -svg` (`transformation: "vector-conversion"`), tracé inchangé.
+- **SVG inline officiels extraits** : Authy (lockup horizontal, `authy.com`), Asana (lockup horizontal, `asana.com/brand`), Zapier (lockup horizontal, `zapier.com`) et Typeform (marque, `typeform.com`), extraits sans redessin (`symbol-extraction`).
+- **Dépôts GitHub officiels** : Cedar (`cedar-policy/cedar`, logo), MetaMask (`MetaMask/metamask-extension`, fox mark) et web3.js (`web3/web3.js`, logo horizontal).
+- **Pages brand / assets officiels** : Ethereum (icône, horizontal, vertical et wordmark), Cardano, XRPL, Tether, Monero, Algorand, Internet Computer, Nano, OpenZeppelin, Asana, ClickUp, Obsidian, Evernote, Dropbox, Google Workspace (icônes produit servies par gstatic + lockup Workspace), IFTTT, Retool, Basecamp, Todoist, Calendly, Cal.com et Box.
+- **Aucune vectorisation d'image et aucune recomposition** : les fichiers sont repris tels quels, extraits de ZIP ou extraits d'un SVG inline officiel. Les marques sans SVG unitaire restent `absent`.
+
+### Marques sans aucune version officielle (12)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| `solana` | `solana.com/brand` et `solana.com` ont répondu HTTP 429 lors de la vérification ; aucun fichier n'a pu être contrôlé. |
+| `binance` | Les pages presse et brand ont répondu HTTP 202 avec un challenge ; aucun SVG accessible. |
+| `coinbase` | `coinbase.com` a répondu HTTP 403 sur `/press`, `/brand` et la racine. |
+| `dogecoin` | Le site et le dépôt officiels ne publient le logo qu'en PNG ; le chemin `share/pixmaps/dogecoin.svg` répond 404. |
+| `opensea` | Aucune page brand/press avec SVG de marque ; les SVG servis sont des images de collections. |
+| `ethers` | Ni `ethers.io`/`ethers.org` ni le dépôt officiel ne publient de logo SVG (chemins testés en 404). |
+| `truffle` | Le site archivé et le dépôt officiel ne publient pas de logo SVG autonome (chemins testés en 404). |
+| `miro` | `/brand-assets` et `/press` répondent 404 ; `/newsroom` ne sert que des badges et icônes sociales. |
+| `make` | `make.com` a répondu HTTP 403 sur les pages brand/press testées. |
+| `monday` | Le kit presse ne publie le logo corporate qu'en PNG ; le ZIP `logos-official.zip` ne contient aucun SVG. |
+| `coda` | `/brand` et `/press` répondent 404 ; le site sert désormais la marque Superhuman Docs. |
+| `googlemaps` | Seul le logo Google générique est servi en SVG ; les chemins `productlogos/maps` testés répondent 404. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou recomposé.
+
+### Vérifications du Lot 12
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | `1032 logos · 4533 fichiers · 1032 composants · 0 exclu · 6 à revoir` |
+| `npm run check` (dans `logos-data/`) | **Vert** — `1032 logos, 4533 files — all checks passed` |
+| `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
+
+Les 68 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n'a été modifié.

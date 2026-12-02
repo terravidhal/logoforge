@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "ClickUp",
+  "origin": "official-site",
+  "page": "https://clickup.com/brand",
+  "pageTitle": "ClickUp Brand",
+  "file": "https://clickup.com/assets/brand/v4/Logo-gradient-on-light.svg",
+  "fileLabel": "Logo-gradient-on-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://clickup.com/brand",
+  "conditions": "Use the approved logo files without recoloring, outlining, stretching, rotating or removing the symbol.",
+  "termsQuote": "Reference these guidelines when using the ClickUp identity.",
+  "transformation": "none",
+  "sha256": "bdf8298c01f31ead369557b139b477047db4b4ce9c7703d2aab73a43659964f5",
+  "bytes": 4226,
+  "notes": "ClickUp horizontal logo, gradient colorway, served by clickup.com/brand."
+}

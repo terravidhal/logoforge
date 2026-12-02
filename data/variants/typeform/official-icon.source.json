@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Typeform",
+  "origin": "official-site",
+  "page": "https://www.typeform.com/",
+  "pageTitle": "Typeform",
+  "file": "https://www.typeform.com/#header-typeform-icon-title",
+  "fileLabel": "Typeform Icon (inline SVG)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.typeform.com/",
+  "conditions": "Typeform mark extracted from the official site header without redrawing; do not modify or recolor it.",
+  "termsQuote": "Typeform",
+  "transformation": "symbol-extraction",
+  "sha256": "958b9449dbe939886df2cf746124aeb12bd3a5e7be5c6152ff08cb9eed710c20",
+  "bytes": 735,
+  "notes": "Typeform mark extracted from the inline SVG in the official site header without redrawing."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Retool",
+  "origin": "official-site",
+  "page": "https://retool.com/",
+  "pageTitle": "Retool",
+  "file": "https://dqpcjghenxt8u.cloudfront.net/images/sanity/retool-favicon-light-128x128.svg",
+  "fileLabel": "retool-favicon-light-128x128.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://retool.com/",
+  "conditions": "Retool favicon mark served by retool.com; do not modify or recolor the mark.",
+  "termsQuote": "Retool",
+  "transformation": "none",
+  "sha256": "c7896ad3486e1698a2f06131fe041a98aef790b711ca3c44f4b2bcd654473153",
+  "bytes": 1198,
+  "notes": "Retool favicon mark served by retool.com."
+}

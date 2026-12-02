@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "zapier",
+  "checked": [
+    {
+      "page": "https://zapier.com/",
+      "date": "2026-12-02",
+      "result": "Le site publie le lockup horizontal en SVG inline ; brand.zapier.com est un portail JavaScript sans fichier direct et aucune icône/vertical/wordmark SVG n'est exposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-lockup-horizontal trouvé(s) et publié(s) tel(s) quel(s) ; official-icon, official-lockup-vertical, official-wordmark absent(s) des sources officielles consultées."
+}

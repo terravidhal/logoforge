@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "XRP",
+  "origin": "official-site",
+  "page": "https://xrpl.org/",
+  "pageTitle": "XRPL Brand Kit",
+  "file": "https://xrpl.org/XRPL_Brand_Kit.zip",
+  "fileLabel": "XRP Brand Design System/1. XRPL Logo Kit/svg/Symbol/XRP Ledger - Symbol - Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://xrpl.org/",
+  "conditions": "Files extracted from the official XRPL Brand Kit. Keep the symbol, lockups and wordmark as supplied.",
+  "termsQuote": "XRP Ledger Home | XRPL.org",
+  "transformation": "none",
+  "sha256": "5dba2cb22298eec3ed96a4fd91ca1455993e5454ff1d0b7d1a0ddca26a1692eb",
+  "bytes": 695,
+  "notes": "XRPL symbol, black colorway, extracted from the official XRPL Brand Kit ZIP."
+}

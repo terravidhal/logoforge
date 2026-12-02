@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "web3.js",
+  "origin": "official-github",
+  "page": "https://github.com/web3/web3.js",
+  "pageTitle": "web3.js (official GitHub repository)",
+  "file": "https://raw.githubusercontent.com/web3/web3.js/4.x/assets/logo/web3js.svg",
+  "fileLabel": "assets/logo/web3js.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://raw.githubusercontent.com/web3/web3.js/4.x/LICENSE",
+  "conditions": "Logo file from the official web3.js repository (LGPL-3.0). The name and logo remain trademarks of their owners.",
+  "termsQuote": "web3.js is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.",
+  "transformation": "none",
+  "sha256": "b654b188a802ed5b47f2ab9167d301b9d3ab26775e688291380b1443330f5a50",
+  "bytes": 2232,
+  "notes": "web3.js logo from the official web3.js repository."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Algorand",
+  "origin": "official-site",
+  "page": "https://algorand.co/",
+  "pageTitle": "Algorand",
+  "file": "https://algorand.co/hubfs/Website-2024/Typography/algorand-logo-dark.svg",
+  "fileLabel": "algorand-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://algorand.co/",
+  "conditions": "The wordmark and favicon are served by algorand.co; do not modify or recolor the artwork.",
+  "termsQuote": "Algorand",
+  "transformation": "none",
+  "sha256": "287307e60922899edd9593573eeca9143c65a429ce6303fcf8792c61ad87738e",
+  "bytes": 3018,
+  "notes": "Algorand wordmark, dark colorway, served by algorand.co."
+}

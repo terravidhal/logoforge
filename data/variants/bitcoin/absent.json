@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "bitcoin",
+  "checked": [
+    {
+      "page": "https://bitcoin.org/en/press",
+      "date": "2026-12-02",
+      "result": "La page presse publie des lockups (logotop, footer) ; aucun symbole seul, lockup vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-lockup-horizontal trouvé(s) et publié(s) tel(s) quel(s) ; official-icon, official-lockup-vertical, official-wordmark absent(s) des sources officielles consultées."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Tether",
+  "origin": "official-site",
+  "page": "https://tether.to/en/media/",
+  "pageTitle": "Tether Media Kit",
+  "file": "https://tether.to/files/logos.zip",
+  "fileLabel": "logoMarkGreen.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://tether.to/en/media/",
+  "conditions": "Tether Marks may only be used to refer to Tether tokens and Tether operations in compliance with the published guidelines; do not alter the files.",
+  "termsQuote": "Tether’s Trademarks may only be used to refer to Tether tokens, Tether Gold tokens, Tether Operations, S.A.",
+  "transformation": "none",
+  "sha256": "10ce2b68ccf23ebabe2d741054a2f22300a46acac8b32b0d0737e642ded454a0",
+  "bytes": 1148,
+  "notes": "Tether mark, green colorway, extracted from the official logos.zip."
+}

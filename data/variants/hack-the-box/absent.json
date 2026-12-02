@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "hack-the-box",
+  "checked": [
+    {
+      "page": "https://www.hackthebox.com/",
+      "date": "2026-12-02",
+      "result": "Le site publie un lockup horizontal inversé (wordmark blanc) pour son en-tête sombre ; aucun lockup pour fond clair, symbole seul, lockup vertical ou wordmark séparé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-lockup-horizontal-inverse trouvé(s) et publié(s) tel(s) quel(s) ; official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark absent(s) des sources officielles consultées."
+}

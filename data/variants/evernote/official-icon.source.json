@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Evernote",
+  "origin": "official-site",
+  "page": "https://evernote.com/",
+  "pageTitle": "Evernote",
+  "file": "https://evernote.com/images/evernote-logo-icon.svg",
+  "fileLabel": "evernote-logo-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://evernote.com/",
+  "conditions": "Evernote icon and horizontal logo served by evernote.com; keep the files unchanged.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "45cf9159460c6b2308e8211e083b4dc7d6fec21f3f2846900e505e6a78d236ba",
+  "bytes": 1247,
+  "notes": "Evernote icon served by evernote.com."
+}

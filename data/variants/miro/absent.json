@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "miro",
+  "checked": [
+    {
+      "page": "https://miro.com/brand-assets/",
+      "date": "2026-12-02",
+      "result": "HTTP 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://miro.com/press/",
+      "date": "2026-12-02",
+      "result": "HTTP 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://miro.com/newsroom/",
+      "date": "2026-12-02",
+      "result": "Page accessible ; seuls des badges et icônes sociales sont servis en SVG, pas le logo Miro.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune page officielle testée ne publie le logo Miro en SVG ; rien n'est recomposé."
+}

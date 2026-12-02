@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Cedar",
+  "origin": "official-github",
+  "page": "https://github.com/cedar-policy/cedar",
+  "pageTitle": "Cedar (official GitHub repository)",
+  "file": "https://raw.githubusercontent.com/cedar-policy/cedar/main/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://raw.githubusercontent.com/cedar-policy/cedar/main/LICENSE",
+  "conditions": "Logo file from the official cedar-policy/cedar repository (Apache-2.0). The name and logo remain trademarks of their owners.",
+  "termsQuote": "Apache License Version 2.0, January 2004 http://www.apache.org/licenses/",
+  "transformation": "none",
+  "sha256": "ca889322c4bbfa5a7ff1efb695b2a89d5c316ee363e719cdca97299106600fa1",
+  "bytes": 5397,
+  "notes": "Cedar logo from the official cedar-policy/cedar repository."
+}

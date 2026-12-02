@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-inverse",
+  "brand": "Hack The Box",
+  "origin": "official-site",
+  "page": "https://www.hackthebox.com/",
+  "pageTitle": "Hack The Box",
+  "file": "https://www.hackthebox.com/hubfs/raw_assets/HackTheBox/60/js_client_assets/assets/nav-logo-3JkQrnNl.svg",
+  "fileLabel": "nav-logo-3JkQrnNl.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.hackthebox.com/",
+  "conditions": "Logo published on the official Hack The Box site; follow the brand guidelines linked in the site navigation.",
+  "termsQuote": "Brand Guidelines",
+  "transformation": "none",
+  "sha256": "1f8738b3ff5cde5fb050348ace2b39e55ad8fa11f15e747d15d1296f1dbe4ddd",
+  "bytes": 9384,
+  "notes": "Hack The Box inverse navigation lockup (white wordmark + green cube) served by hackthebox.com."
+}

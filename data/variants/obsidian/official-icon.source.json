@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Obsidian",
+  "origin": "official-site",
+  "page": "https://obsidian.md/brand",
+  "pageTitle": "Obsidian Brand",
+  "file": "https://obsidian.md/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://obsidian.md/brand",
+  "conditions": "Obsidian asks that the logo and app icon not be edited, distorted, recolored or reconfigured.",
+  "termsQuote": "Please do not edit, change, distort, recolor, or reconfigure the Obsidian logo.",
+  "transformation": "none",
+  "sha256": "70fd49cda1de5b31893331d0966134afca1a25e61057b8bc071c4b033de0b9fe",
+  "bytes": 1361,
+  "notes": "Obsidian mark served by obsidian.md."
+}

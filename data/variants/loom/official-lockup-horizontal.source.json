@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Loom",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/loom_attribution.zip",
+  "fileLabel": "loom attribution/SVG/Loom-Circular_attribution_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://atlassian.design/foundations/logos",
+  "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+  "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+  "transformation": "none",
+  "sha256": "88ae16a5b3ba0690a66005eee34301a556d496690c4f14fc85061b19e217c199",
+  "bytes": 5345,
+  "notes": "Loom horizontal attribution lockup extracted from the official Atlassian logo kit."
+}

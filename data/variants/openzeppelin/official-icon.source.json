@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OpenZeppelin",
+  "origin": "official-site",
+  "page": "https://www.openzeppelin.com/",
+  "pageTitle": "OpenZeppelin",
+  "file": "https://cdn.sanity.io/images/7gbik6p1/production/0fb5eef167d4b29fd04d5831c502e8b731c7c802-168x170.svg",
+  "fileLabel": "0fb5eef167d4b29fd04d5831c502e8b731c7c802-168x170.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.openzeppelin.com/",
+  "conditions": "OpenZeppelin wordmark and square mark served by openzeppelin.com; do not modify or recolor them.",
+  "termsQuote": "OpenZeppelin",
+  "transformation": "none",
+  "sha256": "08a6e3dbee3d84109cf585f23f8d65794c98eb3b7269b2999cb9ffb58781c30c",
+  "bytes": 1359,
+  "notes": "OpenZeppelin square mark served by openzeppelin.com."
+}

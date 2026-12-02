@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Internet Computer",
+  "origin": "official-site",
+  "page": "https://internetcomputer.org/",
+  "pageTitle": "Internet Computer",
+  "file": "https://internetcomputer.org/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://internetcomputer.org/",
+  "conditions": "Horizontal lockup and favicon served by internetcomputer.org; keep the files unchanged.",
+  "termsQuote": "Internet Computer",
+  "transformation": "none",
+  "sha256": "64f4576c27dd0ff9815ddd63e9eeb589f1e80d3c81bb5d6baf3c3f537cc46934",
+  "bytes": 2128,
+  "notes": "Internet Computer favicon mark served by internetcomputer.org."
+}

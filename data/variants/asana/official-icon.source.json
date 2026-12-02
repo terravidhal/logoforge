@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Asana",
+  "origin": "official-site",
+  "page": "https://asana.com/brand",
+  "pageTitle": "Asana Brand",
+  "file": "https://assets.asana.biz/asset/189bef60-cc99-4255-9e8e-1457722873c0/awm.svg",
+  "fileLabel": "awm.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://asana.com/brand",
+  "conditions": "The horizontal lockup is the primary logo. Asana asks that the symbol not be used alone and that the logo never be recolored, distorted or combined with other marks.",
+  "termsQuote": "Our logo is two-colored: the symbol should always appear in coral, while the wordmark appears in black on white or light grey backgrounds.",
+  "transformation": "none",
+  "sha256": "dcdb509cb6be064ddb45a1c68318edd000f11580ad24de3c4936912bffa8aaac",
+  "bytes": 1940,
+  "notes": "Asana symbol served by the official brand page."
+}

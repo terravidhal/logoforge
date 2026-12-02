@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Ethereum",
+  "origin": "official-site",
+  "page": "https://ethereum.org/assets/",
+  "pageTitle": "Ethereum brand assets",
+  "file": "https://ethereum.org/images/assets/svgs/ethereum-logo-landscape-black.svg",
+  "fileLabel": "ethereum-logo-landscape-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ethereum.org/assets/",
+  "conditions": "Official Ethereum brand assets. The diamond mark and the horizontal, vertical and wordmark versions are published in black and purple colorways; keep the proportions and colors unchanged.",
+  "termsQuote": "Ethereum brand assets | ethereum.org",
+  "transformation": "none",
+  "sha256": "3b4be330fa825e55aa0b7a6e516e5ed1dee731c29ba37198ae4674ba74729bf2",
+  "bytes": 2897,
+  "notes": "Ethereum landscape lockup, black colorway."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Chainlink",
+  "origin": "official-site",
+  "page": "https://chain.link/",
+  "pageTitle": "Chainlink",
+  "file": "https://cdn.prod.website-files.com/5f6b7190899f41fb70882d08/6a9849f95bf2c3b1c26d7353_Chainlink-Logo.zip",
+  "fileLabel": "Chainlink-Logo/SVG/Chainlink-Symbol-Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://chain.link/",
+  "conditions": "Logo and symbol extracted from the official Chainlink-Logo.zip kit; do not modify or recolor the artwork.",
+  "termsQuote": "Chainlink: The Industry-Standard Oracle Platform",
+  "transformation": "none",
+  "sha256": "1928411ba63045ad971cd13a72c3d884c2f208275c7db1d083aa9aa9d200191b",
+  "bytes": 298,
+  "notes": "Chainlink symbol, black colorway, extracted from the official Chainlink-Logo.zip."
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "coinbase",
+  "checked": [
+    {
+      "page": "https://www.coinbase.com/press",
+      "date": "2026-12-02",
+      "result": "HTTP 403 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.coinbase.com/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 403 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.coinbase.com/",
+      "date": "2026-12-02",
+      "result": "HTTP 403 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : coinbase.com a répondu HTTP 403 sur les pages testées ; aucun fichier officiel n'a pu être contrôlé."
+}

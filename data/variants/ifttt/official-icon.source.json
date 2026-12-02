@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "IFTTT",
+  "origin": "official-site",
+  "page": "https://ifttt.com/",
+  "pageTitle": "IFTTT",
+  "file": "https://web-assets.ifttt.com/builds/assets/favicon-ifttt-ai-C0GYCdIS.svg",
+  "fileLabel": "favicon-ifttt-ai-C0GYCdIS.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ifttt.com/",
+  "conditions": "IFTTT favicon mark served by ifttt.com; do not modify or recolor the mark.",
+  "termsQuote": "IFTTT",
+  "transformation": "none",
+  "sha256": "59a123407d2059de79b79c08b667fa396227cb668244ebe1a83f8c22ac250617",
+  "bytes": 1633,
+  "notes": "IFTTT favicon mark served by ifttt.com."
+}

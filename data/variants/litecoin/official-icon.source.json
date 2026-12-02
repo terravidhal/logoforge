@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Litecoin",
+  "origin": "official-site",
+  "page": "https://litecoin.org/",
+  "pageTitle": "Litecoin",
+  "file": "https://litecoin.org/assets/ltc-DIEMRQHk.svg",
+  "fileLabel": "ltc-DIEMRQHk.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://litecoin.org/",
+  "conditions": "Litecoin symbol served by litecoin.org; do not modify or recolor the mark.",
+  "termsQuote": "Litecoin",
+  "transformation": "none",
+  "sha256": "9af8334893afd38d21e666f67097cfb156eec29a02bbea4d252970abfec26693",
+  "bytes": 1307,
+  "notes": "Litecoin symbol served by litecoin.org."
+}

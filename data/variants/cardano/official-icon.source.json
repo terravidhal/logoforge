@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Cardano",
+  "origin": "official-site",
+  "page": "https://cardano.org/brand-assets/",
+  "pageTitle": "Cardano Brand Assets",
+  "file": "https://cardano.org/downloads/cardano-brand-assets.zip",
+  "fileLabel": "cardano_we_logos/SVG/Cardano-RGB_Logo-Icon-Blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cardano.org/brand-assets/",
+  "conditions": "Official Cardano brand assets kit. The horizontal logo is the primary version; the starburst is the icon and the stacked logo the vertical lockup. Follow the Cardano Foundation Trademark Policy.",
+  "termsQuote": "The horizontal logo (shown here) is the primary version and should be used as the default version.",
+  "transformation": "none",
+  "sha256": "25e5fb6747e58495c87463df84177cc5626dac2fb4ec14a6fee5df7c045f4f19",
+  "bytes": 3151,
+  "notes": "Cardano starburst icon, blue colorway, extracted from the official brand assets ZIP."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "google-calendar",
+  "checked": [
+    {
+      "page": "https://workspace.google.com/products/calendar/",
+      "date": "2026-12-02",
+      "result": "La page produit publie l'icône carrée ; aucun lockup horizontal/vertical ni wordmark Google Calendar.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon trouvé(s) et publié(s) tel(s) quel(s) ; official-lockup-horizontal, official-lockup-vertical, official-wordmark absent(s) des sources officielles consultées."
+}

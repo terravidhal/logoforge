@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Calendly",
+  "origin": "official-site",
+  "page": "https://calendly.com/",
+  "pageTitle": "Calendly",
+  "file": "https://calendly.com/media/favicon/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://calendly.com/",
+  "conditions": "Calendly icon served by calendly.com; do not modify or recolor the mark.",
+  "termsQuote": "© Copyright Calendly 2026",
+  "transformation": "none",
+  "sha256": "ef2004d8cc8278f8036e3a0a3f57aa1ce11a28289aa64f16356ae74712b7bcfd",
+  "bytes": 1649,
+  "notes": "Calendly icon served by calendly.com."
+}

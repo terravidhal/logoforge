@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Airtable",
+  "origin": "official-site",
+  "page": "https://airtable.com/",
+  "pageTitle": "Airtable",
+  "file": "https://airtable.com/images/favicon/baymax/favicon.svg?v=3",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://airtable.com/",
+  "conditions": "Airtable favicon mark served by airtable.com; do not modify or recolor the mark.",
+  "termsQuote": "Airtable",
+  "transformation": "none",
+  "sha256": "b0c1aed38ce90a781cbe56a91317b59782e33b1859823c72d9942d7ba0107475",
+  "bytes": 938,
+  "notes": "Airtable favicon mark served by airtable.com."
+}

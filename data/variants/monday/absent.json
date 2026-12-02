@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "monday",
+  "checked": [
+    {
+      "page": "https://monday.com/newsroom/press-kit",
+      "date": "2026-12-02",
+      "result": "Page accessible ; le logo corporate n'est proposé qu'en PNG (monday-logo-x2.png).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://monday.com/newsroom/press-kit/logos",
+      "date": "2026-12-02",
+      "result": "Page accessible ; le ZIP officiel logos-official.zip ne contient aucun SVG et les symboles SVG servis sont des icônes produit.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le kit presse officiel ne publie pas le logo corporate monday.com en SVG ; aucun PNG n'a été vectorisé."
+}

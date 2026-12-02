@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Basecamp",
+  "origin": "official-site",
+  "page": "https://basecamp.com/",
+  "pageTitle": "Basecamp",
+  "file": "https://basecamp.com/assets/images/general/favicon.svg?v=1.6.47",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://basecamp.com/",
+  "conditions": "Basecamp favicon mark served by basecamp.com; do not modify or recolor the mark.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "351bdc442b9a6f74224b2bce5a26addba0179a131d8b81590d257d68d2cdfa2f",
+  "bytes": 1030,
+  "notes": "Basecamp favicon mark served by basecamp.com."
+}

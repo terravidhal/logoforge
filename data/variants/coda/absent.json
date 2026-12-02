@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "coda",
+  "checked": [
+    {
+      "page": "https://coda.io/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; redirige vers la documentation Superhuman.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://coda.io/press",
+      "date": "2026-12-02",
+      "result": "HTTP 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://coda.io/",
+      "date": "2026-12-02",
+      "result": "Le site sert désormais la marque Superhuman Docs ; aucun logo Coda SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : les pages brand/press Coda ne sont plus disponibles et le site ne publie plus le logo Coda en SVG."
+}

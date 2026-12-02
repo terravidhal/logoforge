@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cal-com",
+  "checked": [
+    {
+      "page": "https://cal.com/brand",
+      "date": "2026-12-02",
+      "result": "La page brand publie le wordmark et l'icône carrée ; aucun lockup vertical ni wordmark additionnel.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-lockup-horizontal trouvé(s) et publié(s) tel(s) quel(s) ; official-lockup-vertical, official-wordmark absent(s) des sources officielles consultées."
+}

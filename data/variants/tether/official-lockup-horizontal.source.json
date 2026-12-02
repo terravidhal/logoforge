@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Tether",
+  "origin": "official-site",
+  "page": "https://tether.to/en/media/",
+  "pageTitle": "Tether Media Kit",
+  "file": "https://tether.to/files/logos.zip",
+  "fileLabel": "logoGreen.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://tether.to/en/media/",
+  "conditions": "Tether Marks may only be used to refer to Tether tokens and Tether operations in compliance with the published guidelines; do not alter the files.",
+  "termsQuote": "Tether’s Trademarks may only be used to refer to Tether tokens, Tether Gold tokens, Tether Operations, S.A.",
+  "transformation": "none",
+  "sha256": "e398ab879be00752b34b80a4abf709f6d02ff707a297e38f66c36ac042b78eae",
+  "bytes": 4178,
+  "notes": "Tether horizontal logo, green colorway, extracted from the official logos.zip."
+}

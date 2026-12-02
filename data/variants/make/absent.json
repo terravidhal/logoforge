@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "make",
+  "checked": [
+    {
+      "page": "https://www.make.com/en/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 403 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.make.com/en/press",
+      "date": "2026-12-02",
+      "result": "HTTP 403 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.make.com/en/brand-assets",
+      "date": "2026-12-02",
+      "result": "HTTP 403 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : make.com a répondu HTTP 403 sur les pages testées ; aucun fichier officiel n'a pu être contrôlé."
+}

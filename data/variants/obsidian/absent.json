@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "obsidian",
+  "checked": [
+    {
+      "page": "https://obsidian.md/brand",
+      "date": "2026-12-02",
+      "result": "La page brand publie l'icône et le wordmark ; aucun lockup horizontal ou vertical.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon, official-wordmark trouvé(s) et publié(s) tel(s) quel(s) ; official-lockup-horizontal, official-lockup-vertical absent(s) des sources officielles consultées."
+}

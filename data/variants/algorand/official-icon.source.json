@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Algorand",
+  "origin": "official-site",
+  "page": "https://algorand.co/",
+  "pageTitle": "Algorand",
+  "file": "https://algorand.co/hubfs/raw_assets/public/algorand-co/images/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://algorand.co/",
+  "conditions": "The wordmark and favicon are served by algorand.co; do not modify or recolor the artwork.",
+  "termsQuote": "Algorand",
+  "transformation": "none",
+  "sha256": "77896711fa03b0324f62cd5199fad3a75e4f6c9e17545f1d7c6393e5d15f4572",
+  "bytes": 365,
+  "notes": "Algorand favicon mark served by algorand.co."
+}

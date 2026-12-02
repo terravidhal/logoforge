@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "solana",
+  "checked": [
+    {
+      "page": "https://solana.com/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 429 lors de la vérification ; aucun fichier n'a pu être contrôlé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://solana.com/",
+      "date": "2026-12-02",
+      "result": "HTTP 429 lors de la vérification ; aucun fichier n'a pu être contrôlé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : solana.com a répondu HTTP 429 aux requêtes, aucune page brand ni fichier n'a pu être vérifié ; rien n'est inventé."
+}

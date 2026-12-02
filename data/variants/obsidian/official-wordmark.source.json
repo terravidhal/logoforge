@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Obsidian",
+  "origin": "official-site",
+  "page": "https://obsidian.md/brand",
+  "pageTitle": "Obsidian Brand",
+  "file": "https://obsidian.md/images/obsidian-logo-text-black.svg",
+  "fileLabel": "obsidian-logo-text-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://obsidian.md/brand",
+  "conditions": "Obsidian asks that the logo and app icon not be edited, distorted, recolored or reconfigured.",
+  "termsQuote": "Please do not edit, change, distort, recolor, or reconfigure the Obsidian logo.",
+  "transformation": "none",
+  "sha256": "5c0e9ed587162bc4760853465138b16fbc1cd83e4636a82a994aea367290b98c",
+  "bytes": 2113,
+  "notes": "Obsidian wordmark served by obsidian.md/brand."
+}

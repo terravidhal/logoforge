@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Nano",
+  "origin": "official-site",
+  "page": "https://nano.org/",
+  "pageTitle": "Nano Brand Assets",
+  "file": "https://nano.org/assets/nano-symbol-blue.svg",
+  "fileLabel": "nano-symbol-blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://nano.org/",
+  "conditions": "Nano symbol and logo served by nano.org; keep the artwork unchanged.",
+  "termsQuote": "Brand assets",
+  "transformation": "none",
+  "sha256": "59dfb176c9b4d601c5afc86a4e567ef08b02afec8df25e2d8ae1b86b8b6fb8bc",
+  "bytes": 437,
+  "notes": "Nano symbol, blue colorway, served by nano.org."
+}

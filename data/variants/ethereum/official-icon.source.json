@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Ethereum",
+  "origin": "official-site",
+  "page": "https://ethereum.org/assets/",
+  "pageTitle": "Ethereum brand assets",
+  "file": "https://ethereum.org/images/assets/svgs/eth-diamond-black.svg",
+  "fileLabel": "eth-diamond-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ethereum.org/assets/",
+  "conditions": "Official Ethereum brand assets. The diamond mark and the horizontal, vertical and wordmark versions are published in black and purple colorways; keep the proportions and colors unchanged.",
+  "termsQuote": "Ethereum brand assets | ethereum.org",
+  "transformation": "none",
+  "sha256": "4611f65a00cff2e61dd7815aa59cb1bed0e0a266acca7eafc8212e78c7c7d10e",
+  "bytes": 419,
+  "notes": "Ethereum diamond glyph, black colorway."
+}

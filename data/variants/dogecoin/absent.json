@@ -1,0 +1,46 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dogecoin",
+  "checked": [
+    {
+      "page": "https://dogecoin.com/",
+      "date": "2026-12-02",
+      "result": "Page accessible mais aucun SVG de logo ; seuls des visuels inline décoratifs.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://dogecoin.com/press/",
+      "date": "2026-12-02",
+      "result": "HTTP 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin.svg",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; le dépôt ne publie le logo qu'en PNG (dogecoin256.png).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le site et le dépôt officiels ne publient pas de logo SVG autonome ; aucun PNG n'a été vectorisé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Internet Computer",
+  "origin": "official-site",
+  "page": "https://internetcomputer.org/",
+  "pageTitle": "Internet Computer",
+  "file": "https://internetcomputer.org/img/icp-logo-horizontal.svg",
+  "fileLabel": "icp-logo-horizontal.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://internetcomputer.org/",
+  "conditions": "Horizontal lockup and favicon served by internetcomputer.org; keep the files unchanged.",
+  "termsQuote": "Internet Computer",
+  "transformation": "none",
+  "sha256": "d6d6a45160639e88acefd668eeb5cd79758a926f481b5255bdb8de90c92b2b1b",
+  "bytes": 6186,
+  "notes": "Internet Computer horizontal lockup served by internetcomputer.org."
+}

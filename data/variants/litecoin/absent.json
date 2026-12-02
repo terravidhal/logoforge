@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "litecoin",
+  "checked": [
+    {
+      "page": "https://litecoin.org/",
+      "date": "2026-12-02",
+      "result": "Le site publie le symbole LTC ; aucun lockup ni wordmark et les pages /press et /en/brand répondent 404.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-icon trouvé(s) et publié(s) tel(s) quel(s) ; official-lockup-horizontal, official-lockup-vertical, official-wordmark absent(s) des sources officielles consultées."
+}

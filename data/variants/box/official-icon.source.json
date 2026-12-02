@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Box",
+  "origin": "official-site",
+  "page": "https://www.box.com/",
+  "pageTitle": "Box",
+  "file": "https://www.box.com/themes/custom/box/favicons/favicon.svg?tp2u5n",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.box.com/",
+  "conditions": "Box favicon mark served by box.com; do not modify or recolor the mark.",
+  "termsQuote": "Box",
+  "transformation": "none",
+  "sha256": "df9518490e36fbacd58a4f252558898d2b5822510dd008bd2b60d65f543083b7",
+  "bytes": 3920,
+  "notes": "Box favicon mark served by box.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Google Workspace",
+  "origin": "official-site",
+  "page": "https://workspace.google.com/",
+  "pageTitle": "Google Workspace",
+  "file": "https://storage.googleapis.com/gweb-workspace-assets/uploads/7uffzv9dk4sn-3o5OAIAU0V4vxIn3lNLoiB-2c2568f4c76442271ff3a08e323ffbe3-6-Logo_Lockup_Recreated.optimized.svg",
+  "fileLabel": "Logo_Lockup_Recreated.optimized.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Google Workspace lockup served by the official Workspace asset host. Follow Google's brand permission guidelines and do not modify the lockup.",
+  "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+  "transformation": "none",
+  "sha256": "746626c286f7a2f17661e01c10206020ec70558c26d9b7a0af3ea0f542b2c50b",
+  "bytes": 17293,
+  "notes": "Google Workspace lockup served by the official Workspace asset host."
+}

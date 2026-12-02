@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Trello",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/trello_attribution.zip",
+  "fileLabel": "trello attribution/SVG/Trello_attribution_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://atlassian.design/foundations/logos",
+  "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+  "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+  "transformation": "none",
+  "sha256": "de3dd289fa1d139a5c6a38dee6d931f3e767031cc83b3b64cacf08c35fece969",
+  "bytes": 5331,
+  "notes": "Trello horizontal attribution lockup extracted from the official Atlassian logo kit."
+}

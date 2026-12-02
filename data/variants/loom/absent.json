@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "loom",
+  "checked": [
+    {
+      "page": "https://atlassian.design/foundations/logos",
+      "date": "2026-12-02",
+      "result": "Le kit Loom fournit des lockups d'attribution ; aucune icône isolée ni wordmark séparé dans ce kit.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : official-lockup-horizontal, official-lockup-vertical trouvé(s) et publié(s) tel(s) quel(s) ; official-icon, official-wordmark absent(s) des sources officielles consultées."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Todoist",
+  "origin": "official-site",
+  "page": "https://www.todoist.com/press",
+  "pageTitle": "Todoist Press",
+  "file": "https://www.todoist.com/brand-assets/todoist-logo.zip",
+  "fileLabel": "todoist-logo/Standard/Color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.todoist.com/press",
+  "conditions": "Todoist logo kit published on the official press page; keep the icon and standard lockup unchanged.",
+  "termsQuote": "© Todoist Inc.",
+  "transformation": "none",
+  "sha256": "13801f2f348847f7e3ecaa3e7a4907116f14856f53c996153bd6e8b4e8f2c8cb",
+  "bytes": 12758,
+  "notes": "Todoist standard lockup, color version, extracted from the official logo ZIP."
+}

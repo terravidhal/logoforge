@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Authy",
+  "origin": "official-site",
+  "page": "https://www.authy.com/",
+  "pageTitle": "Twilio Authy",
+  "file": "https://www.authy.com/#authy-logo",
+  "fileLabel": "Authy logo (inline SVG)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://library.twilio.com/guidelines/",
+  "conditions": "Authy is a Twilio product. Use the mark only to refer to Authy and do not modify, recolor or combine it with other marks.",
+  "termsQuote": "Copyright © 2026 Twilio Inc.",
+  "transformation": "symbol-extraction",
+  "sha256": "08730d55c3fbcfa9ed018f31edc6c4cdb14c814170dd8232ec60bdf21818016a",
+  "bytes": 2999,
+  "notes": "Authy lockup extracted from the inline SVG in the official authy.com header without redrawing."
+}

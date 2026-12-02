@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Monero",
+  "origin": "official-site",
+  "page": "https://www.getmonero.org/press-kit/",
+  "pageTitle": "Monero Press Kit",
+  "file": "https://www.getmonero.org/press-kit/symbols/monero-symbol.ai",
+  "fileLabel": "monero-symbol.ai",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.getmonero.org/press-kit/",
+  "conditions": "Official Monero press kit. The symbol and logo are published as .ai files; conversion to SVG keeps the vector artwork unchanged.",
+  "termsQuote": "Press Kit | Monero - secure, private, untraceable",
+  "transformation": "vector-conversion",
+  "sha256": "c204112439445bb36565aa9741c1d34d0c3da7d7e07d11ed161ee566d18021b4",
+  "bytes": 1707,
+  "notes": "Official Monero symbol .ai converted to SVG with pdftocairo -svg (vector conversion, no rasterization)."
+}

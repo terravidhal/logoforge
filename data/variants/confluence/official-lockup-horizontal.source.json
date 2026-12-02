@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Confluence",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/f0e02e6b03e4/logos/confluence_attribution.zip",
+  "fileLabel": "confluence attribution/SVG/Confluence_attribution_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://atlassian.design/foundations/logos",
+  "conditions": "Official Atlassian app logo kit. The attribution lockups combine the logomark and the product wordmark; follow Atlassian's logo usage guidance.",
+  "termsQuote": "This page includes downloadable logo files for use in marketing contexts as well as specific usage guidance for app or marketing contexts.",
+  "transformation": "none",
+  "sha256": "39e14567840680535a51b4e9db9dee05bc211d2bcb62b0026ef13711d0136ba0",
+  "bytes": 7927,
+  "notes": "Confluence horizontal attribution lockup extracted from the official Atlassian logo kit."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Monero",
+  "origin": "official-site",
+  "page": "https://www.getmonero.org/press-kit/",
+  "pageTitle": "Monero Press Kit",
+  "file": "https://www.getmonero.org/press-kit/logos/monero-logo.ai",
+  "fileLabel": "monero-logo.ai",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.getmonero.org/press-kit/",
+  "conditions": "Official Monero press kit. The symbol and logo are published as .ai files; conversion to SVG keeps the vector artwork unchanged.",
+  "termsQuote": "Press Kit | Monero - secure, private, untraceable",
+  "transformation": "vector-conversion",
+  "sha256": "28e3446d3fc7829817df087f7f98f38e0e246387dae05000f4b326b964760838",
+  "bytes": 6369,
+  "notes": "Official Monero logo .ai converted to SVG with pdftocairo -svg (vector conversion, no rasterization)."
+}

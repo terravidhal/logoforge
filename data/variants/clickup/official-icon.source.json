@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "ClickUp",
+  "origin": "official-site",
+  "page": "https://clickup.com/brand",
+  "pageTitle": "ClickUp Brand",
+  "file": "https://clickup.com/assets/brand/v4/Logomark-gradient.svg",
+  "fileLabel": "Logomark-gradient.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://clickup.com/brand",
+  "conditions": "Use the approved logo files without recoloring, outlining, stretching, rotating or removing the symbol.",
+  "termsQuote": "Reference these guidelines when using the ClickUp identity.",
+  "transformation": "none",
+  "sha256": "a8b08e70df4a7d7c949a423b4f3caa04671e209617c8b73bc24cff846ae2e017",
+  "bytes": 1568,
+  "notes": "ClickUp symbol, gradient colorway, served by clickup.com/brand."
+}

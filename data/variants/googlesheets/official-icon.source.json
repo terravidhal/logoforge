@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Google Sheets",
+  "origin": "official-site",
+  "page": "https://workspace.google.com/products/sheets/",
+  "pageTitle": "Google Sheets — Google Workspace",
+  "file": "https://www.gstatic.com/images/branding/productlogos/sheets_2026q3/v1/web/192px.svg",
+  "fileLabel": "sheets_2026q3/v1/web/192px.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.google.com/permissions/",
+  "conditions": "Google product icon served by gstatic.com. Follow Google's brand permission guidelines and do not modify the icon.",
+  "termsQuote": "If you want to name or refer to Google in your work, these are the guidelines for how to do it, whether you're a business owner, filmmaker, journalist, student, or otherwise.",
+  "transformation": "none",
+  "sha256": "3dd989706d03cf9ed780beb45af592bb46aa777edcc18543ea0764463ec936d2",
+  "bytes": 1825,
+  "notes": "Google Sheets product icon served by gstatic.com."
+}

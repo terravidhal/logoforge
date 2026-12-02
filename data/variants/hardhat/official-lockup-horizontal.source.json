@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Hardhat",
+  "origin": "official-site",
+  "page": "https://hardhat.org/",
+  "pageTitle": "Hardhat",
+  "file": "https://hardhat.org/images/hardhat-logo.svg",
+  "fileLabel": "hardhat-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://hardhat.org/",
+  "conditions": "Hardhat horizontal logo served by hardhat.org; do not modify or recolor it.",
+  "termsQuote": "Hardhat",
+  "transformation": "none",
+  "sha256": "e1cee156da3b657faa401c21184ab5b5fad711932b5c6105cf56f0e2ed03fec3",
+  "bytes": 6803,
+  "notes": "Hardhat horizontal logo served by hardhat.org."
+}
