@@ -10,6 +10,15 @@
         "official-wordmark",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://git-scm.com/community/logos",
+      "date": "2026-12-02",
+      "result": "Page Logos Git rouverte : icône et lockup en orange, noir et blanc ; aucun wordmark seul ni lockup vertical.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [

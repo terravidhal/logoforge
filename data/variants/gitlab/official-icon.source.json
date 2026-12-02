@@ -5,15 +5,15 @@
   "origin": "official-site",
   "page": "https://about.gitlab.com/press/press-kit/",
   "pageTitle": "GitLab Logos and Brand Assets",
-  "file": "https://about.gitlab.com/images/press/gitlab-logo-700-rgb.svg",
-  "fileLabel": "gitlab-logo-700-rgb.svg (Logomark)",
-  "retrieved": "2026-11-23",
+  "file": "https://about.gitlab.com/images/press/gitlab-logo-500-rgb.svg",
+  "fileLabel": "gitlab-logo-500-rgb.svg",
+  "retrieved": "2026-12-02",
   "license": "trademark",
   "licenseUrl": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/",
   "conditions": "Vérifier les Brand Guidelines GitLab avant usage ; ne pas modifier les fichiers.",
   "termsQuote": "GitLab logos and brand assets Please review the Brand Guidelines before working with our brand assets.",
   "transformation": "none",
-  "sha256": "3bf4ef1aa318ea98e07fd5c98ee5532a2b05aed019182d3be413ac3be72acc83",
-  "bytes": 530,
-  "notes": "Logomark officiel (tanuki seul), press kit about.gitlab.com."
+  "sha256": "d8522f9bb83b35bcf0ab6e7fc25a312c26120028af308bec1dd9d20e15c1a615",
+  "bytes": 2116,
+  "notes": "Logomark GitLab couleur officiel (tanuki), press kit about.gitlab.com."
 }

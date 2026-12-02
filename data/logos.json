@@ -14980,7 +14980,11 @@
         "icon-mono",
         "wordmark",
         "wordmark-dark",
+        "official-icon-inverse",
+        "official-icon-mono",
         "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
         "official-lockup-horizontal"
       ],
       "sources": {
@@ -15008,9 +15012,33 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/git.svg",
           "license": "CC0-1.0"
         },
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Icon-White.svg",
+          "url": "https://git-scm.com/community/logos",
+          "license": "other"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Icon-Black.svg",
+          "url": "https://git-scm.com/community/logos",
+          "license": "other"
+        },
         "official-icon": {
           "origin": "official-site",
           "file": "https://git-scm.com/images/logos/downloads/Git-Icon-1788C.svg",
+          "url": "https://git-scm.com/community/logos",
+          "license": "other"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Logo-White.svg",
+          "url": "https://git-scm.com/community/logos",
+          "license": "other"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Logo-Black.svg",
           "url": "https://git-scm.com/community/logos",
           "license": "other"
         },
@@ -15022,10 +15050,46 @@
         }
       },
       "officialVariants": [
+        "official-icon-inverse",
+        "official-icon-mono",
         "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal-mono",
         "official-lockup-horizontal"
       ],
       "officialSources": {
+        "official-icon-inverse": {
+          "origin": "official-site",
+          "page": "https://git-scm.com/community/logos",
+          "pageTitle": "Git — Logo Downloads",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Icon-White.svg",
+          "fileLabel": "Git-Icon-White.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "conditions": "Logo Git sous CC BY 3.0 (attribution à Jason Long) ; la marque Git reste soumise aux droits du projet.",
+          "termsQuote": "Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.",
+          "transformation": "none",
+          "sha256": "4b62d3bdfe913e88de9bd9d25cf466af9d4ac759dfecc8a17d86016b35b97a6e",
+          "bytes": 855,
+          "notes": "Logomark Git blanc officiel (fond sombre), servi par git-scm.com."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://git-scm.com/community/logos",
+          "pageTitle": "Git — Logo Downloads",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Icon-Black.svg",
+          "fileLabel": "Git-Icon-Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "conditions": "Logo Git sous CC BY 3.0 (attribution à Jason Long) ; la marque Git reste soumise aux droits du projet.",
+          "termsQuote": "Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.",
+          "transformation": "none",
+          "sha256": "0bf58ad2b4a330d0023d65ffbf056f5d93abee6b29eca81904951b014b3c9cd9",
+          "bytes": 858,
+          "notes": "Logomark Git monochrome noir officiel, servi par git-scm.com."
+        },
         "official-icon": {
           "origin": "official-site",
           "page": "https://git-scm.com/community/logos",
@@ -15041,6 +15105,38 @@
           "sha256": "1080a5430edb6278dc03e4b04efc16c8bed5b943408d648ad721a28836814220",
           "bytes": 858,
           "notes": "Logomark orange officiel, servi par git-scm.com."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://git-scm.com/community/logos",
+          "pageTitle": "Git — Logo Downloads",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Logo-White.svg",
+          "fileLabel": "Git-Logo-White.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "conditions": "Logo Git sous CC BY 3.0 (attribution à Jason Long) ; la marque Git reste soumise aux droits du projet.",
+          "termsQuote": "Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.",
+          "transformation": "none",
+          "sha256": "4b92d8fe6d9d7fa010a2cb526cb61bc9c7083678f7e9ffb5065d8b899817687f",
+          "bytes": 2312,
+          "notes": "Lockup horizontal Git blanc officiel (fond sombre), servi par git-scm.com."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://git-scm.com/community/logos",
+          "pageTitle": "Git — Logo Downloads",
+          "file": "https://git-scm.com/images/logos/downloads/Git-Logo-Black.svg",
+          "fileLabel": "Git-Logo-Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "other",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "conditions": "Logo Git sous CC BY 3.0 (attribution à Jason Long) ; la marque Git reste soumise aux droits du projet.",
+          "termsQuote": "Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.",
+          "transformation": "none",
+          "sha256": "bc76df3f745738484b172beb0b4fcf770de0603fde451487dafa2b45f76371ce",
+          "bytes": 2315,
+          "notes": "Lockup horizontal Git monochrome noir officiel, servi par git-scm.com."
         },
         "official-lockup-horizontal": {
           "origin": "official-site",
@@ -15396,7 +15492,10 @@
         "icon-mono",
         "wordmark",
         "wordmark-dark",
+        "official-icon-inverse",
+        "official-icon-mono",
         "official-icon",
+        "official-lockup-horizontal-mono",
         "official-lockup-horizontal"
       ],
       "sources": {
@@ -15424,9 +15523,27 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/gitlab.svg",
           "license": "CC0-1.0"
         },
-        "official-icon": {
+        "official-icon-inverse": {
           "origin": "official-site",
           "file": "https://about.gitlab.com/images/press/gitlab-logo-700-rgb.svg",
+          "url": "https://about.gitlab.com/press/press-kit/",
+          "license": "trademark"
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "file": "https://about.gitlab.com/images/press/gitlab-logo-600-rgb.svg",
+          "url": "https://about.gitlab.com/press/press-kit/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://about.gitlab.com/images/press/gitlab-logo-500-rgb.svg",
+          "url": "https://about.gitlab.com/press/press-kit/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "file": "https://about.gitlab.com/images/press/gitlab-logo-300-rgb.svg",
           "url": "https://about.gitlab.com/press/press-kit/",
           "license": "trademark"
         },
@@ -15438,17 +15555,20 @@
         }
       },
       "officialVariants": [
+        "official-icon-inverse",
+        "official-icon-mono",
         "official-icon",
+        "official-lockup-horizontal-mono",
         "official-lockup-horizontal"
       ],
       "officialSources": {
-        "official-icon": {
+        "official-icon-inverse": {
           "origin": "official-site",
           "page": "https://about.gitlab.com/press/press-kit/",
           "pageTitle": "GitLab Logos and Brand Assets",
           "file": "https://about.gitlab.com/images/press/gitlab-logo-700-rgb.svg",
-          "fileLabel": "gitlab-logo-700-rgb.svg (Logomark)",
-          "retrieved": "2026-11-23",
+          "fileLabel": "gitlab-logo-700-rgb.svg",
+          "retrieved": "2026-12-02",
           "license": "trademark",
           "licenseUrl": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/",
           "conditions": "Vérifier les Brand Guidelines GitLab avant usage ; ne pas modifier les fichiers.",
@@ -15456,7 +15576,55 @@
           "transformation": "none",
           "sha256": "3bf4ef1aa318ea98e07fd5c98ee5532a2b05aed019182d3be413ac3be72acc83",
           "bytes": 530,
-          "notes": "Logomark officiel (tanuki seul), press kit about.gitlab.com."
+          "notes": "Logomark GitLab blanc officiel (fond sombre), press kit about.gitlab.com."
+        },
+        "official-icon-mono": {
+          "origin": "official-site",
+          "page": "https://about.gitlab.com/press/press-kit/",
+          "pageTitle": "GitLab Logos and Brand Assets",
+          "file": "https://about.gitlab.com/images/press/gitlab-logo-600-rgb.svg",
+          "fileLabel": "gitlab-logo-600-rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/",
+          "conditions": "Vérifier les Brand Guidelines GitLab avant usage ; ne pas modifier les fichiers.",
+          "termsQuote": "GitLab logos and brand assets Please review the Brand Guidelines before working with our brand assets.",
+          "transformation": "none",
+          "sha256": "2fd0dd96a81cdb156a74c2b17785a29228def82680d4b8b05bea5b2daf00ef42",
+          "bytes": 533,
+          "notes": "Logomark GitLab monochrome foncé officiel, press kit about.gitlab.com."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://about.gitlab.com/press/press-kit/",
+          "pageTitle": "GitLab Logos and Brand Assets",
+          "file": "https://about.gitlab.com/images/press/gitlab-logo-500-rgb.svg",
+          "fileLabel": "gitlab-logo-500-rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/",
+          "conditions": "Vérifier les Brand Guidelines GitLab avant usage ; ne pas modifier les fichiers.",
+          "termsQuote": "GitLab logos and brand assets Please review the Brand Guidelines before working with our brand assets.",
+          "transformation": "none",
+          "sha256": "d8522f9bb83b35bcf0ab6e7fc25a312c26120028af308bec1dd9d20e15c1a615",
+          "bytes": 2116,
+          "notes": "Logomark GitLab couleur officiel (tanuki), press kit about.gitlab.com."
+        },
+        "official-lockup-horizontal-mono": {
+          "origin": "official-site",
+          "page": "https://about.gitlab.com/press/press-kit/",
+          "pageTitle": "GitLab Logos and Brand Assets",
+          "file": "https://about.gitlab.com/images/press/gitlab-logo-300-rgb.svg",
+          "fileLabel": "gitlab-logo-300-rgb.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/",
+          "conditions": "Vérifier les Brand Guidelines GitLab avant usage ; ne pas modifier les fichiers.",
+          "termsQuote": "GitLab logos and brand assets Please review the Brand Guidelines before working with our brand assets.",
+          "transformation": "none",
+          "sha256": "8704699931f96905a0f3ad1c7103d3d519200f2b9d8762a279a7b5a6fd0b206f",
+          "bytes": 3568,
+          "notes": "Lockup horizontal GitLab monochrome foncé officiel, press kit about.gitlab.com."
         },
         "official-lockup-horizontal": {
           "origin": "official-site",

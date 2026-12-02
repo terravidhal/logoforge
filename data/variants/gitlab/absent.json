@@ -10,6 +10,15 @@
         "official-wordmark",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://about.gitlab.com/press/press-kit/",
+      "date": "2026-12-02",
+      "result": "Press kit rouvert : logomark couleur, mono et blanc, lockup horizontal couleur et mono ; aucun wordmark seul ni lockup vertical.",
+      "covers": [
+        "official-wordmark",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [

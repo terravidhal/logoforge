@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Git",
+  "origin": "official-site",
+  "page": "https://git-scm.com/community/logos",
+  "pageTitle": "Git — Logo Downloads",
+  "file": "https://git-scm.com/images/logos/downloads/Git-Logo-Black.svg",
+  "fileLabel": "Git-Logo-Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "conditions": "Logo Git sous CC BY 3.0 (attribution à Jason Long) ; la marque Git reste soumise aux droits du projet.",
+  "termsQuote": "Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.",
+  "transformation": "none",
+  "sha256": "bc76df3f745738484b172beb0b4fcf770de0603fde451487dafa2b45f76371ce",
+  "bytes": 2315,
+  "notes": "Lockup horizontal Git monochrome noir officiel, servi par git-scm.com."
+}

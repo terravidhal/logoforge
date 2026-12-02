@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-inverse",
+  "brand": "Git",
+  "origin": "official-site",
+  "page": "https://git-scm.com/community/logos",
+  "pageTitle": "Git — Logo Downloads",
+  "file": "https://git-scm.com/images/logos/downloads/Git-Icon-White.svg",
+  "fileLabel": "Git-Icon-White.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "conditions": "Logo Git sous CC BY 3.0 (attribution à Jason Long) ; la marque Git reste soumise aux droits du projet.",
+  "termsQuote": "Git Logo by Jason Long is licensed under the Creative Commons Attribution 3.0 Unported License.",
+  "transformation": "none",
+  "sha256": "4b62d3bdfe913e88de9bd9d25cf466af9d4ac759dfecc8a17d86016b35b97a6e",
+  "bytes": 855,
+  "notes": "Logomark Git blanc officiel (fond sombre), servi par git-scm.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "GitLab",
+  "origin": "official-site",
+  "page": "https://about.gitlab.com/press/press-kit/",
+  "pageTitle": "GitLab Logos and Brand Assets",
+  "file": "https://about.gitlab.com/images/press/gitlab-logo-300-rgb.svg",
+  "fileLabel": "gitlab-logo-300-rgb.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/brand-activation/trademark-guidelines/",
+  "conditions": "Vérifier les Brand Guidelines GitLab avant usage ; ne pas modifier les fichiers.",
+  "termsQuote": "GitLab logos and brand assets Please review the Brand Guidelines before working with our brand assets.",
+  "transformation": "none",
+  "sha256": "8704699931f96905a0f3ad1c7103d3d519200f2b9d8762a279a7b5a6fd0b206f",
+  "bytes": 3568,
+  "notes": "Lockup horizontal GitLab monochrome foncé officiel, press kit about.gitlab.com."
+}
