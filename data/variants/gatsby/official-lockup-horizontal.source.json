@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Gatsby",
+  "origin": "official-site",
+  "page": "https://www.gatsbyjs.com/",
+  "pageTitle": "The Best React-Based Framework | Gatsby",
+  "file": "https://www.gatsbyjs.com/gatsby-logo.svg",
+  "fileLabel": "gatsby-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/gatsbyjs/gatsby/blob/master/LICENSE",
+  "conditions": "Logo Gatsby servi par gatsbyjs.com ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "24cce665b06b119ef81c411c116434a0b3379da89dde832b3506c0cadcb2cde4",
+  "bytes": 1755,
+  "notes": "Lockup horizontal officiel servi par gatsbyjs.com."
+}

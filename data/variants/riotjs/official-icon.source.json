@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Riot",
+  "origin": "official-site",
+  "page": "https://riot.js.org/",
+  "pageTitle": "Riot.js — Simple and elegant component-based UI library",
+  "file": "https://riot.js.org/img/logo/square.svg",
+  "fileLabel": "img/logo/square.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/riot/riot/blob/main/LICENSE.txt",
+  "conditions": "Logos Riot servis par riot.js.org ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "f456e2a729b666450da9e82b5a96ef6f42918b15201bd80589cfade566c3ee90",
+  "bytes": 949,
+  "notes": "Icône Riot carrée officielle."
+}

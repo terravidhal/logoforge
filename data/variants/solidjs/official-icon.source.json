@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Solid",
+  "origin": "official-site",
+  "page": "https://www.solidjs.com/media",
+  "pageTitle": "Media and brand assets | Solid",
+  "file": "https://www.solidjs.com/img/logos/icon/solid-icon-light.svg",
+  "fileLabel": "solid-icon-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.solidjs.com/media",
+  "conditions": "Logos Solid publiés sur la page Media and brand assets ; conserver un espace libre, ne pas déformer, recolorer ni suggérer une approbation.",
+  "termsQuote": "Use the provided light and dark variants rather than changing colours or adding effects.",
+  "transformation": "none",
+  "sha256": "54374cf66774d343d3701e9d87e1f641b23c2e8c122d03aef3007e803c576c05",
+  "bytes": 1623,
+  "notes": "Icône Solid avec reflet, pour fonds clairs."
+}

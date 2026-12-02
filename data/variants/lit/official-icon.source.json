@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Lit",
+  "origin": "official-site",
+  "page": "https://lit.dev/",
+  "pageTitle": "Lit",
+  "file": "https://lit.dev/images/flame-favicon.svg",
+  "fileLabel": "images/flame-favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lit.dev/",
+  "conditions": "Logo Lit publié par lit.dev ; l'OpenJS Foundation détient des marques déposées ; ne pas modifier le tracé.",
+  "termsQuote": "The OpenJS Foundation has registered trademarks and uses trademarks.",
+  "transformation": "none",
+  "sha256": "10d8940a077e5ffe5ac4e611f96231370e66c8e162111f1dc8c2584f24aca135",
+  "bytes": 333,
+  "notes": "Icône flamme Lit officielle."
+}

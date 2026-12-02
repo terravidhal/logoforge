@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Gridsome",
+  "origin": "official-site",
+  "page": "https://gridsome.org/logo/",
+  "pageTitle": "Gridsome - Logo assets",
+  "file": "https://gridsome.org/logos/only-logo.svg",
+  "fileLabel": "logos/only-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/gridsome/gridsome/blob/master/LICENSE",
+  "conditions": "Logos Gridsome publiés sur la page Logo assets officielle ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Right click to download SVG",
+  "transformation": "none",
+  "sha256": "b0617d71e20424aace4ed6664b208758b85b7fc1054f386dd14a962b4d5d5e11",
+  "bytes": 1630,
+  "notes": "Symbole Gridsome couleur."
+}

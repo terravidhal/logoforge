@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Fresh",
+  "origin": "official-github",
+  "page": "https://github.com/denoland/fresh/tree/main/www/static",
+  "pageTitle": "denoland/fresh — www/static",
+  "file": "https://raw.githubusercontent.com/denoland/fresh/main/www/static/logo.svg",
+  "fileLabel": "www/static/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/denoland/fresh/blob/main/LICENSE",
+  "conditions": "Logos Fresh publiés dans le dépôt officiel denoland/fresh ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "ae55b62c210fb6a74aa95d8251a5f0c3c4163ce53da07061dbba37e403727884",
+  "bytes": 1015,
+  "notes": "Icône Fresh officielle."
+}

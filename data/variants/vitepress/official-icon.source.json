@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "VitePress",
+  "origin": "official-site",
+  "page": "https://vitepress.dev/",
+  "pageTitle": "VitePress",
+  "file": "https://vitepress.dev/vitepress-logo-mini.svg",
+  "fileLabel": "vitepress-logo-mini.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/vuejs/vitepress/blob/main/LICENSE",
+  "conditions": "Logos VitePress servis par vitepress.dev ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Released under the MIT License.",
+  "transformation": "none",
+  "sha256": "f5c3dcbcdd8ba0af2fd237e6c11aa68217d6073b80807fb37865c7495d0352f3",
+  "bytes": 2481,
+  "notes": "Icône VitePress officielle."
+}

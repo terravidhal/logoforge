@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Ember",
+  "origin": "official-site",
+  "page": "https://emberjs.com/brand",
+  "pageTitle": "Branding - Ember.js",
+  "file": "https://emberjs.com/images/brand/ember-tomster-lockup-4c.svg",
+  "fileLabel": "ember-tomster-lockup-4c.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://emberjs.com/brand",
+  "conditions": "Ember, le logo Ember et les Tomster sont des marques déposées de Tilde Inc. ; ne pas modifier les logos et ajouter une mention explicite de statut non officiel en cas d'usage.",
+  "termsQuote": "They may not be manipulated in any way, and may never be incorporated into other logos.",
+  "transformation": "none",
+  "sha256": "3818da8b38922c7c1ddee6fb64e8c7494a34216831498b56c858be6256945830",
+  "bytes": 57657,
+  "notes": "Lockup vertical Tomster + logotype Ember."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Reflex",
+  "origin": "official-github",
+  "page": "https://github.com/reflex-dev/reflex/tree/main/docs/images",
+  "pageTitle": "reflex-dev/reflex — docs/images",
+  "file": "https://raw.githubusercontent.com/reflex-dev/reflex/main/docs/images/reflex_light.svg",
+  "fileLabel": "docs/images/reflex_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/reflex-dev/reflex/blob/main/LICENSE",
+  "conditions": "Wordmarks Reflex du dépôt officiel reflex-dev/reflex ; projet sous Apache-2.0, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "b9cce71975bfa0dcd99e8359d5a3d85837feace067b2916b4c8cf72f0f156ffb",
+  "bytes": 908,
+  "notes": "Wordmark Reflex blanc, fond sombre."
+}

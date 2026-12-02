@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "reflex",
+  "checked": [
+    {
+      "page": "https://github.com/reflex-dev/reflex/tree/main/docs/images",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-wordmark, official-wordmark-dark ; aucun fichier pour official-icon, official-lockup-horizontal, official-lockup-vertical.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-wordmark, official-wordmark-dark ; les variantes official-icon, official-lockup-horizontal, official-lockup-vertical restent absentes."
+}

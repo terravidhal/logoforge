@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "SvelteKit",
+  "origin": "official-github",
+  "page": "https://github.com/sveltejs/svelte.dev/tree/main/packages/icons/icons",
+  "pageTitle": "sveltejs/svelte.dev — packages/icons/icons",
+  "file": "https://raw.githubusercontent.com/sveltejs/svelte.dev/main/packages/icons/icons/svelte.svg",
+  "fileLabel": "packages/icons/icons/svelte.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/sveltejs/svelte/blob/main/LICENSE.md",
+  "conditions": "Symbole Svelte utilisé par la documentation officielle SvelteKit, publié dans le dépôt sveltejs/svelte.dev ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\")",
+  "transformation": "none",
+  "sha256": "38c4c0417612f48152a778d81cd4213b37149d6fb60dde9602c9a93d9c8838d6",
+  "bytes": 1278,
+  "notes": "Symbole Svelte officiel utilisé par le site svelte.dev/SvelteKit. SvelteKit n'a pas de marque distincte séparée."
+}

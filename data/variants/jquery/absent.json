@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "jquery",
+  "checked": [
+    {
+      "page": "https://brand.jquery.org/",
+      "date": "2026-12-02",
+      "result": "La page du jQuery Brand Center ne propose aucun fichier SVG téléchargeable au moment de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://jquery.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel jQuery n'expose aucun lien SVG de marque (logo servi autrement).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG de marque jQuery accessible sur les pages officielles ; rien n'est vectorisé ni recomposé."
+}

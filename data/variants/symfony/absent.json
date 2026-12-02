@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "symfony",
+  "checked": [
+    {
+      "page": "https://symfony.com/logo",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-lockup-horizontal, official-lockup-vertical, official-lockup-horizontal-dark, official-lockup-vertical-dark ; aucun fichier pour official-icon, official-wordmark.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-lockup-horizontal, official-lockup-vertical, official-lockup-horizontal-dark, official-lockup-vertical-dark ; les variantes official-icon, official-wordmark restent absentes."
+}

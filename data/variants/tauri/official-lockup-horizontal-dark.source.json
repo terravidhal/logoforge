@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Tauri",
+  "origin": "official-site",
+  "page": "https://tauri.app/",
+  "pageTitle": "Tauri 2.0 | Tauri",
+  "file": "https://tauri.app/_astro/logo.BQPqkdSq.svg",
+  "fileLabel": "logo.BQPqkdSq.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/tauri-apps/tauri/blob/dev/LICENSE-MIT",
+  "conditions": "Fichiers Tauri servis par tauri.app ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "13d7df7b9898a0dbe452b8ab7f587853e93e67a563e111e83e7eab19b3705c87",
+  "bytes": 2912,
+  "notes": "Lockup horizontal Tauri, lettrage clair pour fond sombre."
+}

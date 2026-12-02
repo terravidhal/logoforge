@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "LoopBack",
+  "origin": "official-site",
+  "page": "https://loopback.io/",
+  "pageTitle": "LoopBack",
+  "file": "https://loopback.io/images/global/loopback-mark-frame-white.svg",
+  "fileLabel": "images/global/loopback-mark-frame-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/loopbackio/loopback-next/blob/master/LICENSE",
+  "conditions": "Marque LoopBack publiée par loopback.io ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright (c) IBM Corp. and LoopBack contributors 2017,2019.",
+  "transformation": "none",
+  "sha256": "62986c6efff842f4c34b8650895ae2c26526fb8eb210d9cef80746084bc54d3a",
+  "bytes": 823,
+  "notes": "Marque LoopBack blanche encadrée, fond sombre."
+}

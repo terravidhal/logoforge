@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Preact",
+  "origin": "official-site",
+  "page": "https://preactjs.com/branding",
+  "pageTitle": "Branding – Preact",
+  "file": "https://preactjs.com/branding/symbol-inverted.svg",
+  "fileLabel": "symbol-inverted.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://preactjs.com/branding",
+  "conditions": "Logos et symbole Preact publiés sur la page Branding officielle ; utiliser les variations fournies sans modifier le tracé.",
+  "termsQuote": "Different variations of Preact's logo and symbol that you can use.",
+  "transformation": "none",
+  "sha256": "6af5f0138cac6815d94e1c9a5d34f8a438451732dad6824b0b8386924e7f4195",
+  "bytes": 608,
+  "notes": "Symbole Preact inversé, pour fonds sombres."
+}

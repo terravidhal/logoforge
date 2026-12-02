@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Alpine.js",
+  "origin": "official-site",
+  "page": "https://alpinejs.dev/",
+  "pageTitle": "Alpine.js",
+  "file": "https://alpinejs.dev/alpine_long.svg",
+  "fileLabel": "alpine_long.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/alpinejs/alpine/blob/main/LICENSE.md",
+  "conditions": "Logo Alpine.js servi par alpinejs.dev ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "d820d96699395daec0914646415b00eb6bbb5c83b31590e82126657aed34201b",
+  "bytes": 8226,
+  "notes": "Lockup horizontal Alpine.js officiel."
+}

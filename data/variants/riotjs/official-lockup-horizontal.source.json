@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Riot",
+  "origin": "official-site",
+  "page": "https://riot.js.org/",
+  "pageTitle": "Riot.js — Simple and elegant component-based UI library",
+  "file": "https://riot.js.org/img/logo/riot-logo.svg",
+  "fileLabel": "img/logo/riot-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/riot/riot/blob/main/LICENSE.txt",
+  "conditions": "Logos Riot servis par riot.js.org ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "8b46ec53ebd15ba896d255457763156ef5eea1554088982bb0f64e976d365eb8",
+  "bytes": 1924,
+  "notes": "Lockup horizontal Riot officiel."
+}

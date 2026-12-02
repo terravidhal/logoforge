@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Polymer",
+  "origin": "official-site",
+  "page": "https://polymer-library.polymer-project.org/",
+  "pageTitle": "Polymer library - Polymer Project",
+  "file": "https://polymer-library.polymer-project.org/images/logos/p-logo.svg",
+  "fileLabel": "images/logos/p-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/Polymer/polymer/blob/master/LICENSE",
+  "conditions": "Logo Polymer servi par polymer-library.polymer-project.org ; ne pas modifier le tracé ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright (c) 2017 The Polymer Authors. All rights reserved.",
+  "transformation": "none",
+  "sha256": "eed9d2c197a3aea80d0458df42922de5f025966a242cbb91df0d820b5e70f279",
+  "bytes": 1742,
+  "notes": "Icône Polymer officielle."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "hapi",
+  "checked": [
+    {
+      "page": "https://hapi.dev/",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-lockup-vertical ; aucun fichier pour official-icon, official-lockup-horizontal, official-wordmark.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-lockup-vertical ; les variantes official-icon, official-lockup-horizontal, official-wordmark restent absentes."
+}

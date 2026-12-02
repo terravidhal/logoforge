@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Refine",
+  "origin": "official-site",
+  "page": "https://refine.dev/",
+  "pageTitle": "Refine | Open-source Retool alternative for enterprise B2B apps",
+  "file": "https://refine.dev/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/refinedev/refine/blob/main/LICENSE",
+  "conditions": "Icône Refine servie par refine.dev ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "f22b9d22b413fa619c2fb7500a7df8ce8f4751bbc14d05208f46c6277567de1c",
+  "bytes": 1547,
+  "notes": "Icône Refine officielle (favicon)."
+}

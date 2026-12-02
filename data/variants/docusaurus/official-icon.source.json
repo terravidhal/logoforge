@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Docusaurus",
+  "origin": "official-site",
+  "page": "https://docusaurus.io/",
+  "pageTitle": "Build optimized websites quickly, focus on your content | Docusaurus",
+  "file": "https://docusaurus.io/img/docusaurus.svg",
+  "fileLabel": "img/docusaurus.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/facebook/docusaurus/blob/main/LICENSE",
+  "conditions": "Logo Docusaurus servi par docusaurus.io ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "d93f5b8d5b6d77b4c60434293ba049dd22b1b24ca59feb75730c411df99981ae",
+  "bytes": 1697,
+  "notes": "Icône Docusaurus (dinosaure) officielle."
+}

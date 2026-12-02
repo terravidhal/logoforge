@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Quarkus",
+  "origin": "official-github",
+  "page": "https://github.com/commonhaus/artwork/tree/main/projects/quarkus",
+  "pageTitle": "commonhaus/artwork — projects/quarkus",
+  "file": "https://raw.githubusercontent.com/commonhaus/artwork/main/projects/quarkus/icon/quarkus_icon_default.svg",
+  "fileLabel": "projects/quarkus/icon/quarkus_icon_default.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/quarkusio/quarkus/blob/main/LICENSE",
+  "conditions": "Logos Quarkus du dépôt d'artwork officiel de la Commonhaus Foundation, lien depuis quarkus.io ; projet sous Apache-2.0, marques de leurs propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "4709b965b94ccc052388a0cc801c40460404e5fab17fbee064d548ceffd2a47d",
+  "bytes": 1433,
+  "notes": "Icône Quarkus couleur."
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "koa",
+  "checked": [
+    {
+      "page": "https://koajs.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie aucun SVG de marque Koa.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/koajs/koa",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de logo Koa.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel Koa publié."
+}

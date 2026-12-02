@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "Flutter",
+  "origin": "official-site",
+  "page": "https://flutter.dev/brand",
+  "pageTitle": "Brand | Flutter",
+  "file": "https://flutter.dev/flutter-brand-assets.zip#Flutter/lockup_flutter_vertical/lockup_flutter_vertical_wht%20shaded.svg",
+  "fileLabel": "lockup_flutter_vertical_wht shaded.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://flutter.dev/brand",
+  "conditions": "La marque Flutter appartient à Google ; utiliser les fichiers officiels sans modifier le tracé ni le lettrage, en respectant les règles de la page Brand.",
+  "termsQuote": "Do not alter or use the Flutter mark in a way that may be confusing or misleading, and never use Flutter branding as the most prominent element on your page.",
+  "transformation": "none",
+  "sha256": "6e6e0b7bda567e97c356bd8adcdb1465d5b11b1c991d10b657afd8b889cdcafa",
+  "bytes": 2563,
+  "notes": "Lockup vertical blanc extrait du kit officiel, chemin Flutter/lockup_flutter_vertical/lockup_flutter_vertical_wht shaded.svg."
+}

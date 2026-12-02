@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Apache Cordova",
+  "origin": "official-site",
+  "page": "https://cordova.apache.org/artwork/",
+  "pageTitle": "Artwork | Apache Cordova",
+  "file": "https://cordova.apache.org/static/img/logo_full_2.svg",
+  "fileLabel": "logo_full_2.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cordova.apache.org/artwork/",
+  "conditions": "Apache et le logo Apache Cordova sont des marques de The Apache Software Foundation ; utiliser les fichiers du kit officiel sans modification.",
+  "termsQuote": "Apache and the Apache feather logos are trademarks of The Apache Software Foundation.",
+  "transformation": "none",
+  "sha256": "fb66742968bf3089abc70d7e0b44e395e640cde64e65306f0af5bef9c401b76c",
+  "bytes": 6537,
+  "notes": "Lockup horizontal Apache Cordova, version couleur."
+}

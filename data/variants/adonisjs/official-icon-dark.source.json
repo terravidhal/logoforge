@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "AdonisJS",
+  "origin": "official-site",
+  "page": "https://adonisjs.com/brand",
+  "pageTitle": "AdonisJS brand assets and guidelines",
+  "file": "https://adonisjs.com/brand#adonisjs-white-wordmark.svg",
+  "fileLabel": "adonisjs-white-wordmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://adonisjs.com/brand",
+  "conditions": "Logos AdonisJS publiés sur la page Brand officielle ; respecter les guidelines de la marque et ne pas modifier les fichiers.",
+  "termsQuote": "Here are a few guidelines to help you use our brand assets correctly.",
+  "transformation": "symbol-extraction",
+  "sha256": "2021bf5304b018f6a0e032a88fa9e3332fe0e06460d3d3f84fdcc944aeb3f8fb",
+  "bytes": 1120,
+  "notes": "Symbole AdonisJS blanc, extrait du SVG inline de la page Brand, pour fonds sombres."
+}

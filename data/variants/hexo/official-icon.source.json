@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Hexo",
+  "origin": "official-site",
+  "page": "https://hexo.io/",
+  "pageTitle": "Hexo",
+  "file": "https://hexo.io/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/hexojs/hexo/blob/master/LICENSE",
+  "conditions": "Icône Hexo servie par hexo.io ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright (c) 2012-present Tommy Chen",
+  "transformation": "none",
+  "sha256": "2deb73fd5b7d47aa894f20a58e3ed410653aab05bcd1fce50cbf74d3ee4d8c34",
+  "bytes": 713,
+  "notes": "Icône Hexo officielle."
+}

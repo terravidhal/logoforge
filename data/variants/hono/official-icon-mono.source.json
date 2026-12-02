@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Hono",
+  "origin": "official-github",
+  "page": "https://github.com/honojs/hono/tree/main/docs/images",
+  "pageTitle": "honojs/hono — docs/images",
+  "file": "https://raw.githubusercontent.com/honojs/hono/main/docs/images/hono-logo-monochrome.svg",
+  "fileLabel": "docs/images/hono-logo-monochrome.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/honojs/hono/blob/main/LICENSE",
+  "conditions": "Logo Hono publié dans le dépôt officiel honojs/hono ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "cafa30d309798c37a9779e968dd8c0210bcf2d50641e2257eecf814f560be015",
+  "bytes": 596,
+  "notes": "Icône Hono monochrome officielle."
+}

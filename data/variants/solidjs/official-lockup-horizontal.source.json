@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Solid",
+  "origin": "official-site",
+  "page": "https://www.solidjs.com/media",
+  "pageTitle": "Media and brand assets | Solid",
+  "file": "https://www.solidjs.com/img/logos/lockup/solid-lockup-light.svg",
+  "fileLabel": "solid-lockup-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.solidjs.com/media",
+  "conditions": "Logos Solid publiés sur la page Media and brand assets ; conserver un espace libre, ne pas déformer, recolorer ni suggérer une approbation.",
+  "termsQuote": "Use the provided light and dark variants rather than changing colours or adding effects.",
+  "transformation": "none",
+  "sha256": "4c723f08bcfbfcb67312ecdf085d07fc8b61a4ee4806f77e9c0561b374465c79",
+  "bytes": 5742,
+  "notes": "Lockup horizontal Solid avec reflet, pour fonds clairs."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "refine",
+  "checked": [
+    {
+      "page": "https://refine.dev/",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-icon ; aucun fichier pour official-lockup-horizontal, official-lockup-vertical, official-wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-icon ; les variantes official-lockup-horizontal, official-lockup-vertical, official-wordmark restent absentes."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Qwik",
+  "origin": "official-site",
+  "page": "https://qwik.dev/",
+  "pageTitle": "Framework reimagined for the edge! 📚 Qwik Documentation",
+  "file": "https://qwik.dev/logos/qwik.svg",
+  "fileLabel": "logos/qwik.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/QwikDev/qwik/blob/main/LICENSE",
+  "conditions": "Fichiers du site officiel qwik.dev, projet publié sous licence MIT ; le nom et le logo Qwik restent des marques de leurs propriétaires ; ne pas modifier le tracé.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "1794bc71043c5216cad26da92bcd79e0c724f8d5dcf7390832657be5b35b4e93",
+  "bytes": 2996,
+  "notes": "Lockup Qwik officiel servi par qwik.dev."
+}

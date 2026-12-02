@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Remix",
+  "origin": "official-site",
+  "page": "https://remix.run/brand",
+  "pageTitle": "Remix Assets and Branding Guidelines",
+  "file": "https://remix.run/_brand/remix-wordmark-dark-mode.svg",
+  "fileLabel": "remix-wordmark-dark-mode.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://remix.run/brand",
+  "conditions": "Le nom et les logos Remix sont des marques de Shopify Inc. ; ne pas suggérer de lien officiel ou d'approbation, ni utiliser pour du merchandising sans accord écrit.",
+  "termsQuote": "The Remix name and logos are trademarks of Shopify Inc.",
+  "transformation": "none",
+  "sha256": "40f3a5414740b525b1a2f69ec4f5c5b33179419766d79be9bff9d89cd971986b",
+  "bytes": 2033,
+  "notes": "Wordmark Remix, version sombre."
+}

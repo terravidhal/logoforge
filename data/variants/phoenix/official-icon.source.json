@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Phoenix",
+  "origin": "official-site",
+  "page": "https://phoenixframework.org/",
+  "pageTitle": "Phoenix Framework",
+  "file": "https://phoenixframework.org/images/icon.svg",
+  "fileLabel": "images/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/phoenixframework/phoenix/blob/main/LICENSE.md",
+  "conditions": "Icône Phoenix servie par phoenixframework.org ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "d5db7c19a3a7c62662456945ee3696c40f1b230fe9627e68e79774ad41f8b4e6",
+  "bytes": 6873,
+  "notes": "Icône Phoenix officielle."
+}

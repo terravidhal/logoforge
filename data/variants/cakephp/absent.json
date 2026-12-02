@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cakephp",
+  "checked": [
+    {
+      "page": "https://cakephp.org/",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-icon, official-wordmark-dark ; aucun fichier pour official-lockup-horizontal, official-lockup-vertical, official-wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-icon, official-wordmark-dark ; les variantes official-lockup-horizontal, official-lockup-vertical, official-wordmark restent absentes."
+}

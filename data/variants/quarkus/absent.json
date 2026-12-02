@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "quarkus",
+  "checked": [
+    {
+      "page": "https://github.com/commonhaus/artwork/tree/main/projects/quarkus",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-icon, official-lockup-horizontal, official-lockup-vertical ; aucun fichier pour official-wordmark.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-icon, official-lockup-horizontal, official-lockup-vertical ; les variantes official-wordmark restent absentes."
+}

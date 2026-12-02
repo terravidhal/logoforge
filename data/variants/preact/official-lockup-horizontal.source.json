@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Preact",
+  "origin": "official-site",
+  "page": "https://preactjs.com/branding",
+  "pageTitle": "Branding – Preact",
+  "file": "https://preactjs.com/branding/logo-text.svg",
+  "fileLabel": "logo-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://preactjs.com/branding",
+  "conditions": "Logos et symbole Preact publiés sur la page Branding officielle ; utiliser les variations fournies sans modifier le tracé.",
+  "termsQuote": "Different variations of Preact's logo and symbol that you can use.",
+  "transformation": "none",
+  "sha256": "dc71ba31ad7d865e18b4dc75d10bd12998380b1d0a92092539d3464fed4b154b",
+  "bytes": 737,
+  "notes": "Lockup horizontal Preact officiel."
+}

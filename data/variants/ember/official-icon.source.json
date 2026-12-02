@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Ember",
+  "origin": "official-site",
+  "page": "https://emberjs.com/brand",
+  "pageTitle": "Branding - Ember.js",
+  "file": "https://emberjs.com/images/brand/ember-e-rounded-icon-4c.svg",
+  "fileLabel": "ember-e-rounded-icon-4c.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://emberjs.com/brand",
+  "conditions": "Ember, le logo Ember et les Tomster sont des marques déposées de Tilde Inc. ; ne pas modifier les logos et ajouter une mention explicite de statut non officiel en cas d'usage.",
+  "termsQuote": "They may not be manipulated in any way, and may never be incorporated into other logos.",
+  "transformation": "none",
+  "sha256": "b38626a115fa91c05a8cfa1481c94eb1594f24a8ff39b8925a539484666a3cc9",
+  "bytes": 1016,
+  "notes": "Icône Ember arrondie, colorway 4 couleurs."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Expo",
+  "origin": "official-github",
+  "page": "https://github.com/expo/logos",
+  "pageTitle": "expo/logos",
+  "file": "https://github.com/expo/logos/archive/main.zip#logos-main/svg/logo-wordmark.svg",
+  "fileLabel": "svg/logo-wordmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://expo.dev/brand",
+  "conditions": "La marque Expo comprend le nom et le logo Expo ; ne pas modifier les marques ni les utiliser de façon à suggérer un parrainage ou une confusion avec une autre marque.",
+  "termsQuote": "Do not modify the trademarks or use them in an altered way, including suggesting sponsorship or endorsement by Expo, or in a way that confuses Expo with another brand.",
+  "transformation": "none",
+  "sha256": "a1d0470838f1ec3fd1850679a5c509a29f619caf697317fbbe2e4c0c56af352c",
+  "bytes": 2065,
+  "notes": "Lockup horizontal Expo, extrait du dépôt officiel expo/logos."
+}

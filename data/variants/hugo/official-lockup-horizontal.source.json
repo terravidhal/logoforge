@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Hugo",
+  "origin": "official-github",
+  "page": "https://github.com/gohugoio/hugoDocs/tree/master/static/images",
+  "pageTitle": "gohugoio/hugoDocs — static/images",
+  "file": "https://raw.githubusercontent.com/gohugoio/hugoDocs/master/static/images/hugo-logo-wide.svg",
+  "fileLabel": "static/images/hugo-logo-wide.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/gohugoio/hugo/blob/master/LICENSE",
+  "conditions": "Logo Hugo publié dans le dépôt officiel gohugoio/hugoDocs ; le projet est sous licence Apache-2.0, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "c54bfb6467fd041b6792e4effad08e01015d01bb09b83f1a17108692a6a52af7",
+  "bytes": 2514,
+  "notes": "Lockup horizontal Hugo officiel."
+}

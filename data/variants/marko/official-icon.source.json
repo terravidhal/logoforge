@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Marko",
+  "origin": "official-github",
+  "page": "https://github.com/marko-js/website/tree/main/public/assets",
+  "pageTitle": "marko-js/website — public/assets",
+  "file": "https://raw.githubusercontent.com/marko-js/website/main/public/assets/logomark.svg",
+  "fileLabel": "public/assets/logomark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/marko-js/marko/blob/main/LICENSE",
+  "conditions": "Logos Marko du dépôt officiel marko-js/website ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "6aabc30cd0f62baeb89c071b11ce8d9e83c6369c6d429c3a28a987b874edc255",
+  "bytes": 1448,
+  "notes": "Icône Marko officielle."
+}

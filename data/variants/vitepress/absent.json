@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vitepress",
+  "checked": [
+    {
+      "page": "https://vitepress.dev/",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-icon, official-lockup-vertical ; aucun fichier pour official-lockup-horizontal, official-wordmark.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-icon, official-lockup-vertical ; les variantes official-lockup-horizontal, official-wordmark restent absentes."
+}

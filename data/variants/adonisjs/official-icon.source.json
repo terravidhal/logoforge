@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "AdonisJS",
+  "origin": "official-site",
+  "page": "https://adonisjs.com/brand",
+  "pageTitle": "AdonisJS brand assets and guidelines",
+  "file": "https://adonisjs.com/brand#adonisjs-purple-wordmark.svg",
+  "fileLabel": "adonisjs-purple-wordmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://adonisjs.com/brand",
+  "conditions": "Logos AdonisJS publiés sur la page Brand officielle ; respecter les guidelines de la marque et ne pas modifier les fichiers.",
+  "termsQuote": "Here are a few guidelines to help you use our brand assets correctly.",
+  "transformation": "symbol-extraction",
+  "sha256": "233c4f6da4493bbfbaf90a1465d6893952fa976c3704b91bd9467289687f4c73",
+  "bytes": 1122,
+  "notes": "Symbole AdonisJS violet, extrait du SVG inline de la page Brand (le lien de téléchargement officiel répond 404 ; fichier publié inline tel quel)."
+}

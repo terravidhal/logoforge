@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "jekyll",
+  "checked": [
+    {
+      "page": "https://jekyllrb.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel n'expose aucun fichier SVG de marque Jekyll.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/jekyll/jekyll",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de logo Jekyll (uniquement un logo tiers Forestry dans la documentation).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel Jekyll publié ; réessayer lors d'une mise à jour du site."
+}

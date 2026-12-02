@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Electron",
+  "origin": "official-github",
+  "page": "https://github.com/electron/website/tree/main/static/assets/img",
+  "pageTitle": "electron/website — static/assets/img",
+  "file": "https://raw.githubusercontent.com/electron/website/main/static/assets/img/logo.svg",
+  "fileLabel": "static/assets/img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/electron/website/blob/main/LICENSE",
+  "conditions": "Fichiers du dépôt officiel electron/website, publiés sous licence Apache-2.0 ; le nom et le logo Electron restent des marques de leurs propriétaires ; ne pas modifier le tracé.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "7930bf7b96e0a0d17dd45426318ca045a15cb0e86ef391a9ac472c5da9926846",
+  "bytes": 5831,
+  "notes": "Icône officielle du site electron/website."
+}

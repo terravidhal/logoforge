@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "xamarin",
+  "checked": [
+    {
+      "page": "https://dotnet.microsoft.com/",
+      "date": "2026-12-02",
+      "result": "Les pages Microsoft/.NET vérifiées ne publient pas de SVG du logo Xamarin seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/xamarin/xamarin-forms-samples",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de marque Xamarin.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel Xamarin trouvé ; marque historique arrêtée, réessayer si Microsoft republie un kit."
+}

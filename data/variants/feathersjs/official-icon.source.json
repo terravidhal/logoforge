@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Feathers",
+  "origin": "official-site",
+  "page": "https://feathersjs.com/",
+  "pageTitle": "Feathers | The API and Real-time Application Framework",
+  "file": "https://feathersjs.com/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/feathersjs/feathers/blob/master/LICENSE",
+  "conditions": "Icône Feathers servie par feathersjs.com ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Released under the MIT License.",
+  "transformation": "none",
+  "sha256": "c913c1d2e766030fb33f297f2ca258a6722285eb60bd728a3c81e73be3644862",
+  "bytes": 1784,
+  "notes": "Icône Feathers officielle."
+}

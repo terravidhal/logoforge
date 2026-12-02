@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Remix",
+  "origin": "official-site",
+  "page": "https://remix.run/brand",
+  "pageTitle": "Remix Assets and Branding Guidelines",
+  "file": "https://remix.run/_brand/remix-logo-light-mode.svg",
+  "fileLabel": "remix-logo-light-mode.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://remix.run/brand",
+  "conditions": "Le nom et les logos Remix sont des marques de Shopify Inc. ; ne pas suggérer de lien officiel ou d'approbation, ni utiliser pour du merchandising sans accord écrit.",
+  "termsQuote": "The Remix name and logos are trademarks of Shopify Inc.",
+  "transformation": "none",
+  "sha256": "98bdcecb6f18e31a9171fe0d481e22107de6e9298b23db0e69dd13ee5e34e16b",
+  "bytes": 807,
+  "notes": "Symbole R Remix, version claire."
+}

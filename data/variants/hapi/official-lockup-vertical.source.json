@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "hapi",
+  "origin": "official-site",
+  "page": "https://hapi.dev/",
+  "pageTitle": "hapi.dev - Home",
+  "file": "https://hapi.dev/img/hapi.svg",
+  "fileLabel": "img/hapi.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hapijs/hapi/blob/master/LICENSE.md",
+  "conditions": "Logo hapi publié par hapi.dev ; projet sous licence BSD-3-Clause ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright (c) 2011-2022, Project contributors",
+  "transformation": "none",
+  "sha256": "808150f4c9b47e98cc37e21b04247836ec1d1e6680cbff76d6360d924f21e1d9",
+  "bytes": 10959,
+  "notes": "Lockup vertical hapi (casque + logotype)."
+}

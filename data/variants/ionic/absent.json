@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ionic",
+  "checked": [
+    {
+      "page": "https://ionic.io/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand d'Ionic ne publie que des PNG (favicons et icônes), aucun SVG de marque téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/ionic-team/ionic-docs/tree/main/static/logos",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient qu'un lockup « ionic DOCS » et des icônes sociales ; pas de version de marque canonique.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Ionic ne publie pas de SVG de marque canonique (PNG sur la page Brand, lockup DOCS dans le dépôt) ; rien n'est recomposé."
+}

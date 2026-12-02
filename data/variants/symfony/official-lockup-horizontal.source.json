@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Symfony",
+  "origin": "official-site",
+  "page": "https://symfony.com/logo",
+  "pageTitle": "Symfony logo and screenshots",
+  "file": "https://symfony.com/logos/symfony_black_02.svg",
+  "fileLabel": "symfony_black_02.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://symfony.com/trademark",
+  "conditions": "Symfony est une marque de Symfony SAS ; utiliser les logos officiels sans modification et conformément à la politique de marque.",
+  "termsQuote": "Symfony is a trademark of Symfony SAS.",
+  "transformation": "none",
+  "sha256": "2c75098c362b7f0ecf513fb111907cfdb4f33d1f4598eadde56ce81078b0c5ce",
+  "bytes": 6143,
+  "notes": "Lockup horizontal noir, fond clair."
+}

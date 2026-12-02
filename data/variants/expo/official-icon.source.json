@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Expo",
+  "origin": "official-github",
+  "page": "https://github.com/expo/logos",
+  "pageTitle": "expo/logos",
+  "file": "https://github.com/expo/logos/archive/main.zip#logos-main/svg/logo-type-a.svg",
+  "fileLabel": "svg/logo-type-a.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://expo.dev/brand",
+  "conditions": "La marque Expo comprend le nom et le logo Expo ; ne pas modifier les marques ni les utiliser de façon à suggérer un parrainage ou une confusion avec une autre marque.",
+  "termsQuote": "Do not modify the trademarks or use them in an altered way, including suggesting sponsorship or endorsement by Expo, or in a way that confuses Expo with another brand.",
+  "transformation": "none",
+  "sha256": "b12859a72e2cb0232f0f0498a706fb331f7ef0672fcc02ff5a1714853d79f8a3",
+  "bytes": 565,
+  "notes": "Icône Expo pleine, extraite du dépôt officiel expo/logos."
+}

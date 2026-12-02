@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "meteor",
+  "checked": [
+    {
+      "page": "https://www.meteor.com/",
+      "date": "2026-12-02",
+      "result": "Le chemin /logo.svg renvoie la page HTML du site, pas un SVG ; aucun fichier de marque téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/meteor/meteor",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de logo Meteor.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel Meteor publié."
+}

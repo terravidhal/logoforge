@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Gridsome",
+  "origin": "official-site",
+  "page": "https://gridsome.org/logo/",
+  "pageTitle": "Gridsome - Logo assets",
+  "file": "https://gridsome.org/logos/logo-normal-dark.svg",
+  "fileLabel": "logos/logo-normal-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/gridsome/gridsome/blob/master/LICENSE",
+  "conditions": "Logos Gridsome publiés sur la page Logo assets officielle ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Right click to download SVG",
+  "transformation": "none",
+  "sha256": "93336263ee32d5c5a9e3d5cc9dd4b7587615e367a0e0b2d18b144b86190b36eb",
+  "bytes": 9369,
+  "notes": "Lockup horizontal Gridsome, fond sombre."
+}

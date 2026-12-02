@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mithril",
+  "origin": "official-site",
+  "page": "https://mithril.js.org/",
+  "pageTitle": "Introduction - Mithril.js",
+  "file": "https://mithril.js.org/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/MithrilJS/mithril.js/blob/main/LICENSE",
+  "conditions": "Icône Mithril servie par mithril.js.org ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "4b7a347c6443842c4a82a61f0951dc1c3fefd361f81666503b9da2b2cb6af028",
+  "bytes": 1759,
+  "notes": "Icône Mithril officielle."
+}

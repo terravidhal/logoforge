@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "AdonisJS",
+  "origin": "official-site",
+  "page": "https://adonisjs.com/brand",
+  "pageTitle": "AdonisJS brand assets and guidelines",
+  "file": "https://adonisjs.com/brand#adonisjs-purple-logo.svg",
+  "fileLabel": "adonisjs-purple-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://adonisjs.com/brand",
+  "conditions": "Logos AdonisJS publiés sur la page Brand officielle ; respecter les guidelines de la marque et ne pas modifier les fichiers.",
+  "termsQuote": "Here are a few guidelines to help you use our brand assets correctly.",
+  "transformation": "symbol-extraction",
+  "sha256": "171184a3971c12a0acb1517b4692c6361e2108e3d20a83d972f994472ea2a920",
+  "bytes": 3755,
+  "notes": "Lockup horizontal AdonisJS violet, extrait du SVG inline de la page Brand (lien de téléchargement 404)."
+}

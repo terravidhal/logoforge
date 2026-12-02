@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Preact",
+  "origin": "official-site",
+  "page": "https://preactjs.com/branding",
+  "pageTitle": "Branding – Preact",
+  "file": "https://preactjs.com/branding/symbol.svg",
+  "fileLabel": "symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://preactjs.com/branding",
+  "conditions": "Logos et symbole Preact publiés sur la page Branding officielle ; utiliser les variations fournies sans modifier le tracé.",
+  "termsQuote": "Different variations of Preact's logo and symbol that you can use.",
+  "transformation": "none",
+  "sha256": "5519bd46df2e617f3ec18c6288aa455670d765175830bdedd7596adf3d6c229d",
+  "bytes": 604,
+  "notes": "Symbole Preact officiel."
+}

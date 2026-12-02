@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Wails",
+  "origin": "official-site",
+  "page": "https://wails.io/",
+  "pageTitle": "Build Desktop Apps with Go · Wails",
+  "file": "https://wails.io/assets/wails-logo-horizontal-dark.svg",
+  "fileLabel": "wails-logo-horizontal-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/wailsapp/wails/blob/master/LICENSE",
+  "conditions": "Logos Wails servis par wails.io ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "892b8340a622ccfc98e719bc089422271aade0e13d066ff30794b29b85d458f6",
+  "bytes": 2754,
+  "notes": "Lockup horizontal Wails, fond sombre."
+}

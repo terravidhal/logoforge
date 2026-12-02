@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "AdonisJS",
+  "origin": "official-site",
+  "page": "https://adonisjs.com/brand",
+  "pageTitle": "AdonisJS brand assets and guidelines",
+  "file": "https://adonisjs.com/brand#adonisjs-white-logo.svg",
+  "fileLabel": "adonisjs-white-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://adonisjs.com/brand",
+  "conditions": "Logos AdonisJS publiés sur la page Brand officielle ; respecter les guidelines de la marque et ne pas modifier les fichiers.",
+  "termsQuote": "Here are a few guidelines to help you use our brand assets correctly.",
+  "transformation": "symbol-extraction",
+  "sha256": "ba95add80d0e68c107d16894f3fc943d05359cd8ed1dc4655f3c2b137728cd77",
+  "bytes": 3751,
+  "notes": "Lockup horizontal AdonisJS blanc, extrait du SVG inline de la page Brand, pour fonds sombres."
+}

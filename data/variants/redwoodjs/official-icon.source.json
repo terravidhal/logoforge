@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "RedwoodJS",
+  "origin": "official-github",
+  "page": "https://github.com/redwoodjs/redwood/tree/main/docs/static/img",
+  "pageTitle": "redwoodjs/redwood — docs/static/img",
+  "file": "https://raw.githubusercontent.com/redwoodjs/redwood/main/docs/static/img/logo.svg",
+  "fileLabel": "docs/static/img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/redwoodjs/redwood/blob/main/LICENSE",
+  "conditions": "Logo RedwoodJS publié dans le dépôt officiel redwoodjs/redwood ; le projet est sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "fbaf5f0237aac2ab19e5473c045e77f1ae06755bfb4e835fcacc1d8a4eafc557",
+  "bytes": 5253,
+  "notes": "Icône RedwoodJS officielle."
+}

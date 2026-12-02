@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Tauri",
+  "origin": "official-site",
+  "page": "https://tauri.app/",
+  "pageTitle": "Tauri 2.0 | Tauri",
+  "file": "https://tauri.app/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/tauri-apps/tauri/blob/dev/LICENSE-MIT",
+  "conditions": "Fichiers Tauri servis par tauri.app ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "7dddfb74261e8cf41139f7f784f17046801ac0f843bc40658cea537c2b53b074",
+  "bytes": 600,
+  "notes": "Icône Tauri officielle."
+}

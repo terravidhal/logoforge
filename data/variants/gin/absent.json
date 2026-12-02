@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "gin",
+  "checked": [
+    {
+      "page": "https://gin-gonic.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie aucun SVG de marque Gin.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/gin-gonic/gin",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de logo Gin.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel Gin publié."
+}

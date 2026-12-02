@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "adonisjs",
+  "checked": [
+    {
+      "page": "https://adonisjs.com/brand",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-icon, official-lockup-horizontal, official-icon-dark, official-lockup-horizontal-dark ; aucun fichier pour official-lockup-vertical, official-wordmark.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-icon, official-lockup-horizontal, official-icon-dark, official-lockup-horizontal-dark ; les variantes official-lockup-vertical, official-wordmark restent absentes."
+}

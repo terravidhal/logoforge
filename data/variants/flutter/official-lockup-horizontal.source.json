@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Flutter",
+  "origin": "official-site",
+  "page": "https://flutter.dev/brand",
+  "pageTitle": "Brand | Flutter",
+  "file": "https://flutter.dev/assets/flutter-logo.0982ab0744cbcd305bfb59e364e0b006.svg",
+  "fileLabel": "flutter-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://flutter.dev/brand",
+  "conditions": "La marque Flutter appartient à Google ; utiliser les fichiers officiels sans modifier le tracé ni le lettrage, en respectant les règles de la page Brand.",
+  "termsQuote": "Do not alter or use the Flutter mark in a way that may be confusing or misleading, and never use Flutter branding as the most prominent element on your page.",
+  "transformation": "none",
+  "sha256": "81ca40d9013cace241a777641ea4dbb2830938edcc1872085e11dfd18548f1da",
+  "bytes": 4851,
+  "notes": "Lockup horizontal couleur servi directement par flutter.dev."
+}

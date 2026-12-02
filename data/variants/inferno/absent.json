@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "inferno",
+  "checked": [
+    {
+      "page": "https://infernojs.org/",
+      "date": "2026-12-02",
+      "result": "Le fichier /img/logo.svg est un pictogramme de menu (hamburger), pas le logo Inferno ; aucun SVG de marque téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/infernojs/inferno",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de logo Inferno.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel Inferno publié."
+}

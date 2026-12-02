@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Apache Cordova",
+  "origin": "official-site",
+  "page": "https://cordova.apache.org/artwork/",
+  "pageTitle": "Artwork | Apache Cordova",
+  "file": "https://cordova.apache.org/static/img/cordova-logo-newbrand-textonly.svg",
+  "fileLabel": "cordova-logo-newbrand-textonly.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cordova.apache.org/artwork/",
+  "conditions": "Apache et le logo Apache Cordova sont des marques de The Apache Software Foundation ; utiliser les fichiers du kit officiel sans modification.",
+  "termsQuote": "Apache and the Apache feather logos are trademarks of The Apache Software Foundation.",
+  "transformation": "none",
+  "sha256": "fa0f114bd91010abe62374fcf65bcca921c3305c3f2634daee91319e7f94a1b6",
+  "bytes": 5222,
+  "notes": "Wordmark blanc, fond sombre."
+}

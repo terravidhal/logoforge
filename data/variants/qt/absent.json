@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "qt",
+  "checked": [
+    {
+      "page": "https://www.qt.io/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand de Qt ne publie pas le logo Qt en SVG téléchargeable (icônes d'interface et badge uniquement).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/qt/qtbase",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de marque Qt (code source et ressources d'interface).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG de marque Qt publié ; le kit de marque est distribué sous conditions."
+}

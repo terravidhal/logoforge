@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Electron",
+  "origin": "official-github",
+  "page": "https://github.com/electron/website/tree/main/static/images",
+  "pageTitle": "electron/website — static/images",
+  "file": "https://raw.githubusercontent.com/electron/website/main/static/images/electron-logo.svg",
+  "fileLabel": "static/images/electron-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/electron/website/blob/main/LICENSE",
+  "conditions": "Fichiers du dépôt officiel electron/website, publiés sous licence Apache-2.0 ; le nom et le logo Electron restent des marques de leurs propriétaires ; ne pas modifier le tracé.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "1ac983a8585302e8db59fe320b1c721d2f6c357c8ed1e1a3f97c9de13fc5c36b",
+  "bytes": 11154,
+  "notes": "Lockup horizontal officiel du dépôt electron/website."
+}

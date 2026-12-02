@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Eleventy",
+  "origin": "official-site",
+  "page": "https://www.11ty.dev/",
+  "pageTitle": "Eleventy is a simpler static site generator",
+  "file": "https://www.11ty.dev/img/logo.svg",
+  "fileLabel": "img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/11ty/eleventy/blob/main/LICENSE",
+  "conditions": "Logo Eleventy servi par 11ty.dev ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "04df7f97acb8d4fb045e694738281aa6eb3a2f510543e476ec9158f354fe098f",
+  "bytes": 1778,
+  "notes": "Logo Eleventy blanc, pour fonds sombres."
+}

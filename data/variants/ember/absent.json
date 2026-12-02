@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ember",
+  "checked": [
+    {
+      "page": "https://emberjs.com/brand",
+      "date": "2026-12-02",
+      "result": "Fichiers officiels vérifiés : official-icon, official-wordmark, official-lockup-vertical ; aucun fichier pour official-lockup-horizontal.",
+      "covers": [
+        "official-lockup-horizontal"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : la source officielle publie official-icon, official-wordmark, official-lockup-vertical ; les variantes official-lockup-horizontal restent absentes."
+}

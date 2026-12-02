@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "htmx",
+  "origin": "official-site",
+  "page": "https://htmx.org/",
+  "pageTitle": "htmx - high power tools for html",
+  "file": "https://htmx.org/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/bigskysoftware/htmx/blob/master/LICENSE",
+  "conditions": "Icône htmx servie par htmx.org ; projet sous Zero-Clause BSD ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Zero-Clause BSD",
+  "transformation": "none",
+  "sha256": "e80e970d43ff0a1b32eacaeb9bde45e93294d3744f87c5dfdc43c70cc219941f",
+  "bytes": 3292,
+  "notes": "Icône htmx officielle (slash)."
+}

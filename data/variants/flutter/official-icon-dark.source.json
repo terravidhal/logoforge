@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Flutter",
+  "origin": "official-site",
+  "page": "https://flutter.dev/brand",
+  "pageTitle": "Brand | Flutter",
+  "file": "https://flutter.dev/flutter-brand-assets.zip#Flutter/icon_flutter/icon_flutter_wht.svg",
+  "fileLabel": "icon_flutter_wht.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://flutter.dev/brand",
+  "conditions": "La marque Flutter appartient à Google ; utiliser les fichiers officiels sans modifier le tracé ni le lettrage, en respectant les règles de la page Brand.",
+  "termsQuote": "Do not alter or use the Flutter mark in a way that may be confusing or misleading, and never use Flutter branding as the most prominent element on your page.",
+  "transformation": "none",
+  "sha256": "e84889cedbe669bf58daa0fc69dcf73a238d4dbc772b8cf1ab48743224690a2e",
+  "bytes": 497,
+  "notes": "Icône blanche extraite du kit officiel flutter-brand-assets.zip (chemin Flutter/icon_flutter/icon_flutter_wht.svg). Les fichiers couleur du kit embarquent une <image> raster et sont écartés par le pipeline."
+}

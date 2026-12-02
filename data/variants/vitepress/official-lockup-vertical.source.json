@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "VitePress",
+  "origin": "official-site",
+  "page": "https://vitepress.dev/",
+  "pageTitle": "VitePress",
+  "file": "https://vitepress.dev/vitepress-logo-large.svg",
+  "fileLabel": "vitepress-logo-large.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/vuejs/vitepress/blob/main/LICENSE",
+  "conditions": "Logos VitePress servis par vitepress.dev ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Released under the MIT License.",
+  "transformation": "none",
+  "sha256": "9bb8cd647c2d0616ab6d5fc53cbe335af301e547137fa9c7465b453870c439a0",
+  "bytes": 4374,
+  "notes": "Lockup vertical VitePress officiel."
+}

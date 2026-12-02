@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Quarkus",
+  "origin": "official-github",
+  "page": "https://github.com/commonhaus/artwork/tree/main/projects/quarkus",
+  "pageTitle": "commonhaus/artwork — projects/quarkus",
+  "file": "https://raw.githubusercontent.com/commonhaus/artwork/main/projects/quarkus/logo/quarkus_logo_horizontal_default.svg",
+  "fileLabel": "projects/quarkus/logo/quarkus_logo_horizontal_default.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/quarkusio/quarkus/blob/main/LICENSE",
+  "conditions": "Logos Quarkus du dépôt d'artwork officiel de la Commonhaus Foundation, lien depuis quarkus.io ; projet sous Apache-2.0, marques de leurs propriétaires.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "7230d40cdf889f22d39bf3ba9c7b93ae55a4c0c3d5c7497264e459f30093273e",
+  "bytes": 3107,
+  "notes": "Lockup horizontal Quarkus couleur."
+}

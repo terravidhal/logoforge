@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Fastify",
+  "origin": "official-site",
+  "page": "https://fastify.dev/",
+  "pageTitle": "Fastify - Fast and low overhead web framework, for Node.js",
+  "file": "https://fastify.dev/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/fastify/fastify/blob/main/LICENSE",
+  "conditions": "Icône Fastify servie par fastify.dev ; Fastify est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "9d9e9512607237cd5c61ad8fb7218460d8550feb1bb182a76cee73a4e6008194",
+  "bytes": 923,
+  "notes": "Icône Fastify officielle servie par fastify.dev."
+}

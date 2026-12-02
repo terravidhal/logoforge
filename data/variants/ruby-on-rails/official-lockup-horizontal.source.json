@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Ruby on Rails",
+  "origin": "official-github",
+  "page": "https://github.com/rails/website/tree/main/assets/images",
+  "pageTitle": "rails/website — assets/images",
+  "file": "https://raw.githubusercontent.com/rails/website/main/assets/images/logo.svg",
+  "fileLabel": "assets/images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/rails/rails/blob/main/MIT-LICENSE",
+  "conditions": "Logo Rails publié dans le dépôt officiel rails/website ; Rails est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\")",
+  "transformation": "none",
+  "sha256": "c128e3f8cff46b4cf3a34dbc8c98959ec2342120e9a7f588058ce426cb97374b",
+  "bytes": 3807,
+  "notes": "Lockup horizontal Rails officiel."
+}

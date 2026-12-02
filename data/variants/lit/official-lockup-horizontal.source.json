@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Lit",
+  "origin": "official-site",
+  "page": "https://lit.dev/",
+  "pageTitle": "Lit",
+  "file": "https://lit.dev/images/logo.svg",
+  "fileLabel": "images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lit.dev/",
+  "conditions": "Logo Lit publié par lit.dev ; l'OpenJS Foundation détient des marques déposées ; ne pas modifier le tracé.",
+  "termsQuote": "The OpenJS Foundation has registered trademarks and uses trademarks.",
+  "transformation": "none",
+  "sha256": "644586a8a9d8da5b28e71beb96d191becded845223aaba3637228fb23be09a1d",
+  "bytes": 1131,
+  "notes": "Lockup horizontal Lit officiel."
+}

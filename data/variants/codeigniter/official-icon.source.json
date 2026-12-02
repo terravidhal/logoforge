@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "CodeIgniter",
+  "origin": "official-site",
+  "page": "https://codeigniter.com/",
+  "pageTitle": "Welcome to CodeIgniter",
+  "file": "https://codeigniter.com/favicons/favicon.svg",
+  "fileLabel": "favicons/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/codeigniter4/CodeIgniter4/blob/master/LICENSE",
+  "conditions": "Icône CodeIgniter servie par codeigniter.com ; le projet est publié sous licence MIT, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "fbcfbf21c31c0e9d1fb061f8f985383f0169d80d15247798a955de3fde3eb988",
+  "bytes": 1070,
+  "notes": "Icône CodeIgniter officielle (favicon)."
+}
