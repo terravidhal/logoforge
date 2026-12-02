@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Lucide",
+  "origin": "official-site",
+  "page": "https://lucide.dev/",
+  "pageTitle": "Lucide — official site",
+  "file": "https://lucide.dev/logo.light.svg",
+  "fileLabel": "logo.light.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/lucide-icons/lucide/blob/main/LICENSE",
+  "conditions": "Icône Lucide servie par le site officiel lucide.dev ; le projet est sous licence ISC et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted",
+  "transformation": "none",
+  "sha256": "0a69607947d19ac6025524091016c4830148ed9ca4a69d4fcce4d848a35a3136",
+  "bytes": 590,
+  "notes": "Icône Lucide pour fond clair."
+}

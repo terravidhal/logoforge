@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pagerduty",
+  "checked": [
+    {
+      "page": "https://www.pagerduty.com/brand/",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie que les variantes présentes listées ; aucun autre fichier SVG canonique n'est proposé.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : PagerDuty publie official-lockup-horizontal, official-lockup-vertical, mais pas official-icon, official-wordmark ; aucune recomposition."
+}

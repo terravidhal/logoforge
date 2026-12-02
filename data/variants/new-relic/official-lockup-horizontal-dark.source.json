@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "New Relic",
+  "origin": "official-site",
+  "page": "https://newrelic.com/about/media-assets",
+  "pageTitle": "New Relic Media Kit",
+  "file": "https://newrelic.com/sites/default/files/2026-05/%20New-relic-logo-white.svg",
+  "fileLabel": "New-relic-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://newrelic.com/about/media-assets",
+  "conditions": "Logos New Relic du kit média officiel ; les marques New Relic ne doivent pas être modifiées.",
+  "termsQuote": "Media assets of New Relic, Inc. (“New Relic”) include the New Relic name, logo, trademarks, and any word, phrase, image, or other designation that identifies the source or origin of any of New Relic's products (“Marks”).",
+  "transformation": "none",
+  "sha256": "75328079deda90bbd0d162267d58316638698b8246c1de56b7b2ee2f6698426d",
+  "bytes": 2906,
+  "notes": "Lockup horizontal blanc pour fond sombre."
+}

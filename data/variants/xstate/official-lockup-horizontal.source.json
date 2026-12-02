@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "XState",
+  "origin": "official-site",
+  "page": "https://xstate.js.org/",
+  "pageTitle": "XState — official site",
+  "file": "https://xstate.js.org/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/statelyai/xstate/blob/main/LICENSE",
+  "conditions": "Lockup XState servi par le site officiel xstate.js.org ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "38a274ce1ac1a27a24ce7ccc98f10863fa8556678acda446c4f353aa3542b7dc",
+  "bytes": 1624,
+  "notes": "Lockup horizontal XState."
+}

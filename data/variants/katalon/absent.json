@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "katalon",
+  "checked": [
+    {
+      "page": "https://katalon.com/",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie que les variantes présentes listées ; aucun autre fichier SVG canonique n'est proposé.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Katalon publie official-icon, official-lockup-horizontal, official-lockup-horizontal-dark, mais pas official-lockup-vertical, official-wordmark ; aucune recomposition."
+}

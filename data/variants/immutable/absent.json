@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "immutable",
+  "checked": [
+    {
+      "page": "https://immutable-js.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie pas de logo SVG autonome.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/immutable-js/immutable-js",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient pas de SVG de marque Immutable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Immutable ne publie pas de logo SVG ; aucun fichier vectorisé."
+}

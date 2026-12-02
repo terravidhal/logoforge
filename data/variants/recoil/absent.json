@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "recoil",
+  "checked": [
+    {
+      "page": "https://recoiljs.org/",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie que les variantes présentes listées ; aucun autre fichier SVG canonique n'est proposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Recoil publie official-wordmark, official-wordmark-dark, mais pas official-icon, official-lockup-horizontal, official-lockup-vertical ; aucune recomposition."
+}

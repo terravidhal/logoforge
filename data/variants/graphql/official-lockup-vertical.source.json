@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "GraphQL",
+  "origin": "official-github",
+  "page": "https://github.com/graphql/graphql.github.io/tree/master/public/img/brand/logos",
+  "pageTitle": "graphql.github.io — public/img/brand/logos",
+  "file": "https://raw.githubusercontent.com/graphql/graphql.github.io/master/public/img/brand/logos/logo-stacked.svg",
+  "fileLabel": "logo-stacked.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/graphql/graphql.github.io",
+  "conditions": "Fichiers de marque GraphQL du dépôt officiel du site graphql.org ; GraphQL et son logo sont des marques de la GraphQL Foundation.",
+  "termsQuote": "Copyright (c) GraphQL Contributors",
+  "transformation": "none",
+  "sha256": "babfb8be443c87c71604afa6ec4bc143ff9a09caf051be2f0cfbc10dfa787df1",
+  "bytes": 8747,
+  "notes": "Lockup vertical officiel (symbole au-dessus du wordmark)."
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "applitools",
+  "checked": [
+    {
+      "page": "https://applitools.com/",
+      "date": "2026-12-02",
+      "result": "La page officielle ne publie que des SVG de logos clients (par ex. eversana) ; aucun fichier SVG du logo Applitools n'est exposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://applitools.com/company/brand",
+      "date": "2026-12-02",
+      "result": "La page brand officielle a répondu HTTP 404 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Applitools ne publie pas de SVG de marque téléchargeable sur son domaine ; aucun fichier inventé."
+}

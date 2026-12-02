@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Relay",
+  "origin": "official-site",
+  "page": "https://relay.dev/",
+  "pageTitle": "Relay — official site",
+  "file": "https://relay.dev/img/relay.svg",
+  "fileLabel": "relay.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/facebook/relay/blob/main/LICENSE",
+  "conditions": "Symbole Relay servi par le site officiel relay.dev, identique au fichier du dépôt facebook/relay ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "c4b08fe654a85adcd1186a91cb7f11a1be6471bc10d95bbc01309c2aaa9062b7",
+  "bytes": 880,
+  "notes": "Icône Relay officielle."
+}

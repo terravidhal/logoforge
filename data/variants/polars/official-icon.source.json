@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Polars",
+  "origin": "official-site",
+  "page": "https://pola.rs/",
+  "pageTitle": "Polars — official site",
+  "file": "https://pola.rs/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/pola-rs/polars/blob/main/LICENSE",
+  "conditions": "Logo Polars servi par le site officiel pola.rs ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "© Polars 2026. All rights reserved.",
+  "transformation": "none",
+  "sha256": "823a43e1a6ad055c6ba376237b384593487ab8a3dc506583f0db3ff2d964ac50",
+  "bytes": 11415,
+  "notes": "Icône Polars officielle."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Apollo GraphQL",
+  "origin": "official-site",
+  "page": "https://www.apollographql.com/",
+  "pageTitle": "Apollo GraphQL — official site",
+  "file": "https://www.apollographql.com/favicon/lightfall/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.apollographql.com/",
+  "conditions": "Icône Apollo GraphQL servie comme favicon SVG par le site officiel apollographql.com ; le logo reste une marque d'Apollo Graph Inc.",
+  "termsQuote": "© 2026 Apollo Graph Inc.",
+  "transformation": "none",
+  "sha256": "5a7dc02000db8a0a800a34efb4d239ac44b364f3dd4cdcc6cab53a01980f3f21",
+  "bytes": 1739,
+  "notes": "Favicon Apollo GraphQL officiel."
+}

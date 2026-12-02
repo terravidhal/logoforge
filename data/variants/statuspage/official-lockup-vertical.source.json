@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Statuspage",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/65da91a04401/logos/statuspage_app.zip",
+  "fileLabel": "statuspage/SVG/Statuspage_logo_center_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Logos Statuspage du kit officiel Atlassian Design (ZIP statuspage_app.zip) ; la marque et le logo restent la propriété d'Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "08c671e663e8e11cc7ef282ab7df46e8db891c4f1dd73f61593915db0cd02623",
+  "bytes": 5700,
+  "notes": "Lockup vertical à encre sombre pour fond clair."
+}

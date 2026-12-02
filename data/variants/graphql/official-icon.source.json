@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "GraphQL",
+  "origin": "official-github",
+  "page": "https://github.com/graphql/graphql.github.io/tree/master/public/img/brand/logos",
+  "pageTitle": "graphql.github.io — public/img/brand/logos",
+  "file": "https://raw.githubusercontent.com/graphql/graphql.github.io/master/public/img/brand/logos/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/graphql/graphql.github.io",
+  "conditions": "Fichiers de marque GraphQL du dépôt officiel du site graphql.org ; GraphQL et son logo sont des marques de la GraphQL Foundation.",
+  "termsQuote": "Copyright (c) GraphQL Contributors",
+  "transformation": "none",
+  "sha256": "1b59be790b1a045f460d83a75656771ab3e9d79bf25fea09f652a0ce91c7013f",
+  "bytes": 740,
+  "notes": "Symbole GraphQL hexagonal, colorway officiel."
+}

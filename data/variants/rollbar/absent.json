@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rollbar",
+  "checked": [
+    {
+      "page": "https://rollbar.com/",
+      "date": "2026-12-02",
+      "result": "La page officielle n'expose aucun fichier SVG du logo Rollbar téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://docs.rollbar.com/",
+      "date": "2026-12-02",
+      "result": "La documentation officielle ne propose pas de SVG de marque Rollbar.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Rollbar ne publie pas de logo SVG officiel ; rien n'est recomposé."
+}

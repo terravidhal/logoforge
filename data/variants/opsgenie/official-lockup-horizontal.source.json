@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Opsgenie",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/65da91a04401/logos/opsgenie_app.zip",
+  "fileLabel": "opsgenie/SVG/Opsgenie_logo_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Logos Opsgenie du kit officiel Atlassian Design (ZIP opsgenie_app.zip) ; la marque et le logo restent la propriété d'Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "89dcaf90fc73317759675b844eca150c1d278d6c10072816db8ab51f856777d2",
+  "bytes": 4609,
+  "notes": "Lockup horizontal à encre sombre pour fond clair."
+}

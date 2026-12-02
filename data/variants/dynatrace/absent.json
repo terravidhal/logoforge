@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dynatrace",
+  "checked": [
+    {
+      "page": "https://www.dynatrace.com/company/press-kit/",
+      "date": "2026-12-02",
+      "result": "Le kit média officiel renvoie vers brandfolder.com (portail tiers) ; aucun SVG de marque n'est servi directement par dynatrace.com.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : les assets Dynatrace sont sur un portail tiers ; aucun fichier n'est retenu."
+}

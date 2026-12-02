@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Redux",
+  "origin": "official-github",
+  "page": "https://github.com/reduxjs/redux/tree/master/logo",
+  "pageTitle": "reduxjs/redux — logo",
+  "file": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/reduxjs/redux/blob/master/LICENSE.md",
+  "conditions": "Logo Redux du dépôt officiel reduxjs/redux sous licence MIT ; le nom et le logo Redux restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "c8a53d63fea3dfeefb292713725a0a6fa57fcc61a6ec2b4bf555866440948c7e",
+  "bytes": 1121,
+  "notes": "Symbole Redux officiel."
+}

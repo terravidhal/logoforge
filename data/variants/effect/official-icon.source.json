@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Effect",
+  "origin": "official-site",
+  "page": "https://effect.website/",
+  "pageTitle": "Effect — official website",
+  "file": "https://effect.website/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/Effect-TS/effect/blob/main/LICENSE",
+  "conditions": "Logos Effect servis par le site officiel effect.website ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "MIT Licensed © 2026 Effectful Technologies Inc.",
+  "transformation": "none",
+  "sha256": "573ebf29aa05fed0d5946b3465600cbfbc5f4b61453e86869a20f30ec11e4981",
+  "bytes": 2231,
+  "notes": "Icône Effect officielle (favicon)."
+}

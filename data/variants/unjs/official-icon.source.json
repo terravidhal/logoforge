@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "UnJS",
+  "origin": "official-site",
+  "page": "https://unjs.io/",
+  "pageTitle": "UnJS — official site",
+  "file": "https://unjs.io/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/unjs/unjs/blob/main/LICENSE",
+  "conditions": "Icône UnJS servie par le site officiel unjs.io ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "© 2023 UnJS Team.",
+  "transformation": "none",
+  "sha256": "edf36075dcdb01e286547334d709f700bf3e49bb9d2ec2c36bc671bc63dc6654",
+  "bytes": 5087,
+  "notes": "Icône UnJS officielle."
+}

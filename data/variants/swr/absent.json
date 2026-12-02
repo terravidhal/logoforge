@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "swr",
+  "checked": [
+    {
+      "page": "https://swr.vercel.app/",
+      "date": "2026-12-02",
+      "result": "La page officielle n'expose aucun fichier SVG du logo SWR.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/vercel/swr",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient pas de SVG de marque SWR.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel SWR ; aucun fichier inventé."
+}

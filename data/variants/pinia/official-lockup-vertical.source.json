@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Pinia",
+  "origin": "official-site",
+  "page": "https://pinia.vuejs.org/",
+  "pageTitle": "Pinia — official documentation",
+  "file": "https://pinia.vuejs.org/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/vuejs/pinia/blob/v2/packages/pinia/LICENSE",
+  "conditions": "Logo Pinia servi par le site officiel pinia.vuejs.org ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "7ed2c83025e4db9acb65efe1f41b6dd3a0bd7e9d9ebdcb6b69f4ce4a3c5e1450",
+  "bytes": 5357,
+  "notes": "Lockup vertical Pinia officiel."
+}

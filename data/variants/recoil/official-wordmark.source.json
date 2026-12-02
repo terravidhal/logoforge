@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Recoil",
+  "origin": "official-site",
+  "page": "https://recoiljs.org/",
+  "pageTitle": "Recoil — official site",
+  "file": "https://recoiljs.org/img/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/facebookexperimental/Recoil/blob/main/LICENSE",
+  "conditions": "Wordmark Recoil servi par le site officiel recoiljs.org ; le dépôt du projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "519f1743c68eccbbc5b3d97fa6e7c88c79fab8bc5d31d7c7551a7e1330a1f11c",
+  "bytes": 3576,
+  "notes": "Wordmark Recoil pour fond clair."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "React Router",
+  "origin": "official-site",
+  "page": "https://reactrouter.com/",
+  "pageTitle": "React Router — official site",
+  "file": "https://reactrouter.com/assets/icons-DI88m4Yf.svg",
+  "fileLabel": "icons-DI88m4Yf.svg#logo",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/remix-run/react-router/blob/main/LICENSE.md",
+  "conditions": "Logo React Router extrait du sprite SVG officiel de reactrouter.com (symbole « logo »), sans redessin ; les chemins sont conservés et la couleur d'encre est fixée au noir publié sur le site.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "symbol-extraction",
+  "sha256": "66d35b8a0b8e13afb284a0844647c09e5275c17464b92100f67b3d51ad86706b",
+  "bytes": 6171,
+  "notes": "Symbole SVG id=logo extrait du sprite officiel ; colorway noir du site clair."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Chart.js",
+  "origin": "official-github",
+  "page": "https://github.com/chartjs/Chart.js/tree/master/docs/public",
+  "pageTitle": "chartjs/Chart.js — docs/public",
+  "file": "https://raw.githubusercontent.com/chartjs/Chart.js/master/docs/public/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/chartjs/Chart.js/blob/master/LICENSE.md",
+  "conditions": "Icône Chart.js du dépôt officiel Chart.js sous licence MIT ; le nom et le logo Chart.js restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "c821a479ca1fcef18c19c3bdd36dbec2d36c7d03ff9b46ba1d6325ed1d2ff545",
+  "bytes": 1249,
+  "notes": "Icône Chart.js officielle."
+}

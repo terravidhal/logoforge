@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "testing-library",
+  "checked": [
+    {
+      "page": "https://testing-library.com/",
+      "date": "2026-12-02",
+      "result": "La page officielle ne propose qu'un logo PNG (img/logo-large.png) et un favicon PNG ; aucun fichier SVG de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/testing-library/testing-library-docs",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel de la documentation ne contient que des PNG (logo-large.png, svelte-logo.png) ; aucun SVG du logo Testing Library.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Testing Library ne publie pas de logo SVG téléchargeable ; rien n'est vectorisé."
+}

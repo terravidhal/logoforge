@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "opsgenie",
+  "checked": [
+    {
+      "page": "https://atlassian.design/foundations/logos",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie que les variantes présentes listées ; aucun autre fichier SVG canonique n'est proposé.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Opsgenie publie official-icon, official-lockup-horizontal, official-lockup-horizontal-dark, official-lockup-vertical, mais pas official-wordmark ; aucune recomposition."
+}

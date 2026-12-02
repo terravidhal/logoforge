@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Immer",
+  "origin": "official-github",
+  "page": "https://github.com/immerjs/immer/tree/main/images",
+  "pageTitle": "immerjs/immer — images",
+  "file": "https://raw.githubusercontent.com/immerjs/immer/main/images/immer-logo.svg",
+  "fileLabel": "immer-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/immerjs/immer/blob/main/LICENSE",
+  "conditions": "Logo Immer du dépôt officiel immerjs/immer sous licence MIT ; le nom et le logo Immer restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "07972cb8e24a1c6830115d070c54dd39a89464326c5f730191a6ae1a2834dcd6",
+  "bytes": 3456,
+  "notes": "Marque Immer officielle."
+}

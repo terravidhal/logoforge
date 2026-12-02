@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Statuspage",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/65da91a04401/logos/statuspage_app.zip",
+  "fileLabel": "statuspage/SVG/Statuspage_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Logos Statuspage du kit officiel Atlassian Design (ZIP statuspage_app.zip) ; la marque et le logo restent la propriété d'Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "814223e3696215b7d329378c9f7b42b0ae9f3b06d6e1db63402002e37487e508",
+  "bytes": 1074,
+  "notes": "Icône Statuspage extraite telle quelle du ZIP officiel."
+}

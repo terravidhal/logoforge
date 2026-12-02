@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "GSAP",
+  "origin": "official-site",
+  "page": "https://gsap.com/brand/",
+  "pageTitle": "GSAP — brand assets",
+  "file": "https://gsap.com/gsap-brand-assets.zip",
+  "fileLabel": "gsap-brand-assets/gsap-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gsap.com/brand/",
+  "conditions": "Assets de marque GSAP du kit officiel gsap.com/brand ; utiliser les fichiers publiés sans modifier le tracé.",
+  "termsQuote": "© 2026 GSAP - A Webflow Product. All rights reserved.",
+  "transformation": "none",
+  "sha256": "42e86b5e69112c90c00aae290024d78d3a0461ac89ca8eeadbcd05b6182eccf5",
+  "bytes": 5526,
+  "notes": "Lockup horizontal noir extrait tel quel du ZIP officiel gsap-brand-assets.zip."
+}

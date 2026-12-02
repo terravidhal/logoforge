@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "VueUse",
+  "origin": "official-site",
+  "page": "https://vueuse.org/",
+  "pageTitle": "VueUse — official site",
+  "file": "https://vueuse.org/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/vueuse/vueuse/blob/main/LICENSE",
+  "conditions": "Icône VueUse servie comme favicon SVG officiel par vueuse.org ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "995374f622bff86d86f18c6da683bc351bc6b910a339e7c25850076645e4165e",
+  "bytes": 486,
+  "notes": "Favicon VueUse officiel."
+}

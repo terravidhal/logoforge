@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mermaid",
+  "origin": "official-site",
+  "page": "https://mermaid.js.org/",
+  "pageTitle": "Mermaid — official documentation",
+  "file": "https://mermaid.js.org/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/mermaid-js/mermaid/blob/develop/LICENSE",
+  "conditions": "Icône Mermaid servie comme favicon SVG officiel par mermaid.js.org ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "9f9f532d7d58439c63bd57069d708fc281765165b912719b9629a0f783a545c4",
+  "bytes": 1076,
+  "notes": "Favicon Mermaid officiel."
+}

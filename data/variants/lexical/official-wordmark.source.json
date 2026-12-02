@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Lexical",
+  "origin": "official-site",
+  "page": "https://lexical.dev/",
+  "pageTitle": "Lexical — official site",
+  "file": "https://lexical.dev/img/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/facebook/lexical/blob/main/LICENSE",
+  "conditions": "Wordmark Lexical servi par le site officiel lexical.dev ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Copyright © Meta Platforms, Inc.",
+  "transformation": "metadata-strip",
+  "sha256": "8e55e89dcde3f7ac25afb7d51ed2044775b28ae12859bb0f463b5444cd3f1035",
+  "bytes": 3210,
+  "notes": "Wordmark Lexical pour fond clair ; viewBox ajouté depuis les dimensions officielles (597 × 134), tracé inchangé."
+}

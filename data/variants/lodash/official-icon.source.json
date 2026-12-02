@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Lodash",
+  "origin": "official-site",
+  "page": "https://lodash.com/",
+  "pageTitle": "Lodash — official site",
+  "file": "https://lodash.com/icons/safari-pinned-tab-16x16.svg",
+  "fileLabel": "safari-pinned-tab-16x16.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/lodash/lodash/blob/main/LICENSE",
+  "conditions": "Icône Lodash servie comme favicon SVG officiel par lodash.com ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "b689065be160784d0fb0428c0a911f49050d361c1a8b7b89cbf5a2f7c8fd77bd",
+  "bytes": 348,
+  "notes": "Favicon monochrome officiel de lodash.com."
+}

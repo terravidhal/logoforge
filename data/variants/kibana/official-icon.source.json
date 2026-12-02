@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Kibana",
+  "origin": "official-github",
+  "page": "https://github.com/elastic/integrations/tree/main/packages/kibana/img",
+  "pageTitle": "elastic/integrations — packages/kibana/img",
+  "file": "https://raw.githubusercontent.com/elastic/integrations/main/packages/kibana/img/logo_kibana.svg",
+  "fileLabel": "logo_kibana.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.elastic.co/brand",
+  "conditions": "Icône Kibana du dépôt officiel elastic/integrations ; Kibana et son logo sont des marques d'Elastic.",
+  "termsQuote": "Kibana is a trademark of Elastic.",
+  "transformation": "none",
+  "sha256": "32a518947e7a2c4e11ec90da514f0f44ca56f8277c962896beeaad493e787b00",
+  "bytes": 560,
+  "notes": "Icône Kibana officielle du dépôt d'intégrations Elastic."
+}

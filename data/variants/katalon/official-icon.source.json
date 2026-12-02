@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Katalon",
+  "origin": "official-site",
+  "page": "https://katalon.com/",
+  "pageTitle": "Katalon — official site",
+  "file": "https://katalon.com/_next/static/media/katalon-mark.8efb0649.svg",
+  "fileLabel": "katalon-mark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://katalon.com/",
+  "conditions": "Logos Katalon publiés sur katalon.com ; utiliser les fichiers officiels sans modifier le tracé.",
+  "termsQuote": "Copyright © 2026 Katalon, Inc. All rights reserved.",
+  "transformation": "none",
+  "sha256": "295a1802f309e97e87518bf12c86d029567199db2a554edb5156d220b12ba5fe",
+  "bytes": 267,
+  "notes": "Marque Katalon officielle."
+}

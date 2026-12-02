@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "mapbox",
+  "checked": [
+    {
+      "page": "https://www.mapbox.com/",
+      "date": "2026-12-02",
+      "result": "La page d'accueil référence un logo SVG hébergé sur cdn.prod.website-files.com, hors du domaine mapbox.com ; aucun fichier SVG n'est servi directement par mapbox.com.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.mapbox.com/brand",
+      "date": "2026-12-02",
+      "result": "La page brand a répondu HTTP 403/404 lors de la vérification.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG Mapbox servi depuis mapbox.com ; le CDN Webflow tiers n'est pas retenu comme source officielle."
+}

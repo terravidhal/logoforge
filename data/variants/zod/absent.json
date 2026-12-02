@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "zod",
+  "checked": [
+    {
+      "page": "https://github.com/colinhacks/zod/tree/main/packages/docs/public/logo",
+      "date": "2026-12-02",
+      "result": "Le logo SVG officiel de Zod intègre des images PNG en base64 (<image>) ; le pipeline le rejette comme fichier non vectoriel.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://zod.dev/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie pas de fichier logo.svg/favicon.svg téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le seul SVG officiel Zod contient des images raster embarquées ; il n'est pas retenu et rien n'est vectorisé."
+}

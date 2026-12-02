@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Leaflet",
+  "origin": "official-site",
+  "page": "https://leafletjs.com/",
+  "pageTitle": "Leaflet — official site",
+  "file": "https://leafletjs.com/docs/images/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/Leaflet/Leaflet/blob/main/LICENSE",
+  "conditions": "Icône et wordmark Leaflet servis par le site officiel leafletjs.com ; le projet est sous licence BSD-2-Clause et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "BSD 2-Clause License",
+  "transformation": "none",
+  "sha256": "cd8c631d671e043835d468d66791d68027b84515322ee886af9076aad3cc7734",
+  "bytes": 3180,
+  "notes": "Favicon Leaflet officiel."
+}

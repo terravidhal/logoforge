@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "p5.js",
+  "origin": "official-site",
+  "page": "https://p5js.org/",
+  "pageTitle": "p5.js — official site",
+  "file": "https://p5js.org/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/processing/p5.js",
+  "conditions": "Icône p5.js servie comme favicon SVG officiel par p5js.org ; p5.js est un projet de la Processing Foundation, le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "Copyright © Processing Foundation",
+  "transformation": "none",
+  "sha256": "c98ef972cd0a097ef32ad0f6d17e08d8e015a630a43b87be015e70d6d329dc32",
+  "bytes": 644,
+  "notes": "Favicon p5.js officiel."
+}

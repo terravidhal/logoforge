@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Pydantic",
+  "origin": "official-site",
+  "page": "https://pydantic.dev/brand",
+  "pageTitle": "Pydantic — brand",
+  "file": "https://pydantic.dev/brand/pydantic-logomark.svg",
+  "fileLabel": "pydantic-logomark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/pydantic/pydantic/blob/main/LICENSE",
+  "conditions": "Logos Pydantic publiés sur pydantic.dev/brand ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "© 2026 Pydantic Services Inc.",
+  "transformation": "none",
+  "sha256": "c7f7112009a31598a305c4a9314954a4fe9ef5b3c7d3919e5fc86cdec5267419",
+  "bytes": 630,
+  "notes": "Logomark Pydantic officiel."
+}

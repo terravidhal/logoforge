@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Faker",
+  "origin": "official-github",
+  "page": "https://github.com/faker-js/faker/tree/main/docs/public",
+  "pageTitle": "faker-js/faker — docs/public",
+  "file": "https://raw.githubusercontent.com/faker-js/faker/main/docs/public/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/faker-js/faker/blob/main/LICENSE",
+  "conditions": "Icône officielle du site fakerjs.dev, tirée du dépôt officiel faker-js/faker sous licence MIT ; le nom et le logo Faker restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "d5c6d9b1f0f58c645a40c819e82390af6a51005443bb558e7252c5c97f64406f",
+  "bytes": 2359,
+  "notes": "Icône Faker servie comme favicon officiel du site de documentation."
+}

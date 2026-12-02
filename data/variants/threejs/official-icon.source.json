@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "three.js",
+  "origin": "official-github",
+  "page": "https://github.com/mrdoob/three.js/tree/dev/files",
+  "pageTitle": "mrdoob/three.js — files",
+  "file": "https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+  "conditions": "Icône three.js du dépôt officiel mrdoob/three.js sous licence MIT ; le nom et le logo three.js restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "fe160e715ebdbed862f4a3f3633320cd5081b8de4e95818d429b3d295a71a9e8",
+  "bytes": 677,
+  "notes": "Icône three.js officielle du dépôt du projet."
+}

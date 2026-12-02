@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "react-spring",
+  "checked": [
+    {
+      "page": "https://www.react-spring.dev/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne sert pas de fichier SVG de marque ; la route favicon.svg renvoie le HTML de l'application.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/pmndrs/react-spring",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient que des favicons et icônes d'exemple ; aucun SVG du logo React Spring.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : React Spring ne publie pas de logo SVG officiel ; rien n'est vectorisé."
+}

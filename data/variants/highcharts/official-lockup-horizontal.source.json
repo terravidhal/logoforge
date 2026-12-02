@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Highcharts",
+  "origin": "official-site",
+  "page": "https://www.highcharts.com/logolab/",
+  "pageTitle": "Highcharts Logo Lab",
+  "file": "https://wp-assets.highcharts.com/svg/highcharts-logo.svg",
+  "fileLabel": "highcharts-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.highcharts.com/logolab/",
+  "conditions": "Logo Highcharts servi par le Logo Lab officiel de highcharts.com ; utiliser une version publiée sans modifier le tracé.",
+  "termsQuote": "Get our logos here in a format that suits you.",
+  "transformation": "none",
+  "sha256": "b3fb559b1229af835e06c9267bd3dccedb6ebb7f4cb2ca56fbf59e419caa415c",
+  "bytes": 9951,
+  "notes": "Lockup horizontal Highcharts officiel (version recadrée)."
+}

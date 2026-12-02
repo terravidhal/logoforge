@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "graphql",
+  "checked": [
+    {
+      "page": "https://github.com/graphql/graphql.github.io/tree/master/public/img/brand/logos",
+      "date": "2026-12-02",
+      "result": "La source officielle ne publie que les variantes présentes listées ; aucun autre fichier SVG canonique n'est proposé.",
+      "covers": [
+        "official-lockup-horizontal"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : GraphQL publie official-icon, official-wordmark, official-lockup-vertical, mais pas official-lockup-horizontal ; aucune recomposition."
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "reactivex",
+  "checked": [
+    {
+      "page": "https://reactivex.io/",
+      "date": "2026-12-02",
+      "result": "Le site officiel n'expose aucun fichier SVG du logo ReactiveX.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/ReactiveX",
+      "date": "2026-12-02",
+      "result": "Les dépôts officiels consultés ne contiennent pas de SVG de marque ReactiveX.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : ReactiveX ne publie pas de logo SVG officiel ; aucun fichier inventé."
+}

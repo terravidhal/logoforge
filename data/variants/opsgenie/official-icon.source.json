@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Opsgenie",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Atlassian Design — Logos",
+  "file": "https://atlassian.design/assets/65da91a04401/logos/opsgenie_app.zip",
+  "fileLabel": "opsgenie/SVG/Opsgenie_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Logos Opsgenie du kit officiel Atlassian Design (ZIP opsgenie_app.zip) ; la marque et le logo restent la propriété d'Atlassian.",
+  "termsQuote": "A logo is a visual representation of a brand or app (product). It can be a word or an image, or a combination of both.",
+  "transformation": "none",
+  "sha256": "4108e8f98b6db9de9be69fa34cebdd6d2a9e4d709d9e95ddc2dcdd57c1f1fbc2",
+  "bytes": 1153,
+  "notes": "Icône Opsgenie extraite telle quelle du ZIP officiel."
+}

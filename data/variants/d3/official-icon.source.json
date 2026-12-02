@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "D3",
+  "origin": "official-github",
+  "page": "https://github.com/d3/d3/tree/main/docs/public",
+  "pageTitle": "d3/d3 — docs/public",
+  "file": "https://raw.githubusercontent.com/d3/d3/main/docs/public/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/d3/d3/blob/main/LICENSE",
+  "conditions": "Logo D3 du dépôt officiel d3/d3 sous licence ISC ; le nom et le logo D3 restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted",
+  "transformation": "none",
+  "sha256": "45f81f315768ce46dfc80a3373076f1b3a74d993260332f10ec38ab09d465e87",
+  "bytes": 1387,
+  "notes": "Symbole D3 officiel du site d3js.org."
+}

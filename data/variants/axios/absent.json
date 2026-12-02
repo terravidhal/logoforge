@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "axios",
+  "checked": [
+    {
+      "page": "https://github.com/axios/axios/tree/v1.x/docs/public",
+      "date": "2026-12-02",
+      "result": "Le logo SVG du dépôt officiel axios/axios intègre une image PNG en base64 (<image>) ; le pipeline le rejette comme fichier non vectoriel.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://axios-http.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel renvoie son application HTML pour logo.svg/logo-light.svg ; aucun SVG purement vectoriel n'est téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le seul SVG officiel Axios contient une image raster embarquée ; il n'est pas retenu et rien n'est vectorisé."
+}

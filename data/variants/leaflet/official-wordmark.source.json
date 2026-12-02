@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Leaflet",
+  "origin": "official-site",
+  "page": "https://leafletjs.com/",
+  "pageTitle": "Leaflet — official site",
+  "file": "https://leafletjs.com/docs/images/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/Leaflet/Leaflet/blob/main/LICENSE",
+  "conditions": "Icône et wordmark Leaflet servis par le site officiel leafletjs.com ; le projet est sous licence BSD-2-Clause et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "BSD 2-Clause License",
+  "transformation": "metadata-strip",
+  "sha256": "186592deb702068e99ee31c015bab2b88853f089cb1259653de8252f37f774b3",
+  "bytes": 7350,
+  "notes": "Wordmark Leaflet officiel ; viewBox ajouté depuis les dimensions officielles (909.493 × 241.328), tracé inchangé."
+}

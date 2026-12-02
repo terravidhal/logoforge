@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "WebGL",
+  "origin": "official-site",
+  "page": "https://www.khronos.org/webgl/",
+  "pageTitle": "WebGL — Khronos Group",
+  "file": "https://www.khronos.org/assets/images/api_logos/webgl.svg",
+  "fileLabel": "webgl.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.khronos.org/webgl/",
+  "conditions": "Logo WebGL publié par le Khronos Group sur le site officiel WebGL ; utiliser le fichier publié sans modifier le tracé.",
+  "termsQuote": "Khronos® and Vulkan® are registered trademarks, and ANARI™, WebGL™, glTF™, KTX™, NNEF™, OpenVX™, SPIR™, SPIR-V™, SYCL™, OpenVG™, Kamaros™ and 3D Commerce™ are trademarks of The Khronos Group Inc.",
+  "transformation": "none",
+  "sha256": "6a97e4b162dc3b15943ddb8e5404c0fa4f627a4cf0c83a96a0779dbc3cb0dc75",
+  "bytes": 3549,
+  "notes": "Lockup horizontal WebGL officiel du Khronos Group."
+}

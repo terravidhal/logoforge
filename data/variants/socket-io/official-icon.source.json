@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Socket.io",
+  "origin": "official-site",
+  "page": "https://socket.io/",
+  "pageTitle": "Socket.IO — official site",
+  "file": "https://socket.io/images/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/socketio/socket.io/blob/main/LICENSE",
+  "conditions": "Icône Socket.IO servie par le site officiel socket.io ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "21513677f5470d9371dcb9e3e88e68145c7340a9a964581eb3290e5523eb1ee5",
+  "bytes": 478,
+  "notes": "Icône Socket.IO pour fond clair."
+}

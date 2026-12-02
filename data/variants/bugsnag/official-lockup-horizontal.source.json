@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Bugsnag",
+  "origin": "official-site",
+  "page": "https://app.bugsnag.com/",
+  "pageTitle": "BugSnag — application",
+  "file": "https://dbd6j53uzcole.cloudfront.net/assets/images/logos/logo-full-color.a7df41c7cec6e875bb02.svg",
+  "fileLabel": "logo-full-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.bugsnag.com/",
+  "conditions": "Logo BugSnag servi par l'application officielle app.bugsnag.com ; le nom et le logo restent des marques de leurs propriétaires.",
+  "termsQuote": "© 2026 SmartBear Software. All rights reserved.",
+  "transformation": "none",
+  "sha256": "edae34143c1930797a0441f743817913e57b684500e62a359d1421dd655b6c9e",
+  "bytes": 6122,
+  "notes": "Lockup couleur BugSnag servi par l'application officielle ; fichier gzip décodé tel quel."
+}

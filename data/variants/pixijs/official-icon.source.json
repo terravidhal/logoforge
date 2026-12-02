@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PixiJS",
+  "origin": "official-github",
+  "page": "https://github.com/pixijs/pixijs/tree/dev/scripts/resources",
+  "pageTitle": "pixijs/pixijs — scripts/resources",
+  "file": "https://raw.githubusercontent.com/pixijs/pixijs/dev/scripts/resources/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/pixijs/pixijs/blob/dev/LICENSE",
+  "conditions": "Icône PixiJS du dépôt officiel pixijs/pixijs sous licence MIT ; le nom et le logo PixiJS restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "6295b992c9349817ed2a7e870055bdb015cbfcabf02f1fe19ab79958234d2022",
+  "bytes": 3735,
+  "notes": "Icône PixiJS officielle."
+}

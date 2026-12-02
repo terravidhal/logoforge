@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "PagerDuty",
+  "origin": "official-site",
+  "page": "https://www.pagerduty.com/brand/",
+  "pageTitle": "PagerDuty — brand",
+  "file": "https://www.pagerduty.com/logos/pdrp-horizontal-logo.svg",
+  "fileLabel": "pdrp-horizontal-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.pagerduty.com/brand/",
+  "conditions": "Logos PagerDuty du centre de marque officiel ; utiliser les fichiers publiés sans modifier le tracé.",
+  "termsQuote": "© 2026 PagerDuty, Inc. All rights reserved.",
+  "transformation": "none",
+  "sha256": "0bd518c31f7d6bff8ed8a26ca0c72a4ae55ef162ab3aa464cc24bd2c19e9e11a",
+  "bytes": 4300,
+  "notes": "Lockup horizontal PagerDuty officiel."
+}

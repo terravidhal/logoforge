@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "jotai",
+  "checked": [
+    {
+      "page": "https://jotai.org/",
+      "date": "2026-12-02",
+      "result": "Le favicon SVG officiel est un emoji texte (👻), pas un logo de marque ; aucun autre SVG n'est exposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/pmndrs/jotai",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient que ce favicon emoji dans website/static ; aucun SVG du logo Jotai.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Jotai n'a pas de logo SVG ; l'emoji du favicon n'est pas utilisé comme logo."
+}

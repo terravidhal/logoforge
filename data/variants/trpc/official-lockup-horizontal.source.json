@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "tRPC",
+  "origin": "official-github",
+  "page": "https://github.com/trpc/trpc/tree/main/www/public/img",
+  "pageTitle": "trpc/trpc — www/public/img",
+  "file": "https://raw.githubusercontent.com/trpc/trpc/main/www/public/img/logo-text-black.svg",
+  "fileLabel": "logo-text-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/trpc/trpc/blob/main/LICENSE",
+  "conditions": "Logos tRPC du dépôt officiel trpc/trpc sous licence MIT ; le nom et le logo tRPC restent des marques de leurs propriétaires.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "transformation": "none",
+  "sha256": "d770677fc29fb54f399eccf55671b5c36233f3456fdef2be6ee2c540e6dfee5c",
+  "bytes": 4937,
+  "notes": "Lockup horizontal à encre noire pour fond clair."
+}

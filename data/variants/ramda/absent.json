@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ramda",
+  "checked": [
+    {
+      "page": "https://ramdajs.com/",
+      "date": "2026-12-02",
+      "result": "Le site officiel n'expose pas de fichier SVG du logo Ramda.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/ramda/ramda",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun SVG de marque Ramda.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Ramda ne publie pas de logo SVG officiel ; aucun fichier recomposé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Katalon",
+  "origin": "official-site",
+  "page": "https://katalon.com/",
+  "pageTitle": "Katalon — official site",
+  "file": "https://katalon.com/images/contact-us-modal-2026/logos/katalon-horizontal-white-green.svg",
+  "fileLabel": "katalon-horizontal-white-green.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://katalon.com/",
+  "conditions": "Logos Katalon publiés sur katalon.com ; utiliser les fichiers officiels sans modifier le tracé.",
+  "termsQuote": "Copyright © 2026 Katalon, Inc. All rights reserved.",
+  "transformation": "none",
+  "sha256": "abb306799cde92843b601d86be196e95cf7f3736b67657e6804ad76b1577bc11",
+  "bytes": 2734,
+  "notes": "Lockup horizontal Katalon pour fond sombre."
+}

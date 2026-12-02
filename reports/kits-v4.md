@@ -947,3 +947,151 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 
 Les 86 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
 aucun code du site n'a été modifié.
+
+## Lot 8 (#400–456) — Testing Library à Kibana
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des
+> fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; kits ZIP
+> officiels ouverts ; SVG inline officiels extraits sans redessin. Aucun site tiers, aucune
+> vectorisation d'image, aucune recomposition icône + texte.
+
+### Bilan
+
+- **57 logos** traités.
+- **38 marques** ont reçu au moins un fichier officiel ; **19 marques** restent sans aucune
+  version et sont documentées dans `absent.json`.
+- **61 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/logos.json` après `npm run logos:import` : **449** marques avec
+  ≥ 1 version officielle, **978** fichiers officiels. Ce lot ajoute 38 marques et 61 fichiers.
+- Les variantes de ton (`-dark`) sont des extras et ne comptent pas comme canoniques manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 400 | `testing-library` | Testing Library | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 401 | `faker` | Faker | 1 | icon | H, V, WM | github.com/faker-js/faker/tree/main/docs/public |
+| 402 | `percy` | Percy | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 403 | `applitools` | Applitools | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 404 | `katalon` | Katalon | 3 | icon, H-dark, H | V, WM | katalon.com/ |
+| 405 | `graphql` | GraphQL | 3 | icon, V, WM | H | github.com/graphql/graphql.github.io/tree/master/public/img/brand/logos |
+| 406 | `axios` | Axios | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 407 | `threejs` | Three.js | 1 | icon | H, V, WM | github.com/mrdoob/three.js/tree/dev/files |
+| 408 | `d3` | D3 | 1 | icon | H, V, WM | github.com/d3/d3/tree/main/docs/public |
+| 409 | `chartjs` | Chart.js | 1 | icon | H, V, WM | github.com/chartjs/Chart.js/tree/master/docs/public |
+| 410 | `redux` | Redux | 1 | icon | H, V, WM | github.com/reduxjs/redux/tree/master/logo |
+| 411 | `mobx` | MobX | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 412 | `react-query` | React Query | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 413 | `react-router` | React Router | 1 | H | icon, V, WM | reactrouter.com/ |
+| 414 | `react-spring` | React Spring | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 415 | `recoil` | Recoil | 2 | WM-dark, WM | icon, H, V | recoiljs.org/ |
+| 416 | `relay` | Relay | 1 | icon | H, V, WM | relay.dev/ |
+| 417 | `swr` | SWR | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 418 | `trpc` | tRPC | 3 | icon, H-dark, H | V, WM | github.com/trpc/trpc/tree/main/www/public/img |
+| 419 | `zod` | Zod | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 420 | `socket-io` | Socket.io | 2 | icon-dark, icon | H, V, WM | socket.io/ |
+| 421 | `lodash` | Lodash | 1 | icon | H, V, WM | lodash.com/ |
+| 422 | `momentjs` | Moment.js | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 423 | `ramda` | Ramda | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 424 | `immer` | Immer | 1 | icon | H, V, WM | github.com/immerjs/immer/tree/main/images |
+| 425 | `immutable` | Immutable | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 426 | `jotai` | Jotai | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 427 | `xstate` | XState | 1 | H | icon, V, WM | xstate.js.org/ |
+| 428 | `effect` | Effect | 3 | icon, H-dark, H | V, WM | effect.website/ |
+| 429 | `pixijs` | PixiJS | 1 | icon | H, V, WM | github.com/pixijs/pixijs/tree/dev/scripts/resources |
+| 430 | `babylonjs` | Babylon.js | 1 | icon | H, V, WM | github.com/BabylonJS/Babylon.js/tree/master/packages/dev/sharedUiComponents/src/imgs |
+| 431 | `p5js` | p5.js | 1 | icon | H, V, WM | p5js.org/ |
+| 432 | `mapbox` | Mapbox | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 433 | `leaflet` | Leaflet | 2 | icon, WM | H, V | leafletjs.com/ |
+| 434 | `mermaid` | Mermaid | 1 | icon | H, V, WM | mermaid.js.org/ |
+| 435 | `highcharts` | Highcharts | 1 | H | icon, V, WM | www.highcharts.com/logolab/ |
+| 436 | `gsap` | GSAP | 2 | H-dark, H | icon, V, WM | gsap.com/brand/ |
+| 437 | `vueuse` | VueUse | 1 | icon | H, V, WM | vueuse.org/ |
+| 438 | `pinia` | Pinia | 1 | V | icon, H, WM | pinia.vuejs.org/ |
+| 439 | `pydantic` | Pydantic | 2 | icon, H | V, WM | pydantic.dev/brand |
+| 440 | `polars` | Polars | 1 | icon | H, V, WM | pola.rs/ |
+| 441 | `lucide` | Lucide | 2 | icon-dark, icon | H, V, WM | lucide.dev/ |
+| 442 | `lexical` | Lexical | 2 | WM-dark, WM | icon, H, V | lexical.dev/ |
+| 443 | `unjs` | UnJS | 1 | icon | H, V, WM | unjs.io/ |
+| 444 | `webgl` | WebGL | 1 | H | icon, V, WM | www.khronos.org/webgl/ |
+| 445 | `apollo-graphql` | Apollo GraphQL | 1 | icon | H, V, WM | www.apollographql.com/ |
+| 446 | `reactivex` | ReactiveX | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 447 | `new-relic` | New Relic | 2 | H-dark, H | icon, V, WM | newrelic.com/about/media-assets |
+| 448 | `splunk` | Splunk | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 449 | `dynatrace` | Dynatrace | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 450 | `appdynamics` | AppDynamics | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 451 | `pagerduty` | PagerDuty | 2 | H, V | icon, WM | www.pagerduty.com/brand/ |
+| 452 | `opsgenie` | Opsgenie | 4 | icon, H-dark, H, V | WM | atlassian.design/foundations/logos |
+| 453 | `statuspage` | Statuspage | 4 | icon, H-dark, H, V | WM | atlassian.design/foundations/logos |
+| 454 | `bugsnag` | Bugsnag | 1 | H | icon, V, WM | app.bugsnag.com/ |
+| 455 | `rollbar` | Rollbar | 0 | — | icon, H, V, WM | — (voir `absent.json`) |
+| 456 | `kibana` | Kibana | 1 | icon | H, V, WM | github.com/elastic/integrations/tree/main/packages/kibana/img |
+
+### Ce que ce lot a réellement ajouté
+
+- **Kits ZIP officiels ouverts** : **GSAP** — `gsap-brand-assets.zip` (`gsap.com/brand`),
+  lockups noir et blanc extraits tels quels. **Atlassian Design** — `opsgenie_app.zip` et
+  `statuspage_app.zip` (`atlassian.design/foundations/logos`), icône, lockup horizontal et
+  lockup vertical extraits tels quels.
+- **SVG inline officiel extrait** : **React Router** — le symbole `logo` du sprite officiel
+  `icons-DI88m4Yf.svg` de `reactrouter.com` est extrait en fichier autonome sans redessin ; la
+  couleur `currentColor` est résolue vers l'encre noire du site clair (`symbol-extraction`).
+- **Dépôts GitHub officiels** : Faker, GraphQL (`graphql.github.io`), three.js, D3, Chart.js,
+  Redux, tRPC, Immer, PixiJS, Babylon.js et Kibana (`elastic/integrations`). Les licences
+  (MIT, Apache-2.0, ISC, etc.) sont notées dans chaque `source.json` ; les noms et logos
+  restent des marques de leurs propriétaires.
+- **Pages brand / sites officiels** : Katalon, Recoil, Relay, Socket.IO, Lodash, XState, Effect,
+  p5.js, Leaflet, Mermaid, Highcharts (Logo Lab), GSAP, VueUse, Pinia, Pydantic (`/brand`),
+  Polars, Lucide, Lexical, UnJS, WebGL (Khronos), Apollo GraphQL, New Relic (kit média),
+  PagerDuty, Bugsnag et Atlassian (Opsgenie, Statuspage).
+- **Normalisation technique** : Leaflet et Lexical n'avaient pas de `viewBox` ; il a été ajouté
+  depuis leurs dimensions officielles, sans changer le tracé (`metadata-strip`). Le SVG Bugsnag
+  servi gzip par l'application officielle a été décodé tel quel.
+- **Aucune conversion PDF/EPS/AI** dans ce lot : les logos du périmètre étaient publiés en SVG
+  (ou rejetés s'ils embarquaient une image raster). Aucune vectorisation d'image et aucune
+  recomposition.
+
+### Marques sans aucune version officielle (19)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| `testing-library` | Le site et le dépôt de documentation ne publient que des PNG ; aucun SVG du logo Testing Library. |
+| `percy` | La page officielle est une application Ember sans SVG exposé ; `docs.percy.io` a répondu HTTP 403. |
+| `applitools` | Aucun SVG du logo Applitools sur le site ; la page brand officielle a répondu HTTP 404. |
+| `mobx` | Le site redirige vers README.html et le dépôt ne contient que des PNG ; aucun SVG de marque. |
+| `react-query` | Aucun SVG spécifique à React Query ; le logo corporate TanStack n'est pas réattribué. |
+| `react-spring` | Le site ne sert pas de SVG de marque ; le dépôt ne contient que des favicons d'exemple. |
+| `swr` | Ni le site ni le dépôt officiel ne publient de SVG du logo SWR. |
+| `momentjs` | Le site ne publie le logo qu'en PNG ; aucun SVG dans le dépôt officiel. |
+| `ramda` | Aucun SVG de marque sur le site ni dans le dépôt officiel. |
+| `immutable` | Le site ne publie pas de logo SVG autonome ; le dépôt n'en contient pas. |
+| `jotai` | Le favicon officiel est un emoji texte (👻), pas un logo ; aucun SVG de marque. |
+| `mapbox` | Le logo SVG est hébergé sur un CDN Webflow tiers, hors du domaine mapbox.com ; `/brand` a répondu 403/404. |
+| `reactivex` | Aucun SVG de marque sur le site ni dans les dépôts officiels consultés. |
+| `splunk` | Le domaine et la page brand ont répondu HTTP 403 lors de la vérification. |
+| `dynatrace` | Le kit média officiel renvoie vers brandfolder.com, portail tiers ; aucun SVG servi par dynatrace.com. |
+| `appdynamics` | La page brand est désormais une page Splunk ; aucun SVG du logo AppDynamics n'est publié. |
+| `rollbar` | Le site et la documentation officiels ne proposent pas de SVG de marque Rollbar. |
+| `axios` | Le seul SVG officiel (dépôt axios/axios) intègre une image PNG en base64 ; rejeté par le pipeline. |
+| `zod` | Le seul SVG officiel (dépôt colinhacks/zod) intègre des images PNG en base64 ; rejeté par le pipeline. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou
+recomposé.
+
+### Vérifications du Lot 8
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | 1 032 logos · **4 214 fichiers** · 1 032 composants · 0 exclu · 6 à revoir |
+| `npm run check` (dans `logos-data/`) | **Vert** — 1 032 logos, 4 214 fichiers |
+| `npx vitest run` (dans `site/`) | **15 fichiers, 97 tests — tous verts** |
+
+Les 61 nouveaux SVG sont déclarés dans `data/logos.json` via `officialVariants` ;
+aucun code du site n'a été modifié.

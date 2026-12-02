@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Effect",
+  "origin": "official-site",
+  "page": "https://effect.website/",
+  "pageTitle": "Effect — official website",
+  "file": "https://effect.website/_astro/effect-logo-black.CJ9hFWX7.svg",
+  "fileLabel": "effect-logo-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/Effect-TS/effect/blob/main/LICENSE",
+  "conditions": "Logos Effect servis par le site officiel effect.website ; le projet est sous licence MIT et le logo reste une marque de ses propriétaires.",
+  "termsQuote": "MIT Licensed © 2026 Effectful Technologies Inc.",
+  "transformation": "none",
+  "sha256": "d50037b0d69c51290ad4eb1b834295e8b9403121ef4b5f1e315abb0bacd436c1",
+  "bytes": 4042,
+  "notes": "Lockup horizontal à encre noire pour fond clair."
+}

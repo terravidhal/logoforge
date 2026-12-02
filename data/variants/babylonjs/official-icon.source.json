@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Babylon.js",
+  "origin": "official-github",
+  "page": "https://github.com/BabylonJS/Babylon.js/tree/master/packages/dev/sharedUiComponents/src/imgs",
+  "pageTitle": "BabylonJS/Babylon.js — src/imgs",
+  "file": "https://raw.githubusercontent.com/BabylonJS/Babylon.js/master/packages/dev/sharedUiComponents/src/imgs/babylonLogo.svg",
+  "fileLabel": "babylonLogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/BabylonJS/Babylon.js/blob/master/LICENSE.md",
+  "conditions": "Icône Babylon.js du dépôt officiel BabylonJS/Babylon.js sous licence Apache-2.0 ; le nom et le logo Babylon.js restent des marques de leurs propriétaires.",
+  "termsQuote": "Licensed under the Apache License, Version 2.0 (the \"License\")",
+  "transformation": "none",
+  "sha256": "19300665701f633690ebc33251ad2495382e7e814e0f5d22f18e489299a8b6db",
+  "bytes": 1019,
+  "notes": "Marque Babylon.js officielle."
+}
