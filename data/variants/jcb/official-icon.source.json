@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "JCB",
+  "origin": "official-site",
+  "page": "https://www.global.jcb/",
+  "pageTitle": "JCB Global",
+  "file": "https://www.global.jcb/en/common/images/svg/jcb_emblem.svg",
+  "fileLabel": "jcb_emblem.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.global.jcb/",
+  "conditions": "Marque JCB ; utiliser l’emblème et le lockup officiels tels que publiés, sans modification.",
+  "termsQuote": "©JCB Co., Ltd. 2016",
+  "transformation": "none",
+  "sha256": "3691cf3ffd71c76af02943cd72d6fa476465184fc72ee0b0483756f3182ef2d4",
+  "bytes": 3977,
+  "notes": "Emblème JCB officiel servi par global.jcb."
+}

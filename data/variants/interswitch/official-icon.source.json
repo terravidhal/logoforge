@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Interswitch",
+  "origin": "official-site",
+  "page": "https://interswitchgroup.com/",
+  "pageTitle": "Interswitch Group",
+  "file": "https://interswitchgroup.com/_astro/white-og-logo.DerhIWr2_1Y7fNS.svg",
+  "fileLabel": "_astro/white-og-logo.DerhIWr2_1Y7fNS.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://interswitchgroup.com/",
+  "conditions": "Marque Interswitch ; utiliser le symbole officiel tel que publié, sans modification.",
+  "termsQuote": "Copyright 2002 - 2026 Interswitch Group",
+  "transformation": "none",
+  "sha256": "a9704d6dcd44870d30529e474f078a5bb92e03e0c08f579358280887032ae36b",
+  "bytes": 28158,
+  "notes": "Symbole Interswitch officiel servi par interswitchgroup.com."
+}

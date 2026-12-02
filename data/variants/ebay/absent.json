@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ebay",
+  "checked": [
+    {
+      "page": "https://www.ebay.com/",
+      "date": "2026-12-02",
+      "result": "HTTP 403 lors de la vérification automatisée ; aucun SVG officiel accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.ebayinc.com/",
+      "date": "2026-12-02",
+      "result": "HTTP 403 ; aucune page brand SVG accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée pour eBay ; les pages officielles inspectées ne publient pas de fichier exploitable."
+}

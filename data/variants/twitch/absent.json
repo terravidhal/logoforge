@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "twitch",
+  "checked": [
+    {
+      "page": "https://brand.twitch.com/",
+      "date": "2026-12-02",
+      "result": "Page de marque sans lien SVG direct exposé dans le HTML public.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.twitch.tv/p/brand/",
+      "date": "2026-12-02",
+      "result": "Aucun fichier SVG de marque exposé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée pour Twitch ; les pages officielles inspectées ne publient pas de fichier exploitable."
+}

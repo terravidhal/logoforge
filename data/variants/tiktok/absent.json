@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "tiktok",
+  "checked": [
+    {
+      "page": "https://www.tiktok.com/brand/",
+      "date": "2026-12-02",
+      "result": "Aucun fichier SVG de marque exposé dans le HTML public.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.tiktok.com/brand-resources",
+      "date": "2026-12-02",
+      "result": "Redirige vers une page 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée pour TikTok ; les pages officielles inspectées ne publient pas de fichier exploitable."
+}

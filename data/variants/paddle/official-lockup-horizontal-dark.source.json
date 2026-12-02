@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Paddle",
+  "origin": "official-site",
+  "page": "https://www.paddle.com/press",
+  "pageTitle": "Paddle — Press",
+  "file": "https://www.paddle.com/svg/paddle-logo.svg",
+  "fileLabel": "paddle-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.paddle.com/press",
+  "conditions": "Marque Paddle ; utiliser le logo officiel tel que publié, sans modification.",
+  "termsQuote": "Paddle.com Market Ltd. © 2012—2026",
+  "transformation": "none",
+  "sha256": "0171e2f7a41502301979bb4359abe9c46f44792b29eeae4473b427257c96627a",
+  "bytes": 2667,
+  "notes": "Wordmark Paddle blanc officiel servi par paddle.com."
+}

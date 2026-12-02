@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mastodon",
+  "origin": "official-github",
+  "page": "https://github.com/mastodon/mastodon",
+  "pageTitle": "mastodon/mastodon — Mastodon",
+  "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo.svg",
+  "fileLabel": "app/javascript/images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/mastodon/mastodon",
+  "conditions": "Marque Mastodon ; fichiers du dépôt officiel mastodon/mastodon, utilisés tels que publiés.",
+  "termsQuote": "Copyright © 2026 Mastodon GmbH.",
+  "transformation": "none",
+  "sha256": "e6fa1009ba95f1d100fe7da1c1186d0a308a3d112193edb09ef07ed641fee920",
+  "bytes": 2483,
+  "notes": "Icône Mastodon violette du dépôt officiel mastodon/mastodon."
+}

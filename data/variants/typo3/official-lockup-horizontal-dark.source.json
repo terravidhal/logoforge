@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "TYPO3",
+  "origin": "official-site",
+  "page": "https://typo3.org/",
+  "pageTitle": "TYPO3 — The open source enterprise CMS",
+  "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Images/LogoWhite.svg",
+  "fileLabel": "Images/LogoWhite.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://typo3.org/",
+  "conditions": "Marque TYPO3 ; utiliser les logos officiels tels que publiés, sans modification.",
+  "termsQuote": "© 2026 TYPO3 Association.",
+  "transformation": "none",
+  "sha256": "55683e40cad41e22a75ae0ce822daa19e91b89dc6b90f3bbb981284cbc093f86",
+  "bytes": 1055,
+  "notes": "Lockup horizontal TYPO3 blanc officiel servi par typo3.org."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Chipper Cash",
+  "origin": "official-site",
+  "page": "https://chippercash.com/",
+  "pageTitle": "Chipper Cash",
+  "file": "https://cdn.prod.website-files.com/63c81b0c3ad929013f062d70/63c81b0c3ad929a04e062dde_chipper-logo-white.svg",
+  "fileLabel": "chipper-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://chippercash.com/",
+  "conditions": "Marque Chipper Cash ; utiliser le lockup officiel tel que publié, sans modification.",
+  "termsQuote": "Copyright © 2025 Critical Ideas, Inc.",
+  "transformation": "none",
+  "sha256": "c612aba49144199af464d964c188de2e6e63dca0c48d1c153dc25a6eff8816b1",
+  "bytes": 8658,
+  "notes": "Lockup Chipper Cash blanc officiel servi par chippercash.com."
+}

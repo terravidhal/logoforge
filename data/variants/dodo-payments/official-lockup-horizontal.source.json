@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Dodo Payments",
+  "origin": "official-site",
+  "page": "https://www.dodopayments.com/",
+  "pageTitle": "Dodo Payments",
+  "file": "https://dodopayments.com/brand-assets.zip#Brand%20Assets/Logos/Logo%20-%20Black.svg",
+  "fileLabel": "Brand Assets/Logos/Logo - Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.dodopayments.com/",
+  "conditions": "Marque Dodo Payments ; utiliser les fichiers du pack officiel brand-assets.zip tels que publiés, sans modification.",
+  "termsQuote": "© 2026 Dodo Payments, Inc.",
+  "transformation": "none",
+  "sha256": "7783a93519492af626eb3865b7bb030881e6f2cc78de0a377a9305259aad9a86",
+  "bytes": 12931,
+  "notes": "Lockup horizontal Dodo Payments noir, extrait du pack officiel brand-assets.zip."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Decap CMS",
+  "origin": "official-github",
+  "page": "https://github.com/decaporg/decap-cms",
+  "pageTitle": "decaporg/decap-cms — Decap CMS",
+  "file": "https://raw.githubusercontent.com/decaporg/decap-cms/main/img/decap.svg",
+  "fileLabel": "img/decap.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/decaporg/decap-cms",
+  "conditions": "Marque Decap CMS ; fichier du dépôt officiel decaporg/decap-cms, utilisé tel que publié.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "6b373f1c5b5919f9837208a03d5db274518131c2939b70f5c0a7a3952ddc43d8",
+  "bytes": 2096,
+  "notes": "Lockup horizontal Decap CMS du dépôt officiel decaporg/decap-cms."
+}

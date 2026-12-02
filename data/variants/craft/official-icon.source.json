@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Craft CMS",
+  "origin": "official-github",
+  "page": "https://github.com/craftcms/cms",
+  "pageTitle": "craftcms/cms — Craft CMS",
+  "file": "https://raw.githubusercontent.com/craftcms/cms/5.x/src/icons/custom-icons/craft-cms.svg",
+  "fileLabel": "src/icons/custom-icons/craft-cms.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/craftcms/cms",
+  "conditions": "Marque Craft CMS ; fichiers du dépôt officiel craftcms/cms, utilisés tels que publiés.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "1be3add32d9c7420795f482a75b034cb5948d90d58329671e42e5489a4d44849",
+  "bytes": 674,
+  "notes": "Icône Craft CMS du dépôt officiel craftcms/cms."
+}

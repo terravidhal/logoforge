@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Moniepoint",
+  "origin": "official-site",
+  "page": "https://moniepoint.com/",
+  "pageTitle": "Moniepoint",
+  "file": "https://moniepoint.com/logo-icon.svg",
+  "fileLabel": "logo-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://moniepoint.com/",
+  "conditions": "Marque Moniepoint ; utiliser les lockups officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "942822ac8f3b76e964f34b88a8d4a45bab436cf411fababd68c54c868ab85f53",
+  "bytes": 5690,
+  "notes": "Lockup horizontal Moniepoint officiel servi par moniepoint.com."
+}

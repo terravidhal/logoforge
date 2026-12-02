@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Adyen",
+  "origin": "official-site",
+  "page": "https://www.adyen.com/press",
+  "pageTitle": "Adyen — Press",
+  "file": "https://www.adyen.com/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.adyen.com/press",
+  "conditions": "Marque Adyen ; utiliser l’icône officielle telle que publiée, sans modification.",
+  "termsQuote": "© 2026 Adyen Global (English).",
+  "transformation": "none",
+  "sha256": "09d229e5d7af1f083460d2ac4259419a52e6181af9533d578766929948224d0c",
+  "bytes": 262,
+  "notes": "Icône Adyen officielle servie par adyen.com."
+}

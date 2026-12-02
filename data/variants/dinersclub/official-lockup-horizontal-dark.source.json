@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Diners Club",
+  "origin": "official-site",
+  "page": "https://www.dinersclub.com/",
+  "pageTitle": "Diners Club International",
+  "file": "https://www.dinersclub.com/content/dam/discover/en_us/diners-club/images/global/logos/dci-all-rev-logo.svg",
+  "fileLabel": "dci-all-rev-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.dinersclub.com/",
+  "conditions": "Marque Diners Club International ; utiliser le lockup officiel tel que publié, sans modification.",
+  "termsQuote": "© 2026 Diners Club International Ltd",
+  "transformation": "none",
+  "sha256": "b32d8ea1653d27fcb30a8ace9a1335980b8cb1d2d6e2d70cfeac6940dc6ff518",
+  "bytes": 25698,
+  "notes": "Lockup Diners Club International blanc officiel servi par dinersclub.com."
+}

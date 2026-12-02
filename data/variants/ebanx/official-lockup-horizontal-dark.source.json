@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "EBANX",
+  "origin": "official-site",
+  "page": "https://www.ebanx.com/",
+  "pageTitle": "EBANX",
+  "file": "https://a.storyblok.com/f/168569/x/77c78670aa/ebanx-logo-white.svg",
+  "fileLabel": "ebanx-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.ebanx.com/",
+  "conditions": "Marque EBANX ; utiliser le logo officiel tel que publié, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "8279578e27c96632d349c9566ea2cfb8c37afec34911e8b648c4b108d5bce9ad",
+  "bytes": 2067,
+  "notes": "Lockup EBANX blanc officiel servi par le CDN Storyblok d’EBANX."
+}

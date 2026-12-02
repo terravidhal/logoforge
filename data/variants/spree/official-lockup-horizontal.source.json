@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Spree Commerce",
+  "origin": "official-site",
+  "page": "https://spreecommerce.org/",
+  "pageTitle": "Spree Commerce — Open source e-commerce",
+  "file": "https://spreecommerce.org/icons/logo-full.svg",
+  "fileLabel": "logo-full.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://spreecommerce.org/",
+  "conditions": "Marque Spree Commerce ; utiliser le lockup officiel tel que publié, sans modification.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "de60b08cd7a280b119b4bf16a86fc9aae038833e894f35370b48ce4b14e51336",
+  "bytes": 7355,
+  "notes": "Lockup horizontal Spree officiel (panier + wordmark)."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Google Pay",
+  "origin": "official-site",
+  "page": "https://developers.google.com/pay/api/web/guides/brand-guidelines",
+  "pageTitle": "Google Pay — Brand guidelines",
+  "file": "https://developers.google.com/static/pay/api/download-assets/Google-Pay-Acceptance.zip#Google-Pay-Acceptance/Google-Pay-Acceptance/Google%20Pay%20Mark/google-pay-mark_800.svg",
+  "fileLabel": "Google Pay Mark/google-pay-mark_800.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developers.google.com/pay/api/web/guides/brand-guidelines",
+  "conditions": "Marque Google Pay ; utiliser la marque du pack officiel Google Pay Acceptance tel que publié, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "9ddde73a0e3e8b16e7c518f00380c542c96dbec8b0f80363d5037d905f0bba9d",
+  "bytes": 3238,
+  "notes": "Marque Google Pay extraite du pack officiel Google-Pay-Acceptance.zip, conservée telle quelle."
+}

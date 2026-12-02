@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Umbraco",
+  "origin": "official-site",
+  "page": "https://umbraco.com/about-us/press/",
+  "pageTitle": "Umbraco — Press",
+  "file": "https://umbraco.com/media/pxdfi5ny/logos-for-dark-backgrounds.zip#Logos%20for%20dark%20backgrounds/SVG/umbraco_logo_white.svg",
+  "fileLabel": "Logos for dark backgrounds/SVG/umbraco_logo_white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://umbraco.com/about-us/press/",
+  "conditions": "Marque Umbraco ; utiliser les logos des packs officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "3cb5fdada571e7baf2cf168a5d46ce22a7732c64ac4e8b12a058618ae7c5e66a",
+  "bytes": 3602,
+  "notes": "Extrait du pack officiel « Logos for dark backgrounds », conservé tel quel."
+}

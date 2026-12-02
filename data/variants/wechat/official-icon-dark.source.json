@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "WeChat",
+  "origin": "official-site",
+  "page": "https://www.wechat.com/en/",
+  "pageTitle": "WeChat",
+  "file": "https://newres.wechat.com/t/fed_upload/fdf269b2-1de3-4bb9-95c5-00150433b7f1/MjliNWVm.svg",
+  "fileLabel": "MjliNWVm.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.wechat.com/en/",
+  "conditions": "Marque WeChat ; utiliser les fichiers officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "metadata-strip",
+  "sha256": "68b99516119d13a34f50b9a1294f7f7188d05279c42e434c89c16236022eca2f",
+  "bytes": 1713,
+  "notes": "Icône WeChat blanche officielle servie par newres.wechat.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+}

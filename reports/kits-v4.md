@@ -1698,3 +1698,117 @@ Canoniques : **icon** = icône seule, **lockup-horizontal**, **lockup-vertical**
 | 796 | `medusa` | Medusa | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
 | 797 | `woocommerce` | WooCommerce | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | github.com/woocommerce/woocommerce + woocommerce.com/ |
 | 798 | `bigcommerce` | BigCommerce | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | www.bigcommerce.com.au/press/ |
+
+
+## Lot 15 — #799–855 (PrestaShop à Threads)
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP officiels ouverts ; PDF/EPS/AI officiels convertis sans perte si nécessaire ; aucun site tiers, aucune vectorisation, aucune recomposition.
+
+### Bilan
+
+- **57 logos** traités.
+- **40 marques** ont reçu au moins un fichier officiel ; **17 marques** restent sans aucune version et sont documentées dans `absent.json`.
+- **59 fichiers SVG** ajoutés dans `data/variants/` pour ce lot.
+- Les variantes de ton (`-dark`, `-mono`) sont des extras et ne comptent pas comme canoniques manquantes.
+
+Les kits ZIP officiels ouverts ont fourni Kirby (`kirby-presskit.zip`), Umbraco (`logos-for-white-backgrounds.zip` / `logos-for-dark-backgrounds.zip`), Kuda (`Kuda-press-kit.zip`), Dodo Payments (`brand-assets.zip`), Google Pay (`Google-Pay-Acceptance.zip`) et Apple Pay (`Apple-Pay-Mark.zip`). Les dépôts officiels `craftcms/cms`, `wagtail/wagtail`, `decaporg/decap-cms` et `mastodon/mastodon` ont fourni leurs fichiers de marque. Aucun fichier n’est issu d’un site tiers et aucun tracé n’a été redessiné.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **lockup-horizontal**, **lockup-vertical**, **wordmark**. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 799 | `prestashop` | PrestaShop | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | www.prestashop-project.org |
+| 800 | `opencart` | OpenCart | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 801 | `spree` | Spree Commerce | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | spreecommerce.org |
+| 802 | `craft` | Craft | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/craftcms/cms |
+| 803 | `kirby` | kirby | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | getkirby.com/press + ZIP officiel |
+| 804 | `plasmic` | Plasmic | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.plasmic.app |
+| 805 | `umbraco` | Umbraco | 2 | icon, icon-dark | lockup-horizontal, lockup-vertical, wordmark | umbraco.com/about-us/press + ZIP officiel |
+| 806 | `typo3` | TYPO3 | 3 | icon, lockup-horizontal, lockup-horizontal-dark | lockup-vertical, wordmark | typo3.org |
+| 807 | `wagtail` | Wagtail | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/wagtail/wagtail |
+| 808 | `decap-cms` | Decap CMS | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/decaporg/decap-cms |
+| 809 | `glide` | Glide | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 810 | `elementor` | Elementor | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | elementor.com |
+| 811 | `airbnb` | Airbnb | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | news.airbnb.com |
+| 812 | `ebay` | eBay | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 813 | `uber` | Uber | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 814 | `square` | Square | 1 | lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | squareup.com/us/en |
+| 815 | `adyen` | Adyen | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.adyen.com/press |
+| 816 | `klarna` | Klarna | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 817 | `revolut` | Revolut | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 818 | `wise` | Wise | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | wise.com |
+| 819 | `alipay` | Alipay | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 820 | `wechat` | WeChat | 2 | icon-dark, wordmark-dark | icon, lockup-horizontal, lockup-vertical, wordmark | www.wechat.com/en |
+| 821 | `google-pay` | Google Pay | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | developers.google.com/pay/api/web/guides/brand-guidelines + ZIP officiel |
+| 822 | `apple-pay` | Apple Pay | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | developer.apple.com/apple-pay/marketing + ZIP officiel |
+| 823 | `amex` | American Express | 4 | icon, lockup-vertical, lockup-vertical-dark, wordmark | lockup-horizontal | www.americanexpress.com |
+| 824 | `discover` | Discover | 1 | wordmark | icon, lockup-horizontal, lockup-vertical | www.discover.com |
+| 825 | `jcb` | JCB | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | www.global.jcb |
+| 826 | `unionpay` | UnionPay | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 827 | `dinersclub` | Diners Club | 1 | lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | www.dinersclub.com |
+| 828 | `razorpay` | Razorpay | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | razorpay.com/newsroom/brand-assets |
+| 829 | `paystack` | Paystack | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 830 | `flutterwave` | Flutterwave | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 831 | `m-pesa` | M-Pesa | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 832 | `mercado-pago` | Mercado Pago | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.mercadopago.com.ar/developers/es |
+| 833 | `braintree` | Braintree | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 834 | `paddle` | Paddle | 1 | lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | www.paddle.com/press |
+| 835 | `gumroad` | Gumroad | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | gumroad.com |
+| 836 | `lemon-squeezy` | Lemon Squeezy | 2 | icon, lockup-horizontal-dark | lockup-horizontal, lockup-vertical, wordmark | www.lemonsqueezy.com/brand |
+| 837 | `chargebee` | Chargebee | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | www.chargebee.com/press |
+| 838 | `ebanx` | EBANX | 1 | lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | www.ebanx.com |
+| 839 | `interswitch` | Interswitch | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | interswitchgroup.com |
+| 840 | `moniepoint` | Moniepoint | 2 | lockup-horizontal, lockup-horizontal-dark | icon, lockup-vertical, wordmark | moniepoint.com |
+| 841 | `opay` | OPay | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.opayweb.com |
+| 842 | `kuda` | Kuda | 1 | wordmark | icon, lockup-horizontal, lockup-vertical | www.kuda.com + ZIP officiel |
+| 843 | `yoco` | Yoco | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.yoco.com/za/about |
+| 844 | `chipper-cash` | Chipper Cash | 1 | lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | chippercash.com |
+| 845 | `dodo-payments` | Dodo Payments | 3 | icon, lockup-horizontal, lockup-horizontal-dark | lockup-vertical, wordmark | www.dodopayments.com + ZIP officiel |
+| 846 | `orange-money` | Orange Money | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 847 | `reddit` | Reddit | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.redditinc.com/brand |
+| 848 | `pinterest` | Pinterest | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.pinterest.com/brand |
+| 849 | `snapchat` | Snapchat | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.snap.com/en-US/brand-guidelines |
+| 850 | `tiktok` | TikTok | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 851 | `twitch` | Twitch | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 852 | `medium` | Medium | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+| 853 | `mastodon` | Mastodon | 3 | icon, icon-mono, lockup-horizontal | lockup-vertical, wordmark | github.com/mastodon/mastodon |
+| 854 | `bluesky` | Bluesky | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | bsky.app |
+| 855 | `threads` | Threads | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | pages officielles vérifiées (voir absent.json) |
+
+### Marques sans aucune version officielle
+
+| Logo | Raison |
+|---|---|
+| `opencart` | Page d’accueil sans SVG de marque ; le dépôt officiel ne contient pas de logo SVG. |
+| `glide` | Pages `/brand` et `/press` en 404 ; aucune page brand publique avec SVG. |
+| `ebay` | Pages eBay et eBay Inc. en HTTP 403 ; aucun SVG officiel accessible. |
+| `uber` | Portail brand en HTTP 403 et page newsroom brand en 404. |
+| `klarna` | Portail de marque JavaScript ; aucun SVG de logo exposé publiquement. |
+| `revolut` | Pages presse et brand en HTTP 403 ; aucun SVG accessible. |
+| `alipay` | Site global sans SVG de marque ; page about en 404. |
+| `unionpay` | Site international sans fichier SVG de marque ; page about en 404. |
+| `paystack` | Pages brand et press en HTTP 403. |
+| `flutterwave` | Page brand en 404 ; aucune page officielle avec logo SVG. |
+| `m-pesa` | Site M-Pesa en HTTP 403 ; page Safaricom sans SVG du logo M-Pesa. |
+| `braintree` | Site et page press en HTTP 403 ; aucun SVG accessible. |
+| `orange-money` | Le portail brand Orange ne publie que le logo corporate Orange, pas Orange Money ; page dédiée en 404. |
+| `tiktok` | Page brand sans SVG exposé ; page brand-resources redirigée en 404. |
+| `twitch` | Page brand sans lien SVG direct ; page presse sans fichier de marque. |
+| `medium` | Pages brand et Medium Design en HTTP 403. |
+| `threads` | Ressources Meta Brand en HTTP 400 ; aucun SVG de marque Threads exposé. |
+
+Ces marques restent `absent` : aucun fichier n’a été inventé, vectorisé depuis un PNG ou recomposé.
+
+### Vérifications du Lot 15
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | `1032 logos · 4768 fichiers · 1032 composants · 0 exclu · 6 à revoir` |
+| `npm run check` (dans `logos-data/`) | **Vert** — `1032 logos, 4768 files — all checks passed` |
+| `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
+
+Les nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n’a été modifié.

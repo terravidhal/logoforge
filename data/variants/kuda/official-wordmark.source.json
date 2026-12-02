@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Kuda",
+  "origin": "official-site",
+  "page": "https://www.kuda.com/",
+  "pageTitle": "Kuda",
+  "file": "https://www.kuda.com/wp-content/uploads/2026/05/Kuda-press-kit.zip#Press%20kit/KUDA_logo-primary_purple_RGB.svg",
+  "fileLabel": "Press kit/KUDA_logo-primary_purple_RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.kuda.com/",
+  "conditions": "Marque Kuda ; utiliser le wordmark du press kit officiel tel que publié, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "b3883a21fd8d80dfa20802f39a994eefae55b79cc67bc34900c719d10b88d433",
+  "bytes": 964,
+  "notes": "Wordmark Kuda extrait du press kit officiel Kuda-press-kit.zip, conservé tel quel."
+}

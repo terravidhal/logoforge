@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "JCB",
+  "origin": "official-site",
+  "page": "https://www.global.jcb/",
+  "pageTitle": "JCB Global",
+  "file": "https://www.global.jcb/en/common/images/svg/jcb_emblem_logo.svg",
+  "fileLabel": "jcb_emblem_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.global.jcb/",
+  "conditions": "Marque JCB ; utiliser l’emblème et le lockup officiels tels que publiés, sans modification.",
+  "termsQuote": "©JCB Co., Ltd. 2016",
+  "transformation": "none",
+  "sha256": "6a5ded495ace23dafef69d3265dcc759f0326b1e4a6d2f1730cdce672f22792c",
+  "bytes": 6805,
+  "notes": "Lockup JCB officiel (emblème avec encadré) servi par global.jcb."
+}

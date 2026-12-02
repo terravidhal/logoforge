@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Razorpay",
+  "origin": "official-site",
+  "page": "https://razorpay.com/newsroom/brand-assets/",
+  "pageTitle": "Razorpay — Brand assets",
+  "file": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/themes/razorpay-blog/assets/images/logo-razorpay.svg",
+  "fileLabel": "logo-razorpay.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://razorpay.com/newsroom/brand-assets/",
+  "conditions": "Marque Razorpay ; les marques et logos sont soumis au Razorpay Usage Agreement ; utiliser le fichier tel que publié, sans modification.",
+  "termsQuote": "All Razorpay trademarks, logos, or other brand elements are subject to Razorpay’s Usage Agreement.",
+  "transformation": "none",
+  "sha256": "4a44c2c94c7e26ea50b5390c723f9b89ce009e6d0c2f951521608af68e32b5e4",
+  "bytes": 4590,
+  "notes": "Lockup horizontal Razorpay officiel servi par le CDN de la newsroom Razorpay."
+}

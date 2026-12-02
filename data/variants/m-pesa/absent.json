@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "m-pesa",
+  "checked": [
+    {
+      "page": "https://www.m-pesa.africa/",
+      "date": "2026-12-02",
+      "result": "HTTP 403 ; aucun SVG officiel accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.safaricom.co.ke/m-pesa",
+      "date": "2026-12-02",
+      "result": "Aucun fichier SVG du logo M-Pesa ; uniquement des icônes et PDF.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée pour M-Pesa ; les pages officielles inspectées ne publient pas de fichier exploitable."
+}

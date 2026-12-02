@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Chargebee",
+  "origin": "official-site",
+  "page": "https://www.chargebee.com/press/",
+  "pageTitle": "Chargebee — Press",
+  "file": "https://www.chargebee.com/static/resources/brand/chargebee-logo-black.svg",
+  "fileLabel": "chargebee-logo-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.chargebee.com/press/",
+  "conditions": "Marque Chargebee ; utiliser les logos officiels tels que publiés, sans modification.",
+  "termsQuote": "© 2026 Chargebee Inc.",
+  "transformation": "none",
+  "sha256": "f51259e2665f0c44a98bbc999224ab9a4c3eecbfeec3c1679be608efca757152",
+  "bytes": 4854,
+  "notes": "Lockup horizontal Chargebee noir officiel servi par chargebee.com."
+}

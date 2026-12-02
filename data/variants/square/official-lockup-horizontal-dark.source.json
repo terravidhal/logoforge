@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Square",
+  "origin": "official-site",
+  "page": "https://squareup.com/us/en",
+  "pageTitle": "Square",
+  "file": "https://images.ctfassets.net/2d5q1td6cyxq/d49hVs1EK4r2Xek6fqOkr/0dc71fb35c329107880d8c460a01e03c/closing-wordmark.svg",
+  "fileLabel": "closing-wordmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://squareup.com/us/en",
+  "conditions": "Marque Square (Block, Inc.) ; utiliser le wordmark officiel tel que publié, sans modification.",
+  "termsQuote": "Square, the Square logo, Square Financial Services, Square Capital, and others are trademarks of Block, Inc.",
+  "transformation": "none",
+  "sha256": "713090ab9671ad0c18b9ff5a563a44e060364d9062de80ced8259ac4ef262467",
+  "bytes": 12168,
+  "notes": "Wordmark Square blanc officiel servi par le CDN de squareup.com."
+}

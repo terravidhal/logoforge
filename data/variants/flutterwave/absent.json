@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "flutterwave",
+  "checked": [
+    {
+      "page": "https://flutterwave.com/brand",
+      "date": "2026-12-02",
+      "result": "HTTP 404.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://flutterwave.com/us",
+      "date": "2026-12-02",
+      "result": "Aucun lien SVG de marque ; seuls des logos de clients et un PDF QRG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée pour Flutterwave ; les pages officielles inspectées ne publient pas de fichier exploitable."
+}

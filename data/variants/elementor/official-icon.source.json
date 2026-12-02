@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Elementor",
+  "origin": "official-site",
+  "page": "https://elementor.com/",
+  "pageTitle": "Elementor — Website builder",
+  "file": "https://elementor.com/wp-content/uploads/2025/10/logo-symbol-1.svg",
+  "fileLabel": "/wp-content/uploads/2025/10/logo-symbol-1.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://elementor.com/",
+  "conditions": "Marque Elementor ; utiliser le symbole officiel tel que publié, sans modification.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "36f64336ef9fcfc447a3ec28d2628f6ebf1fcecad34fc1fbe789817a03db2f22",
+  "bytes": 494,
+  "notes": "Icône Elementor officielle servie par elementor.com."
+}

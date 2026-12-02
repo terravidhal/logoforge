@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "TYPO3",
+  "origin": "official-site",
+  "page": "https://typo3.org/",
+  "pageTitle": "TYPO3 — The open source enterprise CMS",
+  "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Icons/favicon.svg",
+  "fileLabel": "Icons/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://typo3.org/",
+  "conditions": "Marque TYPO3 ; utiliser les logos officiels tels que publiés, sans modification.",
+  "termsQuote": "© 2026 TYPO3 Association.",
+  "transformation": "none",
+  "sha256": "e77213ace8cda49a89d57b68e28c88a1d709a7fbe0eb5f421b93458290092224",
+  "bytes": 486,
+  "notes": "Icône TYPO3 officielle (favicon du site typo3.org)."
+}

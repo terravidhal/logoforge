@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Yoco",
+  "origin": "official-site",
+  "page": "https://www.yoco.com/za/about/",
+  "pageTitle": "Yoco — About",
+  "file": "https://assets.yoco.com/f/111633/36x37/83da76c284/logo-blue-square-grey.svg",
+  "fileLabel": "logo-blue-square-grey.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.yoco.com/za/about/",
+  "conditions": "Marque Yoco ; utiliser l’icône officielle telle que publiée, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "15da07bc7050099ddbb494fe0a0bfaccb1ddb4a4ee45cc921366e1620c9bebfe",
+  "bytes": 748,
+  "notes": "Icône Yoco officielle servie par assets.yoco.com."
+}

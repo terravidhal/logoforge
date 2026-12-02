@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Wagtail",
+  "origin": "official-github",
+  "page": "https://github.com/wagtail/wagtail",
+  "pageTitle": "wagtail/wagtail — Wagtail CMS",
+  "file": "https://raw.githubusercontent.com/wagtail/wagtail/main/.github/wagtail.svg",
+  "fileLabel": ".github/wagtail.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/wagtail/wagtail",
+  "conditions": "Marque Wagtail ; fichier du dépôt officiel wagtail/wagtail, utilisé tel que publié.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "17e4b44f65d4249d3186cb41f10b63c90fdcdc81a853e97bbe51f93dec701bee",
+  "bytes": 4249,
+  "notes": "Lockup horizontal Wagtail du dépôt officiel wagtail/wagtail."
+}

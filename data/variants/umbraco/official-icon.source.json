@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Umbraco",
+  "origin": "official-site",
+  "page": "https://umbraco.com/about-us/press/",
+  "pageTitle": "Umbraco — Press",
+  "file": "https://umbraco.com/media/3nlfwxhs/logos-for-white-backgrounds.zip#Logos%20for%20white%20backgrounds/SVG/umbraco_logo_blue.svg",
+  "fileLabel": "Logos for white backgrounds/SVG/umbraco_logo_blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://umbraco.com/about-us/press/",
+  "conditions": "Marque Umbraco ; utiliser les logos des packs officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "b8c7bc8dadd5eed81dffbad20d8c386867364d5eaca65140a2aa6c5f9aa01203",
+  "bytes": 3604,
+  "notes": "Extrait du pack officiel « Logos for white backgrounds », conservé tel quel."
+}

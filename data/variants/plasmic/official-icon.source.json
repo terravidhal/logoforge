@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Plasmic",
+  "origin": "official-site",
+  "page": "https://www.plasmic.app/",
+  "pageTitle": "Plasmic — Visual builder",
+  "file": "https://www.plasmic.app/svg/logo.svg",
+  "fileLabel": "/svg/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.plasmic.app/",
+  "conditions": "Marque Plasmic ; utiliser le logo officiel tel que publié, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "44fce5fb4d40603148582aeafa8e1a4bb87688975c71ad0a49d05a5e1fb94b95",
+  "bytes": 3364,
+  "notes": "Icône Plasmic officielle servie par plasmic.app."
+}

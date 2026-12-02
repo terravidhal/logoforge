@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bluesky",
+  "origin": "official-site",
+  "page": "https://bsky.app/",
+  "pageTitle": "Bluesky",
+  "file": "https://web-cdn.bsky.app/static/safari-pinned-tab.svg",
+  "fileLabel": "static/safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bsky.app/",
+  "conditions": "Marque Bluesky ; utiliser l’icône officielle telle que publiée, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "78a02e359abce6535c24c3ef216c7820cb8aa89573d3d44dfae48e50606bc140",
+  "bytes": 1987,
+  "notes": "Icône papillon Bluesky officielle servie par web-cdn.bsky.app."
+}

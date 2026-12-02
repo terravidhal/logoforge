@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Wise",
+  "origin": "official-site",
+  "page": "https://wise.com/",
+  "pageTitle": "Wise",
+  "file": "https://dq8dwmysp7hk1.cloudfront.net/logos/wise-mark.svg",
+  "fileLabel": "wise-mark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wise.com/",
+  "conditions": "Marque Wise ; utiliser le symbole officiel tel que publié, sans modification.",
+  "termsQuote": "© Wise Europe SA 2026",
+  "transformation": "metadata-strip",
+  "sha256": "f10eebad8052ccd3040537bbc3af97032e8e578a29d612ab4fd05f99d94323bc",
+  "bytes": 308,
+  "notes": "Symbole Wise officiel servi par le CDN de wise.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+}

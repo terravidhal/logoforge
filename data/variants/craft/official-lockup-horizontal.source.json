@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Craft CMS",
+  "origin": "official-github",
+  "page": "https://github.com/craftcms/cms",
+  "pageTitle": "craftcms/cms — Craft CMS",
+  "file": "https://raw.githubusercontent.com/craftcms/cms/5.x/src/web/assets/cp/dist/images/craftcms.svg",
+  "fileLabel": "src/web/assets/cp/dist/images/craftcms.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/craftcms/cms",
+  "conditions": "Marque Craft CMS ; fichiers du dépôt officiel craftcms/cms, utilisés tels que publiés.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "52ce8a7d61786dc070c0c29ffee2af176aaba1dfe83b9a64abcea16516fcaaec",
+  "bytes": 5747,
+  "notes": "Lockup horizontal Craft CMS du dépôt officiel craftcms/cms."
+}

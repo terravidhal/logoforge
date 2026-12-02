@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Apple Pay",
+  "origin": "official-site",
+  "page": "https://developer.apple.com/apple-pay/marketing/",
+  "pageTitle": "Apple Pay — Marketing and brand guidelines",
+  "file": "https://developer.apple.com/apple-pay/marketing/Apple-Pay-Mark.zip#Apple%20Pay%20Mark/SVG/Apple_Pay_Mark_RGB_041619.svg",
+  "fileLabel": "Apple Pay Mark/SVG/Apple_Pay_Mark_RGB_041619.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developer.apple.com/apple-pay/marketing/",
+  "conditions": "Marque Apple Pay ; utiliser la marque du pack officiel Apple Pay Mark tel que publié, conformément aux Apple Pay Marketing Guidelines.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "66baf110b86c1f1ae01a0e28985970d3827465e6aba6be54d5142a6d1eaa803c",
+  "bytes": 6352,
+  "notes": "Marque Apple Pay extraite du pack officiel Apple-Pay-Mark.zip, conservée telle quelle."
+}

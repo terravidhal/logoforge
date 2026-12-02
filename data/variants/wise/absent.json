@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "wise",
+  "checked": [
+    {
+      "page": "https://wise.com/",
+      "date": "2026-12-02",
+      "result": "Page officielle inspectée ; les versions listées ont été récupérées ; aucune autre version canonique n’y est publiée sous forme de fichier SVG direct ou dans un kit téléchargeable.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : 1 fichier(s) officiel(s) trouvé(s) et documenté(s) ; les versions canoniques manquantes ne sont pas publiées par la marque."
+}

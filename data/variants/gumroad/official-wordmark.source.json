@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Gumroad",
+  "origin": "official-site",
+  "page": "https://gumroad.com/",
+  "pageTitle": "Gumroad",
+  "file": "https://assets.gumroad.com/images/logo.svg",
+  "fileLabel": "images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gumroad.com/",
+  "conditions": "Marque Gumroad ; utiliser l’icône et le wordmark officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "metadata-strip",
+  "sha256": "36873ca5ac22f9508c0710bc376b6adcf10cba2f3570795a7fe5f9ab82da41d3",
+  "bytes": 1827,
+  "notes": "Wordmark Gumroad officiel servi par assets.gumroad.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+}

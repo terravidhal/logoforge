@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "orange-money",
+  "checked": [
+    {
+      "page": "https://brand.orange.com/",
+      "date": "2026-12-02",
+      "result": "Publie uniquement le logo corporate Orange, pas le logo Orange Money.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.orange.com/en/orange-money",
+      "date": "2026-12-02",
+      "result": "HTTP 404 ; aucune page dédiée avec logo SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée pour Orange Money ; les pages officielles inspectées ne publient pas de fichier exploitable."
+}

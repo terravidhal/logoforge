@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Reddit",
+  "origin": "official-site",
+  "page": "https://www.redditinc.com/brand",
+  "pageTitle": "Reddit Inc. — Brand",
+  "file": "https://redditinc.com/hubfs/Reddit%20Inc/Content/Brand%20Page/Reddit_Lockup_Logo.svg",
+  "fileLabel": "Reddit_Lockup_Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.redditinc.com/brand",
+  "conditions": "Marque Reddit ; utiliser le lockup officiel tel que publié, sans modification.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "08fa0553a017d23ac43e75454eede96ac75bfee4d91efd2d8c0dec38659d76c0",
+  "bytes": 8568,
+  "notes": "Lockup horizontal Reddit officiel servi par redditinc.com."
+}

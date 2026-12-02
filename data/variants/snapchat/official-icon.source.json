@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Snapchat",
+  "origin": "official-site",
+  "page": "https://www.snap.com/en-US/brand-guidelines",
+  "pageTitle": "Snapchat — Brand guidelines",
+  "file": "https://s3.amazonaws.com/bitmoji-sdk-images/logo-snapchat.svg",
+  "fileLabel": "logo-snapchat.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.snap.com/en-US/brand-guidelines",
+  "conditions": "Marque Snapchat ; utiliser l’icône officielle telle que publiée, sans modification, conformément aux Snap Brand Guidelines.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "5f1563935ac089d0cf1773f642ddbfb6cdb16e8c4ac14fec95a3c11b6f963389",
+  "bytes": 4732,
+  "notes": "Icône fantôme Snapchat officielle, servie par le bucket S3 du Bitmoji SDK et référencée par les guidelines Snap."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "OPay",
+  "origin": "official-site",
+  "page": "https://www.opayweb.com/",
+  "pageTitle": "OPay",
+  "file": "https://gstatic.opayweb.com/website-ng/img/opay-logo.684aa98.svg",
+  "fileLabel": "img/opay-logo.684aa98.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.opayweb.com/",
+  "conditions": "Marque OPay ; utiliser le lockup officiel tel que publié, sans modification.",
+  "termsQuote": "© 2026 OPay Digital Services Limited.",
+  "transformation": "metadata-strip",
+  "sha256": "895ab392f73fef50b16b7cd463f3dab9755733aec8abbddddcfa02a4eb464e86",
+  "bytes": 1978,
+  "notes": "Lockup horizontal OPay officiel servi par gstatic.opayweb.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+}

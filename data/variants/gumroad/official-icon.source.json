@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Gumroad",
+  "origin": "official-site",
+  "page": "https://gumroad.com/",
+  "pageTitle": "Gumroad",
+  "file": "https://assets.gumroad.com/images/logo-g.svg",
+  "fileLabel": "images/logo-g.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://gumroad.com/",
+  "conditions": "Marque Gumroad ; utiliser l’icône et le wordmark officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "metadata-strip",
+  "sha256": "5dfa6deb5b0ed9027ce9a1ebbcc38bfcae7ce0a31cbe4295f8ea7aacd6485845",
+  "bytes": 830,
+  "notes": "Icône G officielle servie par assets.gumroad.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+}

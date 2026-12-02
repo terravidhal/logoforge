@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "threads",
+  "checked": [
+    {
+      "page": "https://about.meta.com/brand/resources/instagram/threads",
+      "date": "2026-12-02",
+      "result": "HTTP 400.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.threads.net/",
+      "date": "2026-12-02",
+      "result": "Aucun fichier SVG de marque exposé dans le HTML public.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucune version officielle SVG trouvée pour Threads ; les pages officielles inspectées ne publient pas de fichier exploitable."
+}

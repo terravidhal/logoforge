@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "WeChat",
+  "origin": "official-site",
+  "page": "https://www.wechat.com/en/",
+  "pageTitle": "WeChat",
+  "file": "https://sgnewres.wechat.com/t/wx_fed/base/wechat/wechat-main-page/wechat-portal/res/_nuxt/logo.CNA5TJpi.svg",
+  "fileLabel": "_nuxt/logo.CNA5TJpi.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.wechat.com/en/",
+  "conditions": "Marque WeChat ; utiliser les fichiers officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "019daaa2d2c154cfc458dd1da5498f6695f5d5e937548e50b12540d0ac87cb06",
+  "bytes": 5874,
+  "notes": "Wordmark WeChat blanc officiel servi par sgnewres.wechat.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Discover",
+  "origin": "official-site",
+  "page": "https://www.discover.com/",
+  "pageTitle": "Discover",
+  "file": "https://www.discover.com/content/dam/discover/en_us/global/logos/discover-logo.svg",
+  "fileLabel": "discover-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.discover.com/",
+  "conditions": "Marque Discover ; utiliser le wordmark officiel tel que publié, sans modification.",
+  "termsQuote": "The Contactless Symbol is a trademark owned by and used with permission of EMVCo, LLC.",
+  "transformation": "none",
+  "sha256": "eeb8825a063b7cf8e8138f540e0eae36168885c9f37cad849f52a4e6bac28199",
+  "bytes": 86786,
+  "notes": "Wordmark Discover officiel servi par discover.com."
+}

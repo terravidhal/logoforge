@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mercado Pago",
+  "origin": "official-site",
+  "page": "https://www.mercadopago.com.ar/developers/es",
+  "pageTitle": "Mercado Pago — Developers",
+  "file": "https://http2.mlstatic.com/frontend-assets/dx-template-lib/assets/logo-mercadopago.svg",
+  "fileLabel": "assets/logo-mercadopago.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.mercadopago.com.ar/developers/es",
+  "conditions": "Marque Mercado Pago ; utiliser le symbole officiel tel que publié, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "36be7ae6f1b585385c891b2d71e3d6fa35241c2f056135b8f785fde77cc048b4",
+  "bytes": 4223,
+  "notes": "Symbole Mercado Pago officiel servi par le portail développeurs Mercado Pago."
+}

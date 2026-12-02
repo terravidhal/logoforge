@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Lemon Squeezy",
+  "origin": "official-site",
+  "page": "https://www.lemonsqueezy.com/brand",
+  "pageTitle": "Lemon Squeezy — Brand",
+  "file": "https://cdn.prod.website-files.com/6347244ba8d63489ba51c08e/6347244ba8d63469e851c0d6_footer%20small%20logo.svg",
+  "fileLabel": "footer small logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.lemonsqueezy.com/brand",
+  "conditions": "Marque Lemon Squeezy ; utiliser les fichiers officiels tels que publiés, sans modification.",
+  "termsQuote": "©2026 Sold through Link, LLC f/k/a Lemon Squeezy LLC",
+  "transformation": "none",
+  "sha256": "c3d33485e7dda5dc487193d5aeb03d49de2b00a3b59757ab74921b4d3862d447",
+  "bytes": 1334,
+  "notes": "Icône citron officielle servie par le site Lemon Squeezy."
+}

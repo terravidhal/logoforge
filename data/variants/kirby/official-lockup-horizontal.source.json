@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Kirby",
+  "origin": "official-site",
+  "page": "https://getkirby.com/press",
+  "pageTitle": "Kirby — Press kit",
+  "file": "https://getkirby.com/media/pages/press/b5bf215fac-1705086870/kirby-presskit.zip#kirby-logo.svg",
+  "fileLabel": "kirby-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://getkirby.com/press",
+  "conditions": "Marque Kirby ; utiliser les fichiers du press kit officiel tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "metadata-strip",
+  "sha256": "2ba98f31a1a90c5232c364d636694a19fa9d96f17ab4399cb2fc8905d0cc79ee",
+  "bytes": 1315,
+  "notes": "Extrait du press kit officiel kirby-presskit.zip, fichier conservé tel quel. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+}

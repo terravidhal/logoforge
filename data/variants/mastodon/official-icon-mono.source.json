@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Mastodon",
+  "origin": "official-github",
+  "page": "https://github.com/mastodon/mastodon",
+  "pageTitle": "mastodon/mastodon — Mastodon",
+  "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo-symbol-icon.svg",
+  "fileLabel": "app/javascript/images/logo-symbol-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/mastodon/mastodon",
+  "conditions": "Marque Mastodon ; fichiers du dépôt officiel mastodon/mastodon, utilisés tels que publiés.",
+  "termsQuote": "Copyright © 2026 Mastodon GmbH.",
+  "transformation": "none",
+  "sha256": "4fe53124ec426d51f67ea95f7569a161ef75d562dbdcb2c05a89d6108ba80484",
+  "bytes": 996,
+  "notes": "Symbole Mastodon monochrome du dépôt officiel mastodon/mastodon."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "American Express",
+  "origin": "official-site",
+  "page": "https://www.americanexpress.com/",
+  "pageTitle": "American Express",
+  "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-bluebox-solid.svg",
+  "fileLabel": "dls-logo-bluebox-solid.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.americanexpress.com/",
+  "conditions": "Marque American Express ; utiliser les logos du design system officiel tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "028f643755987211bf2f3add6c62ae1870a888cf2f4fe3040a4fac7dce2543ab",
+  "bytes": 2402,
+  "notes": "Blue Box American Express officielle (icône) servie par aexp-static.com."
+}

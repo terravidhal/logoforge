@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PrestaShop",
+  "origin": "official-site",
+  "page": "https://www.prestashop-project.org/",
+  "pageTitle": "PrestaShop — Open source e-commerce platform",
+  "file": "https://www.prestashop-project.org/images/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.prestashop-project.org/",
+  "conditions": "Marque PrestaShop ; les logos sont des marques internationales de PrestaShop SA ; les utiliser tels que publiés, sans modification.",
+  "termsQuote": "\"PrestaShop\" and the PrestaShop logos are international trademarks of PrestaShop SA.",
+  "transformation": "none",
+  "sha256": "61f0db0d46bec51b3fb99fd71fc26499e7ce83aef762f5ee03dd87604d24ed4e",
+  "bytes": 729,
+  "notes": "Favicon SVG officiel du site PrestaShop, utilisé comme icône seule."
+}

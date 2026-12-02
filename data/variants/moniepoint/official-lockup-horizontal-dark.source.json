@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Moniepoint",
+  "origin": "official-site",
+  "page": "https://moniepoint.com/",
+  "pageTitle": "Moniepoint",
+  "file": "https://moniepoint.com/logo-icon-white.svg",
+  "fileLabel": "logo-icon-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://moniepoint.com/",
+  "conditions": "Marque Moniepoint ; utiliser les lockups officiels tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "a2440a25cbd40d701e0439de8c84fd81f7cd8bc90caa0805c284dc4a4bdda6ee",
+  "bytes": 5558,
+  "notes": "Lockup horizontal Moniepoint blanc officiel servi par moniepoint.com."
+}

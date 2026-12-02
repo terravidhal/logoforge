@@ -866,7 +866,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -886,10 +887,40 @@
           "file": "adyen.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/adyen.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.adyen.com/icon.svg",
+          "url": "https://www.adyen.com/press",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.adyen.com/press",
+          "pageTitle": "Adyen — Press",
+          "file": "https://www.adyen.com/icon.svg",
+          "fileLabel": "icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.adyen.com/press",
+          "conditions": "Marque Adyen ; utiliser l’icône officielle telle que publiée, sans modification.",
+          "termsQuote": "© 2026 Adyen Global (English).",
+          "transformation": "none",
+          "sha256": "09d229e5d7af1f083460d2ac4259419a52e6181af9533d578766929948224d0c",
+          "bytes": 262,
+          "notes": "Icône Adyen officielle servie par adyen.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "affine",
@@ -966,7 +997,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -986,10 +1018,40 @@
           "file": "airbnb.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/airbnb.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://news.airbnb.com/icon.svg?icon.2es6e8bi9w4jz.svg",
+          "url": "https://news.airbnb.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://news.airbnb.com/",
+          "pageTitle": "Airbnb Newsroom",
+          "file": "https://news.airbnb.com/icon.svg?icon.2es6e8bi9w4jz.svg",
+          "fileLabel": "icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://news.airbnb.com/",
+          "conditions": "Marque Airbnb ; utiliser l’icône officielle telle que publiée, sans modification.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "6ba32229831234c4ab58c430316d583a3bac5b15c31c8f85a4175d9b977a19ee",
+          "bytes": 2029,
+          "notes": "Icône Belo officielle servie par news.airbnb.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "airbrake",
@@ -1497,7 +1559,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "alpine-linux",
@@ -1762,7 +1830,11 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -1776,10 +1848,107 @@
           "file": "americanexpress.svg",
           "url": "https://commons.wikimedia.org/wiki/File:American_Express_logo_(2018).svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-bluebox-solid.svg",
+          "url": "https://www.americanexpress.com/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-stack-white.svg",
+          "url": "https://www.americanexpress.com/",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-stack.svg",
+          "url": "https://www.americanexpress.com/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.7.1/package/dist/img/logos/dls-logo-line.svg",
+          "url": "https://www.americanexpress.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.americanexpress.com/",
+          "pageTitle": "American Express",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-bluebox-solid.svg",
+          "fileLabel": "dls-logo-bluebox-solid.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.americanexpress.com/",
+          "conditions": "Marque American Express ; utiliser les logos du design system officiel tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "028f643755987211bf2f3add6c62ae1870a888cf2f4fe3040a4fac7dce2543ab",
+          "bytes": 2402,
+          "notes": "Blue Box American Express officielle (icône) servie par aexp-static.com."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://www.americanexpress.com/",
+          "pageTitle": "American Express",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-stack-white.svg",
+          "fileLabel": "dls-logo-stack-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.americanexpress.com/",
+          "conditions": "Marque American Express ; utiliser les logos du design system officiel tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "56b8e90244c34621e294d3357edfef9a1467e501773ed21b25dc6367ab3d7803",
+          "bytes": 1643,
+          "notes": "Lockup vertical American Express blanc, servi par aexp-static.com."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://www.americanexpress.com/",
+          "pageTitle": "American Express",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-stack.svg",
+          "fileLabel": "dls-logo-stack.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.americanexpress.com/",
+          "conditions": "Marque American Express ; utiliser les logos du design system officiel tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "fc69234936c0df004440641a5df9ee1e3c3532df5780984f0f636e85e8788519",
+          "bytes": 1646,
+          "notes": "Lockup vertical American Express (deux lignes), servi par aexp-static.com."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.americanexpress.com/",
+          "pageTitle": "American Express",
+          "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.7.1/package/dist/img/logos/dls-logo-line.svg",
+          "fileLabel": "dls-logo-line.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.americanexpress.com/",
+          "conditions": "Marque American Express ; utiliser les logos du design system officiel tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "c39e8554624a4b74e596d2bfa96bdd4d30dbc395532ab32e67591c0e929080e9",
+          "bytes": 1683,
+          "notes": "Wordmark American Express sur une ligne, servi par aexp-static.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal"
+      ]
     },
     {
       "slug": "amp",
@@ -3636,7 +3805,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -3668,10 +3838,40 @@
           "file": "apple-pay.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/apple-pay.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://developer.apple.com/apple-pay/marketing/Apple-Pay-Mark.zip#Apple%20Pay%20Mark/SVG/Apple_Pay_Mark_RGB_041619.svg",
+          "url": "https://developer.apple.com/apple-pay/marketing/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://developer.apple.com/apple-pay/marketing/",
+          "pageTitle": "Apple Pay — Marketing and brand guidelines",
+          "file": "https://developer.apple.com/apple-pay/marketing/Apple-Pay-Mark.zip#Apple%20Pay%20Mark/SVG/Apple_Pay_Mark_RGB_041619.svg",
+          "fileLabel": "Apple Pay Mark/SVG/Apple_Pay_Mark_RGB_041619.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developer.apple.com/apple-pay/marketing/",
+          "conditions": "Marque Apple Pay ; utiliser la marque du pack officiel Apple Pay Mark tel que publié, conformément aux Apple Pay Marketing Guidelines.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "66baf110b86c1f1ae01a0e28985970d3827465e6aba6be54d5142a6d1eaa803c",
+          "bytes": 6352,
+          "notes": "Marque Apple Pay extraite du pack officiel Apple-Pay-Mark.zip, conservée telle quelle."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "applemusic",
@@ -8669,7 +8869,8 @@
       "guidelines": "https://bsky.social/about/blog/press-faq",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -8683,10 +8884,40 @@
           "file": "bluesky.svg",
           "url": "https://bsky.social/about/blog/press-faq",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://web-cdn.bsky.app/static/safari-pinned-tab.svg",
+          "url": "https://bsky.app/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://bsky.app/",
+          "pageTitle": "Bluesky",
+          "file": "https://web-cdn.bsky.app/static/safari-pinned-tab.svg",
+          "fileLabel": "static/safari-pinned-tab.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://bsky.app/",
+          "conditions": "Marque Bluesky ; utiliser l’icône officielle telle que publiée, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "78a02e359abce6535c24c3ef216c7820cb8aa89573d3d44dfae48e50606bc140",
+          "bytes": 1987,
+          "notes": "Icône papillon Bluesky officielle servie par web-cdn.bsky.app."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "bolt",
@@ -9124,7 +9355,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "brave",
@@ -11615,7 +11852,9 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -11641,10 +11880,62 @@
           "file": "chargebee.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/chargebee.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.chargebee.com/static/resources/brand/chargebee-icon-orange.svg",
+          "url": "https://www.chargebee.com/press/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.chargebee.com/static/resources/brand/chargebee-logo-black.svg",
+          "url": "https://www.chargebee.com/press/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.chargebee.com/press/",
+          "pageTitle": "Chargebee — Press",
+          "file": "https://www.chargebee.com/static/resources/brand/chargebee-icon-orange.svg",
+          "fileLabel": "chargebee-icon-orange.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.chargebee.com/press/",
+          "conditions": "Marque Chargebee ; utiliser les logos officiels tels que publiés, sans modification.",
+          "termsQuote": "© 2026 Chargebee Inc.",
+          "transformation": "none",
+          "sha256": "6dc06b02cb10d9da611a7f0a25a8fc1cc4e5652ea5677daf108be3d195224716",
+          "bytes": 733,
+          "notes": "Icône Chargebee orange officielle servie par chargebee.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.chargebee.com/press/",
+          "pageTitle": "Chargebee — Press",
+          "file": "https://www.chargebee.com/static/resources/brand/chargebee-logo-black.svg",
+          "fileLabel": "chargebee-logo-black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.chargebee.com/press/",
+          "conditions": "Marque Chargebee ; utiliser les logos officiels tels que publiés, sans modification.",
+          "termsQuote": "© 2026 Chargebee Inc.",
+          "transformation": "none",
+          "sha256": "f51259e2665f0c44a98bbc999224ab9a4c3eecbfeec3c1679be608efca757152",
+          "bytes": 4854,
+          "notes": "Lockup horizontal Chargebee noir officiel servi par chargebee.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "chartjs",
@@ -11839,7 +12130,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -11859,10 +12151,41 @@
           "file": "https://cdn.prod.website-files.com/63c81b0c3ad929013f062d70/63c81b0c3ad929a04e062dde_chipper-logo-white.svg",
           "url": "https://www.chippercash.com/",
           "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://cdn.prod.website-files.com/63c81b0c3ad929013f062d70/63c81b0c3ad929a04e062dde_chipper-logo-white.svg",
+          "url": "https://chippercash.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://chippercash.com/",
+          "pageTitle": "Chipper Cash",
+          "file": "https://cdn.prod.website-files.com/63c81b0c3ad929013f062d70/63c81b0c3ad929a04e062dde_chipper-logo-white.svg",
+          "fileLabel": "chipper-logo-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://chippercash.com/",
+          "conditions": "Marque Chipper Cash ; utiliser le lockup officiel tel que publié, sans modification.",
+          "termsQuote": "Copyright © 2025 Critical Ideas, Inc.",
+          "transformation": "none",
+          "sha256": "c612aba49144199af464d964c188de2e6e63dca0c48d1c153dc25a6eff8816b1",
+          "bytes": 8658,
+          "notes": "Lockup Chipper Cash blanc officiel servi par chippercash.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "chromatic",
@@ -15712,7 +16035,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -15726,10 +16051,62 @@
           "file": "craftcms.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/craftcms.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/craftcms/cms/5.x/src/icons/custom-icons/craft-cms.svg",
+          "url": "https://github.com/craftcms/cms",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/craftcms/cms/5.x/src/web/assets/cp/dist/images/craftcms.svg",
+          "url": "https://github.com/craftcms/cms",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/craftcms/cms",
+          "pageTitle": "craftcms/cms — Craft CMS",
+          "file": "https://raw.githubusercontent.com/craftcms/cms/5.x/src/icons/custom-icons/craft-cms.svg",
+          "fileLabel": "src/icons/custom-icons/craft-cms.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/craftcms/cms",
+          "conditions": "Marque Craft CMS ; fichiers du dépôt officiel craftcms/cms, utilisés tels que publiés.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "1be3add32d9c7420795f482a75b034cb5948d90d58329671e42e5489a4d44849",
+          "bytes": 674,
+          "notes": "Icône Craft CMS du dépôt officiel craftcms/cms."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/craftcms/cms",
+          "pageTitle": "craftcms/cms — Craft CMS",
+          "file": "https://raw.githubusercontent.com/craftcms/cms/5.x/src/web/assets/cp/dist/images/craftcms.svg",
+          "fileLabel": "src/web/assets/cp/dist/images/craftcms.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/craftcms/cms",
+          "conditions": "Marque Craft CMS ; fichiers du dépôt officiel craftcms/cms, utilisés tels que publiés.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "52ce8a7d61786dc070c0c29ffee2af176aaba1dfe83b9a64abcea16516fcaaec",
+          "bytes": 5747,
+          "notes": "Lockup horizontal Craft CMS du dépôt officiel craftcms/cms."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "crossplane",
@@ -17811,7 +18188,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -17825,10 +18203,40 @@
           "file": "decapcms.svg",
           "url": "https://github.com/decaporg/decap-cms/blob/ba158f4a56d6d79869811971bc1bb0ef15197d30/website/static/img/decap-logo.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/decaporg/decap-cms/main/img/decap.svg",
+          "url": "https://github.com/decaporg/decap-cms",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/decaporg/decap-cms",
+          "pageTitle": "decaporg/decap-cms — Decap CMS",
+          "file": "https://raw.githubusercontent.com/decaporg/decap-cms/main/img/decap.svg",
+          "fileLabel": "img/decap.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/decaporg/decap-cms",
+          "conditions": "Marque Decap CMS ; fichier du dépôt officiel decaporg/decap-cms, utilisé tel que publié.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "6b373f1c5b5919f9837208a03d5db274518131c2939b70f5c0a7a3952ddc43d8",
+          "bytes": 2096,
+          "notes": "Lockup horizontal Decap CMS du dépôt officiel decaporg/decap-cms."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "deepgram",
@@ -18607,7 +19015,8 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -18639,10 +19048,41 @@
           "file": "dinersclub.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/dinersclub.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.dinersclub.com/content/dam/discover/en_us/diners-club/images/global/logos/dci-all-rev-logo.svg",
+          "url": "https://www.dinersclub.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.dinersclub.com/",
+          "pageTitle": "Diners Club International",
+          "file": "https://www.dinersclub.com/content/dam/discover/en_us/diners-club/images/global/logos/dci-all-rev-logo.svg",
+          "fileLabel": "dci-all-rev-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.dinersclub.com/",
+          "conditions": "Marque Diners Club International ; utiliser le lockup officiel tel que publié, sans modification.",
+          "termsQuote": "© 2026 Diners Club International Ltd",
+          "transformation": "none",
+          "sha256": "b32d8ea1653d27fcb30a8ace9a1335980b8cb1d2d6e2d70cfeac6940dc6ff518",
+          "bytes": 25698,
+          "notes": "Lockup Diners Club International blanc officiel servi par dinersclub.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "directus",
@@ -19079,7 +19519,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -19105,10 +19546,40 @@
           "file": "discover.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/discover.svg",
           "license": "CC0-1.0"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.discover.com/content/dam/discover/en_us/global/logos/discover-logo.svg",
+          "url": "https://www.discover.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.discover.com/",
+          "pageTitle": "Discover",
+          "file": "https://www.discover.com/content/dam/discover/en_us/global/logos/discover-logo.svg",
+          "fileLabel": "discover-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.discover.com/",
+          "conditions": "Marque Discover ; utiliser le wordmark officiel tel que publié, sans modification.",
+          "termsQuote": "The Contactless Symbol is a trademark owned by and used with permission of EMVCo, LLC.",
+          "transformation": "none",
+          "sha256": "eeb8825a063b7cf8e8138f540e0eae36168885c9f37cad849f52a4e6bac28199",
+          "bytes": 86786,
+          "notes": "Wordmark Discover officiel servi par discover.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "django",
@@ -19560,7 +20031,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -19580,10 +20054,85 @@
           "file": "dodopayments.svg",
           "url": "https://dodopayments.com/brand",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://dodopayments.com/brand-assets.zip#Brand%20Assets/Logos/Brandmark.svg",
+          "url": "https://www.dodopayments.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://dodopayments.com/brand-assets.zip#Brand%20Assets/Logos/Logo%20-%20White.svg",
+          "url": "https://www.dodopayments.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://dodopayments.com/brand-assets.zip#Brand%20Assets/Logos/Logo%20-%20Black.svg",
+          "url": "https://www.dodopayments.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.dodopayments.com/",
+          "pageTitle": "Dodo Payments",
+          "file": "https://dodopayments.com/brand-assets.zip#Brand%20Assets/Logos/Brandmark.svg",
+          "fileLabel": "Brand Assets/Logos/Brandmark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.dodopayments.com/",
+          "conditions": "Marque Dodo Payments ; utiliser les fichiers du pack officiel brand-assets.zip tels que publiés, sans modification.",
+          "termsQuote": "© 2026 Dodo Payments, Inc.",
+          "transformation": "none",
+          "sha256": "16cc86487c5dfc6c723a911e4a753292e6dbc99da5dc2b2691633b30c948530b",
+          "bytes": 2176,
+          "notes": "Brandmark Dodo Payments extrait du pack officiel brand-assets.zip, conservé tel quel."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.dodopayments.com/",
+          "pageTitle": "Dodo Payments",
+          "file": "https://dodopayments.com/brand-assets.zip#Brand%20Assets/Logos/Logo%20-%20White.svg",
+          "fileLabel": "Brand Assets/Logos/Logo - White.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.dodopayments.com/",
+          "conditions": "Marque Dodo Payments ; utiliser les fichiers du pack officiel brand-assets.zip tels que publiés, sans modification.",
+          "termsQuote": "© 2026 Dodo Payments, Inc.",
+          "transformation": "none",
+          "sha256": "11b05bd89ca945a8f4e51d7b8c1d635c18de029abe5f7e459bcfa3a502851b4e",
+          "bytes": 12929,
+          "notes": "Lockup horizontal Dodo Payments blanc, extrait du pack officiel brand-assets.zip."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.dodopayments.com/",
+          "pageTitle": "Dodo Payments",
+          "file": "https://dodopayments.com/brand-assets.zip#Brand%20Assets/Logos/Logo%20-%20Black.svg",
+          "fileLabel": "Brand Assets/Logos/Logo - Black.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.dodopayments.com/",
+          "conditions": "Marque Dodo Payments ; utiliser les fichiers du pack officiel brand-assets.zip tels que publiés, sans modification.",
+          "termsQuote": "© 2026 Dodo Payments, Inc.",
+          "transformation": "none",
+          "sha256": "7783a93519492af626eb3865b7bb030881e6f2cc78de0a377a9305259aad9a86",
+          "bytes": 12931,
+          "notes": "Lockup horizontal Dodo Payments noir, extrait du pack officiel brand-assets.zip."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "dogecoin",
@@ -20676,7 +21225,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -20690,10 +21240,41 @@
           "file": "ebanx.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/ebanx.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://a.storyblok.com/f/168569/x/77c78670aa/ebanx-logo-white.svg",
+          "url": "https://www.ebanx.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.ebanx.com/",
+          "pageTitle": "EBANX",
+          "file": "https://a.storyblok.com/f/168569/x/77c78670aa/ebanx-logo-white.svg",
+          "fileLabel": "ebanx-logo-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.ebanx.com/",
+          "conditions": "Marque EBANX ; utiliser le logo officiel tel que publié, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "8279578e27c96632d349c9566ea2cfb8c37afec34911e8b648c4b108d5bce9ad",
+          "bytes": 2067,
+          "notes": "Lockup EBANX blanc officiel servi par le CDN Storyblok d’EBANX."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ebay",
@@ -20724,7 +21305,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "eclipse",
@@ -21474,7 +22061,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -21494,10 +22082,40 @@
           "file": "elementor.svg",
           "url": "https://elementor.com/logos/",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://elementor.com/wp-content/uploads/2025/10/logo-symbol-1.svg",
+          "url": "https://elementor.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://elementor.com/",
+          "pageTitle": "Elementor — Website builder",
+          "file": "https://elementor.com/wp-content/uploads/2025/10/logo-symbol-1.svg",
+          "fileLabel": "/wp-content/uploads/2025/10/logo-symbol-1.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://elementor.com/",
+          "conditions": "Marque Elementor ; utiliser le symbole officiel tel que publié, sans modification.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "36f64336ef9fcfc447a3ec28d2628f6ebf1fcecad34fc1fbe789817a03db2f22",
+          "bytes": 494,
+          "notes": "Icône Elementor officielle servie par elementor.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "elevenlabs",
@@ -24680,7 +25298,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "fly",
@@ -27025,7 +27649,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "glitch",
@@ -28982,7 +29612,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -29002,10 +29633,40 @@
           "file": "google-pay.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/google-pay.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://developers.google.com/static/pay/api/download-assets/Google-Pay-Acceptance.zip#Google-Pay-Acceptance/Google-Pay-Acceptance/Google%20Pay%20Mark/google-pay-mark_800.svg",
+          "url": "https://developers.google.com/pay/api/web/guides/brand-guidelines",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://developers.google.com/pay/api/web/guides/brand-guidelines",
+          "pageTitle": "Google Pay — Brand guidelines",
+          "file": "https://developers.google.com/static/pay/api/download-assets/Google-Pay-Acceptance.zip#Google-Pay-Acceptance/Google-Pay-Acceptance/Google%20Pay%20Mark/google-pay-mark_800.svg",
+          "fileLabel": "Google Pay Mark/google-pay-mark_800.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://developers.google.com/pay/api/web/guides/brand-guidelines",
+          "conditions": "Marque Google Pay ; utiliser la marque du pack officiel Google Pay Acceptance tel que publié, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "9ddde73a0e3e8b16e7c518f00380c542c96dbec8b0f80363d5037d905f0bba9d",
+          "bytes": 3238,
+          "notes": "Marque Google Pay extraite du pack officiel Google-Pay-Acceptance.zip, conservée telle quelle."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "google-search-console",
@@ -30846,7 +31507,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -30860,10 +31523,62 @@
           "file": "gumroad.svg",
           "url": "https://gumroad.com",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://assets.gumroad.com/images/logo-g.svg",
+          "url": "https://gumroad.com/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://assets.gumroad.com/images/logo.svg",
+          "url": "https://gumroad.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://gumroad.com/",
+          "pageTitle": "Gumroad",
+          "file": "https://assets.gumroad.com/images/logo-g.svg",
+          "fileLabel": "images/logo-g.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://gumroad.com/",
+          "conditions": "Marque Gumroad ; utiliser l’icône et le wordmark officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "metadata-strip",
+          "sha256": "5dfa6deb5b0ed9027ce9a1ebbcc38bfcae7ce0a31cbe4295f8ea7aacd6485845",
+          "bytes": 830,
+          "notes": "Icône G officielle servie par assets.gumroad.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://gumroad.com/",
+          "pageTitle": "Gumroad",
+          "file": "https://assets.gumroad.com/images/logo.svg",
+          "fileLabel": "images/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://gumroad.com/",
+          "conditions": "Marque Gumroad ; utiliser l’icône et le wordmark officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "metadata-strip",
+          "sha256": "36873ca5ac22f9508c0710bc376b6adcf10cba2f3570795a7fe5f9ab82da41d3",
+          "bytes": 1827,
+          "notes": "Wordmark Gumroad officiel servi par assets.gumroad.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "gunicorn",
@@ -35360,7 +36075,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -35380,10 +36096,40 @@
           "file": "https://interswitchgroup.com/_astro/interswitch-logo.B9PxYkQW_Z17SVNa.svg",
           "url": "https://interswitchgroup.com/",
           "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://interswitchgroup.com/_astro/white-og-logo.DerhIWr2_1Y7fNS.svg",
+          "url": "https://interswitchgroup.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://interswitchgroup.com/",
+          "pageTitle": "Interswitch Group",
+          "file": "https://interswitchgroup.com/_astro/white-og-logo.DerhIWr2_1Y7fNS.svg",
+          "fileLabel": "_astro/white-og-logo.DerhIWr2_1Y7fNS.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://interswitchgroup.com/",
+          "conditions": "Marque Interswitch ; utiliser le symbole officiel tel que publié, sans modification.",
+          "termsQuote": "Copyright 2002 - 2026 Interswitch Group",
+          "transformation": "none",
+          "sha256": "a9704d6dcd44870d30529e474f078a5bb92e03e0c08f579358280887032ae36b",
+          "bytes": 28158,
+          "notes": "Symbole Interswitch officiel servi par interswitchgroup.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "invision",
@@ -35950,7 +36696,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -35970,10 +36718,62 @@
           "file": "jcb.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/jcb.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.global.jcb/en/common/images/svg/jcb_emblem.svg",
+          "url": "https://www.global.jcb/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://www.global.jcb/en/common/images/svg/jcb_emblem_logo.svg",
+          "url": "https://www.global.jcb/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.global.jcb/",
+          "pageTitle": "JCB Global",
+          "file": "https://www.global.jcb/en/common/images/svg/jcb_emblem.svg",
+          "fileLabel": "jcb_emblem.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.global.jcb/",
+          "conditions": "Marque JCB ; utiliser l’emblème et le lockup officiels tels que publiés, sans modification.",
+          "termsQuote": "©JCB Co., Ltd. 2016",
+          "transformation": "none",
+          "sha256": "3691cf3ffd71c76af02943cd72d6fa476465184fc72ee0b0483756f3182ef2d4",
+          "bytes": 3977,
+          "notes": "Emblème JCB officiel servi par global.jcb."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.global.jcb/",
+          "pageTitle": "JCB Global",
+          "file": "https://www.global.jcb/en/common/images/svg/jcb_emblem_logo.svg",
+          "fileLabel": "jcb_emblem_logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.global.jcb/",
+          "conditions": "Marque JCB ; utiliser l’emblème et le lockup officiels tels que publiés, sans modification.",
+          "termsQuote": "©JCB Co., Ltd. 2016",
+          "transformation": "none",
+          "sha256": "6a5ded495ace23dafef69d3265dcc759f0326b1e4a6d2f1730cdce672f22792c",
+          "bytes": 6805,
+          "notes": "Lockup JCB officiel (emblème avec encadré) servi par global.jcb."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "jekyll",
@@ -38449,7 +39249,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -38481,10 +39283,62 @@
           "file": "kirby.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/kirby.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://getkirby.com/media/pages/press/b5bf215fac-1705086870/kirby-presskit.zip#kirby-icon.svg",
+          "url": "https://getkirby.com/press",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://getkirby.com/media/pages/press/b5bf215fac-1705086870/kirby-presskit.zip#kirby-logo.svg",
+          "url": "https://getkirby.com/press",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://getkirby.com/press",
+          "pageTitle": "Kirby — Press kit",
+          "file": "https://getkirby.com/media/pages/press/b5bf215fac-1705086870/kirby-presskit.zip#kirby-icon.svg",
+          "fileLabel": "kirby-icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://getkirby.com/press",
+          "conditions": "Marque Kirby ; utiliser les fichiers du press kit officiel tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "metadata-strip",
+          "sha256": "cee71b5f2134b8e8bd0ff2297cc01d16dd0299d84f90ae3f614eec8b5b094e95",
+          "bytes": 280,
+          "notes": "Extrait du press kit officiel kirby-presskit.zip, fichier conservé tel quel. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://getkirby.com/press",
+          "pageTitle": "Kirby — Press kit",
+          "file": "https://getkirby.com/media/pages/press/b5bf215fac-1705086870/kirby-presskit.zip#kirby-logo.svg",
+          "fileLabel": "kirby-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://getkirby.com/press",
+          "conditions": "Marque Kirby ; utiliser les fichiers du press kit officiel tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "metadata-strip",
+          "sha256": "2ba98f31a1a90c5232c364d636694a19fa9d96f17ab4399cb2fc8905d0cc79ee",
+          "bytes": 1315,
+          "notes": "Extrait du press kit officiel kirby-presskit.zip, fichier conservé tel quel. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "kiro",
@@ -38607,7 +39461,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "knex",
@@ -39171,7 +40031,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -39191,10 +40052,40 @@
           "file": "https://www.kuda.com/ (header logo, inline SVG)",
           "url": "https://www.kuda.com/",
           "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.kuda.com/wp-content/uploads/2026/05/Kuda-press-kit.zip#Press%20kit/KUDA_logo-primary_purple_RGB.svg",
+          "url": "https://www.kuda.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.kuda.com/",
+          "pageTitle": "Kuda",
+          "file": "https://www.kuda.com/wp-content/uploads/2026/05/Kuda-press-kit.zip#Press%20kit/KUDA_logo-primary_purple_RGB.svg",
+          "fileLabel": "Press kit/KUDA_logo-primary_purple_RGB.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.kuda.com/",
+          "conditions": "Marque Kuda ; utiliser le wordmark du press kit officiel tel que publié, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "b3883a21fd8d80dfa20802f39a994eefae55b79cc67bc34900c719d10b88d433",
+          "bytes": 964,
+          "notes": "Wordmark Kuda extrait du press kit officiel Kuda-press-kit.zip, conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "langchain",
@@ -39629,7 +40520,9 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -39643,10 +40536,63 @@
           "file": "lemonsqueezy.svg",
           "url": "https://www.lemonsqueezy.com",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://cdn.prod.website-files.com/6347244ba8d63489ba51c08e/6347244ba8d63469e851c0d6_footer%20small%20logo.svg",
+          "url": "https://www.lemonsqueezy.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://cdn.prod.website-files.com/6347244ba8d63489ba51c08e/6a30261d7c3d5620431187e0_ls-logo-stripe-company.svg",
+          "url": "https://www.lemonsqueezy.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.lemonsqueezy.com/brand",
+          "pageTitle": "Lemon Squeezy — Brand",
+          "file": "https://cdn.prod.website-files.com/6347244ba8d63489ba51c08e/6347244ba8d63469e851c0d6_footer%20small%20logo.svg",
+          "fileLabel": "footer small logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.lemonsqueezy.com/brand",
+          "conditions": "Marque Lemon Squeezy ; utiliser les fichiers officiels tels que publiés, sans modification.",
+          "termsQuote": "©2026 Sold through Link, LLC f/k/a Lemon Squeezy LLC",
+          "transformation": "none",
+          "sha256": "c3d33485e7dda5dc487193d5aeb03d49de2b00a3b59757ab74921b4d3862d447",
+          "bytes": 1334,
+          "notes": "Icône citron officielle servie par le site Lemon Squeezy."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.lemonsqueezy.com/brand",
+          "pageTitle": "Lemon Squeezy — Brand",
+          "file": "https://cdn.prod.website-files.com/6347244ba8d63489ba51c08e/6a30261d7c3d5620431187e0_ls-logo-stripe-company.svg",
+          "fileLabel": "ls-logo-stripe-company.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.lemonsqueezy.com/brand",
+          "conditions": "Marque Lemon Squeezy ; utiliser les fichiers officiels tels que publiés, sans modification.",
+          "termsQuote": "©2026 Sold through Link, LLC f/k/a Lemon Squeezy LLC",
+          "transformation": "none",
+          "sha256": "448c0471260b660c2525bdb1f8cb68ff6e162532396412978acc39e73cc280aa",
+          "bytes": 18260,
+          "notes": "Lockup Lemon Squeezy blanc officiel servi par lemonsqueezy.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "lerna",
@@ -41963,7 +42909,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "macos",
@@ -42952,7 +43904,10 @@
       "variants": [
         "icon",
         "icon-mono",
-        "wordmark"
+        "wordmark",
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -42972,10 +43927,85 @@
           "file": "mastodon.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/mastodon.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon-mono": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo-symbol-icon.svg",
+          "url": "https://github.com/mastodon/mastodon",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo.svg",
+          "url": "https://github.com/mastodon/mastodon",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo-symbol-wordmark.svg",
+          "url": "https://github.com/mastodon/mastodon",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-mono",
+        "official-icon",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon-mono": {
+          "origin": "official-github",
+          "page": "https://github.com/mastodon/mastodon",
+          "pageTitle": "mastodon/mastodon — Mastodon",
+          "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo-symbol-icon.svg",
+          "fileLabel": "app/javascript/images/logo-symbol-icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/mastodon/mastodon",
+          "conditions": "Marque Mastodon ; fichiers du dépôt officiel mastodon/mastodon, utilisés tels que publiés.",
+          "termsQuote": "Copyright © 2026 Mastodon GmbH.",
+          "transformation": "none",
+          "sha256": "4fe53124ec426d51f67ea95f7569a161ef75d562dbdcb2c05a89d6108ba80484",
+          "bytes": 996,
+          "notes": "Symbole Mastodon monochrome du dépôt officiel mastodon/mastodon."
+        },
+        "official-icon": {
+          "origin": "official-github",
+          "page": "https://github.com/mastodon/mastodon",
+          "pageTitle": "mastodon/mastodon — Mastodon",
+          "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo.svg",
+          "fileLabel": "app/javascript/images/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/mastodon/mastodon",
+          "conditions": "Marque Mastodon ; fichiers du dépôt officiel mastodon/mastodon, utilisés tels que publiés.",
+          "termsQuote": "Copyright © 2026 Mastodon GmbH.",
+          "transformation": "none",
+          "sha256": "e6fa1009ba95f1d100fe7da1c1186d0a308a3d112193edb09ef07ed641fee920",
+          "bytes": 2483,
+          "notes": "Icône Mastodon violette du dépôt officiel mastodon/mastodon."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/mastodon/mastodon",
+          "pageTitle": "mastodon/mastodon — Mastodon",
+          "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo-symbol-wordmark.svg",
+          "fileLabel": "app/javascript/images/logo-symbol-wordmark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/mastodon/mastodon",
+          "conditions": "Marque Mastodon ; fichiers du dépôt officiel mastodon/mastodon, utilisés tels que publiés.",
+          "termsQuote": "Copyright © 2026 Mastodon GmbH.",
+          "transformation": "none",
+          "sha256": "a00ea28a350da5dddf64f4086093ac1c6197fa7d7b92951eb823972a5f7b615a",
+          "bytes": 7358,
+          "notes": "Lockup horizontal Mastodon du dépôt officiel mastodon/mastodon."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "material-ui",
@@ -43969,7 +44999,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "medusa",
@@ -44215,7 +45251,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -44229,10 +45266,40 @@
           "file": "mercadopago.svg",
           "url": "https://www.mercadopago.com",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://http2.mlstatic.com/frontend-assets/dx-template-lib/assets/logo-mercadopago.svg",
+          "url": "https://www.mercadopago.com.ar/developers/es",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.mercadopago.com.ar/developers/es",
+          "pageTitle": "Mercado Pago — Developers",
+          "file": "https://http2.mlstatic.com/frontend-assets/dx-template-lib/assets/logo-mercadopago.svg",
+          "fileLabel": "assets/logo-mercadopago.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.mercadopago.com.ar/developers/es",
+          "conditions": "Marque Mercado Pago ; utiliser le symbole officiel tel que publié, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "36be7ae6f1b585385c891b2d71e3d6fa35241c2f056135b8f785fde77cc048b4",
+          "bytes": 4223,
+          "notes": "Symbole Mercado Pago officiel servi par le portail développeurs Mercado Pago."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "mercurial",
@@ -46474,7 +47541,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -46494,10 +47563,63 @@
           "file": "https://upload.wikimedia.org/wikipedia/commons/5/56/Moniepoint_Logo.svg",
           "url": "https://commons.wikimedia.org/wiki/File:Moniepoint_Logo.svg",
           "license": "public-domain"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://moniepoint.com/logo-icon-white.svg",
+          "url": "https://moniepoint.com/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://moniepoint.com/logo-icon.svg",
+          "url": "https://moniepoint.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://moniepoint.com/",
+          "pageTitle": "Moniepoint",
+          "file": "https://moniepoint.com/logo-icon-white.svg",
+          "fileLabel": "logo-icon-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://moniepoint.com/",
+          "conditions": "Marque Moniepoint ; utiliser les lockups officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "a2440a25cbd40d701e0439de8c84fd81f7cd8bc90caa0805c284dc4a4bdda6ee",
+          "bytes": 5558,
+          "notes": "Lockup horizontal Moniepoint blanc officiel servi par moniepoint.com."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://moniepoint.com/",
+          "pageTitle": "Moniepoint",
+          "file": "https://moniepoint.com/logo-icon.svg",
+          "fileLabel": "logo-icon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://moniepoint.com/",
+          "conditions": "Marque Moniepoint ; utiliser les lockups officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "942822ac8f3b76e964f34b88a8d4a45bab436cf411fababd68c54c868ab85f53",
+          "bytes": 5690,
+          "notes": "Lockup horizontal Moniepoint officiel servi par moniepoint.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "moonshot-ai",
@@ -50545,7 +51667,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -50565,10 +51688,40 @@
           "file": "https://gstatic.opayweb.com/website-ng/img/opay-logo.684aa98.svg",
           "url": "https://www.opayweb.com/",
           "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://gstatic.opayweb.com/website-ng/img/opay-logo.684aa98.svg",
+          "url": "https://www.opayweb.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.opayweb.com/",
+          "pageTitle": "OPay",
+          "file": "https://gstatic.opayweb.com/website-ng/img/opay-logo.684aa98.svg",
+          "fileLabel": "img/opay-logo.684aa98.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.opayweb.com/",
+          "conditions": "Marque OPay ; utiliser le lockup officiel tel que publié, sans modification.",
+          "termsQuote": "© 2026 OPay Digital Services Limited.",
+          "transformation": "metadata-strip",
+          "sha256": "895ab392f73fef50b16b7cd463f3dab9755733aec8abbddddcfa02a4eb464e86",
+          "bytes": 1978,
+          "notes": "Lockup horizontal OPay officiel servi par gstatic.opayweb.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "openai",
@@ -50931,7 +52084,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "opencode",
@@ -52255,7 +53414,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ory",
@@ -52783,7 +53948,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -52797,10 +53963,41 @@
           "file": "paddle.svg",
           "url": "https://www.paddle.com",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://www.paddle.com/svg/paddle-logo.svg",
+          "url": "https://www.paddle.com/press",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://www.paddle.com/press",
+          "pageTitle": "Paddle — Press",
+          "file": "https://www.paddle.com/svg/paddle-logo.svg",
+          "fileLabel": "paddle-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.paddle.com/press",
+          "conditions": "Marque Paddle ; utiliser le logo officiel tel que publié, sans modification.",
+          "termsQuote": "Paddle.com Market Ltd. © 2012—2026",
+          "transformation": "none",
+          "sha256": "0171e2f7a41502301979bb4359abe9c46f44792b29eeae4473b427257c96627a",
+          "bytes": 2667,
+          "notes": "Wordmark Paddle blanc officiel servi par paddle.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "pagerduty",
@@ -53760,7 +54957,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "peerlist",
@@ -54660,7 +55863,8 @@
       "guidelines": "https://business.pinterest.com/en/brand-guidelines",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -54674,10 +55878,40 @@
           "file": "pinterest.svg",
           "url": "https://business.pinterest.com/en/brand-guidelines",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://s.pinimg.com/webapp/pinterest_favicon-70db4fa7.svg",
+          "url": "https://www.pinterest.com/brand/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.pinterest.com/brand/",
+          "pageTitle": "Pinterest — Brand",
+          "file": "https://s.pinimg.com/webapp/pinterest_favicon-70db4fa7.svg",
+          "fileLabel": "pinterest_favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.pinterest.com/brand/",
+          "conditions": "Marque Pinterest ; utiliser l’icône officielle telle que publiée, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "9ce14f999053fc9552b0b249e8cf4354b2d866b5cf5a7f10aa4fc270886d2aed",
+          "bytes": 1151,
+          "notes": "Icône Pinterest officielle servie par le CDN pinimg.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "pipecat",
@@ -55050,7 +56284,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -55064,10 +56299,40 @@
           "file": "plasmic.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/plasmic.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.plasmic.app/svg/logo.svg",
+          "url": "https://www.plasmic.app/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.plasmic.app/",
+          "pageTitle": "Plasmic — Visual builder",
+          "file": "https://www.plasmic.app/svg/logo.svg",
+          "fileLabel": "/svg/logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.plasmic.app/",
+          "conditions": "Marque Plasmic ; utiliser le logo officiel tel que publié, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "44fce5fb4d40603148582aeafa8e1a4bb87688975c71ad0a49d05a5e1fb94b95",
+          "bytes": 3364,
+          "notes": "Icône Plasmic officielle servie par plasmic.app."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "platzi",
@@ -56647,7 +57912,9 @@
         "icon-mono",
         "wordmark",
         "icon-dark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-wordmark"
       ],
       "sources": {
         "icon": {
@@ -56679,10 +57946,62 @@
           "file": "prestashop.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/prestashop.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://www.prestashop-project.org/images/favicon.svg",
+          "url": "https://www.prestashop-project.org/",
+          "license": "trademark"
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "file": "https://www.prestashop-project.org/images/prestashop-logo.svg?v=2025",
+          "url": "https://www.prestashop-project.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-wordmark"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.prestashop-project.org/",
+          "pageTitle": "PrestaShop — Open source e-commerce platform",
+          "file": "https://www.prestashop-project.org/images/favicon.svg",
+          "fileLabel": "favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.prestashop-project.org/",
+          "conditions": "Marque PrestaShop ; les logos sont des marques internationales de PrestaShop SA ; les utiliser tels que publiés, sans modification.",
+          "termsQuote": "\"PrestaShop\" and the PrestaShop logos are international trademarks of PrestaShop SA.",
+          "transformation": "none",
+          "sha256": "61f0db0d46bec51b3fb99fd71fc26499e7ce83aef762f5ee03dd87604d24ed4e",
+          "bytes": 729,
+          "notes": "Favicon SVG officiel du site PrestaShop, utilisé comme icône seule."
+        },
+        "official-wordmark": {
+          "origin": "official-site",
+          "page": "https://www.prestashop-project.org/",
+          "pageTitle": "PrestaShop — Open source e-commerce platform",
+          "file": "https://www.prestashop-project.org/images/prestashop-logo.svg?v=2025",
+          "fileLabel": "prestashop-logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.prestashop-project.org/",
+          "conditions": "Marque PrestaShop ; les logos sont des marques internationales de PrestaShop SA ; les utiliser tels que publiés, sans modification.",
+          "termsQuote": "\"PrestaShop\" and the PrestaShop logos are international trademarks of PrestaShop SA.",
+          "transformation": "none",
+          "sha256": "8ec6a2780fbf2435bd41a9c16911c442ea2bd3c754442f06971fa9a8f6cf3db4",
+          "bytes": 1844,
+          "notes": "Wordmark PrestaShop officiel servi par prestashop-project.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     },
     {
       "slug": "prettier",
@@ -59724,7 +61043,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -59744,10 +61064,40 @@
           "file": "razorpay.svg",
           "url": "https://razorpay.com/newsroom/brand-assets/",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/themes/razorpay-blog/assets/images/logo-razorpay.svg",
+          "url": "https://razorpay.com/newsroom/brand-assets/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://razorpay.com/newsroom/brand-assets/",
+          "pageTitle": "Razorpay — Brand assets",
+          "file": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/themes/razorpay-blog/assets/images/logo-razorpay.svg",
+          "fileLabel": "logo-razorpay.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://razorpay.com/newsroom/brand-assets/",
+          "conditions": "Marque Razorpay ; les marques et logos sont soumis au Razorpay Usage Agreement ; utiliser le fichier tel que publié, sans modification.",
+          "termsQuote": "All Razorpay trademarks, logos, or other brand elements are subject to Razorpay’s Usage Agreement.",
+          "transformation": "none",
+          "sha256": "4a44c2c94c7e26ea50b5390c723f9b89ce009e6d0c2f951521608af68e32b5e4",
+          "bytes": 4590,
+          "notes": "Lockup horizontal Razorpay officiel servi par le CDN de la newsroom Razorpay."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "react",
@@ -60414,7 +61764,8 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -60440,10 +61791,40 @@
           "file": "reddit.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/reddit.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://redditinc.com/hubfs/Reddit%20Inc/Content/Brand%20Page/Reddit_Lockup_Logo.svg",
+          "url": "https://www.redditinc.com/brand",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://www.redditinc.com/brand",
+          "pageTitle": "Reddit Inc. — Brand",
+          "file": "https://redditinc.com/hubfs/Reddit%20Inc/Content/Brand%20Page/Reddit_Lockup_Logo.svg",
+          "fileLabel": "Reddit_Lockup_Logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.redditinc.com/brand",
+          "conditions": "Marque Reddit ; utiliser le lockup officiel tel que publié, sans modification.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "08fa0553a017d23ac43e75454eede96ac75bfee4d91efd2d8c0dec38659d76c0",
+          "bytes": 8568,
+          "notes": "Lockup horizontal Reddit officiel servi par redditinc.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "redhat",
@@ -61982,7 +63363,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "rider",
@@ -65547,7 +66934,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -65567,10 +66955,40 @@
           "file": "snapchat.svg",
           "url": "https://www.snapchat.com/brand-guidelines",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://s3.amazonaws.com/bitmoji-sdk-images/logo-snapchat.svg",
+          "url": "https://www.snap.com/en-US/brand-guidelines",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.snap.com/en-US/brand-guidelines",
+          "pageTitle": "Snapchat — Brand guidelines",
+          "file": "https://s3.amazonaws.com/bitmoji-sdk-images/logo-snapchat.svg",
+          "fileLabel": "logo-snapchat.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.snap.com/en-US/brand-guidelines",
+          "conditions": "Marque Snapchat ; utiliser l’icône officielle telle que publiée, sans modification, conformément aux Snap Brand Guidelines.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "5f1563935ac089d0cf1773f642ddbfb6cdb16e8c4ac14fec95a3c11b6f963389",
+          "bytes": 4732,
+          "notes": "Icône fantôme Snapchat officielle, servie par le bucket S3 du Bitmoji SDK et référencée par les guidelines Snap."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "snowflake",
@@ -66963,7 +68381,8 @@
       "guidelines": null,
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -66977,10 +68396,40 @@
           "file": "spree.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/spree.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://spreecommerce.org/icons/logo-full.svg",
+          "url": "https://spreecommerce.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://spreecommerce.org/",
+          "pageTitle": "Spree Commerce — Open source e-commerce",
+          "file": "https://spreecommerce.org/icons/logo-full.svg",
+          "fileLabel": "logo-full.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://spreecommerce.org/",
+          "conditions": "Marque Spree Commerce ; utiliser le lockup officiel tel que publié, sans modification.",
+          "termsQuote": "All rights reserved.",
+          "transformation": "none",
+          "sha256": "de60b08cd7a280b119b4bf16a86fc9aae038833e894f35370b48ce4b14e51336",
+          "bytes": 7355,
+          "notes": "Lockup horizontal Spree officiel (panier + wordmark)."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "spring",
@@ -67147,7 +68596,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal-dark"
       ],
       "sources": {
         "icon": {
@@ -67167,10 +68617,41 @@
           "file": "square.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/square.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://images.ctfassets.net/2d5q1td6cyxq/d49hVs1EK4r2Xek6fqOkr/0dc71fb35c329107880d8c460a01e03c/closing-wordmark.svg",
+          "url": "https://squareup.com/us/en",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal-dark"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://squareup.com/us/en",
+          "pageTitle": "Square",
+          "file": "https://images.ctfassets.net/2d5q1td6cyxq/d49hVs1EK4r2Xek6fqOkr/0dc71fb35c329107880d8c460a01e03c/closing-wordmark.svg",
+          "fileLabel": "closing-wordmark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://squareup.com/us/en",
+          "conditions": "Marque Square (Block, Inc.) ; utiliser le wordmark officiel tel que publié, sans modification.",
+          "termsQuote": "Square, the Square logo, Square Financial Services, Square Capital, and others are trademarks of Block, Inc.",
+          "transformation": "none",
+          "sha256": "713090ab9671ad0c18b9ff5a563a44e060364d9062de80ced8259ac4ef262467",
+          "bytes": 12168,
+          "notes": "Wordmark Square blanc officiel servi par le CDN de squareup.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "squarespace",
@@ -72181,7 +73662,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "threejs",
@@ -72354,7 +73841,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "timescale",
@@ -74026,7 +75519,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "typeform",
@@ -74435,7 +75934,10 @@
         "icon",
         "icon-mono",
         "wordmark",
-        "wordmark-dark"
+        "wordmark-dark",
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -74461,10 +75963,85 @@
           "file": "typo3.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/typo3.svg",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Icons/favicon.svg",
+          "url": "https://typo3.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Images/LogoWhite.svg",
+          "url": "https://typo3.org/",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Images/Logo.svg",
+          "url": "https://typo3.org/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon",
+        "official-lockup-horizontal-dark",
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://typo3.org/",
+          "pageTitle": "TYPO3 — The open source enterprise CMS",
+          "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Icons/favicon.svg",
+          "fileLabel": "Icons/favicon.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://typo3.org/",
+          "conditions": "Marque TYPO3 ; utiliser les logos officiels tels que publiés, sans modification.",
+          "termsQuote": "© 2026 TYPO3 Association.",
+          "transformation": "none",
+          "sha256": "e77213ace8cda49a89d57b68e28c88a1d709a7fbe0eb5f421b93458290092224",
+          "bytes": 486,
+          "notes": "Icône TYPO3 officielle (favicon du site typo3.org)."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://typo3.org/",
+          "pageTitle": "TYPO3 — The open source enterprise CMS",
+          "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Images/LogoWhite.svg",
+          "fileLabel": "Images/LogoWhite.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://typo3.org/",
+          "conditions": "Marque TYPO3 ; utiliser les logos officiels tels que publiés, sans modification.",
+          "termsQuote": "© 2026 TYPO3 Association.",
+          "transformation": "none",
+          "sha256": "55683e40cad41e22a75ae0ce822daa19e91b89dc6b90f3bbb981284cbc093f86",
+          "bytes": 1055,
+          "notes": "Lockup horizontal TYPO3 blanc officiel servi par typo3.org."
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-site",
+          "page": "https://typo3.org/",
+          "pageTitle": "TYPO3 — The open source enterprise CMS",
+          "file": "https://typo3.org/_assets/d1e01514e4c4a5b3147940fa2ec50682/Images/Logo.svg",
+          "fileLabel": "Images/Logo.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://typo3.org/",
+          "conditions": "Marque TYPO3 ; utiliser les logos officiels tels que publiés, sans modification.",
+          "termsQuote": "© 2026 TYPO3 Association.",
+          "transformation": "none",
+          "sha256": "eb0e153d5b7e9263a22ca8edcd679f5ebe2a0cdb6824a86c5ef941f92b9b04db",
+          "bytes": 1406,
+          "notes": "Lockup horizontal TYPO3 officiel servi par typo3.org."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "uber",
@@ -74502,7 +76079,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "ubuntu",
@@ -74728,7 +76311,9 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -74748,10 +76333,63 @@
           "file": "umbraco.svg",
           "url": "https://umbraco.com",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://umbraco.com/media/pxdfi5ny/logos-for-dark-backgrounds.zip#Logos%20for%20dark%20backgrounds/SVG/umbraco_logo_white.svg",
+          "url": "https://umbraco.com/about-us/press/",
+          "license": "trademark"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://umbraco.com/media/3nlfwxhs/logos-for-white-backgrounds.zip#Logos%20for%20white%20backgrounds/SVG/umbraco_logo_blue.svg",
+          "url": "https://umbraco.com/about-us/press/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://umbraco.com/about-us/press/",
+          "pageTitle": "Umbraco — Press",
+          "file": "https://umbraco.com/media/pxdfi5ny/logos-for-dark-backgrounds.zip#Logos%20for%20dark%20backgrounds/SVG/umbraco_logo_white.svg",
+          "fileLabel": "Logos for dark backgrounds/SVG/umbraco_logo_white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://umbraco.com/about-us/press/",
+          "conditions": "Marque Umbraco ; utiliser les logos des packs officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "3cb5fdada571e7baf2cf168a5d46ce22a7732c64ac4e8b12a058618ae7c5e66a",
+          "bytes": 3602,
+          "notes": "Extrait du pack officiel « Logos for dark backgrounds », conservé tel quel."
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://umbraco.com/about-us/press/",
+          "pageTitle": "Umbraco — Press",
+          "file": "https://umbraco.com/media/3nlfwxhs/logos-for-white-backgrounds.zip#Logos%20for%20white%20backgrounds/SVG/umbraco_logo_blue.svg",
+          "fileLabel": "Logos for white backgrounds/SVG/umbraco_logo_blue.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://umbraco.com/about-us/press/",
+          "conditions": "Marque Umbraco ; utiliser les logos des packs officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "b8c7bc8dadd5eed81dffbad20d8c386867364d5eaca65140a2aa6c5f9aa01203",
+          "bytes": 3604,
+          "notes": "Extrait du pack officiel « Logos for white backgrounds », conservé tel quel."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "unionpay",
@@ -74782,7 +76420,13 @@
         }
       },
       "officialVariants": [],
-      "officialSources": {}
+      "officialSources": {},
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "unity",
@@ -77519,7 +79163,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-lockup-horizontal"
       ],
       "sources": {
         "icon": {
@@ -77539,10 +79184,40 @@
           "file": "wagtail.svg",
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/wagtail.svg",
           "license": "CC0-1.0"
+        },
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "file": "https://raw.githubusercontent.com/wagtail/wagtail/main/.github/wagtail.svg",
+          "url": "https://github.com/wagtail/wagtail",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-lockup-horizontal"
+      ],
+      "officialSources": {
+        "official-lockup-horizontal": {
+          "origin": "official-github",
+          "page": "https://github.com/wagtail/wagtail",
+          "pageTitle": "wagtail/wagtail — Wagtail CMS",
+          "file": "https://raw.githubusercontent.com/wagtail/wagtail/main/.github/wagtail.svg",
+          "fileLabel": ".github/wagtail.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://github.com/wagtail/wagtail",
+          "conditions": "Marque Wagtail ; fichier du dépôt officiel wagtail/wagtail, utilisé tel que publié.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "17e4b44f65d4249d3186cb41f10b63c90fdcdc81a853e97bbe51f93dec701bee",
+          "bytes": 4249,
+          "notes": "Lockup horizontal Wagtail du dépôt officiel wagtail/wagtail."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "wails",
@@ -78591,7 +80266,9 @@
       "guidelines": "https://wechat.design/brand/main-brand",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon-dark",
+        "official-wordmark-dark"
       ],
       "sources": {
         "icon": {
@@ -78605,10 +80282,64 @@
           "file": "wechat.svg",
           "url": "https://wechat.design/tool/brand",
           "license": "CC0-1.0"
+        },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://newres.wechat.com/t/fed_upload/fdf269b2-1de3-4bb9-95c5-00150433b7f1/MjliNWVm.svg",
+          "url": "https://www.wechat.com/en/",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://sgnewres.wechat.com/t/wx_fed/base/wechat/wechat-main-page/wechat-portal/res/_nuxt/logo.CNA5TJpi.svg",
+          "url": "https://www.wechat.com/en/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon-dark",
+        "official-wordmark-dark"
+      ],
+      "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://www.wechat.com/en/",
+          "pageTitle": "WeChat",
+          "file": "https://newres.wechat.com/t/fed_upload/fdf269b2-1de3-4bb9-95c5-00150433b7f1/MjliNWVm.svg",
+          "fileLabel": "MjliNWVm.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.wechat.com/en/",
+          "conditions": "Marque WeChat ; utiliser les fichiers officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "metadata-strip",
+          "sha256": "68b99516119d13a34f50b9a1294f7f7188d05279c42e434c89c16236022eca2f",
+          "bytes": 1713,
+          "notes": "Icône WeChat blanche officielle servie par newres.wechat.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://www.wechat.com/en/",
+          "pageTitle": "WeChat",
+          "file": "https://sgnewres.wechat.com/t/wx_fed/base/wechat/wechat-main-page/wechat-portal/res/_nuxt/logo.CNA5TJpi.svg",
+          "fileLabel": "_nuxt/logo.CNA5TJpi.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.wechat.com/en/",
+          "conditions": "Marque WeChat ; utiliser les fichiers officiels tels que publiés, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "019daaa2d2c154cfc458dd1da5498f6695f5d5e937548e50b12540d0ac87cb06",
+          "bytes": 5874,
+          "notes": "Wordmark WeChat blanc officiel servi par sgnewres.wechat.com."
+        }
+      },
+      "officialMissing": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "wezterm",
@@ -78907,7 +80638,8 @@
       "guidelines": "https://wise.design/foundations/logo",
       "variants": [
         "icon",
-        "icon-mono"
+        "icon-mono",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -78921,10 +80653,40 @@
           "file": "wise.svg",
           "url": "https://wise.design/foundations/logo",
           "license": "CC0-1.0"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://dq8dwmysp7hk1.cloudfront.net/logos/wise-mark.svg",
+          "url": "https://wise.com/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://wise.com/",
+          "pageTitle": "Wise",
+          "file": "https://dq8dwmysp7hk1.cloudfront.net/logos/wise-mark.svg",
+          "fileLabel": "wise-mark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://wise.com/",
+          "conditions": "Marque Wise ; utiliser le symbole officiel tel que publié, sans modification.",
+          "termsQuote": "© Wise Europe SA 2026",
+          "transformation": "metadata-strip",
+          "sha256": "f10eebad8052ccd3040537bbc3af97032e8e578a29d612ab4fd05f99d94323bc",
+          "bytes": 308,
+          "notes": "Symbole Wise officiel servi par le CDN de wise.com. viewBox ajouté à partir des dimensions publiées (aucun tracé modifié)."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "wix",
@@ -80578,7 +82340,8 @@
       "variants": [
         "icon",
         "icon-mono",
-        "icon-dark"
+        "icon-dark",
+        "official-icon"
       ],
       "sources": {
         "icon": {
@@ -80598,10 +82361,40 @@
           "file": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Yoco_logo.svg",
           "url": "https://commons.wikimedia.org/wiki/File:Yoco_logo.svg",
           "license": "public-domain"
+        },
+        "official-icon": {
+          "origin": "official-site",
+          "file": "https://assets.yoco.com/f/111633/36x37/83da76c284/logo-blue-square-grey.svg",
+          "url": "https://www.yoco.com/za/about/",
+          "license": "trademark"
         }
       },
-      "officialVariants": [],
-      "officialSources": {}
+      "officialVariants": [
+        "official-icon"
+      ],
+      "officialSources": {
+        "official-icon": {
+          "origin": "official-site",
+          "page": "https://www.yoco.com/za/about/",
+          "pageTitle": "Yoco — About",
+          "file": "https://assets.yoco.com/f/111633/36x37/83da76c284/logo-blue-square-grey.svg",
+          "fileLabel": "logo-blue-square-grey.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.yoco.com/za/about/",
+          "conditions": "Marque Yoco ; utiliser l’icône officielle telle que publiée, sans modification.",
+          "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+          "transformation": "none",
+          "sha256": "15da07bc7050099ddbb494fe0a0bfaccb1ddb4a4ee45cc921366e1620c9bebfe",
+          "bytes": 748,
+          "notes": "Icône Yoco officielle servie par assets.yoco.com."
+        }
+      },
+      "officialMissing": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     },
     {
       "slug": "youtube",

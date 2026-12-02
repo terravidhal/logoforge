@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "American Express",
+  "origin": "official-site",
+  "page": "https://www.americanexpress.com/",
+  "pageTitle": "American Express",
+  "file": "https://www.aexp-static.com/cdaas/one/statics/axp-static-assets/1.8.0/package/dist/img/logos/dls-logo-stack.svg",
+  "fileLabel": "dls-logo-stack.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.americanexpress.com/",
+  "conditions": "Marque American Express ; utiliser les logos du design system officiel tels que publiés, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "fc69234936c0df004440641a5df9ee1e3c3532df5780984f0f636e85e8788519",
+  "bytes": 1646,
+  "notes": "Lockup vertical American Express (deux lignes), servi par aexp-static.com."
+}

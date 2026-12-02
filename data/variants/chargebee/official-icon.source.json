@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Chargebee",
+  "origin": "official-site",
+  "page": "https://www.chargebee.com/press/",
+  "pageTitle": "Chargebee — Press",
+  "file": "https://www.chargebee.com/static/resources/brand/chargebee-icon-orange.svg",
+  "fileLabel": "chargebee-icon-orange.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.chargebee.com/press/",
+  "conditions": "Marque Chargebee ; utiliser les logos officiels tels que publiés, sans modification.",
+  "termsQuote": "© 2026 Chargebee Inc.",
+  "transformation": "none",
+  "sha256": "6dc06b02cb10d9da611a7f0a25a8fc1cc4e5652ea5677daf108be3d195224716",
+  "bytes": 733,
+  "notes": "Icône Chargebee orange officielle servie par chargebee.com."
+}

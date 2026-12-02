@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Pinterest",
+  "origin": "official-site",
+  "page": "https://www.pinterest.com/brand/",
+  "pageTitle": "Pinterest — Brand",
+  "file": "https://s.pinimg.com/webapp/pinterest_favicon-70db4fa7.svg",
+  "fileLabel": "pinterest_favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.pinterest.com/brand/",
+  "conditions": "Marque Pinterest ; utiliser l’icône officielle telle que publiée, sans modification.",
+  "termsQuote": "All trademarks and the logos are the property of their respective owners.",
+  "transformation": "none",
+  "sha256": "9ce14f999053fc9552b0b249e8cf4354b2d866b5cf5a7f10aa4fc270886d2aed",
+  "bytes": 1151,
+  "notes": "Icône Pinterest officielle servie par le CDN pinimg.com."
+}

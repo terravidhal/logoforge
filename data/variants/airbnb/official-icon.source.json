@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Airbnb",
+  "origin": "official-site",
+  "page": "https://news.airbnb.com/",
+  "pageTitle": "Airbnb Newsroom",
+  "file": "https://news.airbnb.com/icon.svg?icon.2es6e8bi9w4jz.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://news.airbnb.com/",
+  "conditions": "Marque Airbnb ; utiliser l’icône officielle telle que publiée, sans modification.",
+  "termsQuote": "All rights reserved.",
+  "transformation": "none",
+  "sha256": "6ba32229831234c4ab58c430316d583a3bac5b15c31c8f85a4175d9b977a19ee",
+  "bytes": 2029,
+  "notes": "Icône Belo officielle servie par news.airbnb.com."
+}

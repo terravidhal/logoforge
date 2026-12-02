@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Mastodon",
+  "origin": "official-github",
+  "page": "https://github.com/mastodon/mastodon",
+  "pageTitle": "mastodon/mastodon — Mastodon",
+  "file": "https://raw.githubusercontent.com/mastodon/mastodon/main/app/javascript/images/logo-symbol-wordmark.svg",
+  "fileLabel": "app/javascript/images/logo-symbol-wordmark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/mastodon/mastodon",
+  "conditions": "Marque Mastodon ; fichiers du dépôt officiel mastodon/mastodon, utilisés tels que publiés.",
+  "termsQuote": "Copyright © 2026 Mastodon GmbH.",
+  "transformation": "none",
+  "sha256": "a00ea28a350da5dddf64f4086093ac1c6197fa7d7b92951eb823972a5f7b615a",
+  "bytes": 7358,
+  "notes": "Lockup horizontal Mastodon du dépôt officiel mastodon/mastodon."
+}
