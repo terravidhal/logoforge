@@ -2,11 +2,11 @@
 
 Sources: simple-icons@16.32.0 · gilbarbara/logos@a5b6527 (CC0 only)
 
-Official files (data/variants): 218 across 93 brands.
+Official files (data/variants): 226 across 93 brands.
 
 | Logos | icon | icon-mono | icon-dark | wordmark | wordmark-dark | official | Excluded |
 |---|---|---|---|---|---|---|---|
-| 1032 | 1032 | 1021 | 513 | 375 | 295 | 218 | 0 |
+| 1032 | 1032 | 1021 | 513 | 375 | 295 | 226 | 0 |
 
 ## Excluded
 
@@ -270,7 +270,7 @@ None.
 | discourse | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color) |
 | discover | icon, icon-mono, wordmark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | django | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-wordmark-inverse, official-wordmark | official official-wordmark-inverse (official-site, trademark, 2026-11-24); official official-wordmark (official-site, trademark, 2026-11-24); official absent: official-icon, official-lockup-horizontal, official-lockup-vertical (1 page(s) checked) |
-| docker | icon, icon-mono, wordmark, official-icon | official official-icon (official-site, trademark, 2026-11-23); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| docker | icon, icon-mono, wordmark, official-icon-canvas, official-icon-inverse, official-icon, official-lockup-horizontal-canvas, official-lockup-horizontal-inverse, official-lockup-horizontal, official-wordmark-canvas, official-wordmark-inverse, official-wordmark | official official-icon-canvas (official-site, trademark, 2026-12-02); official official-icon-inverse (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal-canvas (official-site, trademark, 2026-12-02); official official-lockup-horizontal-inverse (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-12-02); official official-wordmark-canvas (official-site, trademark, 2026-12-02); official official-wordmark-inverse (official-site, trademark, 2026-12-02); official official-wordmark (official-site, trademark, 2026-12-02); official absent: official-lockup-vertical (1 page(s) checked) |
 | docusaurus | icon, icon-mono, icon-dark |  |
 | dodo-payments | icon, icon-mono, icon-dark | color icon = Simple Icons path in brand hex (single color); icon is all-light: darkened for light mode, original kept for dark |
 | dogecoin | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |

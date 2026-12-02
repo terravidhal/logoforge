@@ -12,7 +12,7 @@ import { ROOT } from "./sources";
  */
 
 export const OFFICIAL_VARIANT_RE =
-  /^official-(icon|lockup-horizontal|lockup-vertical|wordmark|icon-square)(-(mono|dark|inverse|compact|stacked))?$/;
+  /^official-(icon|lockup-horizontal|lockup-vertical|wordmark|icon-square)(-(mono|dark|inverse|canvas|compact|stacked))?$/;
 
 /** The versions searched for every brand; extras (suffixes) never count as missing. */
 export const CANONICAL_VARIANTS = [

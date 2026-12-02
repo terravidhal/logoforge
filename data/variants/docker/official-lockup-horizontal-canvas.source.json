@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-canvas",
+  "brand": "Docker",
+  "origin": "official-site",
+  "page": "https://www.docker.com/company/newsroom/media-resources/",
+  "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+  "file": "https://www.docker.com/app/uploads/brand/logo/docker-logo-canvas.svg",
+  "fileLabel": "docker-logo-canvas.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+  "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+  "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+  "transformation": "none",
+  "sha256": "48c3e42822735cbba277596b38322d5d7d6e9af40314ddc2986038a99ef9b746",
+  "bytes": 4476,
+  "notes": "Fichier SVG direct servi par docker.com. Combination mark Docker (symbole + logotype), colorway Canvas (#F5F2EE)."
+}

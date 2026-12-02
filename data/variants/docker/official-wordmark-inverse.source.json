@@ -5,15 +5,15 @@
   "origin": "official-site",
   "page": "https://www.docker.com/company/newsroom/media-resources/",
   "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
-  "file": "https://www.docker.com/company/newsroom/media-resources/",
-  "fileLabel": "Inline SVG #dk-word (logotype), colorway Zero",
+  "file": "https://www.docker.com/app/uploads/brand/logo/docker-logotype-zero.svg",
+  "fileLabel": "docker-logotype-zero.svg",
   "retrieved": "2026-12-02",
   "license": "trademark",
   "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
   "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
   "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
-  "transformation": "symbol-extraction",
-  "sha256": "f42290d2eeb20fc5b501b4c0ec8bfaf874614b25f4ad954daa9325cf380a95e2",
-  "bytes": 4241,
-  "notes": "Logotype SVG inline #dk-word extrait de la page brand Docker ; tracé conservé tel quel, currentColor résolu en Zero #FFFDFA (colorway officiel « Zero on Ether / Zero on Ink »)."
+  "transformation": "none",
+  "sha256": "d8b627da61d37deeaecd723e53d6182d812df3725289338340b9ff44903f00f1",
+  "bytes": 4262,
+  "notes": "Fichier SVG direct servi par docker.com. Logotype Docker seul, colorway Zero (#FFFDFA)."
 }

@@ -26,7 +26,7 @@
     },
     "variant": {
       "type": "string",
-      "pattern": "^official-(icon|lockup-horizontal|lockup-vertical|wordmark|icon-square)(-(mono|dark|inverse|compact|stacked))?$",
+      "pattern": "^official-(icon|lockup-horizontal|lockup-vertical|wordmark|icon-square)(-(mono|dark|inverse|canvas|compact|stacked))?$",
       "description": "Doit être identique au nom du fichier SVG sans extension."
     },
     "brand": {

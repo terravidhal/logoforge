@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-canvas",
+  "brand": "Docker",
+  "origin": "official-site",
+  "page": "https://www.docker.com/company/newsroom/media-resources/",
+  "pageTitle": "Logo, Icon, and Brand Guidelines | Docker",
+  "file": "https://www.docker.com/app/uploads/brand/logo/docker-mark-canvas.svg",
+  "fileLabel": "docker-mark-canvas.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.docker.com/company/newsroom/media-resources/",
+  "conditions": "Marque Docker ; le symbole, le logotype et la combination mark sont publiés avec cinq colorways approuvés ; utiliser ces traitements exactement tels que fournis, sans modifier le tracé.",
+  "termsQuote": "The symbol, the logotype and the combination mark are each available in the five approved colorways shown here. Always use these color treatments exactly as provided.",
+  "transformation": "none",
+  "sha256": "7e8d5346eea6ca156ac9f4168e886ddab0f264625736b5c67f45fbaa7a3edee1",
+  "bytes": 490,
+  "notes": "Fichier SVG direct servi par docker.com. Symbole Docker, colorway Canvas (#F5F2EE)."
+}

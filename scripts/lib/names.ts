@@ -37,6 +37,7 @@ export function officialLabel(variant: string) {
     mono: "mono",
     dark: "dark",
     inverse: "inverse",
+    canvas: "canvas",
     compact: "compact",
     stacked: "stacked",
   };
