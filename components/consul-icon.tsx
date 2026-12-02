@@ -1,0 +1,25 @@
+/**
+ * Consul logo — Icon (official file, kept as published).
+ * Logoforge (https://logoforge.terravidhal.me/logos/consul) · Artwork: official-github (other).
+ * Consul is a trademark of its respective owner.
+ */
+import type { SVGProps } from "react";
+
+const ConsulIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16.65 16.806" {...props}><path fill="#e03875" d="M8.408 16.807a8.403 8.403 0 1 1 5.688-14.584l-1.987 2.085a5.522 5.522 0 1 0 0 8.202l1.987 2.077a8.38 8.38 0 0 1-5.688 2.22m6.762-4.205a.688.688 0 1 1 .688-.688.69.69 0 0 1-.688.688" className="consul-official-icon-cls-1" paintOrder="markers stroke fill" /><path fill="#e03875" d="M8.354 10.224a1.82 1.82 0 1 1 1.821-1.82 1.82 1.82 0 0 1-1.82 1.82m7.607.026a.688.688 0 1 1 .687-.688.69.69 0 0 1-.687.688m-2.048-.079a.688.688 0 1 1 .688-.688.69.69 0 0 1-.688.688m2.048-2.236a.688.688 0 1 1 .687-.688.69.69 0 0 1-.687.688m-2.048.079a.688.688 0 1 1 .688-.687.69.69 0 0 1-.688.687M15.21 5.62a.688.688 0 1 1 .688-.688.69.69 0 0 1-.688.688" className="consul-official-icon-cls-1" paintOrder="markers stroke fill" /></svg>;
+
+export function ConsulIconLogo({
+  title = "Consul",
+  className,
+  ...props
+}: Omit<SVGProps<SVGSVGElement>, "title"> & { title?: string }) {
+  return (
+    <ConsulIconLogoArt
+      height="1em"
+      {...(title ? { role: "img", "aria-label": title } : { "aria-hidden": true })}
+      {...props}
+      className={className}
+    />
+  );
+}
+
+export default ConsulIconLogo;

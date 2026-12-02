@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Packer",
+  "origin": "official-github",
+  "page": "https://github.com/hashicorp/web-unified-docs",
+  "pageTitle": "hashicorp/web-unified-docs",
+  "file": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/packer/v1.10.x/img/logo-text.svg",
+  "fileLabel": "content/packer/v1.10.x/img/logo-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hashicorp/web-unified-docs/blob/main/LICENSE",
+  "conditions": "Logo HashiCorp ou du produit publié dans le dépôt officiel hashicorp/web-unified-docs ; la marque reste celle de HashiCorp.",
+  "termsQuote": "Business Source License",
+  "transformation": "none",
+  "sha256": "0bb6b78ca890644b1fc2eeae5230ef06ebd6f6f79edf6aef6eb982e4e47ff2cf",
+  "bytes": 1795,
+  "notes": "Lockup horizontal Packer (icône + wordmark) du dépôt officiel de documentation HashiCorp."
+}

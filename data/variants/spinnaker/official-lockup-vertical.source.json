@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Spinnaker",
+  "origin": "official-github",
+  "page": "https://github.com/spinnaker/spinnaker.io/tree/master/static/images",
+  "pageTitle": "spinnaker/spinnaker.io — static/images",
+  "file": "https://raw.githubusercontent.com/spinnaker/spinnaker.io/master/static/images/spinnaker-logo-inline.svg",
+  "fileLabel": "static/images/spinnaker-logo-inline.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/spinnaker/spinnaker.io",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Spinnaker ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Spinnaker",
+  "transformation": "none",
+  "sha256": "b92faedcfeef619f8b179c6b1b0e839dabf0a29b3917e2bab7583a28c9066234",
+  "bytes": 9247,
+  "notes": "Lockup vertical Spinnaker (voile + wordmark) du dépôt officiel spinnaker/spinnaker.io."
+}

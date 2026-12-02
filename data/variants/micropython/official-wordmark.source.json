@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "MicroPython",
+  "origin": "official-github",
+  "page": "https://github.com/micropython/micropython/tree/master/logo",
+  "pageTitle": "micropython/micropython — logo",
+  "file": "https://raw.githubusercontent.com/micropython/micropython/master/logo/vector-text.svg",
+  "fileLabel": "logo/vector-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/micropython/micropython/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de MicroPython ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "c334b08b2e678f5f79cac031e7d158e09335a7931c8c33a9e40f585f4e8fef07",
+  "bytes": 13178,
+  "notes": "Wordmark MicroPython du dépôt officiel micropython/micropython."
+}

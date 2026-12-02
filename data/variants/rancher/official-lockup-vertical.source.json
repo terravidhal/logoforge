@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Rancher",
+  "origin": "official-github",
+  "page": "https://github.com/rancher/docs/tree/master/scripts/converters/images",
+  "pageTitle": "rancher/docs — scripts/converters/images",
+  "file": "https://raw.githubusercontent.com/rancher/docs/master/scripts/converters/images/rancher-logo-stacked-black.svg",
+  "fileLabel": "scripts/converters/images/rancher-logo-stacked-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/rancher/docs/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Rancher ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "a2819b8e0c4866e41e5e0e1e84d96719bae783c383092a91066f8d0eac56d673",
+  "bytes": 3255,
+  "notes": "Lockup vertical Rancher noir du dépôt officiel rancher/docs."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Pulumi",
+  "origin": "official-site",
+  "page": "https://brand.pulumi.com/",
+  "pageTitle": "Pulumi brand guidelines",
+  "file": "https://brand.pulumi.com/pulumi-brand-assets.zip",
+  "fileLabel": "brand-assets/logos/svg/pulumi-logo-horizontal-color-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://brand.pulumi.com/",
+  "conditions": "Assets officiels Pulumi publiés sur brand.pulumi.com ; respecter les guidelines de la marque et ne pas modifier les fichiers.",
+  "termsQuote": "Guidelines, assets, and tools for working with the Pulumi brand.",
+  "transformation": "none",
+  "sha256": "5146c8c11650b0d05b12c1e1016e0e0adf3264dc876e68c74f4b6a64192a4ad2",
+  "bytes": 6006,
+  "notes": "Extrait de pulumi-brand-assets.zip (kit officiel brand.pulumi.com), fichier conservé tel quel."
+}

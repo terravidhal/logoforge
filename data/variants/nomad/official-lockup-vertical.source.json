@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Nomad",
+  "origin": "official-github",
+  "page": "https://github.com/hashicorp/web-unified-docs",
+  "pageTitle": "hashicorp/web-unified-docs",
+  "file": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/nomad/v2.1.x/img/logo-hashicorp.svg",
+  "fileLabel": "content/nomad/v2.1.x/img/logo-hashicorp.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hashicorp/web-unified-docs/blob/main/LICENSE",
+  "conditions": "Logo HashiCorp ou du produit publié dans le dépôt officiel hashicorp/web-unified-docs ; la marque reste celle de HashiCorp.",
+  "termsQuote": "Business Source License",
+  "transformation": "none",
+  "sha256": "044e575974ea23ef1cd2feb6fba86f2e3ab7d1515fd3eb64a40eed3f13a8dd6b",
+  "bytes": 2990,
+  "notes": "Lockup vertical Nomad avec attribution HashiCorp, publié dans la documentation officielle."
+}

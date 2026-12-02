@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Kafka",
+  "origin": "official-github",
+  "page": "https://github.com/apache/kafka/tree/trunk/docs/images",
+  "pageTitle": "apache/kafka — docs/images",
+  "file": "https://raw.githubusercontent.com/apache/kafka/trunk/docs/images/kafka-logo-readme-dark.svg",
+  "fileLabel": "docs/images/kafka-logo-readme-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/apache/kafka/blob/trunk/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Kafka ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "052cde7b9b0912323970099e5e5340f8777c619b8ffb2055e0d0f39751b6cc89",
+  "bytes": 13069,
+  "notes": "Lockup horizontal Kafka pour fond sombre du dépôt officiel apache/kafka."
+}

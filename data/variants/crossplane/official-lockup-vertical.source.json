@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Crossplane",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/crossplane",
+  "pageTitle": "cncf/artwork — projects/crossplane",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/crossplane/stacked/color/crossplane-stacked-color.svg",
+  "fileLabel": "projects/crossplane/stacked/color/crossplane-stacked-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "bc24ec536d82d4dead85b7070e584356795af58c2da3bae635dbe05eaa3baa2f",
+  "bytes": 16618,
+  "notes": "Fichier stacked officiel du projet Crossplane (color) du dépôt cncf/artwork, conservé tel quel."
+}

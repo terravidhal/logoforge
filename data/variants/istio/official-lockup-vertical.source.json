@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Istio",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/istio",
+  "pageTitle": "cncf/artwork — projects/istio",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/istio/stacked/color/istio-stacked-color.svg",
+  "fileLabel": "projects/istio/stacked/color/istio-stacked-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "e8adc1b61bdebd3cec9701e530b73fb789bcfdc208734498c153a56984ac6cef",
+  "bytes": 5671,
+  "notes": "Fichier stacked officiel du projet Istio (color) du dépôt cncf/artwork, conservé tel quel."
+}

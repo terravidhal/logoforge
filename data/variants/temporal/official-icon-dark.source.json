@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Temporal",
+  "origin": "official-site",
+  "page": "https://temporal.io/brand",
+  "pageTitle": "Brand | Temporal",
+  "file": "https://images.ctfassets.net/0uuz8ydxyd9p/6h19hCTYqrDacnDV8havze/58f49e40aa15d91f34654290ddc91e75/Temporal_Symbol_light.svg",
+  "fileLabel": "Temporal_Symbol_light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://temporal.io/brand",
+  "conditions": "Logos officiels Temporal publiés comme kit média sur temporal.io/brand ; ne pas modifier le tracé.",
+  "termsQuote": "Brand | Temporal",
+  "transformation": "none",
+  "sha256": "6687690e2e38707bae111398270eed69c84526f27c325193277fa6ce76cf49d2",
+  "bytes": 1399,
+  "notes": "Icône Temporal pour fond sombre. Fichier servi par le CDN CMS de Temporal depuis la page Brand."
+}

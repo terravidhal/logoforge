@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "ngrok",
+  "checked": [
+    {
+      "page": "https://ngrok.com/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand publie l'icône et le lockup horizontal (clair/sombre) ; aucun vertical ni wordmark.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : ngrok publie icône et horizontal ; vertical et wordmark absents."
+}

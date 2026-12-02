@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Bitrise",
+  "origin": "official-site",
+  "page": "https://bitrise.io/press",
+  "pageTitle": "Press | Bitrise",
+  "file": "https://bitrise.io/wf/footer-Logo.svg",
+  "fileLabel": "footer-Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bitrise.io/press",
+  "conditions": "Logo Bitrise publié sur la page Press ; utiliser les assets pour parler de Bitrise sans modifier le tracé.",
+  "termsQuote": "Download our logos, photos of our offices and founders, and product images that you can use when writing about Bitrise.",
+  "transformation": "none",
+  "sha256": "9a732d4d39ed7734881ad72f051ea85af9adcd40a0d6d2e7cff13b370226f623",
+  "bytes": 5101,
+  "notes": "Lockup horizontal Bitrise servi par bitrise.io sur la page Press."
+}

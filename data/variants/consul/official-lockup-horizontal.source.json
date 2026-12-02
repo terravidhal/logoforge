@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Consul",
+  "origin": "official-github",
+  "page": "https://github.com/hashicorp/web-unified-docs",
+  "pageTitle": "hashicorp/web-unified-docs",
+  "file": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/consul/v1.10.x/img/logo-text.svg",
+  "fileLabel": "content/consul/v1.10.x/img/logo-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hashicorp/web-unified-docs/blob/main/LICENSE",
+  "conditions": "Logo HashiCorp ou du produit publié dans le dépôt officiel hashicorp/web-unified-docs ; la marque reste celle de HashiCorp.",
+  "termsQuote": "Business Source License",
+  "transformation": "none",
+  "sha256": "761d68cda020b013aef4ad60091343dd570da82a4efc6f173d53631b288ff615",
+  "bytes": 2480,
+  "notes": "Lockup horizontal Consul (icône + wordmark) du dépôt officiel de documentation HashiCorp."
+}

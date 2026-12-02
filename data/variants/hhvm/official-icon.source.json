@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "HHVM",
+  "origin": "official-github",
+  "page": "https://github.com/facebook/hhvm/tree/master/hphp/hack/website/static/img",
+  "pageTitle": "facebook/hhvm — hphp/hack/website/static/img",
+  "file": "https://raw.githubusercontent.com/facebook/hhvm/master/hphp/hack/website/static/img/hhvm.svg",
+  "fileLabel": "hphp/hack/website/static/img/hhvm.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://github.com/facebook/hhvm",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de HHVM ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "HHVM",
+  "transformation": "none",
+  "sha256": "417b955e2b2a44eda14dea1bb8ce17543bf4bd525888adf3e416836d2b2d0a77",
+  "bytes": 928,
+  "notes": "Icône HHVM du site Hack/HHVM du dépôt officiel facebook/hhvm."
+}

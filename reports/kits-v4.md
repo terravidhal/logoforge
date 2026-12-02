@@ -664,3 +664,147 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 
 Les 87 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
 aucun code du site n'a été modifié.
+
+
+## Lot 6 (#286–342) — Istio à PyScript
+
+> Vérifications du 2026-12-02. Même règle de provenance que les lots précédents : uniquement des
+> fichiers publiés sur le domaine officiel ou le dépôt GitHub officiel de la marque ; ZIP
+> officiels ouverts ; SVG inline officiels extraits sans redessin. Aucun site tiers, aucune
+> vectorisation d'image, aucune recomposition icône + texte.
+
+### Bilan
+
+- **57 logos** traités.
+- **49 marques** ont reçu au moins un fichier officiel ; **8 marques** restent sans aucune
+  version et sont documentées dans `absent.json`.
+- **110 fichiers SVG** ajoutés pour ce lot.
+- Totaux dérivés de `data/logos.json` avant/après `npm run logos:import` : **316 → 365**
+  marques avec ≥ 1 version officielle, **721 → 831** fichiers officiels.
+- Les variantes de ton (`-dark`) sont des extras et ne comptent pas comme canoniques
+  manquantes.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. « Fichiers » compte tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 286 | `istio` | Istio | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 287 | `linkerd` | Linkerd | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 288 | `envoy` | Envoy | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 289 | `consul` | Consul | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/hashicorp/web-unified-docs |
+| 290 | `vault` | Vault | 2 | lockup-horizontal, icon-dark | icon, lockup-vertical, wordmark | github.com/hashicorp/web-unified-docs |
+| 291 | `nomad` | Nomad | 2 | lockup-horizontal, lockup-vertical | icon, wordmark | github.com/hashicorp/web-unified-docs |
+| 292 | `packer` | Packer | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/hashicorp/web-unified-docs |
+| 293 | `opentofu` | OpenTofu | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 294 | `pulumi` | Pulumi | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | brand.pulumi.com |
+| 295 | `crossplane` | Crossplane | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 296 | `chef` | Chef | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | www.chef.io |
+| 297 | `puppet` | Puppet | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.puppet.com |
+| 298 | `kafka` | Kafka | 2 | lockup-horizontal, lockup-horizontal-dark | icon, lockup-vertical, wordmark | github.com/apache/kafka |
+| 299 | `rabbitmq` | RabbitMQ | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/rabbitmq/rabbitmq-server |
+| 300 | `nats` | NATS | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/cncf/artwork |
+| 301 | `etcd` | etcd | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 302 | `grpc` | gRPC | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/cncf/artwork |
+| 303 | `traefik` | Traefik Proxy | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | doc.traefik.io, github.com/traefik/traefik |
+| 304 | `letsencrypt` | Let's Encrypt | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/letsencrypt/website |
+| 305 | `certbot` | Certbot | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | certbot.eff.org |
+| 306 | `cpanel` | cPanel | 3 | icon, lockup-horizontal, lockup-horizontal-dark | lockup-vertical, wordmark | www.cpanel.net |
+| 307 | `ngrok` | ngrok | 4 | icon, lockup-horizontal, icon-dark, lockup-horizontal-dark | lockup-vertical, wordmark | ngrok.com |
+| 308 | `portainer` | Portainer | 3 | icon, wordmark, icon-dark | lockup-horizontal, lockup-vertical | github.com/portainer/portainer |
+| 309 | `podman` | Podman | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/containers/podman |
+| 310 | `rancher` | Rancher | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/rancher/docs |
+| 311 | `k3s` | K3s | 3 | icon, lockup-horizontal, lockup-vertical | wordmark | github.com/cncf/artwork |
+| 312 | `bamboo` | Bamboo | 3 | icon, lockup-horizontal, icon-dark | lockup-vertical, wordmark | atlassian.design |
+| 313 | `bitrise` | Bitrise | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | bitrise.io |
+| 314 | `buildkite` | Buildkite | 7 | icon, lockup-horizontal, lockup-vertical, wordmark, lockup-horizontal-dark, lockup-vertical-dark, wordmark-dark | — | buildkite.com |
+| 315 | `concourse` | Concourse | 1 | icon-dark | icon, lockup-horizontal, lockup-vertical, wordmark | github.com/concourse/concourse |
+| 316 | `drone` | Drone | 2 | lockup-horizontal, wordmark | icon, lockup-vertical | www.drone.io |
+| 317 | `gocd` | GoCD | 3 | icon, lockup-horizontal, wordmark | lockup-vertical | github.com/gocd/gocd |
+| 318 | `harness` | Harness | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/harness/harness |
+| 319 | `octopus-deploy` | Octopus Deploy | 2 | lockup-horizontal, lockup-vertical | icon, wordmark | octopus.com |
+| 320 | `semaphore` | Semaphore | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/semaphoreci/semaphore |
+| 321 | `spinnaker` | Spinnaker | 2 | lockup-vertical, wordmark-dark | icon, lockup-horizontal, wordmark | github.com/spinnaker/spinnaker.io |
+| 322 | `teamcity` | TeamCity | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | www.jetbrains.com |
+| 323 | `appveyor` | AppVeyor | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | www.appveyor.com |
+| 324 | `dependabot` | Dependabot | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 325 | `renovatebot` | Renovate | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 326 | `pm2` | PM2 | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 327 | `gunicorn` | Gunicorn | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/benoitc/gunicorn |
+| 328 | `apache-http` | Apache HTTP Server | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | httpd.apache.org |
+| 329 | `tomcat` | Apache Tomcat | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/apache/tomcat |
+| 330 | `lighttpd` | lighttpd | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 331 | `temporal` | Temporal | 6 | icon, lockup-horizontal, lockup-vertical, icon-dark, lockup-horizontal-dark, lockup-vertical-dark | wordmark | temporal.io |
+| 332 | `vagrant` | Vagrant | 1 | lockup-horizontal | icon, lockup-vertical, wordmark | github.com/hashicorp/web-unified-docs |
+| 333 | `webhooks` | Webhooks | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 334 | `websocket` | WebSocket | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 335 | `cisco` | Cisco | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 336 | `hashicorp` | HashiCorp | 2 | icon-dark, lockup-horizontal-dark | icon, lockup-horizontal, lockup-vertical, wordmark | github.com/hashicorp/web-unified-docs |
+| 337 | `dotnet` | .NET | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | github.com/dotnet/brand |
+| 338 | `v8` | V8 | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/v8/v8.dev |
+| 339 | `hhvm` | HHVM | 1 | icon | lockup-horizontal, lockup-vertical, wordmark | github.com/facebook/hhvm |
+| 340 | `jruby` | JRuby | 0 | — | icon, lockup-horizontal, lockup-vertical, wordmark | — |
+| 341 | `micropython` | MicroPython | 2 | icon, wordmark | lockup-horizontal, lockup-vertical | github.com/micropython/micropython |
+| 342 | `pyscript` | PyScript | 2 | icon, lockup-horizontal | lockup-vertical, wordmark | github.com/pyscript/pyscript.net |
+
+### Ce que ce lot a réellement ajouté
+
+- **Artwork CNCF** : Istio, Linkerd, Envoy, OpenTofu, Crossplane, NATS, etcd, gRPC et K3s
+  depuis `cncf/artwork` (icône, horizontal, stacked en color). Pour NATS et gRPC, le fichier
+  « stacked » est identique au horizontal : aucun vertical distinct n'est déclaré.
+- **Kits ZIP officiels ouverts** : Pulumi (`pulumi-brand-assets.zip`), Chef (symbol, primary,
+  stacked), Octopus Deploy (`octopus_logos.zip`), cPanel (`cPanel-Logo-Kit.zip`), Bamboo
+  (`bamboo_app.zip`) et ngrok (`ngrok-logos.zip`).
+- **Dépôts GitHub officiels** : `hashicorp/web-unified-docs` (Consul, Vault, Nomad, Packer,
+  Vagrant et le logo corporate), `rancher/docs`, `spinnaker/spinnaker.io`,
+  `pyscript/pyscript.net`, `dotnet/brand`, `v8/v8.dev`, `facebook/hhvm`,
+  `micropython/micropython`, `benoitc/gunicorn`, `apache/tomcat`, `apache/kafka`,
+  `rabbitmq/rabbitmq-server`, `portainer/portainer`, `containers/podman`,
+  `letsencrypt/website`, `gocd/gocd`, `harness/harness`, `semaphoreci/semaphore`,
+  `concourse/concourse` et `traefik/traefik`.
+- **Pages Brand / sites officiels** : Pulumi, Chef, Puppet, Traefik, Certbot, cPanel, ngrok,
+  Bitrise, Buildkite, TeamCity (JetBrains), Drone, Octopus Deploy, Temporal, Apache HTTP
+  Server et AppVeyor.
+- **Extractions inline officielles** : le mark Puppet (`#logo-perforce-icon-reg`) et le logo
+  horizontal AppVeyor, extraits tels quels de leur site (attribut `xmlns` remis entre
+  guillemets pour validité XML, sans modification du tracé).
+- **Normalisation technique** : le SVG Apache Tomcat du dépôt officiel est un export
+  Illustrator préfixé ; le préfixe `svg:` a été retiré, le fallback `foreignObject` Adobe non
+  visuel supprimé et les `width`/`height` du root retirés. Le `viewBox` et le tracé sont
+  inchangés. Let's Encrypt `standard`/`wide` ont été écartés car ils contiennent un
+  `foreignObject`.
+- **Aucune vectorisation d'image et aucune recomposition** : les marques sans SVG publié
+  restent `absent`.
+
+### Marques sans aucune version officielle (8)
+
+Motif enregistré dans chaque `absent.json` (pages vérifiées, date, résultat factuel) :
+
+| Logo | Raison |
+|---|---|
+| dependabot | Le dépôt officiel ne contient qu'un schéma d'architecture ; aucun SVG de logo dans l'organisation GitHub. |
+| renovatebot | La documentation officielle ne publie qu'un logo PNG ; aucune source SVG du logo Renovate. |
+| pm2 | Le site et le dépôt officiels n'exposent qu'un PNG (`pm2-logo-1.png`) et aucun SVG. |
+| lighttpd | Le site officiel ne publie que des PNG (`light_logo_icon.png`, `light_logo_170px.png`). |
+| jruby | Ni le site officiel ni le dépôt GitHub ne publient de logo SVG. |
+| webhooks | Terme technique générique, sans marque ni page officielle porteuse d'un logo. |
+| websocket | Protocole standard (RFC 6455) sans marque graphique officielle. |
+| cisco | Le Brand Center et le domaine cisco.com ont répondu HTTP 403 lors de la vérification ; aucun fichier n'a pu être contrôlé. |
+
+Ces marques restent `absent` : aucun fichier n'a été inventé, vectorisé depuis un PNG ou
+recomposé.
+
+### Vérifications du Lot 6
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | 1 032 logos · **4 067 fichiers** · 1 032 composants · 0 exclu · 6 à revoir |
+| `npm run check` (dans `logos-data/`) | **Vert** — 1 032 logos, 4 067 fichiers |
+| `npx vitest run` (dans `site/`) | **15 fichiers, 97 tests — tous verts** |
+
+Les 110 nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ;
+aucun code du site n'a été modifié.

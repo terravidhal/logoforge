@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "GoCD",
+  "origin": "official-github",
+  "page": "https://github.com/gocd/gocd/tree/master/server/src/main/webapp/WEB-INF/rails/app/assets/images",
+  "pageTitle": "gocd/gocd — server/src/main/webapp/WEB-INF/rails/app/assets/images",
+  "file": "https://raw.githubusercontent.com/gocd/gocd/master/server/src/main/webapp/WEB-INF/rails/app/assets/images/gocd.svg",
+  "fileLabel": "server/src/main/webapp/WEB-INF/rails/app/assets/images/gocd.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/gocd/gocd/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de GoCD ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "b556a1149ba8c2fb5687e8625f171ac51e1ce3ea4341dad52fa33e238f0d3caf",
+  "bytes": 627,
+  "notes": "Icône GoCD du dépôt officiel gocd/gocd."
+}

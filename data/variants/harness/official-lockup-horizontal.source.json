@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Harness",
+  "origin": "official-github",
+  "page": "https://github.com/harness/harness/tree/main/web/src/components/HarnessLogo",
+  "pageTitle": "harness/harness — web/src/components/HarnessLogo",
+  "file": "https://raw.githubusercontent.com/harness/harness/main/web/src/components/HarnessLogo/harness.svg",
+  "fileLabel": "web/src/components/HarnessLogo/harness.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/harness/harness/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Harness ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "fea2b4bf38e7a0cbed90431f1bda0fb770a9543b49437f0fa2454b4266f16ea0",
+  "bytes": 15311,
+  "notes": "Lockup horizontal Harness du dépôt officiel harness/harness."
+}

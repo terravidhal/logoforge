@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "TeamCity",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/TeamCity_icon.svg",
+  "fileLabel": "TeamCity_icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Marque JetBrains/TeamCity ; utiliser les assets de la page Brand officielle sans modifier le tracé.",
+  "termsQuote": "JetBrains Brand Assets",
+  "transformation": "none",
+  "sha256": "5d729ac2533762f3cb08b98d90693276ac5ee5360ed7a1059d862571e7d67c32",
+  "bytes": 2731,
+  "notes": "Icône produit TeamCity servie par resources.jetbrains.com."
+}

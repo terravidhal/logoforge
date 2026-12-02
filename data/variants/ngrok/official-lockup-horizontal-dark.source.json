@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "ngrok",
+  "origin": "official-site",
+  "page": "https://ngrok.com/brand",
+  "pageTitle": "Brand resources, logos, and media assets | ngrok",
+  "file": "https://ngrok.com/assets/brand/ngrok/svg/ngrok-logo-white.svg",
+  "fileLabel": "ngrok-logo-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ngrok.com/brand",
+  "conditions": "Assets officiels ngrok publiés sur la page Brand ; respecter les conditions d'usage de la marque.",
+  "termsQuote": "Brand resources, logos, and media assets | ngrok",
+  "transformation": "none",
+  "sha256": "55ff86701e4ab91ae8586312b9ccdb6b9da7e4805cdfc8ada58ad5347a02a8c9",
+  "bytes": 2766,
+  "notes": "Lockup horizontal ngrok pour fond sombre. Extrait du kit ngrok-logos.zip de la page Brand."
+}

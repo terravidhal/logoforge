@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "letsencrypt",
+  "checked": [
+    {
+      "page": "https://github.com/letsencrypt/website",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie l'icône et le lockup horizontal ; les fichiers standard/wide contiennent un foreignObject et ne sont pas des SVG autonomes exploitables ; aucun vertical ni wordmark propre.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Let's Encrypt publie icône et lockup horizontal ; vertical et wordmark absents."
+}

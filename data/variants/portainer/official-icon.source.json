@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Portainer",
+  "origin": "official-github",
+  "page": "https://github.com/portainer/portainer/tree/release/2.45/app/assets/ico",
+  "pageTitle": "portainer/portainer — app/assets/ico",
+  "file": "https://raw.githubusercontent.com/portainer/portainer/release/2.45/app/assets/ico/logomark.svg",
+  "fileLabel": "app/assets/ico/logomark.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/portainer/portainer/blob/release/2.45/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Portainer ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "This software is provided 'as-is', without any express or implied warranty.",
+  "transformation": "none",
+  "sha256": "fe240b6a3406092269ab400d374a19663177874234622332d16a0f0e3a5a6855",
+  "bytes": 693,
+  "notes": "Logomark Portainer du dépôt officiel portainer/portainer."
+}

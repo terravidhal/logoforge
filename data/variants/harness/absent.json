@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "harness",
+  "checked": [
+    {
+      "page": "https://github.com/harness/harness",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie l'icône et le lockup horizontal ; aucun vertical ni wordmark.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Harness publie icône et horizontal ; vertical et wordmark absents."
+}

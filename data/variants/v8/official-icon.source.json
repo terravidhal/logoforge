@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "V8",
+  "origin": "official-github",
+  "page": "https://github.com/v8/v8.dev/tree/main/src/_img",
+  "pageTitle": "v8/v8.dev — src/_img",
+  "file": "https://raw.githubusercontent.com/v8/v8.dev/main/src/_img/v8.svg",
+  "fileLabel": "src/_img/v8.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/v8/v8.dev/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de V8 ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "f6cb531277060cd6eda1a8f42d08a02e9c30648e3e71f33532f571127e72e00d",
+  "bytes": 2343,
+  "notes": "Icône V8 du dépôt officiel du site v8.dev."
+}

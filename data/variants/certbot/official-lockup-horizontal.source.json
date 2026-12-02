@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Certbot",
+  "origin": "official-site",
+  "page": "https://certbot.eff.org/",
+  "pageTitle": "Certbot",
+  "file": "https://certbot.eff.org/assets/certbot-logo-1A-6d3526936bd519275528105555f03904956c040da2be6ee981ef4777389a4cd2.svg",
+  "fileLabel": "certbot-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://certbot.eff.org/",
+  "conditions": "Logo Certbot publié sur le site officiel du projet (EFF) ; ne pas modifier le tracé.",
+  "termsQuote": "Certbot",
+  "transformation": "none",
+  "sha256": "78eaecca57d33289959bf5dd6f10546896ecf57bbd34c234975a1ca0216e3d5a",
+  "bytes": 10533,
+  "notes": "Lockup horizontal Certbot servi par certbot.eff.org."
+}

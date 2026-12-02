@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Pulumi",
+  "origin": "official-site",
+  "page": "https://brand.pulumi.com/",
+  "pageTitle": "Pulumi brand guidelines",
+  "file": "https://brand.pulumi.com/pulumi-brand-assets.zip",
+  "fileLabel": "brand-assets/logos/svg/pulumi-icon-square-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://brand.pulumi.com/",
+  "conditions": "Assets officiels Pulumi publiés sur brand.pulumi.com ; respecter les guidelines de la marque et ne pas modifier les fichiers.",
+  "termsQuote": "Guidelines, assets, and tools for working with the Pulumi brand.",
+  "transformation": "none",
+  "sha256": "05b35fc7069811e6e12789e7695b85b279631b08cb4b6f666ac9877884b559a6",
+  "bytes": 2995,
+  "notes": "Extrait de pulumi-brand-assets.zip (kit officiel brand.pulumi.com), fichier conservé tel quel."
+}

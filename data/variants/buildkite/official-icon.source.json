@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Buildkite",
+  "origin": "official-site",
+  "page": "https://buildkite.com/about/brand-assets/",
+  "pageTitle": "Buildkite Brand | Please use our assets with respect | Buildkite",
+  "file": "https://buildkite.com/_astro/buildkite-mark.D56ywXpU.svg",
+  "fileLabel": "buildkite-mark.D56ywXpU.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://buildkite.com/about/brand-assets/",
+  "conditions": "Assets officiels Buildkite de la page Brand assets ; respecter les conditions d'usage de la marque.",
+  "termsQuote": "Buildkite Brand | Please use our assets with respect",
+  "transformation": "none",
+  "sha256": "d3e31ab1ee183c5f2975291d219182d4ae6a37ac33c614fafcfa5d7e146628af",
+  "bytes": 402,
+  "notes": "Icône Buildkite du kit officiel de la page Brand assets."
+}

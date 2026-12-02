@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "linkerd",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/linkerd",
+  "pageTitle": "cncf/artwork — projects/linkerd",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/linkerd/stacked/color/linkerd-stacked-color.svg",
+  "fileLabel": "projects/linkerd/stacked/color/linkerd-stacked-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "9b2bdd3cfe8ef830864af98fd5e9007b28909d5348fd5ca0028842fe41ed85f6",
+  "bytes": 4879,
+  "notes": "Fichier stacked officiel du projet linkerd (color) du dépôt cncf/artwork, conservé tel quel."
+}

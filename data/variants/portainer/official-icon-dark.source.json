@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Portainer",
+  "origin": "official-github",
+  "page": "https://github.com/portainer/portainer/tree/release/2.45/app/react/sidebar",
+  "pageTitle": "portainer/portainer — app/react/sidebar",
+  "file": "https://raw.githubusercontent.com/portainer/portainer/release/2.45/app/react/sidebar/portainer-p-icon-white.svg",
+  "fileLabel": "app/react/sidebar/portainer-p-icon-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/portainer/portainer/blob/release/2.45/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Portainer ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "This software is provided 'as-is', without any express or implied warranty.",
+  "transformation": "none",
+  "sha256": "70e1e8de0813937ce82bde8e0f7cefadb9dff499650f28bc437f2af36416fc84",
+  "bytes": 699,
+  "notes": "Icône Portainer blanche publiée pour les fonds sombres."
+}

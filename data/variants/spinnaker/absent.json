@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "spinnaker",
+  "checked": [
+    {
+      "page": "https://github.com/spinnaker/spinnaker.io",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie un lockup vertical et un wordmark blanc ; aucune icône seule ni lockup horizontal.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://spinnaker.io/",
+      "date": "2026-12-02",
+      "result": "Le site officiel n'expose que ces mêmes assets ; aucun logo horizontal ou icône seule.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Spinnaker publie vertical et wordmark blanc ; icône, horizontal et wordmark canonique absents."
+}

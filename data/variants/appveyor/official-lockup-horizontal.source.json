@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "AppVeyor",
+  "origin": "official-site",
+  "page": "https://www.appveyor.com/",
+  "pageTitle": "AppVeyor - CI/CD service for Windows, Linux and macOS",
+  "file": "https://www.appveyor.com/",
+  "fileLabel": "inline <svg> AppVeyor Logo",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.appveyor.com/",
+  "conditions": "Logo AppVeyor publié inline sur le site officiel ; extraction à l'identique, attribut xmlns mis entre guillemets pour validité XML, sans modification du tracé.",
+  "termsQuote": "AppVeyor Logo",
+  "transformation": "symbol-extraction",
+  "sha256": "54bf3cd8db42420e6b872897952e0d42687e38ea9c3cd2770422e7624535a4a1",
+  "bytes": 2897,
+  "notes": "SVG inline « AppVeyor Logo » extrait de la page d'accueil appveyor.com."
+}

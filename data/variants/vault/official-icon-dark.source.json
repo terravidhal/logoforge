@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Vault",
+  "origin": "official-github",
+  "page": "https://github.com/hashicorp/web-unified-docs",
+  "pageTitle": "hashicorp/web-unified-docs",
+  "file": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/vault/v1.10.x/img/logo.svg",
+  "fileLabel": "content/vault/v1.10.x/img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hashicorp/web-unified-docs/blob/main/LICENSE",
+  "conditions": "Logo HashiCorp ou du produit publié dans le dépôt officiel hashicorp/web-unified-docs ; la marque reste celle de HashiCorp.",
+  "termsQuote": "Business Source License",
+  "transformation": "none",
+  "sha256": "ebf89e60ca2b9f34660c47549db699b076071c2a2df24bc3c12f1c6c70191ee7",
+  "bytes": 341,
+  "notes": "Icône Vault blanche publiée pour les fonds sombres."
+}

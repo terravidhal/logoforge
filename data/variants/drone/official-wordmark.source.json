@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Drone",
+  "origin": "official-site",
+  "page": "https://www.drone.io/",
+  "pageTitle": "Drone CI – Automate Software Testing and Delivery",
+  "file": "https://www.drone.io/images/logo-f06b66939d.svg",
+  "fileLabel": "logo-f06b66939d.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.drone.io/",
+  "conditions": "Logo Drone publié sur le site officiel ; ne pas modifier le tracé.",
+  "termsQuote": "Drone is a self-service Continuous Integration platform for busy development teams.",
+  "transformation": "none",
+  "sha256": "a86b1426d474fd93187a4705873603e5a88c4f00f4811e0afbe50c6db8e5105f",
+  "bytes": 612,
+  "notes": "Wordmark Drone servi par drone.io."
+}

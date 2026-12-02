@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Podman",
+  "origin": "official-github",
+  "page": "https://github.com/containers/podman/tree/main/logo",
+  "pageTitle": "containers/podman — logo",
+  "file": "https://raw.githubusercontent.com/containers/podman/main/logo/podman-logo-source.svg",
+  "fileLabel": "logo/podman-logo-source.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/containers/podman/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Podman ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "9d7820c3f743425198fbb98daf2dcd76bf046047e30cc176a49de835d69cec1a",
+  "bytes": 34756,
+  "notes": "Lockup horizontal Podman (sceau + wordmark) du dépôt officiel containers/podman."
+}

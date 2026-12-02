@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nats",
+  "checked": [
+    {
+      "page": "https://github.com/cncf/artwork/tree/main/projects/nats",
+      "date": "2026-12-02",
+      "result": "Le dossier cncf/artwork publie les fichiers icon, horizontal et stacked en color/black/white, mais le fichier stacked est octet pour octet identique au horizontal : aucune variante verticale distincte n'est publiée, et aucun wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : NATS ne publie pas de lockup vertical distinct (stacked identique au horizontal) ni de wordmark seul dans cncf/artwork."
+}

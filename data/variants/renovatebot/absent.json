@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "renovatebot",
+  "checked": [
+    {
+      "page": "https://docs.renovatebot.com/",
+      "date": "2026-12-02",
+      "result": "La documentation officielle ne publie que assets/images/logo.png ; aucun SVG de logo téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/renovatebot/renovate",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient que deux SVG de bannières Mend Renovate, pas le logo Renovate.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Renovate ne publie pas de logo SVG ; la documentation officielle n'expose qu'un PNG."
+}

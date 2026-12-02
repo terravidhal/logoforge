@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Concourse",
+  "origin": "official-github",
+  "page": "https://github.com/concourse/concourse/tree/master/skymarshal/dexserver/web/themes/concourse",
+  "pageTitle": "concourse/concourse — skymarshal/dexserver/web/themes/concourse",
+  "file": "https://raw.githubusercontent.com/concourse/concourse/master/skymarshal/dexserver/web/themes/concourse/logo.svg",
+  "fileLabel": "skymarshal/dexserver/web/themes/concourse/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/concourse/concourse/blob/master/LICENSE.md",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Concourse ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "eb9bdf1e30b32eba473b5abd4d197097687c65e78f49ea20f4a73337a4c3cc6a",
+  "bytes": 18301,
+  "notes": "Icône Concourse blanche du dépôt officiel concourse/concourse ; aucune version colorée n'est publiée."
+}

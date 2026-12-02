@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pyscript",
+  "checked": [
+    {
+      "page": "https://github.com/pyscript/pyscript.net",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel du site publie une icône et un sticker (lockup horizontal) ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : PyScript publie icône et sticker horizontal ; vertical et wordmark absents."
+}

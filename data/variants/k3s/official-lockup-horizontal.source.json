@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "K3s",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/k3s",
+  "pageTitle": "cncf/artwork — projects/k3s",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/k3s/horizontal/color/k3s-horizontal-color.svg",
+  "fileLabel": "projects/k3s/horizontal/color/k3s-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "2a6147916f824bdd8451298c9a9000fd2f89a25265651f517a377a9f4837add8",
+  "bytes": 2273,
+  "notes": "Fichier horizontal officiel du projet K3s (color) du dépôt cncf/artwork, conservé tel quel."
+}

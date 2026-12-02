@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": ".NET",
+  "origin": "official-github",
+  "page": "https://github.com/dotnet/brand/tree/main/logo",
+  "pageTitle": "dotnet/brand — logo",
+  "file": "https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg",
+  "fileLabel": "logo/dotnet-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://github.com/dotnet/brand/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de .NET ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "CC0 1.0 Universal",
+  "transformation": "none",
+  "sha256": "f222062c4f59b7864163bd54d24fafc40f1e2f2513672e50bc08e5025d73e4e5",
+  "bytes": 1147,
+  "notes": "Icône .NET du dépôt officiel dotnet/brand."
+}

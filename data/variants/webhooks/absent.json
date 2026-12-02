@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "webhooks",
+  "checked": [
+    {
+      "page": "https://www.rfc-editor.org/rfc/rfc6455",
+      "date": "2026-12-02",
+      "result": "Webhooks est un concept technique générique ; aucune marque ni page officielle ne publie de logo propre. Aucun fichier n'est donc attribuable à une marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Webhooks est un terme générique sans marque officielle ; aucun logo SVG officiel à ajouter."
+}

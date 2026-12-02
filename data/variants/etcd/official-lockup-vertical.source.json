@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "etcd",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/etcd",
+  "pageTitle": "cncf/artwork — projects/etcd",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/etcd/stacked/color/etcd-stacked-color.svg",
+  "fileLabel": "projects/etcd/stacked/color/etcd-stacked-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "5142623b1b2b78acf67d383e39d7899d88d9e5b3019a1543b965d9a0a11efbaa",
+  "bytes": 3012,
+  "notes": "Fichier stacked officiel du projet etcd (color) du dépôt cncf/artwork, conservé tel quel."
+}

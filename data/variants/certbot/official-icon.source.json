@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Certbot",
+  "origin": "official-site",
+  "page": "https://certbot.eff.org/",
+  "pageTitle": "Certbot",
+  "file": "https://certbot.eff.org/assets/Certbot-solid-c4e500f9953fc8ee1d38cb0b22778163602a82cb2b39a5bc89211315c5c877c9.svg",
+  "fileLabel": "Certbot-solid.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://certbot.eff.org/",
+  "conditions": "Logo Certbot publié sur le site officiel du projet (EFF) ; ne pas modifier le tracé.",
+  "termsQuote": "Certbot",
+  "transformation": "none",
+  "sha256": "e636d2d8e663f880ee5a86a1f43a5f54734e649c65e95430e2e3c57614cb07d2",
+  "bytes": 5167,
+  "notes": "Icône Certbot (cadenas et rouage) servie par certbot.eff.org."
+}

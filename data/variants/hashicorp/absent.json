@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "hashicorp",
+  "checked": [
+    {
+      "page": "https://github.com/hashicorp/web-unified-docs",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel de documentation ne publie que le logo corporate blanc (icône et lockup) pour fonds sombres ; aucune version colorée.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.hashicorp.com/en/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand officielle a répondu HTTP 429 lors de la vérification ; le kit coloré n'a pas pu être téléchargé.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : seules les versions blanches du logo corporate HashiCorp ont été trouvées ; les variantes canoniques colorées restent absentes."
+}

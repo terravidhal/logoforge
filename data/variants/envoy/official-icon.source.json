@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Envoy",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/envoy",
+  "pageTitle": "cncf/artwork — projects/envoy",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/envoy/icon/color/envoy-icon-color.svg",
+  "fileLabel": "projects/envoy/icon/color/envoy-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "df8b8caf4cf8763be5932dc58d7272c03e50fc4dcfdf7eaee4a28a34d6ac5b7d",
+  "bytes": 1159,
+  "notes": "Fichier icon officiel du projet Envoy (color) du dépôt cncf/artwork, conservé tel quel."
+}

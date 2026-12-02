@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Chef",
+  "origin": "official-site",
+  "page": "https://www.chef.io/brand",
+  "pageTitle": "Chef Brand | Chef",
+  "file": "https://d1l5pp53ux74mz.cloudfront.net/docs/cheflibraries/brand-materials/progress_chef_primary_stacked.zip?sfvrsn=eab67eb4_3",
+  "fileLabel": "Progress_Chef_Primary_Stacked/Progress_Chef_Primary_Logo_Stacked.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.chef.io/brand",
+  "conditions": "Logos officiels Chef / Progress publiés sur la page Brand ; ne pas modifier le tracé.",
+  "termsQuote": "The Chef logo means a lot of things to a lot of people.",
+  "transformation": "none",
+  "sha256": "7e9dc087436e44b92393a1288307b5fc697b96563d6d9163df5068d6d5aa3581",
+  "bytes": 4337,
+  "notes": "Extrait du kit ZIP officiel de la page Brand chef.io."
+}

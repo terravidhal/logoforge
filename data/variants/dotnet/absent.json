@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dotnet",
+  "checked": [
+    {
+      "page": "https://github.com/dotnet/brand",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel dotnet/brand publie l'icône et des wordmarks ; aucun lockup horizontal ou vertical dédié.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : .NET publie icône et wordmark ; lockups horizontal et vertical absents."
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pm2",
+  "checked": [
+    {
+      "page": "https://pm2.io/",
+      "date": "2026-12-02",
+      "result": "Le site officiel référence uniquement https://pm2.io/assets/pm2-logo-1.png ; aucun SVG de logo.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/Unitech/pm2",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun fichier SVG de logo.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : PM2 ne publie pas de logo SVG officiel."
+}

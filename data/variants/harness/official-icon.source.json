@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Harness",
+  "origin": "official-github",
+  "page": "https://github.com/harness/harness/tree/main/web/src/icons",
+  "pageTitle": "harness/harness — web/src/icons",
+  "file": "https://raw.githubusercontent.com/harness/harness/main/web/src/icons/Harness.svg",
+  "fileLabel": "web/src/icons/Harness.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/harness/harness/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Harness ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "26e88a4e370ad1bc119b06bf8a97a97b103a5bb20679288d0e43860ae782e9d9",
+  "bytes": 933,
+  "notes": "Icône Harness du dépôt officiel harness/harness."
+}

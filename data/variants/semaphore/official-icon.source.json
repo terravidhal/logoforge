@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Semaphore",
+  "origin": "official-github",
+  "page": "https://github.com/semaphoreci/semaphore/tree/main/docs/static/img",
+  "pageTitle": "semaphoreci/semaphore — docs/static/img",
+  "file": "https://raw.githubusercontent.com/semaphoreci/semaphore/main/docs/static/img/logo.svg",
+  "fileLabel": "docs/static/img/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/semaphoreci/semaphore/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Semaphore ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "8550a8c937548e35bb56133abe96267233a45a557c9f5def686b8312162828bf",
+  "bytes": 522,
+  "notes": "Icône Semaphore du dépôt officiel semaphoreci/semaphore."
+}

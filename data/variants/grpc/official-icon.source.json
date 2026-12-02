@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "gRPC",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/grpc",
+  "pageTitle": "cncf/artwork — projects/grpc",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/grpc/icon/color/grpc-icon-color.svg",
+  "fileLabel": "projects/grpc/icon/color/grpc-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "ff4b554dd6bf29195cc33add811eb5e02530f317b5a92d67484b73465fd9e966",
+  "bytes": 16124,
+  "notes": "Fichier icon officiel du projet gRPC (color) du dépôt cncf/artwork, conservé tel quel."
+}

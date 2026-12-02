@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "OpenTofu",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/opentofu",
+  "pageTitle": "cncf/artwork — projects/opentofu",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/opentofu/horizontal/color/opentofu-horizontal-color.svg",
+  "fileLabel": "projects/opentofu/horizontal/color/opentofu-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "4d8f0cdd4233f182568f87e67804c87e536f9fde885c98572f92ae14495d54d7",
+  "bytes": 6463,
+  "notes": "Fichier horizontal officiel du projet OpenTofu (color) du dépôt cncf/artwork, conservé tel quel."
+}

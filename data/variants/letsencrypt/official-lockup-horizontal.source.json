@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Let's Encrypt",
+  "origin": "official-github",
+  "page": "https://github.com/letsencrypt/website/tree/main/static/images",
+  "pageTitle": "letsencrypt/website — static/images",
+  "file": "https://raw.githubusercontent.com/letsencrypt/website/main/static/images/letsencrypt-logo-horizontal.svg",
+  "fileLabel": "static/images/letsencrypt-logo-horizontal.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/letsencrypt/website/blob/main/LICENSE.txt",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Let's Encrypt ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Mozilla Public License Version 2.0",
+  "transformation": "none",
+  "sha256": "08c0794e8cd2db4d69dbe5b03f99e887e6a504c83ebcf370180d7fbf081d7baa",
+  "bytes": 13457,
+  "notes": "Lockup horizontal Let's Encrypt du dépôt officiel du site letsencrypt.org."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "GoCD",
+  "origin": "official-github",
+  "page": "https://github.com/gocd/gocd/tree/master/server/src/main/webapp/WEB-INF/rails/app/assets/images",
+  "pageTitle": "gocd/gocd — server/src/main/webapp/WEB-INF/rails/app/assets/images",
+  "file": "https://raw.githubusercontent.com/gocd/gocd/master/server/src/main/webapp/WEB-INF/rails/app/assets/images/go_logo.svg",
+  "fileLabel": "server/src/main/webapp/WEB-INF/rails/app/assets/images/go_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/gocd/gocd/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de GoCD ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "87e185a951d0cf96e5da1dec17b916b5d220f1d08fe17d7cffac13a48ca86056",
+  "bytes": 3760,
+  "notes": "Wordmark « go » du dépôt officiel gocd/gocd."
+}

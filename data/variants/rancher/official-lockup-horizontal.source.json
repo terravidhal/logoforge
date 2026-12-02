@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Rancher",
+  "origin": "official-github",
+  "page": "https://github.com/rancher/docs/tree/master/static/img",
+  "pageTitle": "rancher/docs — static/img",
+  "file": "https://raw.githubusercontent.com/rancher/docs/master/static/img/rancher-logo-horiz-blue.svg",
+  "fileLabel": "static/img/rancher-logo-horiz-blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/rancher/docs/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Rancher ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "7b43af550de61ad2f1e985b119005c8892942d1cb2cfe22a4ed7becebf64a19f",
+  "bytes": 2509,
+  "notes": "Lockup horizontal Rancher bleu du dépôt officiel rancher/docs."
+}

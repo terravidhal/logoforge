@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Puppet",
+  "origin": "official-site",
+  "page": "https://www.puppet.com/",
+  "pageTitle": "Perforce Puppet: Infrastructure Automation & Operations at Scale",
+  "file": "https://www.puppet.com/",
+  "fileLabel": "inline #logo-perforce-icon-reg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.puppet.com/",
+  "conditions": "Mark Puppet/Perforce publié inline sur le site officiel ; extraction à l'identique sans redessin, couleur de marque #4C00FF.",
+  "termsQuote": "Perforce Puppet: Infrastructure Automation & Operations at Scale",
+  "transformation": "symbol-extraction",
+  "sha256": "c7183553518ba01d8a9269f8967a5fe0c80c8e328b9b31281c68ca2acb7b9a90",
+  "bytes": 1120,
+  "notes": "SVG inline #logo-perforce-icon-reg extrait tel quel de la page d'accueil puppet.com."
+}

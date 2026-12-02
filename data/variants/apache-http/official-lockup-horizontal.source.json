@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Apache HTTP Server",
+  "origin": "official-site",
+  "page": "https://httpd.apache.org/",
+  "pageTitle": "Apache HTTP Server Project",
+  "file": "https://httpd.apache.org/images/httpd_logo.svg",
+  "fileLabel": "httpd_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.apache.org/foundation/marks/",
+  "conditions": "Logo officiel Apache HTTP Server publié sur httpd.apache.org ; la marque Apache reste celle de la Apache Software Foundation.",
+  "termsQuote": "Apache HTTP Server",
+  "transformation": "none",
+  "sha256": "113ae0f267913b270c72381a90618b11be20c6fc95fe1fc26e2047b8b30375d3",
+  "bytes": 23540,
+  "notes": "Lockup horizontal Apache HTTP Server servi par httpd.apache.org."
+}

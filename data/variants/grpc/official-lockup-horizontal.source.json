@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "gRPC",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/grpc",
+  "pageTitle": "cncf/artwork — projects/grpc",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/grpc/horizontal/color/grpc-horizontal-color.svg",
+  "fileLabel": "projects/grpc/horizontal/color/grpc-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "12561e1b8155db6fe1dd4573d6e7f3b7083551ed4887c29d4c48aca0ba004662",
+  "bytes": 16018,
+  "notes": "Fichier horizontal officiel du projet gRPC (color) du dépôt cncf/artwork, conservé tel quel."
+}

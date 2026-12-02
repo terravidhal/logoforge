@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Apache Tomcat",
+  "origin": "official-github",
+  "page": "https://github.com/apache/tomcat/tree/main/webapps/ROOT",
+  "pageTitle": "apache/tomcat — webapps/ROOT",
+  "file": "https://raw.githubusercontent.com/apache/tomcat/main/webapps/ROOT/tomcat.svg",
+  "fileLabel": "webapps/ROOT/tomcat.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/apache/tomcat/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Apache Tomcat ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "metadata-strip",
+  "sha256": "b25d175a2cc36aa9389a0ec1ba6d441236c582fa44c459a6ac67771ed7ff5658",
+  "bytes": 67299,
+  "notes": "Icône Tomcat (chat) du dépôt officiel apache/tomcat. Normalisation technique : préfixe de namespace svg: retiré, fallback foreignObject Adobe (1x1, non visuel) supprimé et width/height du root retirés ; le tracé et le viewBox sont inchangés."
+}

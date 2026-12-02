@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Spinnaker",
+  "origin": "official-github",
+  "page": "https://github.com/spinnaker/spinnaker.io/tree/master/static/icons",
+  "pageTitle": "spinnaker/spinnaker.io — static/icons",
+  "file": "https://raw.githubusercontent.com/spinnaker/spinnaker.io/master/static/icons/spinnaker-text-white.svg",
+  "fileLabel": "static/icons/spinnaker-text-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/spinnaker/spinnaker.io",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Spinnaker ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Spinnaker",
+  "transformation": "none",
+  "sha256": "4d30b451f54f50f17c14f03661979cd09b6292fd171a053032ae3648d154e739",
+  "bytes": 12216,
+  "notes": "Wordmark Spinnaker blanc publié pour les fonds sombres."
+}

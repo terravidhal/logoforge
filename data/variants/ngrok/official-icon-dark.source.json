@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "ngrok",
+  "origin": "official-site",
+  "page": "https://ngrok.com/brand",
+  "pageTitle": "Brand resources, logos, and media assets | ngrok",
+  "file": "https://ngrok.com/assets/brand/ngrok/svg/ngrok-n-white.svg",
+  "fileLabel": "ngrok-n-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://ngrok.com/brand",
+  "conditions": "Assets officiels ngrok publiés sur la page Brand ; respecter les conditions d'usage de la marque.",
+  "termsQuote": "Brand resources, logos, and media assets | ngrok",
+  "transformation": "none",
+  "sha256": "b11345f84c0c3d00275895e956f2014300700f88e36d366ce50f14e0319e44f4",
+  "bytes": 414,
+  "notes": "Icône ngrok pour fond sombre. Extrait du kit ngrok-logos.zip de la page Brand."
+}

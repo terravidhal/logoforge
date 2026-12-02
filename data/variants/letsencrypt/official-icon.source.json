@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Let's Encrypt",
+  "origin": "official-github",
+  "page": "https://github.com/letsencrypt/website/tree/main/static/images",
+  "pageTitle": "letsencrypt/website — static/images",
+  "file": "https://raw.githubusercontent.com/letsencrypt/website/main/static/images/le-logo-lockonly.svg",
+  "fileLabel": "static/images/le-logo-lockonly.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/letsencrypt/website/blob/main/LICENSE.txt",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Let's Encrypt ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Mozilla Public License Version 2.0",
+  "transformation": "none",
+  "sha256": "be8ae49bb0dc33eb1c23a62465334df7dfeb1ea7c5b7a103da3439161cdb42fa",
+  "bytes": 2502,
+  "notes": "Icône Let's Encrypt (cadenas et soleil) du dépôt officiel du site letsencrypt.org."
+}

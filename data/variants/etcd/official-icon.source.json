@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "etcd",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/etcd",
+  "pageTitle": "cncf/artwork — projects/etcd",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/etcd/icon/color/etcd-icon-color.svg",
+  "fileLabel": "projects/etcd/icon/color/etcd-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "67535552e9930d1b0b9fb76db7bfe4367ec9e644badce29fb4534c05685fb723",
+  "bytes": 1820,
+  "notes": "Fichier icon officiel du projet etcd (color) du dépôt cncf/artwork, conservé tel quel."
+}

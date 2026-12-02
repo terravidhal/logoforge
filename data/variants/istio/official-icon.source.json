@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Istio",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/istio",
+  "pageTitle": "cncf/artwork — projects/istio",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/istio/icon/color/istio-icon-color.svg",
+  "fileLabel": "projects/istio/icon/color/istio-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "f5d5e6e64b794721fc698e05fd64004f73efbe2a3bdedf3a20394db44b71c889",
+  "bytes": 1061,
+  "notes": "Fichier icon officiel du projet Istio (color) du dépôt cncf/artwork, conservé tel quel."
+}

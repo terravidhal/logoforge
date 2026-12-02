@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rabbitmq",
+  "checked": [
+    {
+      "page": "https://github.com/rabbitmq/rabbitmq-server",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie un lockup horizontal ; aucune icône seule, aucun vertical ni wordmark.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : RabbitMQ publie un lockup horizontal ; icône, vertical et wordmark absents."
+}

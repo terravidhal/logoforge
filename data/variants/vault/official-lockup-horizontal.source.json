@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Vault",
+  "origin": "official-github",
+  "page": "https://github.com/hashicorp/web-unified-docs",
+  "pageTitle": "hashicorp/web-unified-docs",
+  "file": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/vault/v1.10.x/img/logo-text.svg",
+  "fileLabel": "content/vault/v1.10.x/img/logo-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hashicorp/web-unified-docs/blob/main/LICENSE",
+  "conditions": "Logo HashiCorp ou du produit publié dans le dépôt officiel hashicorp/web-unified-docs ; la marque reste celle de HashiCorp.",
+  "termsQuote": "Business Source License",
+  "transformation": "none",
+  "sha256": "c450dbd21e54f47ec07b2139489334fde4faa890fd5c07996949b2df17c98157",
+  "bytes": 1359,
+  "notes": "Lockup horizontal Vault (icône + wordmark) du dépôt officiel de documentation HashiCorp."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bamboo",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Overview - Logos - Atlassian Design",
+  "file": "https://atlassian.design/assets/0bd40ac0c75d/logos/bamboo_app.zip",
+  "fileLabel": "Bamboo/SVG/ Bamboo mark brand RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Logo officiel Bamboo fourni par Atlassian ; ne pas décomposer ni recomposer les assets officiels.",
+  "termsQuote": "Never compose your own attribution logos or deconstruct the official assets.",
+  "transformation": "none",
+  "sha256": "b6cb1e3447957d04dd59b33d615adfd9517625ca48d6cca4c8f43573a4915404",
+  "bytes": 1041,
+  "notes": "Extrait de bamboo_app.zip (kit officiel Atlassian Design)."
+}

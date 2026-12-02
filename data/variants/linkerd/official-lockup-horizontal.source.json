@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "linkerd",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/linkerd",
+  "pageTitle": "cncf/artwork — projects/linkerd",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/linkerd/horizontal/color/linkerd-horizontal-color.svg",
+  "fileLabel": "projects/linkerd/horizontal/color/linkerd-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "e66aa58144a5e65e8d2565f5f377e060fd673a37092c1ecdf65f2716591524e3",
+  "bytes": 4812,
+  "notes": "Fichier horizontal officiel du projet linkerd (color) du dépôt cncf/artwork, conservé tel quel."
+}

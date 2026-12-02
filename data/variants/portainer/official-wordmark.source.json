@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Portainer",
+  "origin": "official-github",
+  "page": "https://github.com/portainer/portainer/tree/release/2.45/app/assets/images",
+  "pageTitle": "portainer/portainer — app/assets/images",
+  "file": "https://raw.githubusercontent.com/portainer/portainer/release/2.45/app/assets/images/logo_alt_black.svg",
+  "fileLabel": "app/assets/images/logo_alt_black.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/portainer/portainer/blob/release/2.45/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Portainer ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "This software is provided 'as-is', without any express or implied warranty.",
+  "transformation": "none",
+  "sha256": "3223daf4431d9e5ac01a9231ac3906bdfe8cd434641fad83247a5473bf398408",
+  "bytes": 3117,
+  "notes": "Wordmark PORTainer.io noir du dépôt officiel portainer/portainer."
+}

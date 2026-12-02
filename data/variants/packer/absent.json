@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "packer",
+  "checked": [
+    {
+      "page": "https://github.com/hashicorp/web-unified-docs",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel de documentation publie le lockup horizontal Packer ; aucune icône seule, aucun lockup vertical ni wordmark.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.hashicorp.com/en/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand officielle a répondu HTTP 429 lors de la vérification ; aucun fichier supplémentaire n'a pu être récupéré.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Packer publie un lockup horizontal ; icône, vertical et wordmark absents."
+}

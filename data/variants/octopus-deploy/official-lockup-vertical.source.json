@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Octopus Deploy",
+  "origin": "official-site",
+  "page": "https://octopus.com/company/brand",
+  "pageTitle": "Octopus Deploy Brand - Octopus Deploy",
+  "file": "https://a.storyblok.com/f/185929/x/9c026bf3bd/octopus_logos.zip",
+  "fileLabel": "SVG Digital vector/LOGO_Octopus_vert_lightmode_2026.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://octopus.com/company/brand",
+  "conditions": "Logos officiels Octopus Deploy publiés sur la page Brand ; respecter les guidelines de la marque.",
+  "termsQuote": "Brand Guidelines and principles to create for Octopus with confidence",
+  "transformation": "none",
+  "sha256": "301c6bacd78da1af235f060a3e6a9782953ccb9323abc9e6c12b917802e80713",
+  "bytes": 3018,
+  "notes": "Extrait de octopus_logos.zip (kit officiel de la page Brand Octopus Deploy)."
+}

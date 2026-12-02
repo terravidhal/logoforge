@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "kafka",
+  "checked": [
+    {
+      "page": "https://github.com/apache/kafka",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie deux lockups horizontaux (clair/sombre) ; aucune icône seule, aucun vertical ni wordmark.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Kafka publie des lockups horizontaux ; icône, vertical et wordmark absents."
+}

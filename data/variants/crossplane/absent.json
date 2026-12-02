@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "crossplane",
+  "checked": [
+    {
+      "page": "https://github.com/cncf/artwork/tree/main/projects/crossplane",
+      "date": "2026-12-02",
+      "result": "Le dossier cncf/artwork publie les variantes icône, horizontal et stacked (color/black/white) ; aucun wordmark seul n'est fourni.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Crossplane publie icône, horizontal et stacked dans cncf/artwork, sans wordmark seul."
+}

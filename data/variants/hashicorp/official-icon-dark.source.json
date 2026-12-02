@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "HashiCorp",
+  "origin": "official-github",
+  "page": "https://github.com/hashicorp/web-unified-docs",
+  "pageTitle": "hashicorp/web-unified-docs",
+  "file": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/vault/v1.10.x/img/hashicorp-logos/h-logo.svg",
+  "fileLabel": "content/vault/v1.10.x/img/hashicorp-logos/h-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hashicorp/web-unified-docs/blob/main/LICENSE",
+  "conditions": "Logo HashiCorp ou du produit publié dans le dépôt officiel hashicorp/web-unified-docs ; la marque reste celle de HashiCorp.",
+  "termsQuote": "Business Source License",
+  "transformation": "none",
+  "sha256": "15a41674922f95f23b46c6f6d95571535d6b3b5423ac17cbf1aab9177ab0995e",
+  "bytes": 411,
+  "notes": "Icône corporate HashiCorp blanche publiée pour les fonds sombres."
+}

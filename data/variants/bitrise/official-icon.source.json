@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bitrise",
+  "origin": "official-site",
+  "page": "https://bitrise.io/press",
+  "pageTitle": "Press | Bitrise",
+  "file": "https://bitrise.io/wf/footer-bitrise-icon.svg",
+  "fileLabel": "footer-bitrise-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://bitrise.io/press",
+  "conditions": "Logo Bitrise publié sur la page Press ; utiliser les assets pour parler de Bitrise sans modifier le tracé.",
+  "termsQuote": "Download our logos, photos of our offices and founders, and product images that you can use when writing about Bitrise.",
+  "transformation": "none",
+  "sha256": "fddfa4897d8ea1ae1c2461cec117d6a5cde653cb9e4d33a6f5407b7b34360d1d",
+  "bytes": 1335,
+  "notes": "Icône Bitrise servie par bitrise.io sur la page Press."
+}

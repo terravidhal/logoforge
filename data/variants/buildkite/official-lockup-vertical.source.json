@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Buildkite",
+  "origin": "official-site",
+  "page": "https://buildkite.com/about/brand-assets/",
+  "pageTitle": "Buildkite Brand | Please use our assets with respect | Buildkite",
+  "file": "https://buildkite.com/_astro/buildkite-logo-portrait-on-light.D9M316d3.svg",
+  "fileLabel": "buildkite-logo-portrait-on-light.D9M316d3.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://buildkite.com/about/brand-assets/",
+  "conditions": "Assets officiels Buildkite de la page Brand assets ; respecter les conditions d'usage de la marque.",
+  "termsQuote": "Buildkite Brand | Please use our assets with respect",
+  "transformation": "none",
+  "sha256": "27f301b394542bbcae8e2839bc18f25eeb597a77c6119fba99b4772262690a56",
+  "bytes": 2307,
+  "notes": "Lockup vertical Buildkite pour fond clair."
+}

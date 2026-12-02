@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Buildkite",
+  "origin": "official-site",
+  "page": "https://buildkite.com/about/brand-assets/",
+  "pageTitle": "Buildkite Brand | Please use our assets with respect | Buildkite",
+  "file": "https://buildkite.com/_astro/buildkite-wordmark-on-light.DoTuq0L_.svg",
+  "fileLabel": "buildkite-wordmark-on-light.DoTuq0L_.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://buildkite.com/about/brand-assets/",
+  "conditions": "Assets officiels Buildkite de la page Brand assets ; respecter les conditions d'usage de la marque.",
+  "termsQuote": "Buildkite Brand | Please use our assets with respect",
+  "transformation": "none",
+  "sha256": "19ca73b94d0e45941f430fbf8c7680ad119a409323a2f04327e5cfeadcab6228",
+  "bytes": 1983,
+  "notes": "Wordmark Buildkite pour fond clair."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Drone",
+  "origin": "official-site",
+  "page": "https://www.drone.io/",
+  "pageTitle": "Drone CI – Automate Software Testing and Delivery",
+  "file": "https://www.drone.io/images/logo2-5d91833e3b.svg",
+  "fileLabel": "logo2-5d91833e3b.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.drone.io/",
+  "conditions": "Logo Drone publié sur le site officiel ; ne pas modifier le tracé.",
+  "termsQuote": "Drone is a self-service Continuous Integration platform for busy development teams.",
+  "transformation": "none",
+  "sha256": "0e439661529e96d62fe319ea4a29860bff4caaf154609639db48e398f721563c",
+  "bytes": 4528,
+  "notes": "Lockup horizontal Drone (icône + wordmark) servi par drone.io."
+}

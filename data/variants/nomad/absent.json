@@ -1,0 +1,29 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "nomad",
+  "checked": [
+    {
+      "page": "https://github.com/hashicorp/web-unified-docs",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel de documentation publie un lockup horizontal Nomad et un lockup vertical avec attribution HashiCorp ; aucune icône seule ni wordmark.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.hashicorp.com/en/brand",
+      "date": "2026-12-02",
+      "result": "La page Brand officielle a répondu HTTP 429 lors de la vérification ; aucun fichier supplémentaire n'a pu être récupéré.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Nomad publie horizontal et vertical dans la documentation officielle ; icône seule et wordmark absents."
+}

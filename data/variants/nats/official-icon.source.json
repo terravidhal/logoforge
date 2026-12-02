@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "NATS",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/nats",
+  "pageTitle": "cncf/artwork — projects/nats",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/nats/icon/color/nats-icon-color.svg",
+  "fileLabel": "projects/nats/icon/color/nats-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "aeac64fac2ef4226a921508afc8097bd6300cdc9361779acdd19ec650a961992",
+  "bytes": 606,
+  "notes": "Fichier icon officiel du projet NATS (color) du dépôt cncf/artwork, conservé tel quel."
+}

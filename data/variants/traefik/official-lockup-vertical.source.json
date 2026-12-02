@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Traefik Proxy",
+  "origin": "official-github",
+  "page": "https://github.com/traefik/traefik/tree/master/docs/content/assets/img",
+  "pageTitle": "traefik/traefik — docs/content/assets/img",
+  "file": "https://raw.githubusercontent.com/traefik/traefik/master/docs/content/assets/img/traefikproxy-vertical-logo-color.svg",
+  "fileLabel": "docs/content/assets/img/traefikproxy-vertical-logo-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/traefik/traefik/blob/master/LICENSE.md",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Traefik Proxy ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "0eaf113a2b949750e33986d5a8d33708b4b412e17e278b58ebc2ae8d2313910e",
+  "bytes": 20469,
+  "notes": "Lockup vertical Traefik Proxy du dépôt officiel traefik/traefik."
+}

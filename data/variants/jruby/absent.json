@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "jruby",
+  "checked": [
+    {
+      "page": "https://www.jruby.org/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne publie aucun SVG de logo JRuby ; seuls des visuels tiers et favicons sont présents.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/jruby/jruby",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun fichier SVG de logo de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : JRuby ne publie pas de logo SVG officiel."
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "websocket",
+  "checked": [
+    {
+      "page": "https://www.rfc-editor.org/rfc/rfc6455",
+      "date": "2026-12-02",
+      "result": "La spécification officielle du protocole WebSocket ne définit aucun logo de marque ; aucune page officielle ne publie de SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : WebSocket est un protocole standard sans marque graphique officielle ; aucun logo SVG officiel à ajouter."
+}

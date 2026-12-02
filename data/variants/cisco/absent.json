@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "cisco",
+  "checked": [
+    {
+      "page": "https://www.cisco.com/c/en/us/about/brand-center.html",
+      "date": "2026-12-02",
+      "result": "La page Brand Center officielle a répondu HTTP 403 (accès bloqué) lors de la vérification ; aucun fichier n'a pu être récupéré.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.cisco.com/",
+      "date": "2026-12-02",
+      "result": "Le domaine cisco.com a répondu HTTP 403 depuis l'environnement de collecte ; aucun SVG n'a pu être vérifié.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : le Brand Center Cisco est inaccessible (HTTP 403) ; aucun logo n'est ajouté sans source vérifiée."
+}

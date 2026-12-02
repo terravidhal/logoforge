@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dependabot",
+  "checked": [
+    {
+      "page": "https://github.com/dependabot/dependabot-core",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient qu'un schéma d'architecture SVG, aucun logo de marque.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/dependabot",
+      "date": "2026-12-02",
+      "result": "L'organisation GitHub Dependabot n'expose aucun fichier SVG de logo dans ses dépôts publics.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG de logo Dependabot n'est publié dans les dépôts officiels ; le logo Dependabot n'existe qu'en PNG sur les pages produit."
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "rancher",
+  "checked": [
+    {
+      "page": "https://github.com/rancher/docs",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie l'icône, le lockup horizontal et le lockup vertical ; aucun wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Rancher publie icône, horizontal et vertical ; wordmark absent."
+}

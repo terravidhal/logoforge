@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "cPanel",
+  "origin": "official-site",
+  "page": "https://www.cpanel.net/company/cpanel-brand-guide/",
+  "pageTitle": "cPanel & WHM Brand Guide Logo | cPanel",
+  "file": "https://www.cpanel.net/wp-content/themes/cPbase/assets/downloads/logos/cPanel-Logo-Kit.zip",
+  "fileLabel": "cPanel-Logo-Kit/RGB/SVG/cPanel_orange.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.cpanel.net/company/cpanel-brand-guide/",
+  "conditions": "Logos officiels cPanel publiés dans le kit de la page Brand ; ne pas modifier le tracé.",
+  "termsQuote": "cPanel, WebHost Manager and WHM are registered trademarks of WebPros International L.L.C.",
+  "transformation": "none",
+  "sha256": "df634164b9bc0dea62229ce26fac00628da1c9f5df7658b00580c623a101cb3f",
+  "bytes": 4269,
+  "notes": "Extrait de cPanel-Logo-Kit.zip (kit officiel cPanel)."
+}

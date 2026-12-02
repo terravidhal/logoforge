@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Vagrant",
+  "origin": "official-github",
+  "page": "https://github.com/hashicorp/web-unified-docs",
+  "pageTitle": "hashicorp/web-unified-docs",
+  "file": "https://raw.githubusercontent.com/hashicorp/web-unified-docs/main/content/vagrant/v2.4.9/img/logo-text.svg",
+  "fileLabel": "content/vagrant/v2.4.9/img/logo-text.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/hashicorp/web-unified-docs/blob/main/LICENSE",
+  "conditions": "Logo HashiCorp ou du produit publié dans le dépôt officiel hashicorp/web-unified-docs ; la marque reste celle de HashiCorp.",
+  "termsQuote": "Business Source License",
+  "transformation": "none",
+  "sha256": "eb6414a359f84e38c306204512103aa47201c5fc1cb1c6d751f5390d696789c5",
+  "bytes": 2228,
+  "notes": "Lockup horizontal Vagrant (icône + wordmark) du dépôt officiel de documentation HashiCorp."
+}

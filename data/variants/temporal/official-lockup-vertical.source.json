@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "Temporal",
+  "origin": "official-site",
+  "page": "https://temporal.io/brand",
+  "pageTitle": "Brand | Temporal",
+  "file": "https://images.ctfassets.net/0uuz8ydxyd9p/4trsvKnpkfJ9qTRn8Xtmyg/9e0b94c252f0c540e5986cf19a5e33b1/Temporal_LogoLockup_Vertical_dark_1.svg",
+  "fileLabel": "Temporal_LogoLockup_Vertical_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://temporal.io/brand",
+  "conditions": "Logos officiels Temporal publiés comme kit média sur temporal.io/brand ; ne pas modifier le tracé.",
+  "termsQuote": "Brand | Temporal",
+  "transformation": "none",
+  "sha256": "ccabe84104942af30a054588bff9569a19f97595b7f3884a095763db48b134ca",
+  "bytes": 4503,
+  "notes": "Lockup vertical Temporal pour fond clair. Fichier servi par le CDN CMS de Temporal depuis la page Brand."
+}

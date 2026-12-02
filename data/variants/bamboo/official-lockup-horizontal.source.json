@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Bamboo",
+  "origin": "official-site",
+  "page": "https://atlassian.design/foundations/logos",
+  "pageTitle": "Overview - Logos - Atlassian Design",
+  "file": "https://atlassian.design/assets/0bd40ac0c75d/logos/bamboo_app.zip",
+  "fileLabel": "Bamboo/SVG/logo-light_Bamboo_logo_brand_RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.atlassian.com/legal/trademark",
+  "conditions": "Logo officiel Bamboo fourni par Atlassian ; ne pas décomposer ni recomposer les assets officiels.",
+  "termsQuote": "Never compose your own attribution logos or deconstruct the official assets.",
+  "transformation": "none",
+  "sha256": "f0d484d3d2d0247dfd5a654cd15a6cbd2fc4bceff6aa56c072e2b5a782a15e93",
+  "bytes": 3815,
+  "notes": "Extrait de bamboo_app.zip (kit officiel Atlassian Design)."
+}

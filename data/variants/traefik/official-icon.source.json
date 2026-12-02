@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Traefik Proxy",
+  "origin": "official-site",
+  "page": "https://doc.traefik.io/traefik/",
+  "pageTitle": "Traefik Proxy Documentation",
+  "file": "https://doc.traefik.io/traefik/assets/images/logo-traefik-proxy-icon.svg",
+  "fileLabel": "logo-traefik-proxy-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://traefik.io/",
+  "conditions": "Logo Traefik Proxy publié dans la documentation officielle ; ne pas modifier le tracé.",
+  "termsQuote": "Traefik is an open-source Application Proxy",
+  "transformation": "none",
+  "sha256": "ba0e4a52bbd575c337fe60b172fbef1ea889ce6d7e56682bc31827ec36b6646b",
+  "bytes": 1687,
+  "notes": "Icône Traefik Proxy du site officiel de documentation."
+}

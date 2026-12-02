@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "teamcity",
+  "checked": [
+    {
+      "page": "https://www.jetbrains.com/company/brand/",
+      "date": "2026-12-02",
+      "result": "Le kit JetBrains publie l'icône TeamCity ; aucun lockup horizontal/vertical ni wordmark spécifique.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : TeamCity ne publie qu'une icône dans le kit JetBrains."
+}

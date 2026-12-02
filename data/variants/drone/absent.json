@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "drone",
+  "checked": [
+    {
+      "page": "https://www.drone.io/",
+      "date": "2026-12-02",
+      "result": "Le site officiel publie un lockup horizontal et un wordmark ; aucune icône seule ni vertical.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Drone publie horizontal et wordmark ; icône et vertical absents."
+}

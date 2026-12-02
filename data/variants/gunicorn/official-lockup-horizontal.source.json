@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Gunicorn",
+  "origin": "official-github",
+  "page": "https://github.com/benoitc/gunicorn/tree/master/docs/content/assets",
+  "pageTitle": "benoitc/gunicorn — docs/content/assets",
+  "file": "https://raw.githubusercontent.com/benoitc/gunicorn/master/docs/content/assets/gunicorn.svg",
+  "fileLabel": "docs/content/assets/gunicorn.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/benoitc/gunicorn/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Gunicorn ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "2009-2026 (c) Benoît Chesneau",
+  "transformation": "none",
+  "sha256": "e673a6427fd5ea75e6c1595b87012562606389cc2edac1c67c49a08e5974330a",
+  "bytes": 12798,
+  "notes": "Lockup horizontal Gunicorn (mascotte + wordmark) du dépôt officiel benoitc/gunicorn."
+}

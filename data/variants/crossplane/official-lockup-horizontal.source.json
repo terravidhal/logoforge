@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Crossplane",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/crossplane",
+  "pageTitle": "cncf/artwork — projects/crossplane",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/crossplane/horizontal/color/crossplane-horizontal-color.svg",
+  "fileLabel": "projects/crossplane/horizontal/color/crossplane-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "61325f749d7d0cfa218de3e45615e1465f5f572487ef3edffce5948f4e1f8293",
+  "bytes": 12589,
+  "notes": "Fichier horizontal officiel du projet Crossplane (color) du dépôt cncf/artwork, conservé tel quel."
+}

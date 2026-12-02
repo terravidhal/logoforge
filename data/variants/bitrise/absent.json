@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "bitrise",
+  "checked": [
+    {
+      "page": "https://bitrise.io/press",
+      "date": "2026-12-02",
+      "result": "La page Press publie l'icône et le lockup horizontal ; aucun vertical ni wordmark séparé.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Bitrise publie icône et horizontal ; vertical et wordmark absents."
+}

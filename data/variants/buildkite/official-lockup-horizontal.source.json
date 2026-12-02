@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Buildkite",
+  "origin": "official-site",
+  "page": "https://buildkite.com/about/brand-assets/",
+  "pageTitle": "Buildkite Brand | Please use our assets with respect | Buildkite",
+  "file": "https://buildkite.com/_astro/buildkite-logo-on-light.CD-oo-SO.svg",
+  "fileLabel": "buildkite-logo-on-light.CD-oo-SO.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://buildkite.com/about/brand-assets/",
+  "conditions": "Assets officiels Buildkite de la page Brand assets ; respecter les conditions d'usage de la marque.",
+  "termsQuote": "Buildkite Brand | Please use our assets with respect",
+  "transformation": "none",
+  "sha256": "6c9cf23ee62cd97f41adf932b54ec51e3cbcd7422028c61ea67d8b0e23e199f8",
+  "bytes": 2307,
+  "notes": "Lockup horizontal Buildkite pour fond clair."
+}

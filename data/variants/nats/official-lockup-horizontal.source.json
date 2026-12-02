@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "NATS",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/nats",
+  "pageTitle": "cncf/artwork — projects/nats",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/nats/horizontal/color/nats-horizontal-color.svg",
+  "fileLabel": "projects/nats/horizontal/color/nats-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "ba6e10944e2abc818d51b79bc04be4906642b286018aaf7cd84994a80f5f45e9",
+  "bytes": 1899,
+  "notes": "Fichier horizontal officiel du projet NATS (color) du dépôt cncf/artwork, conservé tel quel."
+}

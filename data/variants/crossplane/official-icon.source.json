@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Crossplane",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/crossplane",
+  "pageTitle": "cncf/artwork — projects/crossplane",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/crossplane/icon/color/crossplane-icon-color.svg",
+  "fileLabel": "projects/crossplane/icon/color/crossplane-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "79f72a5cd3c21a760bffabe60d953c75f06d8de8820e70ba0911a782a2d69fb3",
+  "bytes": 3185,
+  "notes": "Fichier icon officiel du projet Crossplane (color) du dépôt cncf/artwork, conservé tel quel."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Traefik Proxy",
+  "origin": "official-site",
+  "page": "https://doc.traefik.io/traefik/",
+  "pageTitle": "Traefik Proxy Documentation",
+  "file": "https://doc.traefik.io/traefik/assets/images/logo-traefik-proxy-logo.svg",
+  "fileLabel": "logo-traefik-proxy-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://traefik.io/",
+  "conditions": "Logo Traefik Proxy publié dans la documentation officielle ; ne pas modifier le tracé.",
+  "termsQuote": "Traefik is an open-source Application Proxy",
+  "transformation": "none",
+  "sha256": "2d1841c3c4039037713672dcefdf31d1b834d26b13ce34459d631023063cbecb",
+  "bytes": 8848,
+  "notes": "Lockup horizontal Traefik Proxy du site officiel de documentation."
+}

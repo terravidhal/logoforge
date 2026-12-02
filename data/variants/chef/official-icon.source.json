@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Chef",
+  "origin": "official-site",
+  "page": "https://www.chef.io/brand",
+  "pageTitle": "Chef Brand | Chef",
+  "file": "https://d1l5pp53ux74mz.cloudfront.net/docs/cheflibraries/brand-materials/progress_chef_symbol.zip?sfvrsn=46192893_3",
+  "fileLabel": "Progress_Chef_Symbol/Progress_Chef_Symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.chef.io/brand",
+  "conditions": "Logos officiels Chef / Progress publiés sur la page Brand ; ne pas modifier le tracé.",
+  "termsQuote": "The Chef logo means a lot of things to a lot of people.",
+  "transformation": "none",
+  "sha256": "ba71fb7872f212546db5ee84d03697b6adc0ba385b6070d6636e7bb84a60b1ae",
+  "bytes": 734,
+  "notes": "Extrait du kit ZIP officiel de la page Brand chef.io."
+}

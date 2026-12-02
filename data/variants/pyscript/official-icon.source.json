@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PyScript",
+  "origin": "official-github",
+  "page": "https://github.com/pyscript/pyscript.net/tree/main/assets/images",
+  "pageTitle": "pyscript/pyscript.net — assets/images",
+  "file": "https://raw.githubusercontent.com/pyscript/pyscript.net/main/assets/images/pyscript-logo-icon.svg",
+  "fileLabel": "assets/images/pyscript-logo-icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/pyscript/pyscript.net",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de PyScript ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "PyScript",
+  "transformation": "none",
+  "sha256": "5a5115b469752423dffa85c0a74674406a469183780834e76ad9ccb27e19451f",
+  "bytes": 746,
+  "notes": "Icône PyScript du dépôt officiel du site pyscript.net."
+}

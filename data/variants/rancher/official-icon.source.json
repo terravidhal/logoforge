@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Rancher",
+  "origin": "official-github",
+  "page": "https://github.com/rancher/docs/tree/master/static/imgs",
+  "pageTitle": "rancher/docs — static/imgs",
+  "file": "https://raw.githubusercontent.com/rancher/docs/master/static/imgs/rancher-logo-cow-blue.svg",
+  "fileLabel": "static/imgs/rancher-logo-cow-blue.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/rancher/docs/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de Rancher ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "5e6e5ef2d9f2610c4033f361193fc22a6206a84c6af4b4ef5fbe66d32acf3543",
+  "bytes": 1735,
+  "notes": "Icône Rancher (tête de vache) du dépôt officiel rancher/docs."
+}

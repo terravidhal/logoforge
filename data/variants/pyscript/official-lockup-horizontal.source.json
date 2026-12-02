@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "PyScript",
+  "origin": "official-github",
+  "page": "https://github.com/pyscript/pyscript.net/tree/main/assets/images",
+  "pageTitle": "pyscript/pyscript.net — assets/images",
+  "file": "https://raw.githubusercontent.com/pyscript/pyscript.net/main/assets/images/pyscript-sticker-black.svg",
+  "fileLabel": "assets/images/pyscript-sticker-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/pyscript/pyscript.net",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de PyScript ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "PyScript",
+  "transformation": "none",
+  "sha256": "3ef356891f9143c185c6cb7e0d8f9a2119451ba17a8f498cdaaf9f77479e9183",
+  "bytes": 2909,
+  "notes": "Sticker PyScript (lockup horizontal) du dépôt officiel du site pyscript.net."
+}

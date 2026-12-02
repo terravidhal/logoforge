@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "RabbitMQ",
+  "origin": "official-github",
+  "page": "https://github.com/rabbitmq/rabbitmq-server/tree/main/deps/rabbitmq_management/priv/www/img",
+  "pageTitle": "rabbitmq/rabbitmq-server — deps/rabbitmq_management/priv/www/img",
+  "file": "https://raw.githubusercontent.com/rabbitmq/rabbitmq-server/main/deps/rabbitmq_management/priv/www/img/rabbitmqlogo.svg",
+  "fileLabel": "deps/rabbitmq_management/priv/www/img/rabbitmqlogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/rabbitmq/rabbitmq-server/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de RabbitMQ ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "RabbitMQ server and its tier 1 (core) plugins source code is licensed under the MPL 2.0.",
+  "transformation": "none",
+  "sha256": "c0ccfc01d3022dd864198782ae148e6a321674b8c2de2f44db05fdeb0aab5d3b",
+  "bytes": 18113,
+  "notes": "Lockup horizontal RabbitMQ du dépôt officiel rabbitmq/rabbitmq-server."
+}

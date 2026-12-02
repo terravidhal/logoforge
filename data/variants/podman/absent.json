@@ -1,0 +1,32 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "podman",
+  "checked": [
+    {
+      "page": "https://github.com/containers/podman",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel publie un lockup horizontal ; aucune icône seule, aucun vertical ni wordmark.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://podman.io/",
+      "date": "2026-12-02",
+      "result": "Le site officiel n'expose pas de fichier SVG de logo supplémentaire.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Podman publie un lockup horizontal ; icône, vertical et wordmark absents."
+}

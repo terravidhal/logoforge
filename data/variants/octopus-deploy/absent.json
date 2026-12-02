@@ -1,0 +1,20 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "octopus-deploy",
+  "checked": [
+    {
+      "page": "https://octopus.com/company/brand",
+      "date": "2026-12-02",
+      "result": "Le kit officiel publie les lockups horizontal et vertical ; aucune icône seule ni wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : Octopus Deploy publie horizontal et vertical ; icône et wordmark absents."
+}

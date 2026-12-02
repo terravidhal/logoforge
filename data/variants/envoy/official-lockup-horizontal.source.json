@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Envoy",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/envoy",
+  "pageTitle": "cncf/artwork — projects/envoy",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/envoy/horizontal/color/envoy-horizontal-color.svg",
+  "fileLabel": "projects/envoy/horizontal/color/envoy-horizontal-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage",
+  "conditions": "Artwork officiel du projet publié par la CNCF dans le dépôt cncf/artwork ; usage d'identification selon les guidelines de marque de la Linux Foundation.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines",
+  "transformation": "none",
+  "sha256": "a7b573ba4fb5384d59ed61059b7fbf5b819d091681cd067d0879be1f30065137",
+  "bytes": 3186,
+  "notes": "Fichier horizontal officiel du projet Envoy (color) du dépôt cncf/artwork, conservé tel quel."
+}

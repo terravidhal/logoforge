@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "GoCD",
+  "origin": "official-github",
+  "page": "https://github.com/gocd/gocd/tree/master/server/src/main/webapp/WEB-INF/rails/webpack/views/pages/login_page",
+  "pageTitle": "gocd/gocd — server/src/main/webapp/WEB-INF/rails/webpack/views/pages/login_page",
+  "file": "https://raw.githubusercontent.com/gocd/gocd/master/server/src/main/webapp/WEB-INF/rails/webpack/views/pages/login_page/gocd_logo.svg",
+  "fileLabel": "server/src/main/webapp/WEB-INF/rails/webpack/views/pages/login_page/gocd_logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/gocd/gocd/blob/master/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de GoCD ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "Apache License Version 2.0",
+  "transformation": "none",
+  "sha256": "a71e9f4867f5ea0f3e355a3579d5e689afdd37525a8505148f44478e3da865af",
+  "bytes": 6245,
+  "notes": "Lockup horizontal GoCD du dépôt officiel gocd/gocd."
+}

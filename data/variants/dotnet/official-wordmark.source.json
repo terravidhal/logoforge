@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": ".NET",
+  "origin": "official-github",
+  "page": "https://github.com/dotnet/brand/tree/main/logo/text-only/Purple",
+  "pageTitle": "dotnet/brand — logo/text-only/Purple",
+  "file": "https://raw.githubusercontent.com/dotnet/brand/main/logo/text-only/Purple/dotnet-logo-text-logo-Purple.svg",
+  "fileLabel": "logo/text-only/Purple/dotnet-logo-text-logo-Purple.svg",
+  "retrieved": "2026-12-02",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://github.com/dotnet/brand/blob/main/LICENSE",
+  "conditions": "Logo officiel publié dans le dépôt GitHub de .NET ; la marque reste celle de ses propriétaires.",
+  "termsQuote": "CC0 1.0 Universal",
+  "transformation": "none",
+  "sha256": "8b88697b7fc30ae92fd91031d3582bc681ae686a64917f303ac61843aee1c625",
+  "bytes": 1072,
+  "notes": "Wordmark .NET violet du dépôt officiel dotnet/brand."
+}
