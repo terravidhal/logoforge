@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "IntelliJ IDEA",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/IntelliJ_IDEA.zip#IntelliJ_IDEA/IntelliJ_IDEA-white.svg",
+  "fileLabel": "IntelliJ IDEA logo — white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Utiliser les logos JetBrains tels que fournis, sans les modifier ; l'attribution « JetBrains et le logo JetBrains sont des marques de JetBrains s.r.o. » est requise.",
+  "termsQuote": "Use only the images you downloaded on this page without making any changes to them.",
+  "transformation": "none",
+  "sha256": "8b47541ee5d2e8005c3a34d0ea819a0b16d0c91519f2faee259866b3dcd18380",
+  "bytes": 6996,
+  "notes": "Extrait du pack officiel IntelliJ_IDEA.zip, chemin IntelliJ_IDEA/IntelliJ_IDEA-white.svg, fichier conservé tel quel."
+}

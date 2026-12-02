@@ -23,13 +23,22 @@
         "official-lockup-vertical",
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://github.com/pnpm/pnpm.io/tree/main/static/img/logos",
+      "date": "2026-12-02",
+      "result": "Dépôt officiel pnpm/pnpm.io : icône et lockup horizontal SVG trouvés ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-icon",
-    "official-lockup-horizontal",
     "official-lockup-vertical",
     "official-wordmark"
   ],
-  "conclusion": "Aucun SVG pnpm exploitable (sans référence externe) au 2026-11-24."
+  "conclusion": "Aucun SVG pnpm exploitable (sans référence externe) au 2026-11-24. Vérification du 2026-12-02 : nouvelles versions officielles ajoutées depuis le kit ; les versions canoniques restantes sont toujours absentes (voir missing)."
 }

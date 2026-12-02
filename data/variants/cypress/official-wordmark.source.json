@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Cypress",
+  "origin": "official-site",
+  "page": "https://www.cypress.io/press-kit",
+  "pageTitle": "Press kit: logos, coverage, and company info | Cypress",
+  "file": "https://www.cypress.io/press-kit/Cypress-Logos.zip#Cypress Logos/SVG/Cypress_Logotype_Dark-Color.svg",
+  "fileLabel": "Cypress Logotype Dark-Color",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.cypress.io/press-kit",
+  "conditions": "Logos officiels Cypress fournis dans le pack .svg ; utiliser les fichiers tels quels, sans modification.",
+  "termsQuote": "Download the official Cypress logos below.",
+  "transformation": "none",
+  "sha256": "37d4a14f2e063a8d06380c6da9d824a7cd632bb8d55df15363f7330c585729cb",
+  "bytes": 4681,
+  "notes": "Extrait du pack Cypress-Logos.zip officiel, chemin Cypress Logos/SVG/Cypress_Logotype_Dark-Color.svg, fichier conservé tel quel."
+}

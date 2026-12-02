@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Grafana",
+  "origin": "official-github",
+  "page": "https://github.com/grafana/grafana/tree/main/public/img",
+  "pageTitle": "grafana/grafana — public/img",
+  "file": "https://raw.githubusercontent.com/grafana/grafana/main/public/img/grafana_typelogo.svg",
+  "fileLabel": "grafana_typelogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://grafana.com/trademark-policy/",
+  "conditions": "Les marques Grafana Labs sont des marques de Grafana Labs ; ne pas altérer les logos et respecter la politique de marque.",
+  "termsQuote": "Do not alter the Grafana Labs Marks, including modifying any logo or design, adding or deleting any words, or changing any color or proportions.",
+  "transformation": "none",
+  "sha256": "1e326841a24e49775e6e752c9596976b8de0eca899ca8507c5b0275ff2646c95",
+  "bytes": 2070,
+  "notes": "Fichier SVG officiel du dépôt grafana/grafana, chemin public/img/grafana_typelogo.svg."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-inverse",
+  "brand": "Godot Engine",
+  "origin": "official-site",
+  "page": "https://godotengine.org/press/",
+  "pageTitle": "Godot Engine — Press Kit",
+  "file": "https://godotengine.org/assets/press/logo_large_monochrome_dark.svg",
+  "fileLabel": "Large horizontal logo — monochrome (dark backgrounds)",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Logos Godot sous Creative Commons Attribution 4.0 International ; utilisation pour représenter Godot uniquement, sans suggérer d'endossement, et sans déformer.",
+  "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+  "transformation": "none",
+  "sha256": "bc50c2c011a9da831bdd51acc0cca929bcb47886a5e1dad5b0b14cfe812022e9",
+  "bytes": 12552,
+  "notes": "SVG officiel du press kit Godot (Large horizontal logo — monochrome (dark backgrounds))."
+}

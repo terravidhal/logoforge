@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "WordPress",
+  "origin": "official-site",
+  "page": "https://wordpress.org/about/logos/",
+  "pageTitle": "Graphics & Logos | WordPress.org",
+  "file": "https://s.w.org/style/images/about/wp-wmark.pdf",
+  "fileLabel": "WordPress Logotype W Mark (PDF)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wordpressfoundation.org/trademark-policy/",
+  "conditions": "Les logotypes WordPress sont publiés en PDF vectoriel et doivent être utilisés conformément à la politique de marque de la WordPress Foundation.",
+  "termsQuote": "Please only use logos in accordance with the WordPress trademark policy.",
+  "transformation": "vector-conversion",
+  "sha256": "fe48e1c3a5720e9ee4e071a5611a7861cb917b8dcbc2ed2f33f9efa222c4239d",
+  "bytes": 4219,
+  "notes": "PDF vectoriel officiel converti en SVG avec pdftocairo -svg (sans perte, tracé inchangé)."
+}

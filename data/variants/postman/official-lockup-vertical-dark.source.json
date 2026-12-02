@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "Postman",
+  "origin": "official-site",
+  "page": "https://www.postman.com/company/press-media/",
+  "pageTitle": "Press and Media | Postman",
+  "file": "https://voyager.postman.com/media-kit/postman-press-and-media-kit.zip#Postman Press and Media Kit/Postman Logo/SVG/Postman-logo-vertical- full-white-2021.svg",
+  "fileLabel": "Postman logo vertical full white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.postman.com/company/press-media/",
+  "conditions": "Utiliser les logos Postman tels que fournis, sans modification ; toute utilisation doit suivre le processus d'approbation de Postman.",
+  "termsQuote": "Please do not edit, change, distort, recolor, or alter our logo in any way.",
+  "transformation": "none",
+  "sha256": "0eb62c6f42bb74bb7dae9eb1c0efbb3af6c378cf346a62492a6e475a310ade48",
+  "bytes": 5485,
+  "notes": "Extrait du kit média officiel Postman, chemin Postman Press and Media Kit/Postman Logo/SVG/Postman-logo-vertical- full-white-2021.svg, fichier conservé tel quel."
+}

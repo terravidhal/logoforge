@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-mono",
+  "brand": "Godot Engine",
+  "origin": "official-site",
+  "page": "https://godotengine.org/press/",
+  "pageTitle": "Godot Engine — Press Kit",
+  "file": "https://godotengine.org/assets/press/logo_vertical_monochrome_light.svg",
+  "fileLabel": "Vertical logo — monochrome (light backgrounds)",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "conditions": "Logos Godot sous Creative Commons Attribution 4.0 International ; utilisation pour représenter Godot uniquement, sans suggérer d'endossement, et sans déformer.",
+  "termsQuote": "Godot logos are licensed under Creative Commons Attribution 4.0 International.",
+  "transformation": "none",
+  "sha256": "29a3a7b2175e132c02d2bfe9a57ee19697f8813b82eb5c6a738680d50d2845a1",
+  "bytes": 12520,
+  "notes": "SVG officiel du press kit Godot (Vertical logo — monochrome (light backgrounds))."
+}

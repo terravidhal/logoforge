@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Bun",
+  "origin": "official-github",
+  "page": "https://github.com/oven-sh/bun/tree/main/docs/logo",
+  "pageTitle": "oven-sh/bun — docs/logo",
+  "file": "https://raw.githubusercontent.com/oven-sh/bun/main/docs/logo/logo-with-wordmark-dark.svg",
+  "fileLabel": "logo-with-wordmark-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/oven-sh/bun/blob/main/LICENSE.md",
+  "conditions": "Logo Bun officiel, projet sous licence MIT ; usage pour désigner Bun sans suggérer d'affiliation.",
+  "termsQuote": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software",
+  "transformation": "none",
+  "sha256": "42a7842b5f623321391c63ac7bd5de7dce034720c0384e1fa1042ffbdd5f85e5",
+  "bytes": 9944,
+  "notes": "Fichier SVG officiel du dépôt oven-sh/bun, chemin docs/logo/logo-with-wordmark-dark.svg."
+}

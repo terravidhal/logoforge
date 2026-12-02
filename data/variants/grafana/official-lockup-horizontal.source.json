@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Grafana",
+  "origin": "official-github",
+  "page": "https://github.com/grafana/grafana/tree/main/public/img",
+  "pageTitle": "grafana/grafana — public/img",
+  "file": "https://raw.githubusercontent.com/grafana/grafana/main/public/img/grafana_text_logo_dark.svg",
+  "fileLabel": "grafana_text_logo_dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://grafana.com/trademark-policy/",
+  "conditions": "Les marques Grafana Labs sont des marques de Grafana Labs ; ne pas altérer les logos et respecter la politique de marque.",
+  "termsQuote": "Do not alter the Grafana Labs Marks, including modifying any logo or design, adding or deleting any words, or changing any color or proportions.",
+  "transformation": "none",
+  "sha256": "b977ac166abc0edb656d781fdd7341f08dff9f065e7d2d9126a56b85c6df50d8",
+  "bytes": 6820,
+  "notes": "Fichier SVG officiel du dépôt grafana/grafana, chemin public/img/grafana_text_logo_dark.svg."
+}

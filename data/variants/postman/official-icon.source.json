@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Postman",
+  "origin": "official-site",
+  "page": "https://www.postman.com/company/press-media/",
+  "pageTitle": "Press and Media | Postman",
+  "file": "https://voyager.postman.com/logo/postman-logo-icon-orange.svg",
+  "fileLabel": "postman-logo-icon-orange.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.postman.com/company/press-media/",
+  "conditions": "Utiliser les logos Postman tels que fournis, sans modification ; toute utilisation doit suivre le processus d'approbation de Postman.",
+  "termsQuote": "Please do not edit, change, distort, recolor, or alter our logo in any way.",
+  "transformation": "none",
+  "sha256": "35c6b05db06456b2fc2b317d06e664b7044f87cc75c2a725549e3bfd0e29f1e6",
+  "bytes": 3605,
+  "notes": "Fichier SVG officiel de l’icône Postman servi par voyager.postman.com."
+}

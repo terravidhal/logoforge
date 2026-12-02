@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "WebStorm",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/WebStorm.zip#WebStorm/WebStorm-white.svg",
+  "fileLabel": "WebStorm logo — white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Utiliser les logos JetBrains tels que fournis, sans les modifier ; l'attribution « JetBrains et le logo JetBrains sont des marques de JetBrains s.r.o. » est requise.",
+  "termsQuote": "Use only the images you downloaded on this page without making any changes to them.",
+  "transformation": "none",
+  "sha256": "9272b29a188d9df50cbdbedfce9b2219703849732f7e660aa6eb0b83adfb612f",
+  "bytes": 10007,
+  "notes": "Extrait du pack officiel WebStorm.zip, chemin WebStorm/WebStorm-white.svg, fichier conservé tel quel."
+}

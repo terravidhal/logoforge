@@ -11,12 +11,21 @@
         "official-lockup-vertical",
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://www.jetbrains.com/company/brand/",
+      "date": "2026-12-02",
+      "result": "Pack produit JetBrains officiel : lockup horizontal IntelliJ IDEA clair/sombre trouvé ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-lockup-horizontal",
     "official-lockup-vertical",
     "official-wordmark"
   ],
-  "conclusion": "Seule l'icône IntelliJ IDEA est publiée en SVG au 2026-11-24."
+  "conclusion": "Seule l'icône IntelliJ IDEA est publiée en SVG au 2026-11-24. Vérification du 2026-12-02 : nouvelles versions officielles ajoutées depuis le kit ; les versions canoniques restantes sont toujours absentes (voir missing)."
 }

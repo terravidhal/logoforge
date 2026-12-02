@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "IntelliJ IDEA",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/IntelliJ_IDEA.zip#IntelliJ_IDEA/IntelliJ_IDEA.svg",
+  "fileLabel": "IntelliJ IDEA logo",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Utiliser les logos JetBrains tels que fournis, sans les modifier ; l'attribution « JetBrains et le logo JetBrains sont des marques de JetBrains s.r.o. » est requise.",
+  "termsQuote": "Use only the images you downloaded on this page without making any changes to them.",
+  "transformation": "none",
+  "sha256": "c57d0db8b0fd1a1f9bea0af008ebc747351c21e7b0cb6e7a9c01dd6b565f54a6",
+  "bytes": 6996,
+  "notes": "Extrait du pack officiel IntelliJ_IDEA.zip, chemin IntelliJ_IDEA/IntelliJ_IDEA.svg, fichier conservé tel quel."
+}

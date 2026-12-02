@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "PyCharm",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm.zip#PyCharm/PyCharm-white.svg",
+  "fileLabel": "PyCharm logo — white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Utiliser les logos JetBrains tels que fournis, sans les modifier ; l'attribution « JetBrains et le logo JetBrains sont des marques de JetBrains s.r.o. » est requise.",
+  "termsQuote": "Use only the images you downloaded on this page without making any changes to them.",
+  "transformation": "none",
+  "sha256": "8830ebd6f0aa2cab733562fb81108ec4e96edaaa740c843412d015109ee28a7f",
+  "bytes": 9409,
+  "notes": "Extrait du pack officiel PyCharm.zip, chemin PyCharm/PyCharm-white.svg, fichier conservé tel quel."
+}

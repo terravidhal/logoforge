@@ -10,11 +10,19 @@
         "official-icon",
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://www.postman.com/company/press-media/",
+      "date": "2026-12-02",
+      "result": "Page presse et kit média officiels : icône et lockups horizontaux/verticaux (dont blancs) trouvés ; aucun wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-icon",
     "official-wordmark"
   ],
-  "conclusion": "Icône et wordmark Postman non publiés en SVG au 2026-11-24."
+  "conclusion": "Icône et wordmark Postman non publiés en SVG au 2026-11-24. Vérification du 2026-12-02 : nouvelles versions officielles ajoutées depuis le kit ; les versions canoniques restantes sont toujours absentes (voir missing)."
 }

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "JetBrains",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.zip#jetbrains/jetbrains-mono-white.svg",
+  "fileLabel": "JetBrains logo — mono white",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Utiliser les logos JetBrains tels que fournis, sans les modifier ; l'attribution « JetBrains et le logo JetBrains sont des marques de JetBrains s.r.o. » est requise.",
+  "termsQuote": "Use only the images you downloaded on this page without making any changes to them.",
+  "transformation": "none",
+  "sha256": "6392926c87453f5332d17e74e4d89ac7a31417b261b581e24cee83412522f774",
+  "bytes": 3583,
+  "notes": "Extrait du pack officiel jetbrains.zip, chemin jetbrains/jetbrains-mono-white.svg, fichier conservé tel quel."
+}

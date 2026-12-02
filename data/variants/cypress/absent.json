@@ -10,11 +10,19 @@
         "official-lockup-vertical",
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://www.cypress.io/press-kit",
+      "date": "2026-12-02",
+      "result": "Pack presse Cypress officiel : logotype (wordmark) trouvé ; aucun lockup vertical.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-lockup-vertical",
-    "official-wordmark"
+    "official-lockup-vertical"
   ],
-  "conclusion": "Lockup vertical et wordmark Cypress non publiés en SVG au 2026-11-24."
+  "conclusion": "Lockup vertical et wordmark Cypress non publiés en SVG au 2026-11-24. Vérification du 2026-12-02 : nouvelles versions officielles ajoutées depuis le kit ; les versions canoniques restantes sont toujours absentes (voir missing)."
 }

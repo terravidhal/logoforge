@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical",
+  "brand": "WordPress",
+  "origin": "official-site",
+  "page": "https://wordpress.org/about/logos/",
+  "pageTitle": "Graphics & Logos | WordPress.org",
+  "file": "https://s.w.org/style/images/about/wp-alternative.pdf",
+  "fileLabel": "WordPress Logotype Alternative, vertical arrangement (PDF)",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://wordpressfoundation.org/trademark-policy/",
+  "conditions": "Les logotypes WordPress sont publiés en PDF vectoriel et doivent être utilisés conformément à la politique de marque de la WordPress Foundation.",
+  "termsQuote": "Please only use logos in accordance with the WordPress trademark policy.",
+  "transformation": "vector-conversion",
+  "sha256": "09abe9493caeba45ad78aa254e65e939173a831f40e861a5cee32bce78c4b624",
+  "bytes": 12878,
+  "notes": "PDF vectoriel officiel converti en SVG avec pdftocairo -svg (sans perte, tracé inchangé)."
+}

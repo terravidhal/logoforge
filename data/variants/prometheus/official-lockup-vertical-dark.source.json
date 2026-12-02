@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-vertical-dark",
+  "brand": "Prometheus",
+  "origin": "official-github",
+  "page": "https://github.com/cncf/artwork/tree/main/projects/prometheus",
+  "pageTitle": "cncf/artwork — Prometheus",
+  "file": "https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/stacked/white/prometheus-stacked-white.svg",
+  "fileLabel": "prometheus-stacked-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.linuxfoundation.org/trademark-usage/",
+  "conditions": "Artwork publié par la CNCF sous les directives d'usage des marques de la Linux Foundation ; ne pas modifier le logo.",
+  "termsQuote": "All artwork in this repo is made available under the Linux Foundation trademark usage guidelines.",
+  "transformation": "none",
+  "sha256": "69db769e8d9fc9b4ef5fde6790f2ea92c600b6614ad8cbc73b8e08904bb38ef8",
+  "bytes": 6206,
+  "notes": "SVG officiel du dépôt cncf/artwork, chemin projects/prometheus/stacked/white/prometheus-stacked-white.svg."
+}
