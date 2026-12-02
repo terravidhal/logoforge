@@ -8886,6 +8886,22 @@
       "categories": [
         "platforms"
       ]
+    },
+    {
+      "slug": "odoo",
+      "name": "Odoo",
+      "addition": true,
+      "categories": [
+        "productivity"
+      ]
+    },
+    {
+      "slug": "planfix",
+      "name": "Planfix",
+      "addition": true,
+      "categories": [
+        "productivity"
+      ]
     }
   ]
 }
