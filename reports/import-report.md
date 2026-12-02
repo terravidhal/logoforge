@@ -2,11 +2,11 @@
 
 Sources: simple-icons@16.32.0 · gilbarbara/logos@a5b6527 (CC0 only)
 
-Official files (data/variants): 249 across 93 brands.
+Official files (data/variants): 250 across 93 brands.
 
 | Logos | icon | icon-mono | icon-dark | wordmark | wordmark-dark | official | Excluded |
 |---|---|---|---|---|---|---|---|
-| 1032 | 1032 | 1021 | 513 | 375 | 295 | 249 | 0 |
+| 1032 | 1032 | 1021 | 513 | 375 | 295 | 250 | 0 |
 
 ## Excluded
 
@@ -756,7 +756,7 @@ None.
 | pypi | icon, icon-mono, icon-dark |  |
 | pyscript | icon, icon-mono | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | pytest | icon, icon-mono | color icon = Simple Icons path in brand hex (single color) |
-| python | icon, icon-mono, official-lockup-horizontal | official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
+| python | icon, icon-mono, official-icon, official-lockup-horizontal | official official-icon (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-lockup-vertical, official-wordmark (2 page(s) checked) |
 | pytorch | icon, icon-mono, wordmark, wordmark-dark |  |
 | qdrant | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | qt | icon, icon-mono |  |

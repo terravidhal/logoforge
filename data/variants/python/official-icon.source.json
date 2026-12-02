@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Python",
+  "origin": "official-site",
+  "page": "https://www.python.org/community/logos/",
+  "pageTitle": "The Python Logo",
+  "file": "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg",
+  "fileLabel": "python-logo-only.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.python.org/psf/trademarks/",
+  "conditions": "Le logo Python est une marque de la Python Software Foundation ; usage encouragé pour indiquer la compatibilité, sans suggérer d'affiliation ; ne pas modifier.",
+  "termsQuote": "Projects and companies that use Python are encouraged to incorporate the Python logo on their websites, brochures, packaging, and elsewhere to indicate suitability for use with Python or implementation in Python.",
+  "transformation": "none",
+  "sha256": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f",
+  "bytes": 9605,
+  "notes": "Icône « two snakes » seule, fichier officiel python-logo-only.svg lié depuis python.org (stockage pythondotorg-assets). Fichier Inkscape sans viewBox d'origine : viewBox ajouté à la génération depuis width/height, sans toucher aux tracés."
+}

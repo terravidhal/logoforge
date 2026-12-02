@@ -11,12 +11,20 @@
         "official-lockup-vertical",
         "official-wordmark"
       ]
+    },
+    {
+      "page": "https://www.python.org/community/logos/",
+      "date": "2026-12-02",
+      "result": "Page Logos rouverte : logo générique (icône+mot), icône seule « two snakes » et bannières powered ; aucun lockup vertical ni wordmark seul.",
+      "covers": [
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
     }
   ],
   "missing": [
-    "official-icon",
     "official-lockup-vertical",
     "official-wordmark"
   ],
-  "conclusion": "Vérifié le 2026-11-23 : seul le logo générique (icône+mot) est exploitable, sans viewBox d'origine."
+  "conclusion": "Vérifié le 2026-12-02 : icône seule et logo générique disponibles ; pas de lockup vertical ni de wordmark seul."
 }
