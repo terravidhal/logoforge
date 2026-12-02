@@ -20517,7 +20517,9 @@
         "icon-dark",
         "official-icon",
         "official-lockup-horizontal-dark",
-        "official-lockup-horizontal"
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "sources": {
         "icon": {
@@ -20555,12 +20557,26 @@
           "file": "https://atlassian.design/assets/97d038eb1b6c/logos/jira_attribution.zip",
           "url": "https://atlassian.design/foundations/logos",
           "license": "trademark"
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/97d038eb1b6c/logos/jira_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "file": "https://atlassian.design/assets/97d038eb1b6c/logos/jira_attribution.zip",
+          "url": "https://atlassian.design/foundations/logos",
+          "license": "trademark"
         }
       },
       "officialVariants": [
         "official-icon",
         "official-lockup-horizontal-dark",
-        "official-lockup-horizontal"
+        "official-lockup-horizontal",
+        "official-lockup-vertical-dark",
+        "official-lockup-vertical"
       ],
       "officialSources": {
         "official-icon": {
@@ -20610,11 +20626,42 @@
           "sha256": "47bce60824acdb126b925221efd47f1b859f836baf6119438f3f6c1a8e78cfa6",
           "bytes": 5018,
           "notes": "Lockup d'attribution Jira (Atlassian + Jira) pour fond clair, extrait de jira_attribution.zip."
+        },
+        "official-lockup-vertical-dark": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/97d038eb1b6c/logos/jira_attribution.zip",
+          "fileLabel": "jira attribution/SVG/Jira_attribution_center_dark.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.atlassian.com/legal/trademark",
+          "conditions": "Utiliser les logos Atlassian officiels sans modification ; ne pas combiner avec sa propre marque.",
+          "termsQuote": "All uses of Atlassian’s trademarks must abide by these Guidelines, and any other terms that may apply, as specified, in any separate agreement you may have with Atlassian, including but not limited to the Atlassian Marketplace Partner Agreement.",
+          "transformation": "none",
+          "sha256": "ca3b8df000ef3080feb930c3d416619b2f5b40c25752b08710ece02961fdb29b",
+          "bytes": 5078,
+          "notes": "Lockup d'attribution Jira vertical (Atlassian + Jira) pour fond sombre, extrait de jira_attribution.zip."
+        },
+        "official-lockup-vertical": {
+          "origin": "official-site",
+          "page": "https://atlassian.design/foundations/logos",
+          "pageTitle": "Atlassian Design — Logos",
+          "file": "https://atlassian.design/assets/97d038eb1b6c/logos/jira_attribution.zip",
+          "fileLabel": "jira attribution/SVG/Jira_attribution_center_light.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://www.atlassian.com/legal/trademark",
+          "conditions": "Utiliser les logos Atlassian officiels sans modification ; ne pas combiner avec sa propre marque.",
+          "termsQuote": "All uses of Atlassian’s trademarks must abide by these Guidelines, and any other terms that may apply, as specified, in any separate agreement you may have with Atlassian, including but not limited to the Atlassian Marketplace Partner Agreement.",
+          "transformation": "none",
+          "sha256": "ea4b792c69cf567cefb94d11ad23f79c2af9b1e6b7ff93b30209e221424e7337",
+          "bytes": 5113,
+          "notes": "Lockup d'attribution Jira vertical (Atlassian + Jira) pour fond clair, extrait de jira_attribution.zip."
         }
       },
       "officialMissing": [
-        "official-wordmark",
-        "official-lockup-vertical"
+        "official-wordmark"
       ]
     },
     {
@@ -27505,7 +27552,9 @@
         "wordmark",
         "icon-dark",
         "wordmark-dark",
+        "official-icon-dark",
         "official-icon",
+        "official-wordmark-dark",
         "official-wordmark"
       ],
       "sources": {
@@ -27539,9 +27588,21 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/nextjs.svg",
           "license": "CC0-1.0"
         },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/geist/brands/assets/nextjs-symbol-white.svg",
+          "url": "https://vercel.com/brand",
+          "license": "trademark"
+        },
         "official-icon": {
           "origin": "official-site",
           "file": "https://vercel.com/geist/brands/assets/nextjs-symbol-black.svg",
+          "url": "https://vercel.com/brand",
+          "license": "trademark"
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/geist/brands/assets/nextjs-logotype-white.svg",
           "url": "https://vercel.com/brand",
           "license": "trademark"
         },
@@ -27553,10 +27614,28 @@
         }
       },
       "officialVariants": [
+        "official-icon-dark",
         "official-icon",
+        "official-wordmark-dark",
         "official-wordmark"
       ],
       "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/brand",
+          "pageTitle": "Vercel Brand Guidelines & Logos — Next.js",
+          "file": "https://vercel.com/geist/brands/assets/nextjs-symbol-white.svg",
+          "fileLabel": "nextjs-symbol-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/brand",
+          "conditions": "Marque Next.js (Vercel) ; le symbole ne doit être utilisé que lorsqu'il n'y a pas la place pour le logo complet.",
+          "termsQuote": "The Next.js trademark includes the Next.js name & logo, and any word, phrase, image, or other designation that identifies any Vercel products.",
+          "transformation": "none",
+          "sha256": "5ec348b0b7c69b5a45228345a81454ebe63894ae3cfcfbd2042f28bcc083c280",
+          "bytes": 1352,
+          "notes": "SVG officiel servi directement par vercel.com (nextjs-symbol-white.svg), variante pour fond sombre."
+        },
         "official-icon": {
           "origin": "official-site",
           "page": "https://vercel.com/brand",
@@ -27572,6 +27651,22 @@
           "sha256": "fad7aefc80d5e5df4fe390d09f8e7d985fcc1ae1d3c9be1fd2ff603c8d18b769",
           "bytes": 1352,
           "notes": "SVG officiel servi directement par vercel.com (Next.js symbol)."
+        },
+        "official-wordmark-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/brand",
+          "pageTitle": "Vercel Brand Guidelines & Logos — Next.js",
+          "file": "https://vercel.com/geist/brands/assets/nextjs-logotype-white.svg",
+          "fileLabel": "nextjs-logotype-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/brand",
+          "conditions": "Marque Next.js (Vercel) ; le symbole ne doit être utilisé que lorsqu'il n'y a pas la place pour le logo complet.",
+          "termsQuote": "The Next.js trademark includes the Next.js name & logo, and any word, phrase, image, or other designation that identifies any Vercel products.",
+          "transformation": "none",
+          "sha256": "fe6e739a33312c8b79020928ba8ec416f40403171491add52b38ee7ad99b35ab",
+          "bytes": 1616,
+          "notes": "SVG officiel servi directement par vercel.com (nextjs-logotype-white.svg), variante pour fond sombre."
         },
         "official-wordmark": {
           "origin": "official-site",
@@ -43484,7 +43579,9 @@
         "wordmark",
         "icon-dark",
         "wordmark-dark",
+        "official-icon-dark",
         "official-icon",
+        "official-lockup-horizontal-dark",
         "official-lockup-horizontal"
       ],
       "sources": {
@@ -43518,9 +43615,21 @@
           "url": "https://github.com/gilbarbara/logos/blob/a5b65275e761a8347a99eded1101c6b130a06e52/logos/vercel.svg",
           "license": "CC0-1.0"
         },
+        "official-icon-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/geist/brands/assets/vercel-symbol-white.svg",
+          "url": "https://vercel.com/brand",
+          "license": "trademark"
+        },
         "official-icon": {
           "origin": "official-site",
           "file": "https://vercel.com/geist/brands/assets/vercel-symbol-black.svg",
+          "url": "https://vercel.com/brand",
+          "license": "trademark"
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "file": "https://vercel.com/geist/brands/assets/vercel-logotype-white.svg",
           "url": "https://vercel.com/brand",
           "license": "trademark"
         },
@@ -43532,10 +43641,28 @@
         }
       },
       "officialVariants": [
+        "official-icon-dark",
         "official-icon",
+        "official-lockup-horizontal-dark",
         "official-lockup-horizontal"
       ],
       "officialSources": {
+        "official-icon-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/brand",
+          "pageTitle": "Vercel Brand Guidelines & Logos",
+          "file": "https://vercel.com/geist/brands/assets/vercel-symbol-white.svg",
+          "fileLabel": "vercel-symbol-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/brand",
+          "conditions": "Marque Vercel ; ne pas modifier les marques, ne pas suggérer un parrainage ou une endorsement, éviter la confusion avec une autre marque.",
+          "termsQuote": "Please don’t modify the trademarks or use them in an altered way, including suggesting sponsorship or endorsement by Vercel, or in a way that confuses Vercel with another brand.",
+          "transformation": "none",
+          "sha256": "b9d0609118db4332f29e69efae32a8992136e3396a556c24467222992d5b6ead",
+          "bytes": 223,
+          "notes": "SVG officiel servi directement par vercel.com (vercel-symbol-white.svg), variante pour fond sombre."
+        },
         "official-icon": {
           "origin": "official-site",
           "page": "https://vercel.com/brand",
@@ -43551,6 +43678,22 @@
           "sha256": "1c1507a4a4742f992a689fcb6b61ac8c48c62e1110509b68121356154e67ed91",
           "bytes": 223,
           "notes": "SVG officiel servi directement par vercel.com (Geist brand assets)."
+        },
+        "official-lockup-horizontal-dark": {
+          "origin": "official-site",
+          "page": "https://vercel.com/brand",
+          "pageTitle": "Vercel Brand Guidelines & Logos",
+          "file": "https://vercel.com/geist/brands/assets/vercel-logotype-white.svg",
+          "fileLabel": "vercel-logotype-white.svg",
+          "retrieved": "2026-12-02",
+          "license": "trademark",
+          "licenseUrl": "https://vercel.com/brand",
+          "conditions": "Marque Vercel ; ne pas modifier les marques, ne pas suggérer un parrainage ou une endorsement, éviter la confusion avec une autre marque.",
+          "termsQuote": "Please don’t modify the trademarks or use them in an altered way, including suggesting sponsorship or endorsement by Vercel, or in a way that confuses Vercel with another brand.",
+          "transformation": "none",
+          "sha256": "4a95a0765d37e8847e34874671dd744c162d8fbfff571d48105d71d3e8caaef8",
+          "bytes": 1613,
+          "notes": "SVG officiel servi directement par vercel.com (vercel-logotype-white.svg), variante pour fond sombre."
         },
         "official-lockup-horizontal": {
           "origin": "official-site",

@@ -2,11 +2,11 @@
 
 Sources: simple-icons@16.32.0 · gilbarbara/logos@a5b6527 (CC0 only)
 
-Official files (data/variants): 236 across 93 brands.
+Official files (data/variants): 242 across 93 brands.
 
 | Logos | icon | icon-mono | icon-dark | wordmark | wordmark-dark | official | Excluded |
 |---|---|---|---|---|---|---|---|
-| 1032 | 1032 | 1021 | 513 | 375 | 295 | 236 | 0 |
+| 1032 | 1032 | 1021 | 513 | 375 | 295 | 242 | 0 |
 
 ## Excluded
 
@@ -474,7 +474,7 @@ None.
 | jenkins | icon, icon-mono, icon-dark, official-icon | Simple Icons skipped: Simple Icons licence is CC-BY-SA-3.0, not CC0; jenkins.svg: large file (22 KB); reviewed: mono derived from the color icon (check overlapping shapes); official official-icon (official-site, other, 2026-11-24); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (2 page(s) checked); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | jest | icon, icon-mono, official-icon | official official-icon (official-site, MIT, 2026-11-24); official absent: official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | jetbrains | icon, icon-mono, icon-dark, official-lockup-horizontal | color icon = Simple Icons path in brand hex (single color); official official-lockup-horizontal (official-site, trademark, 2026-11-24); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
-| jira | icon, icon-mono, icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | official official-icon (official-site, trademark, 2026-11-23); official official-lockup-horizontal-dark (official-site, trademark, 2026-11-23); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-wordmark, official-lockup-vertical (1 page(s) checked) |
+| jira | icon, icon-mono, icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal, official-lockup-vertical-dark, official-lockup-vertical | official official-icon (official-site, trademark, 2026-11-23); official official-lockup-horizontal-dark (official-site, trademark, 2026-11-23); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official official-lockup-vertical-dark (official-site, trademark, 2026-12-02); official official-lockup-vertical (official-site, trademark, 2026-12-02); official absent: official-wordmark (1 page(s) checked) |
 | joomla | icon, icon-mono |  |
 | jotai | icon, icon-mono, icon-dark | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | jquery | icon, icon-mono, wordmark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
@@ -634,7 +634,7 @@ None.
 | netflix | icon, icon-mono, wordmark, icon-dark | official absent: official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | netlify | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
 | new-relic | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
-| nextjs | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon, official-wordmark | official official-icon (official-site, trademark, 2026-11-23); official official-wordmark (official-site, trademark, 2026-11-23); official absent: official-lockup-horizontal, official-lockup-vertical (1 page(s) checked) |
+| nextjs | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon, official-wordmark-dark, official-wordmark | official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-11-23); official official-wordmark-dark (official-site, trademark, 2026-12-02); official official-wordmark (official-site, trademark, 2026-11-23); official absent: official-lockup-horizontal, official-lockup-vertical (2 page(s) checked) |
 | nginx | icon, icon-mono, official-lockup-horizontal-dark, official-lockup-horizontal | official official-lockup-horizontal-dark (official-site, trademark, 2026-11-24); official official-lockup-horizontal (official-site, trademark, 2026-11-24); official absent: official-icon, official-lockup-vertical, official-wordmark (1 page(s) checked) |
 | ngrok | icon, icon-mono, wordmark, icon-dark, wordmark-dark | color icon = Simple Icons path in brand hex (single color) |
 | nhost | icon, icon-mono, wordmark, icon-dark, wordmark-dark |  |
@@ -979,7 +979,7 @@ None.
 | vagrant | icon, icon-mono, wordmark, wordmark-dark |  |
 | valkey | icon, icon-mono, wordmark, wordmark-dark | reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | vault | icon, icon-mono, wordmark, wordmark-dark |  |
-| vercel | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon, official-lockup-horizontal | official official-icon (official-site, trademark, 2026-11-23); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-wordmark, official-lockup-vertical (1 page(s) checked) |
+| vercel | icon, icon-mono, wordmark, icon-dark, wordmark-dark, official-icon-dark, official-icon, official-lockup-horizontal-dark, official-lockup-horizontal | official official-icon-dark (official-site, trademark, 2026-12-02); official official-icon (official-site, trademark, 2026-11-23); official official-lockup-horizontal-dark (official-site, trademark, 2026-12-02); official official-lockup-horizontal (official-site, trademark, 2026-11-23); official absent: official-wordmark, official-lockup-vertical (2 page(s) checked) |
 | vercel-ai-sdk | icon, icon-mono, icon-dark | icon is wide (the brand has no square mark); reviewed: mono derived from the color icon (check overlapping shapes); ✓ 2026-09-27: full contact-sheet review (891 logos) |
 | vim | icon, icon-mono, icon-dark |  |
 | vimeo | icon, icon-mono, wordmark, wordmark-dark |  |

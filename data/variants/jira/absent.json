@@ -4,17 +4,15 @@
   "checked": [
     {
       "page": "https://atlassian.design/foundations/logos",
-      "date": "2026-11-23",
-      "result": "Les archives officielles fournissent l'icône produit Jira et les lockups d'attribution ; aucun wordmark Jira seul ni lockup vertical.",
+      "date": "2026-12-02",
+      "result": "jira_attribution.zip rouvert : lockups d'attribution horizontaux et verticaux (clair/sombre) ; aucun wordmark Jira seul.",
       "covers": [
-        "official-wordmark",
-        "official-lockup-vertical"
+        "official-wordmark"
       ]
     }
   ],
   "missing": [
-    "official-wordmark",
-    "official-lockup-vertical"
+    "official-wordmark"
   ],
-  "conclusion": "Vérifié le 2026-11-23 : pas de wordmark Jira seul ni de lockup vertical."
+  "conclusion": "Vérifié le 2026-12-02 : les archives officielles fournissent l'icône et les lockups d'attribution horizontaux et verticaux, mais aucun wordmark Jira seul."
 }

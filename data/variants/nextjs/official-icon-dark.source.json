@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Next.js",
+  "origin": "official-site",
+  "page": "https://vercel.com/brand",
+  "pageTitle": "Vercel Brand Guidelines & Logos — Next.js",
+  "file": "https://vercel.com/geist/brands/assets/nextjs-symbol-white.svg",
+  "fileLabel": "nextjs-symbol-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/brand",
+  "conditions": "Marque Next.js (Vercel) ; le symbole ne doit être utilisé que lorsqu'il n'y a pas la place pour le logo complet.",
+  "termsQuote": "The Next.js trademark includes the Next.js name & logo, and any word, phrase, image, or other designation that identifies any Vercel products.",
+  "transformation": "none",
+  "sha256": "5ec348b0b7c69b5a45228345a81454ebe63894ae3cfcfbd2042f28bcc083c280",
+  "bytes": 1352,
+  "notes": "SVG officiel servi directement par vercel.com (nextjs-symbol-white.svg), variante pour fond sombre."
+}

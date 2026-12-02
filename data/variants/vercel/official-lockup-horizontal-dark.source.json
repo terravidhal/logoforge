@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "Vercel",
+  "origin": "official-site",
+  "page": "https://vercel.com/brand",
+  "pageTitle": "Vercel Brand Guidelines & Logos",
+  "file": "https://vercel.com/geist/brands/assets/vercel-logotype-white.svg",
+  "fileLabel": "vercel-logotype-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/brand",
+  "conditions": "Marque Vercel ; ne pas modifier les marques, ne pas suggérer un parrainage ou une endorsement, éviter la confusion avec une autre marque.",
+  "termsQuote": "Please don’t modify the trademarks or use them in an altered way, including suggesting sponsorship or endorsement by Vercel, or in a way that confuses Vercel with another brand.",
+  "transformation": "none",
+  "sha256": "4a95a0765d37e8847e34874671dd744c162d8fbfff571d48105d71d3e8caaef8",
+  "bytes": 1613,
+  "notes": "SVG officiel servi directement par vercel.com (vercel-logotype-white.svg), variante pour fond sombre."
+}

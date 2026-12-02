@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Vercel",
+  "origin": "official-site",
+  "page": "https://vercel.com/brand",
+  "pageTitle": "Vercel Brand Guidelines & Logos",
+  "file": "https://vercel.com/geist/brands/assets/vercel-symbol-white.svg",
+  "fileLabel": "vercel-symbol-white.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://vercel.com/brand",
+  "conditions": "Marque Vercel ; ne pas modifier les marques, ne pas suggérer un parrainage ou une endorsement, éviter la confusion avec une autre marque.",
+  "termsQuote": "Please don’t modify the trademarks or use them in an altered way, including suggesting sponsorship or endorsement by Vercel, or in a way that confuses Vercel with another brand.",
+  "transformation": "none",
+  "sha256": "b9d0609118db4332f29e69efae32a8992136e3396a556c24467222992d5b6ead",
+  "bytes": 223,
+  "notes": "SVG officiel servi directement par vercel.com (vercel-symbol-white.svg), variante pour fond sombre."
+}

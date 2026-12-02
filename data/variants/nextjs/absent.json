@@ -10,6 +10,15 @@
         "official-lockup-horizontal",
         "official-lockup-vertical"
       ]
+    },
+    {
+      "page": "https://vercel.com/brand",
+      "date": "2026-12-02",
+      "result": "Assets Next.js : symbol et logotype en versions noire et blanche (fichiers directs vercel.com) ; aucun lockup horizontal ou vertical.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
     }
   ],
   "missing": [
