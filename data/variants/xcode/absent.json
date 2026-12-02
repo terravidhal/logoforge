@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "xcode",
+  "checked": [
+    {
+      "page": "https://developer.apple.com/xcode/",
+      "date": "2026-12-02",
+      "result": "Apple ne publie que le logo Apple en SVG et des visuels Xcode en PNG ; aucun logo Xcode SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://developer.apple.com/design/resources/",
+      "date": "2026-12-02",
+      "result": "Les ressources Apple sont fournies en PNG/PDF ; aucun SVG de logo Xcode.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes."
+}

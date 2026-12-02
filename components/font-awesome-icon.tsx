@@ -1,0 +1,25 @@
+/**
+ * Font Awesome logo — Icon (official file, kept as published).
+ * Logoforge (https://logoforge.terravidhal.me/logos/font-awesome) · Artwork: official-github (other).
+ * Font Awesome is a trademark of its respective owner.
+ */
+import type { SVGProps } from "react";
+
+const FontAwesomeIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" {...props}><path fill="currentColor" d="M91.7 96c14.6-9.2 24.3-25.5 24.3-44 0-28.7-23.3-52-52-52S12 23.3 12 52c0 16.7 7.8 31.5 20 41v419h64v-64h373.6c14.6 0 26.4-11.8 26.4-26.4 0-3.7-.8-7.3-2.3-10.7L432 272l61.7-138.9c1.5-3.4 2.3-7 2.3-10.7 0-14.6-11.8-26.4-26.4-26.4z" /></svg>;
+
+export function FontAwesomeIconLogo({
+  title = "Font Awesome",
+  className,
+  ...props
+}: Omit<SVGProps<SVGSVGElement>, "title"> & { title?: string }) {
+  return (
+    <FontAwesomeIconLogoArt
+      height="1em"
+      {...(title ? { role: "img", "aria-label": title } : { "aria-hidden": true })}
+      {...props}
+      className={className}
+    />
+  );
+}
+
+export default FontAwesomeIconLogo;

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Fabbo",
+  "origin": "official-site",
+  "page": "https://fabbo.ai/",
+  "pageTitle": "Free AI Video Generator from Text, Photos or Templates | Fabbo",
+  "file": "https://fabbo.ai/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://fabbo.ai/terms-of-service",
+  "conditions": "Logo officiel Fabbo servi par fabbo.ai ; la marque et les logos restent la propriété de Fabbo, aucun usage commercial sans accord.",
+  "termsQuote": "All rights, title, and interest in the Service — including its software, design, text, graphics, logos, and Fabbo Materials — are owned by Fabbo or its licensors.",
+  "transformation": "none",
+  "sha256": "54f8e2ef03c6ea96fce8d9e88bda454444555eac1254d8e97979da097cc7cb3d",
+  "bytes": 2216,
+  "notes": "Icône officielle servie par fabbo.ai."
+}

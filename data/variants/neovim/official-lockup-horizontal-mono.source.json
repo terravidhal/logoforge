@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-mono",
+  "brand": "Neovim",
+  "origin": "official-github",
+  "page": "https://github.com/neovim/neovim.github.io",
+  "pageTitle": "GitHub - neovim/neovim.github.io",
+  "file": "https://raw.githubusercontent.com/neovim/neovim.github.io/master/static/logos/neovim-logo-1color.svg",
+  "fileLabel": "static/logos/neovim-logo-1color.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/neovim/neovim.github.io/blob/master/LICENSE",
+  "conditions": "Logos officiels du dépôt du site Neovim ; utilisation d’identification uniquement.",
+  "termsQuote": "Copyright (c) 2014 Cameron Eagans and Josh Branchaud",
+  "transformation": "none",
+  "sha256": "41b7ba47b1c11d7b9d7b088484f3054fb5a66003daef6889dea27906fb10d7b8",
+  "bytes": 9710,
+  "notes": "Lockup monochrome officiel."
+}

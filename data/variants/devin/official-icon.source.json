@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Devin",
+  "origin": "official-site",
+  "page": "https://devin.ai/brand",
+  "pageTitle": "Brand assets | Devin",
+  "file": "https://devin.ai/assets/brand/logos/devin/Devin_Symbol.svg",
+  "fileLabel": "Devin_Symbol.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://devin.ai/brand",
+  "conditions": "Logos officiels Devin et Cognition publiés dans le brand kit ; ne pas modifier les fichiers.",
+  "termsQuote": "The official logos and motion assets for Devin and Cognition.",
+  "transformation": "none",
+  "sha256": "b08ae47766711db160bcb2fd3f8cf16a4d874b074a5d0af9ff78cc6e1210142f",
+  "bytes": 3413,
+  "notes": "Symbole Devin officiel."
+}

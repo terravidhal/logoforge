@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "CSS",
+  "origin": "official-github",
+  "page": "https://github.com/CSS-Next/logo.css",
+  "pageTitle": "GitHub - CSS-Next/logo.css",
+  "file": "https://raw.githubusercontent.com/CSS-Next/logo.css/main/css.dark.svg",
+  "fileLabel": "css.dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/CSS-Next/logo.css/blob/main/LICENSE",
+  "conditions": "Logo CSS officiel du dépôt CSS-Next/logo.css, publié sous licence Creative Commons ; ne pas modifier le tracé.",
+  "termsQuote": "Creative Commons Legal Code",
+  "transformation": "none",
+  "sha256": "6dc1f10da26d000287bc552033e611eb9f180d0a027dabbfe6a5022b23edfade",
+  "bytes": 1977,
+  "notes": "Version sombre officielle du logo CSS."
+}

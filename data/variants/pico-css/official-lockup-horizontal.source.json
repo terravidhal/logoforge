@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Pico CSS",
+  "origin": "official-site",
+  "page": "https://picocss.com/",
+  "pageTitle": "Pico CSS • Minimal CSS Framework for semantic HTML",
+  "file": "https://picocss.com/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/picocss/pico/blob/main/LICENSE.md",
+  "conditions": "Logo officiel servi par picocss.com ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "d7727dc28a02b10dc78e2b02b482e9459e75e8627f32b44a4e3168f6eb37af4a",
+  "bytes": 5190,
+  "notes": "Logo complet officiel Pico CSS."
+}

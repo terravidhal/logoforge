@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Mantine",
+  "origin": "official-github",
+  "page": "https://github.com/mantinedev/mantine",
+  "pageTitle": "GitHub - mantinedev/mantine",
+  "file": "https://raw.githubusercontent.com/mantinedev/mantine/master/apps/mantine.dev/src/components/LogoAssets/assets/mantine-logo.svg",
+  "fileLabel": "apps/mantine.dev/src/components/LogoAssets/assets/mantine-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/mantinedev/mantine/blob/master/LICENSE",
+  "conditions": "Logo files published in the official Mantine repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "e4ba03e6bb0c6e13470a8129edeb04756fd3c11efd2d2dc7d9ba969ed8f39e5d",
+  "bytes": 1219,
+  "notes": "Icône officielle du dépôt Mantine."
+}

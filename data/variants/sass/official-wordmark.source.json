@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Sass",
+  "origin": "official-site",
+  "page": "https://sass-lang.com/styleguide/brand",
+  "pageTitle": "Sass: Brand Guidelines",
+  "file": "https://sass-lang.com/assets/img/logos/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://sass-lang.com/styleguide/brand",
+  "conditions": "Logo officiel Sass ; ne pas étirer, déformer ni changer la couleur officielle (#c69).",
+  "termsQuote": "Do not stretch or distort the logo.",
+  "transformation": "none",
+  "sha256": "7127f41aeee8e4d75e30afb2572122d4b58846ab9277ad75d12c8a76c8071087",
+  "bytes": 2832,
+  "notes": "Logo Sass officiel servi par la page Brand Guidelines."
+}

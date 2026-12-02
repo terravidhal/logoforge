@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "OpenRouter",
+  "origin": "official-site",
+  "page": "https://openrouter.ai/brand",
+  "pageTitle": "Brand Assets - Official OpenRouter Logos | OpenRouter",
+  "file": "https://openrouter.ai/brand/logos/transparent/glyph/svg/glyph-grape.svg",
+  "fileLabel": "glyph-grape.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://openrouter.ai/brand",
+  "conditions": "Logos officiels OpenRouter publiés sur la page Brand Assets ; utiliser les fichiers tels quels, sans modification.",
+  "termsQuote": "Every configuration of the OpenRouter mark, ready to use.",
+  "transformation": "none",
+  "sha256": "5b49593d44e6aa41011be377e182cd89e57473f1948e0dfb128f99a92adfc68d",
+  "bytes": 563,
+  "notes": "Glyphe officiel, colorway Grape."
+}

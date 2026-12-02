@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "LM Studio",
+  "origin": "official-site",
+  "page": "https://lmstudio.ai/brand",
+  "pageTitle": "LM Studio Brand Guidelines | LM Studio",
+  "file": "https://lmstudio.ai/assets/marketing/brand/page/logos/lm-studio-logo-color-black.svg",
+  "fileLabel": "lm-studio-logo-color-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lmstudio.ai/brand",
+  "conditions": "Logos officiels LM Studio ; ne pas recolorer, déformer, séparer l’icône du wordmark ni recréer la marque avec une autre police.",
+  "termsQuote": "Do not recreate the LM Studio logo with another typeface, icon, or drawing.",
+  "transformation": "none",
+  "sha256": "2623e4d753b6e425f6850d993f97576393af9a7d5e59a5b5323d6f4360f10de5",
+  "bytes": 5598,
+  "notes": "Logo complet officiel, version noire."
+}

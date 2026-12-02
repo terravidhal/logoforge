@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "OpenRouter",
+  "origin": "official-site",
+  "page": "https://openrouter.ai/brand",
+  "pageTitle": "Brand Assets - Official OpenRouter Logos | OpenRouter",
+  "file": "https://openrouter.ai/brand/logos/transparent/horizontal/svg/horizontal-grape.svg",
+  "fileLabel": "horizontal-grape.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://openrouter.ai/brand",
+  "conditions": "Logos officiels OpenRouter publiés sur la page Brand Assets ; utiliser les fichiers tels quels, sans modification.",
+  "termsQuote": "Every configuration of the OpenRouter mark, ready to use.",
+  "transformation": "none",
+  "sha256": "52ebce48bc80a336d6944fc11308493cdde298acacc9844d68947c574a4d14cb",
+  "bytes": 4476,
+  "notes": "Lockup horizontal officiel, colorway Grape."
+}

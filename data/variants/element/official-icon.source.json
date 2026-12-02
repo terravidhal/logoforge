@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Element",
+  "origin": "official-github",
+  "page": "https://github.com/element-plus/element-plus",
+  "pageTitle": "GitHub - element-plus/element-plus",
+  "file": "https://raw.githubusercontent.com/element-plus/element-plus/dev/docs/public/images/element-plus-logo-small.svg",
+  "fileLabel": "docs/public/images/element-plus-logo-small.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/element-plus/element-plus/blob/dev/LICENSE",
+  "conditions": "Logo files published in the official Element Plus repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "14a55fbf36d4157945b9312abebe07e2942d4f1e2752a39551e943ee390f5831",
+  "bytes": 995,
+  "notes": "Icône officielle du dépôt Element Plus."
+}

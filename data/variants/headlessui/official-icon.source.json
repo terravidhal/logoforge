@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Headless UI",
+  "origin": "official-site",
+  "page": "https://headlessui.com/",
+  "pageTitle": "Headless UI - Unstyled, fully accessible UI components",
+  "file": "https://headlessui.com/safari-pinned-tab.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/tailwindlabs/headlessui/blob/main/LICENSE",
+  "conditions": "Logo officiel servi par headlessui.com ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "8ef21906d2c8c1d165622180af0adcb3f652ef952bce65f476789c45a509de59",
+  "bytes": 4128,
+  "notes": "Icône officielle servie par headlessui.com."
+}

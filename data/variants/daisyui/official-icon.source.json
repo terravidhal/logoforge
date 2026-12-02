@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "daisyUI",
+  "origin": "official-site",
+  "page": "https://daisyui.com/brand",
+  "pageTitle": "daisyUI Logo",
+  "file": "https://img.daisyui.com/images/daisyui/mark.svg",
+  "fileLabel": "mark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://daisyui.com/brand",
+  "conditions": "Logo officiel daisyUI ; ne pas modifier, déformer ni altérer le logo, ni suggérer une affiliation officielle.",
+  "termsQuote": "Please do not modify, distort, or alter the logo.",
+  "transformation": "none",
+  "sha256": "94efc2525731dcbbdfed221e6fcd93ba68247455768df147afa4fa39883e21e1",
+  "bytes": 8445,
+  "notes": "Logomark officiel daisyUI."
+}

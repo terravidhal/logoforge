@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Devin",
+  "origin": "official-site",
+  "page": "https://devin.ai/brand",
+  "pageTitle": "Brand assets | Devin",
+  "file": "https://devin.ai/assets/brand/logos/devin/Devin_Primary_Logo.svg",
+  "fileLabel": "Devin_Primary_Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://devin.ai/brand",
+  "conditions": "Logos officiels Devin et Cognition publiés dans le brand kit ; ne pas modifier les fichiers.",
+  "termsQuote": "The official logos and motion assets for Devin and Cognition.",
+  "transformation": "none",
+  "sha256": "74fbbb1a3f044f2abfeb066eb39b35c3be811ef24ea87602b34cf5705a955828",
+  "bytes": 5095,
+  "notes": "Logo principal Devin officiel."
+}

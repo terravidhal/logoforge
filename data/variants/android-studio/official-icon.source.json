@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Android Studio",
+  "origin": "official-site",
+  "page": "https://developer.android.com/studio",
+  "pageTitle": "Download Android Studio & App Tools - Android Developers",
+  "file": "https://developer.android.com/static/studio/images/android-studio-stable.svg",
+  "fileLabel": "android-studio-stable.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://developer.android.com/studio/terms",
+  "conditions": "Icône officielle Android Studio publiée par Android Developers ; Android est une marque de Google LLC.",
+  "termsQuote": "Android is a trademark of Google LLC.",
+  "transformation": "metadata-strip",
+  "sha256": "ee77cbdef63c7990b90b4abc020cd69d547ad053b86b10fee672ae879479c3bb",
+  "bytes": 27215,
+  "notes": "viewBox dérivé des dimensions intrinsèques 60×60 ; tracé inchangé."
+}

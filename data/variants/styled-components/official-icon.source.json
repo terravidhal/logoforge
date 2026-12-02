@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "styled-components",
+  "origin": "official-site",
+  "page": "https://styled-components.com/",
+  "pageTitle": "styled-components",
+  "file": "https://styled-components.com/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/styled-components/styled-components/blob/main/LICENSE",
+  "conditions": "Icône officielle servie par styled-components.com ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "dc925c1b9c6eb98627acc098989ede615216262eb1afd4b9217715787fa75a4d",
+  "bytes": 2035,
+  "notes": "Icône officielle servie par styled-components.com."
+}

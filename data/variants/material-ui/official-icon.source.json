@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Material UI",
+  "origin": "official-github",
+  "page": "https://github.com/mui/material-ui",
+  "pageTitle": "GitHub - mui/material-ui",
+  "file": "https://raw.githubusercontent.com/mui/material-ui/master/docs/public/static/logo.svg",
+  "fileLabel": "docs/public/static/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/mui/material-ui/blob/master/LICENSE",
+  "conditions": "Logo files published in the official MUI repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "60368e95afc752751c9f43f701c694e4c66f320cfe6938abacbc1d9aa4f6c4a1",
+  "bytes": 793,
+  "notes": "Logo officiel du dépôt MUI."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PhpStorm",
+  "origin": "official-site",
+  "page": "https://www.jetbrains.com/company/brand/",
+  "pageTitle": "JetBrains Brand Assets - JetBrains",
+  "file": "https://resources.jetbrains.com/storage/logos/web/phpstorm/phpstorm.svg",
+  "fileLabel": "storage/logos/web/phpstorm/phpstorm.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.jetbrains.com/company/brand/",
+  "conditions": "Logo produit JetBrains officiel ; utiliser uniquement les images téléchargées sur la page sans modification.",
+  "termsQuote": "Use only the images you downloaded on this page without making any changes to them.",
+  "transformation": "none",
+  "sha256": "b50c317b81709ee76159df737b415852ca64bb86ec174547eacacd201253066b",
+  "bytes": 1961,
+  "notes": "Logo produit PhpStorm officiel, service JetBrains."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Panda",
+  "origin": "official-github",
+  "page": "https://github.com/chakra-ui/panda",
+  "pageTitle": "GitHub - chakra-ui/panda",
+  "file": "https://raw.githubusercontent.com/chakra-ui/panda/v2/assets/logo-main.svg",
+  "fileLabel": "assets/logo-main.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/chakra-ui/panda/blob/v2/LICENSE.md",
+  "conditions": "Logo files published in the official Panda CSS repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "c3701f9d4452cf8b0651a188b666f099f904eafc9126abf672709a9f95123207",
+  "bytes": 4427,
+  "notes": "Lockup horizontal officiel du dépôt Panda CSS."
+}

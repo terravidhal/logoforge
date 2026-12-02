@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "MCP",
+  "origin": "official-github",
+  "page": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+  "pageTitle": "GitHub - modelcontextprotocol/modelcontextprotocol",
+  "file": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/logo/light.svg",
+  "fileLabel": "docs/logo/light.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE",
+  "conditions": "Logo files published in the official Model Context Protocol repository; the repository is MIT-licensed and the name and mark remain trademarks.",
+  "termsQuote": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.0\").",
+  "transformation": "none",
+  "sha256": "3163a85f9db4b98c3b5af846ea284b3296295dbd51a138b2e77ebd438342e902",
+  "bytes": 16772,
+  "notes": "Lockup officiel pour fonds clairs."
+}

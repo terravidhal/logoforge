@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Naive UI",
+  "origin": "official-github",
+  "page": "https://github.com/TuSimple/naive-ui",
+  "pageTitle": "GitHub - TuSimple/naive-ui",
+  "file": "https://raw.githubusercontent.com/TuSimple/naive-ui/main/demo/assets/images/naivelogo.svg",
+  "fileLabel": "demo/assets/images/naivelogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/TuSimple/naive-ui/blob/main/LICENSE",
+  "conditions": "Logo file published in the official Naive UI repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "93278402a89cf7cb11c300dee6e96f7abf444fc17b92719eafc1cb2429076f14",
+  "bytes": 2150,
+  "notes": "Logo officiel du dépôt Naive UI."
+}

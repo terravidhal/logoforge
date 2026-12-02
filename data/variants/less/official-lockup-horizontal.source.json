@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Less",
+  "origin": "official-github",
+  "page": "https://github.com/less/logo",
+  "pageTitle": "GitHub - less/logo",
+  "file": "https://raw.githubusercontent.com/less/logo/master/less_logo.ai",
+  "fileLabel": "less_logo.ai",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/less/logo/blob/master/LICENSE",
+  "conditions": "Logo officiel du dépôt less/logo ; fichier AI vectoriel officiel converti en SVG sans perte avec pdftocairo.",
+  "termsQuote": "MIT License",
+  "transformation": "vector-conversion",
+  "sha256": "129be2de40e299629b3c40c3803f885de5b42a3607a88718fb20b909b0d26bab",
+  "bytes": 33624,
+  "notes": "Fichier AI officiel (conteneur PDF) converti en SVG sans perte avec pdftocairo."
+}

@@ -1239,3 +1239,67 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 
 Les 65 nouveaux SVG sont déclarés dans `data/logos.json` via `officialVariants` ;
 aucun code du site n'a été modifié.
+
+## Lot 10 — #514–570
+
+> Vérifié le 2026-12-02. Une ligne par logo ; les variantes de ton (`-dark`, `-mono`, `-inverse`, `-square`) sont des extras.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 514 | `mcp` | MCP | 3 | icon, H, H-dark | V, WM | github.com/modelcontextprotocol/modelcontextprotocol |
+| 515 | `vercel-ai-sdk` | Vercel AI SDK | 1 | icon | H, V, WM | github.com/vercel/ai |
+| 516 | `openrouter` | OpenRouter | 3 | icon, H, V | WM | openrouter.ai/brand |
+| 517 | `lm-studio` | LM Studio | 3 | icon, H, H-dark | V, WM | lmstudio.ai/brand |
+| 518 | `mindsdb` | MindsDB | 2 | icon, icon-dark | H, V, WM | mindshub.ai/ |
+| 519 | `pipecat` | Pipecat | 1 | icon | H, V, WM | www.pipecat.ai/ |
+| 520 | `cartesia` | Cartesia | 4 | icon, icon-dark, WM, WM-dark | H, V | www.cartesia.ai/brand |
+| 521 | `antigravity` | Antigravity | 1 | icon | H, V, WM | antigravity.google/ |
+| 522 | `devin` | Devin | 2 | icon, H | V, WM | devin.ai/brand |
+| 523 | `fabbo` | Fabbo | 1 | icon | H, V, WM | fabbo.ai/ |
+| 524 | `google-aistudio` | Google AI Studio | 0 | — | icon, H, V, WM | aistudio.google.com/ |
+| 525 | `keras` | Keras | 0 | — | icon, H, V, WM | keras.io/ |
+| 526 | `dialogflow` | Dialogflow | 1 | icon | H, V, WM | cloud.google.com/icons |
+| 527 | `kilo` | Kilo | 2 | icon, icon-square | H, V, WM | github.com/Kilo-Org/kilocode |
+| 528 | `bootstrap` | Bootstrap | 3 | icon, icon-dark, icon-mono | H, V, WM | getbootstrap.com/docs/5.3/about/brand/ |
+| 529 | `material-ui` | Material UI | 2 | icon, icon-square | H, V, WM | github.com/mui/material-ui |
+| 530 | `ant-design` | Ant Design | 1 | icon | H, V, WM | ant.design/ |
+| 531 | `chakra-ui` | Chakra UI | 2 | icon, H | V, WM | github.com/chakra-ui/chakra-ui |
+| 532 | `sass` | Sass | 1 | WM | icon, H, V | sass-lang.com/styleguide/brand |
+| 533 | `css` | CSS | 2 | icon, icon-dark | H, V, WM | github.com/CSS-Next/logo.css |
+| 534 | `html5` | HTML5 | 3 | icon, icon-dark, icon-mono | H, V, WM | www.w3.org/html/logo/ |
+| 535 | `font-awesome` | Font Awesome | 1 | icon | H, V, WM | github.com/FortAwesome/Font-Awesome |
+| 536 | `postcss` | PostCSS | 1 | icon | H, V, WM | postcss.org/ |
+| 537 | `styled-components` | styled-components | 1 | icon | H, V, WM | styled-components.com/ |
+| 538 | `radix-ui` | Radix UI | 1 | icon | H, V, WM | www.radix-ui.com/ |
+| 539 | `base-ui` | Base UI | 1 | icon | H, V, WM | github.com/mui/base-ui |
+| 540 | `headlessui` | Headless UI | 1 | icon | H, V, WM | headlessui.com/ |
+| 541 | `daisyui` | daisyUI | 5 | icon, icon-dark, H, H-dark, WM | V | daisyui.com/brand |
+| 542 | `bulma` | Bulma | 3 | icon, H, WM | V | bulma.io/brand |
+| 543 | `element` | Element | 2 | icon, H | V, WM | github.com/element-plus/element-plus |
+| 544 | `blueprint` | Blueprint | 0 | — | icon, H, V, WM | blueprintjs.com/ |
+| 545 | `foundation` | Foundation | 0 | — | icon, H, V, WM | get.foundation/ |
+| 546 | `grommet` | Grommet | 1 | H | icon, V, WM | github.com/grommet/grommet |
+| 547 | `heroui` | HeroUI | 4 | icon, icon-dark, H, H-dark | V, WM | github.com/heroui-inc/heroui |
+| 548 | `mantine` | Mantine | 2 | icon, H | V, WM | github.com/mantinedev/mantine |
+| 549 | `materializecss` | Materialize | 1 | H | icon, V, WM | github.com/Dogfalo/materialize |
+| 550 | `naiveui` | Naive UI | 1 | icon | H, V, WM | github.com/TuSimple/naive-ui |
+| 551 | `pandacss` | Panda | 3 | icon, H, H-dark | V, WM | github.com/chakra-ui/panda |
+| 552 | `pico-css` | Pico CSS | 2 | icon, H | V, WM | picocss.com/ |
+| 553 | `semantic-ui` | Semantic UI | 0 | — | icon, H, V, WM | semantic-ui.com/ |
+| 554 | `stylex` | StyleX | 1 | icon | H, V, WM | stylexjs.com/ |
+| 555 | `stylus` | Stylus | 1 | icon | H, V, WM | stylus-lang.com/ |
+| 556 | `uikit` | UIkit | 1 | icon-dark | icon, H, V, WM | getuikit.com/ |
+| 557 | `unocss` | UnoCSS | 1 | icon | H, V, WM | unocss.dev/ |
+| 558 | `vuetifyjs` | Vuetify | 4 | icon, icon-square, WM, WM-dark | H, V | vuetifyjs.com/resources/brand-kit |
+| 559 | `windi-css` | Windi CSS | 1 | icon | H, V, WM | windicss.org/ |
+| 560 | `less` | Less | 1 | H | icon, V, WM | github.com/less/logo |
+| 561 | `vim` | Vim | 1 | icon | H, V, WM | www.vim.org/logos.php |
+| 562 | `neovim` | Neovim | 3 | icon, H, H-mono | V, WM | github.com/neovim/neovim.github.io |
+| 563 | `emacs` | Emacs | 1 | icon | H, V, WM | www.gnu.org/software/emacs/ |
+| 564 | `visual-studio` | Visual Studio | 1 | icon | H, V, WM | visualstudio.microsoft.com/ |
+| 565 | `xcode` | Xcode | 0 | — | icon, H, V, WM | developer.apple.com/xcode/ |
+| 566 | `android-studio` | Android Studio | 1 | icon | H, V, WM | developer.android.com/studio |
+| 567 | `eclipse` | Eclipse | 1 | H | icon, V, WM | www.eclipse.org/artwork/ |
+| 568 | `atom` | Atom | 0 | — | icon, H, V, WM | github.com/atom/atom |
+| 569 | `sublimetext` | Sublime Text | 1 | H | icon, V, WM | www.sublimetext.com/ |
+| 570 | `phpstorm` | PhpStorm | 1 | icon | H, V, WM | www.jetbrains.com/company/brand/ |

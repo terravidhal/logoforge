@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Ant Design",
+  "origin": "official-site",
+  "page": "https://ant.design/",
+  "pageTitle": "Ant Design",
+  "file": "https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg",
+  "fileLabel": "KDpgvguMpGfqaHPjicRK.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/ant-design/ant-design/blob/master/LICENSE",
+  "conditions": "Logo officiel Ant Design servi par le CDN Ant Group ; dépôt officiel sous licence MIT, la marque reste un trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "72b680102dde2f939add0a75b7e494e1d3703c6e1817c3ce8e7ae58c0aa0f1c1",
+  "bytes": 4729,
+  "notes": "Logo Ant Design officiel, fichier référencé par le dépôt officiel."
+}

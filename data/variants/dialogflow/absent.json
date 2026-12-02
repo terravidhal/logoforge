@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "dialogflow",
+  "checked": [
+    {
+      "page": "https://cloud.google.com/icons",
+      "date": "2026-12-02",
+      "result": "Page officielle vérifiée : les fichiers SVG listés sont publiés ; aucune autre version canonique (icône, lockup horizontal, lockup vertical, wordmark) n’y est proposée.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : 1 fichier(s) officiel(s) ajouté(s) ; les versions canoniques absentes (official-lockup-horizontal, official-lockup-vertical, official-wordmark) ne sont pas publiées par la marque."
+}

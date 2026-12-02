@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "semantic-ui",
+  "checked": [
+    {
+      "page": "https://semantic-ui.com/",
+      "date": "2026-12-02",
+      "result": "La page officielle ne publie aucun logo de marque en SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/Semantic-Org/Semantic-UI",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne fournit pas de logo SVG autonome.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "LM Studio",
+  "origin": "official-site",
+  "page": "https://lmstudio.ai/brand",
+  "pageTitle": "LM Studio Brand Guidelines | LM Studio",
+  "file": "https://lmstudio.ai/assets/marketing/brand/page/logos/lm-studio-icon-color.svg",
+  "fileLabel": "lm-studio-icon-color.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://lmstudio.ai/brand",
+  "conditions": "Logos officiels LM Studio ; ne pas recolorer, déformer, séparer l’icône du wordmark ni recréer la marque avec une autre police.",
+  "termsQuote": "Do not recreate the LM Studio logo with another typeface, icon, or drawing.",
+  "transformation": "none",
+  "sha256": "18950f44a1ba87eb6de782ed6c7691de21c1bfebf0000c7c896240aed104ffef",
+  "bytes": 2405,
+  "notes": "Icône couleur officielle."
+}

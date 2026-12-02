@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Base UI",
+  "origin": "official-github",
+  "page": "https://github.com/mui/base-ui",
+  "pageTitle": "GitHub - mui/base-ui",
+  "file": "https://raw.githubusercontent.com/mui/base-ui/master/docs/public/static/logo.svg",
+  "fileLabel": "docs/public/static/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/mui/base-ui/blob/master/LICENSE",
+  "conditions": "Logo file published in the official Base UI repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "bb08353779acd392595a8ca3b20bb69484e7b604fdb498bb540719099f8bc211",
+  "bytes": 612,
+  "notes": "Logo officiel du dépôt Base UI."
+}

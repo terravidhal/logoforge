@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "Cartesia",
+  "origin": "official-site",
+  "page": "https://www.cartesia.ai/brand",
+  "pageTitle": "Brand Guidelines | Cartesia",
+  "file": "https://www.cartesia.ai/brand/white-archie.svg",
+  "fileLabel": "white-archie.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.cartesia.ai/brand",
+  "conditions": "Logos officiels Cartesia ; ne pas déformer, recolorer ni combiner Archie avec d’autres graphiques sans autorisation écrite.",
+  "termsQuote": "Do not distort, recolor, or combine Archie with other graphics without written permission.",
+  "transformation": "none",
+  "sha256": "7aff1c24f4ae7ba7008a848630287c1959c612c74ab41d8a170dd574df41a6b2",
+  "bytes": 888,
+  "notes": "Symbole Archie blanc officiel."
+}

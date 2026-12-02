@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "UIkit",
+  "origin": "official-site",
+  "page": "https://getuikit.com/",
+  "pageTitle": "UIkit",
+  "file": "https://getuikit.com/images/uikit-logo-large.svg",
+  "fileLabel": "uikit-logo-large.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/uikit/uikit/blob/master/LICENSE.md",
+  "conditions": "Logo officiel servi par getuikit.com ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "Copyright (c) 2013-2020 YOOtheme GmbH, getuikit.com",
+  "transformation": "none",
+  "sha256": "4a7cb87e81925ee4beffadf41844c8bfdbe44fd72e4dbf1566a6e52712fceb4b",
+  "bytes": 284,
+  "notes": "Logo officiel blanc servi par getuikit.com."
+}

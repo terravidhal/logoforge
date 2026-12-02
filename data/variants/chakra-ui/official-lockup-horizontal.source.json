@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Chakra UI",
+  "origin": "official-github",
+  "page": "https://github.com/chakra-ui/chakra-ui",
+  "pageTitle": "GitHub - chakra-ui/chakra-ui",
+  "file": "https://raw.githubusercontent.com/chakra-ui/chakra-ui/main/media/logo-colored.svg",
+  "fileLabel": "media/logo-colored.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/chakra-ui/chakra-ui/blob/main/LICENSE",
+  "conditions": "Logo files published in the official Chakra UI repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "f8dd39aec73f98ea9102d34adbf5c85e575420084370d704188abded5a515cd0",
+  "bytes": 5185,
+  "notes": "Lockup horizontal officiel du dépôt Chakra UI."
+}

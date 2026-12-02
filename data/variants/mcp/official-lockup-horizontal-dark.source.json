@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "MCP",
+  "origin": "official-github",
+  "page": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+  "pageTitle": "GitHub - modelcontextprotocol/modelcontextprotocol",
+  "file": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/logo/dark.svg",
+  "fileLabel": "docs/logo/dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE",
+  "conditions": "Logo files published in the official Model Context Protocol repository; the repository is MIT-licensed and the name and mark remain trademarks.",
+  "termsQuote": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.0\").",
+  "transformation": "none",
+  "sha256": "ae239dea9d037a331575487390bf900d6baacf896991185b3dd861ac4b9941d5",
+  "bytes": 16772,
+  "notes": "Lockup officiel pour fonds sombres."
+}

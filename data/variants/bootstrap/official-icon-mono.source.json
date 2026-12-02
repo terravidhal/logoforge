@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "Bootstrap",
+  "origin": "official-site",
+  "page": "https://getbootstrap.com/docs/5.3/about/brand/",
+  "pageTitle": "Brand guidelines · Bootstrap v5.3",
+  "file": "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-black.svg",
+  "fileLabel": "bootstrap-logo-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://getbootstrap.com/docs/5.3/about/brand/",
+  "conditions": "Logo officiel Bootstrap ; ne pas modifier le logo ni utiliser la marque pour ses propres projets open source ou propriétaires.",
+  "termsQuote": "Do not modify our logos in any way.",
+  "transformation": "metadata-strip",
+  "sha256": "fd5e86507a3901f8520512ac5e72e21fbcc02244e93867f4ae6b1d2d3fd6ccf4",
+  "bytes": 1017,
+  "notes": "Version noire officielle ; viewBox dérivé des dimensions intrinsèques."
+}

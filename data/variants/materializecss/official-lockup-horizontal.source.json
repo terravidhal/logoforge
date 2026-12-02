@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Materialize",
+  "origin": "official-github",
+  "page": "https://github.com/Dogfalo/materialize",
+  "pageTitle": "GitHub - Dogfalo/materialize",
+  "file": "https://raw.githubusercontent.com/Dogfalo/materialize/v1-dev/res/MaterializeLogo-3.svg",
+  "fileLabel": "res/MaterializeLogo-3.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/Dogfalo/materialize/blob/v1-dev/LICENSE",
+  "conditions": "Logo file published in the official Materialize repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "0577ac13de516aa7947230ce926e85afa197276f060ff7bfc3ec18e3efc1b914",
+  "bytes": 5294,
+  "notes": "Logo officiel du dépôt Materialize."
+}

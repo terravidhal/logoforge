@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "google-aistudio",
+  "checked": [
+    {
+      "page": "https://aistudio.google.com/",
+      "date": "2026-12-02",
+      "result": "La page officielle ne publie pas de logo AI Studio en SVG autonome. Le seul fichier produit trouvé, https://www.gstatic.com/images/branding/productlogos/ai_studio/v1/192px.svg, embarque quatre images PNG et est rejeté par le pipeline (aucune vectorisation d’image).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.gstatic.com/images/branding/productlogos/ai_studio/v1/192px.svg",
+      "date": "2026-12-02",
+      "result": "Le SVG officiel de 192 px contient des images PNG embarquées et des références externes ; il ne s’agit pas d’un logo vectoriel exploitable tel quel.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes."
+}

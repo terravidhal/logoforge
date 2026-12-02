@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Antigravity",
+  "origin": "official-site",
+  "page": "https://antigravity.google/",
+  "pageTitle": "Google Antigravity",
+  "file": "https://antigravity.google/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://antigravity.google/",
+  "conditions": "Icône officielle servie par le site Google Antigravity ; usage d’identification uniquement, sans modification.",
+  "termsQuote": "Google Antigravity",
+  "transformation": "none",
+  "sha256": "de7911c3d206a3d2fe3d5b4e76e84b185c581d7a259406f64db247b5b824f02e",
+  "bytes": 5037,
+  "notes": "Icône officielle servie par le site Google Antigravity."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Stylus",
+  "origin": "official-site",
+  "page": "https://stylus-lang.com/",
+  "pageTitle": "Stylus | An expressive, robust, feature-rich CSS language built for Node.js",
+  "file": "https://stylus-lang.com/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/stylus/stylus-lang.com/blob/master/LICENSE",
+  "conditions": "Logo officiel servi par stylus-lang.com ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "The MIT License (MIT)",
+  "transformation": "none",
+  "sha256": "ea95636805f20406451053a5764e81fa0b793d43997765d8a001b5a50926ded9",
+  "bytes": 6695,
+  "notes": "Logo officiel servi par stylus-lang.com."
+}

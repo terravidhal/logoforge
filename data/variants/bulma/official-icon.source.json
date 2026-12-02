@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Bulma",
+  "origin": "official-site",
+  "page": "https://bulma.io/brand",
+  "pageTitle": "Brand assets of Bulma | Bulma: Free, open source, and modern CSS framework based on Flexbox",
+  "file": "https://bulma.io/assets/brand/Bulma%20Icon.svg",
+  "fileLabel": "Bulma Icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://bulma.io/brand",
+  "conditions": "Logos officiels Bulma ; le code source est sous MIT et le contenu du site sous CC BY-NC-SA 4.0.",
+  "termsQuote": "Source code licensed MIT .",
+  "transformation": "none",
+  "sha256": "631297751f4b9152e878b8dde40f857f10b6f70cc4739be457c8f45ee4e5a040",
+  "bytes": 242,
+  "notes": "Icône officielle Bulma."
+}

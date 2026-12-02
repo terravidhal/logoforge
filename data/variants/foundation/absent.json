@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "foundation",
+  "checked": [
+    {
+      "page": "https://get.foundation/",
+      "date": "2026-12-02",
+      "result": "Le site officiel ne propose aucun SVG du logo Foundation (seul le logo Zurb est publié).",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://github.com/foundation/foundation-sites",
+      "date": "2026-12-02",
+      "result": "Le dépôt officiel ne contient aucun fichier SVG.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes."
+}

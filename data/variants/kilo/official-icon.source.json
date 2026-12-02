@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Kilo",
+  "origin": "official-github",
+  "page": "https://github.com/Kilo-Org/kilocode",
+  "pageTitle": "GitHub - Kilo-Org/kilocode",
+  "file": "https://raw.githubusercontent.com/Kilo-Org/kilocode/main/packages/kilo-docs/public/favicon/favicon.svg",
+  "fileLabel": "packages/kilo-docs/public/favicon/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/Kilo-Org/kilocode/blob/main/LICENSE",
+  "conditions": "Logo files published in the official Kilo Code repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "5b537e31ef6037cadc434390c5d38687b3752c37ea8c4e2a09b9d62b4fae4c78",
+  "bytes": 674,
+  "notes": "Icône officielle du dépôt Kilo Code."
+}

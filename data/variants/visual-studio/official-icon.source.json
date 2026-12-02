@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Visual Studio",
+  "origin": "official-site",
+  "page": "https://visualstudio.microsoft.com/",
+  "pageTitle": "Visual Studio: IDE and Code Editor for Software Development",
+  "file": "https://visualstudio.microsoft.com/wp-content/uploads/2019/02/BrandVisualStudioWin2019-2.svg",
+  "fileLabel": "BrandVisualStudioWin2019-2.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+  "conditions": "Icône officielle Visual Studio publiée par Microsoft ; usage d’identification uniquement, sans modification.",
+  "termsQuote": "Visual Studio: IDE and Code Editor for Software Development",
+  "transformation": "none",
+  "sha256": "59e293462a6acb2ed52299c1bb554b25f1a784385fb5a4157f9735173152f7a2",
+  "bytes": 3099,
+  "notes": "Icône officielle Visual Studio servie par visualstudio.microsoft.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Pipecat",
+  "origin": "official-site",
+  "page": "https://www.pipecat.ai/",
+  "pageTitle": "Pipecat",
+  "file": "https://www.pipecat.ai/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.pipecat.ai/",
+  "conditions": "Icône officielle servie par le site Pipecat ; usage d’identification uniquement, sans modification.",
+  "termsQuote": "Pipecat",
+  "transformation": "none",
+  "sha256": "636414e535b7680231133e72c186076e4a03a38fe617ee88edd13747c05af90f",
+  "bytes": 1124,
+  "notes": "Icône officielle servie par pipecat.ai."
+}

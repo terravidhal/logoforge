@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "daisyui",
+  "checked": [
+    {
+      "page": "https://daisyui.com/brand",
+      "date": "2026-12-02",
+      "result": "Page officielle vérifiée : les fichiers SVG listés sont publiés ; aucune autre version canonique (icône, lockup horizontal, lockup vertical, wordmark) n’y est proposée.",
+      "covers": [
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : 5 fichier(s) officiel(s) ajouté(s) ; les versions canoniques absentes (official-lockup-vertical) ne sont pas publiées par la marque."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "PostCSS",
+  "origin": "official-site",
+  "page": "https://postcss.org/",
+  "pageTitle": "PostCSS - a tool for transforming CSS with JavaScript",
+  "file": "https://postcss.org/assets/logo-C2ryQugb.svg",
+  "fileLabel": "logo-C2ryQugb.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/postcss/postcss/blob/main/LICENSE",
+  "conditions": "Logo officiel servi par postcss.org ; le projet est sous licence MIT, la marque reste un trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "3e39b0aac242da61b354756021b4423d1ebb5aa38dc40a7fd614e15a6177a7a5",
+  "bytes": 22830,
+  "notes": "Logo PostCSS officiel servi par postcss.org."
+}

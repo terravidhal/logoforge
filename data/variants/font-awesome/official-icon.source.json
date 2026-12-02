@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Font Awesome",
+  "origin": "official-github",
+  "page": "https://github.com/FortAwesome/Font-Awesome",
+  "pageTitle": "GitHub - FortAwesome/Font-Awesome",
+  "file": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/js-packages/@fortawesome/fontawesome-free/svgs/brands/font-awesome.svg",
+  "fileLabel": "js-packages/@fortawesome/fontawesome-free/svgs/brands/font-awesome.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/FortAwesome/Font-Awesome/blob/7.x/LICENSE.txt",
+  "conditions": "Icône Font Awesome publiée dans le dépôt officiel ; les icônes gratuites sont sous CC BY 4.0 et la marque reste protégée.",
+  "termsQuote": "Fonticons, Inc. (https://fontawesome.com)",
+  "transformation": "none",
+  "sha256": "fa994e6394c13a0ff8891b3e59e33672d9b372b3e1579f5df2b0f8eac393fe25",
+  "bytes": 555,
+  "notes": "Icône Font Awesome officielle du dépôt FortAwesome/Font-Awesome."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "StyleX",
+  "origin": "official-site",
+  "page": "https://stylexjs.com/",
+  "pageTitle": "StyleX — styling system for ambitious interfaces",
+  "file": "https://stylexjs.com/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/facebook/stylex/blob/main/LICENSE",
+  "conditions": "Icône officielle servie par stylexjs.com ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "59dee42aa2376f4bb47d8204e727233693caccd0a166bfc24ae9dbf3c19ba1c8",
+  "bytes": 3274,
+  "notes": "Icône officielle servie par stylexjs.com."
+}

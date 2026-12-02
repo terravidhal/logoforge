@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark-dark",
+  "brand": "Vuetify",
+  "origin": "official-site",
+  "page": "https://vuetifyjs.com/resources/brand-kit",
+  "pageTitle": "Brand Kit & Assets — Vuetify",
+  "file": "https://cdn.vuetifyjs.com/docs/images/brand-kit/v-text-logo-dark.svg",
+  "fileLabel": "v-text-logo-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://vuetifyjs.com/resources/brand-kit",
+  "conditions": "Logos officiels du Vuetify Brand Kit ; fichiers fournis en SVG, sans modification.",
+  "termsQuote": "Explore the Vuetify Brand Kit, your source for official logos and branding assets.",
+  "transformation": "none",
+  "sha256": "6db271f56faa7709e9938280ed7a452111e73abb9595294eb18224442fb28410",
+  "bytes": 1904,
+  "notes": "Wordmark officiel, version sombre."
+}

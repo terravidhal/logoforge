@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "HeroUI",
+  "origin": "official-github",
+  "page": "https://github.com/heroui-inc/heroui",
+  "pageTitle": "GitHub - heroui-inc/heroui",
+  "file": "https://raw.githubusercontent.com/heroui-inc/heroui/v3/apps/docs/public/icons/favicon-light.svg",
+  "fileLabel": "apps/docs/public/icons/favicon-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/heroui-inc/heroui/blob/v3/LICENSE",
+  "conditions": "Logo files published in the official HeroUI repository; repository is Apache-2.0 licensed and the mark remains a trademark.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "a4bdca0ecfc33cff8b2fcd426873d1974a6b62695ba922315329e0c876cbe809",
+  "bytes": 619,
+  "notes": "Icône officielle pour fonds clairs."
+}

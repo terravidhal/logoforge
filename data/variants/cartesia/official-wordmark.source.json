@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Cartesia",
+  "origin": "official-site",
+  "page": "https://www.cartesia.ai/brand",
+  "pageTitle": "Brand Guidelines | Cartesia",
+  "file": "https://www.cartesia.ai/brand/cartesia-logo-black.svg",
+  "fileLabel": "cartesia-logo-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.cartesia.ai/brand",
+  "conditions": "Logos officiels Cartesia ; ne pas déformer, recolorer ni combiner Archie avec d’autres graphiques sans autorisation écrite.",
+  "termsQuote": "Do not distort, recolor, or combine Archie with other graphics without written permission.",
+  "transformation": "none",
+  "sha256": "fb9aa5ee29bf9ecdc17ae7ef0a35422dc5c686ea2a99dfc8646b5fcb918a37e5",
+  "bytes": 3959,
+  "notes": "Wordmark Cartesia officiel, version noire."
+}

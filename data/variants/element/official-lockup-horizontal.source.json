@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Element",
+  "origin": "official-github",
+  "page": "https://github.com/element-plus/element-plus",
+  "pageTitle": "GitHub - element-plus/element-plus",
+  "file": "https://raw.githubusercontent.com/element-plus/element-plus/dev/docs/public/images/element-plus-logo.svg",
+  "fileLabel": "docs/public/images/element-plus-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/element-plus/element-plus/blob/dev/LICENSE",
+  "conditions": "Logo files published in the official Element Plus repository; repository is MIT-licensed and the mark remains a trademark.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "e55b0739037ab238f92efd150ad7a66fea748c9fbc3517e2bfb63c62f49e72c9",
+  "bytes": 3134,
+  "notes": "Lockup officiel du dépôt Element Plus."
+}

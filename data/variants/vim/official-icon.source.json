@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Vim",
+  "origin": "official-site",
+  "page": "https://www.vim.org/logos.php",
+  "pageTitle": "logos : vim online",
+  "file": "https://www.vim.org/images/vimlogo.svg",
+  "fileLabel": "vimlogo.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.vim.org/logos.php",
+  "conditions": "Logo officiel Vim publié sur vim.org ; ne pas modifier le logo.",
+  "termsQuote": "The official logo is the word \"Vim\" over a green diamond.",
+  "transformation": "none",
+  "sha256": "396c5c42bde05364ee563f0f97ae3f68b547018894167cedd53639dec90e5df2",
+  "bytes": 18042,
+  "notes": "Logo Vim officiel publié sur vim.org/logos.php."
+}

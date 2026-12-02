@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Eclipse",
+  "origin": "official-site",
+  "page": "https://www.eclipse.org/artwork/",
+  "pageTitle": "Eclipse Logos and Artwork | The Eclipse Foundation",
+  "file": "https://www.eclipse.org/org/artwork/zip-files/eclipse-ide-logo.zip",
+  "fileLabel": "Eclipse-IDE/Eclipse2014_RGB.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.eclipse.org/legal/trademark-usage-policy/",
+  "conditions": "Logo officiel Eclipse IDE du kit ZIP artwork ; les logos sont la propriété intellectuelle de la Eclipse Foundation et ne peuvent être altérés sans permission.",
+  "termsQuote": "These logos are the intellectual property of the Eclipse Foundation and cannot be altered without Eclipse’s permission.",
+  "transformation": "none",
+  "sha256": "ee574a8b1772820807a58bccec4238267f47c071e5d85b495810c1b55e7c9699",
+  "bytes": 5536,
+  "notes": "Extrait du ZIP officiel Eclipse IDE logo."
+}

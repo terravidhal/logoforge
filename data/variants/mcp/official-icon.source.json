@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "MCP",
+  "origin": "official-github",
+  "page": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+  "pageTitle": "GitHub - modelcontextprotocol/modelcontextprotocol",
+  "file": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/favicon.svg",
+  "fileLabel": "docs/favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE",
+  "conditions": "Logo files published in the official Model Context Protocol repository; the repository is MIT-licensed and the name and mark remain trademarks.",
+  "termsQuote": "The MCP project is undergoing a licensing transition from the MIT License to the Apache License, Version 2.0 (\"Apache-2.0\").",
+  "transformation": "none",
+  "sha256": "f6f33e24e95846f9ae2582ab72c4eae7beec5ec52c13d767d9f342bf639dd3e6",
+  "bytes": 1095,
+  "notes": "Fichier SVG du dépôt officiel."
+}

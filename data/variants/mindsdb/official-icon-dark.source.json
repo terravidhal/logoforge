@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "MindsDB",
+  "origin": "official-site",
+  "page": "https://mindshub.ai/",
+  "pageTitle": "AI models, inference and agents — MindsHub",
+  "file": "https://mindshub.ai/brand/MindsDB-icon-black.svg",
+  "fileLabel": "MindsDB-icon-black.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://mindshub.ai/",
+  "conditions": "Icônes MindsDB publiées par le site officiel (mindsdb.com redirige vers mindshub.ai) ; ne pas modifier les fichiers.",
+  "termsQuote": "AI models, inference and agents — MindsHub",
+  "transformation": "none",
+  "sha256": "10b90ae951be40322055fa160c66526c00832b219e8807a642fd2cc0b8e1935d",
+  "bytes": 3560,
+  "notes": "Icône MindsDB noire officielle."
+}

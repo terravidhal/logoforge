@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Sublime Text",
+  "origin": "official-site",
+  "page": "https://www.sublimetext.com/",
+  "pageTitle": "Sublime Text - Text Editing, Done Right",
+  "file": "https://www.sublimetext.com/images/logo.svg",
+  "fileLabel": "images/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.sublimetext.com/",
+  "conditions": "Logo officiel Sublime Text servi par sublimetext.com ; usage d’identification uniquement, sans modification.",
+  "termsQuote": "Sublime Text - Text Editing, Done Right",
+  "transformation": "none",
+  "sha256": "607c5dd40873c6ae788e676963a48701299a2f9b30a9615eb1234d81b700dfd2",
+  "bytes": 9058,
+  "notes": "Logo officiel servi par sublimetext.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "UnoCSS",
+  "origin": "official-site",
+  "page": "https://unocss.dev/",
+  "pageTitle": "UnoCSS: The instant on-demand Atomic CSS engine",
+  "file": "https://unocss.dev/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/unocss/unocss/blob/main/LICENSE",
+  "conditions": "Icône officielle servie par unocss.dev ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "b4d6e70da27d7760280862ed8ac8b8fc2c58ab1ff7f968f126a36f90394f61c3",
+  "bytes": 832,
+  "notes": "Icône officielle servie par unocss.dev."
+}

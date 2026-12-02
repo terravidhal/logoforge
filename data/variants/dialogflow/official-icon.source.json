@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Dialogflow",
+  "origin": "official-site",
+  "page": "https://cloud.google.com/icons",
+  "pageTitle": "Google Cloud icons",
+  "file": "https://services.google.com/fh/files/misc/google-cloud-legacy-icons.zip",
+  "fileLabel": "dialogflow/dialogflow.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://cloud.google.com/icons",
+  "conditions": "Icône produit officielle Google Cloud ; utilisation dans des diagrammes et documentations techniques, sans modification du tracé.",
+  "termsQuote": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more.",
+  "transformation": "none",
+  "sha256": "abe7d410df23d6d2facff15cd5826bf9d05ce4d4e15490b9dad24dbfc8486f0c",
+  "bytes": 552,
+  "notes": "Extrait du ZIP officiel Google Cloud Legacy Icons."
+}

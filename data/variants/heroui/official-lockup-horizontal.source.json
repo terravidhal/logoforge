@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "HeroUI",
+  "origin": "official-github",
+  "page": "https://github.com/heroui-inc/heroui",
+  "pageTitle": "GitHub - heroui-inc/heroui",
+  "file": "https://raw.githubusercontent.com/heroui-inc/heroui/v3/packages/storybook/public/logo-light.svg",
+  "fileLabel": "packages/storybook/public/logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/heroui-inc/heroui/blob/v3/LICENSE",
+  "conditions": "Logo files published in the official HeroUI repository; repository is Apache-2.0 licensed and the mark remains a trademark.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "c178e62cdad86f18c9796ea3a05f2bac201ee04c86f6dd22d5589b774dffe39b",
+  "bytes": 1947,
+  "notes": "Lockup officiel pour fonds clairs."
+}

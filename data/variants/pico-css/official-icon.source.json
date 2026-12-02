@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Pico CSS",
+  "origin": "official-site",
+  "page": "https://picocss.com/",
+  "pageTitle": "Pico CSS • Minimal CSS Framework for semantic HTML",
+  "file": "https://picocss.com/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/picocss/pico/blob/main/LICENSE.md",
+  "conditions": "Logo officiel servi par picocss.com ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "cdcf0842ca67e687ee00dacd9e856e2738aeadb5c89903e0c17c206d2eedcb6f",
+  "bytes": 1742,
+  "notes": "Icône officielle Pico CSS."
+}

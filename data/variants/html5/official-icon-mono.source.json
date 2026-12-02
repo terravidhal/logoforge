@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-mono",
+  "brand": "HTML5",
+  "origin": "official-site",
+  "page": "https://www.w3.org/html/logo/",
+  "pageTitle": "W3C HTML5 Logo",
+  "file": "https://www.w3.org/html/logo/downloads/HTML5_1Color_Black.svg",
+  "fileLabel": "HTML5_1Color_Black.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.w3.org/html/logo/",
+  "conditions": "Logo HTML5 officiel du W3C, sous Creative Commons Attribution 3.0 ; usage libre avec attribution.",
+  "termsQuote": "This HTML5 logo is licensed under Creative Commons Attribution 3.0 — all are free to use and reimagine as they see fit.",
+  "transformation": "none",
+  "sha256": "3d656371d0e133b5dbc91580aba17d339ab3383994d8f06cb2c590e4aee91dd1",
+  "bytes": 1857,
+  "notes": "Version monochrome noire officielle."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Windi CSS",
+  "origin": "official-site",
+  "page": "https://windicss.org/",
+  "pageTitle": "Windi CSS",
+  "file": "https://windicss.org/assets/logo.svg",
+  "fileLabel": "assets/logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/windicss/windicss/blob/main/LICENSE",
+  "conditions": "Logo officiel servi par windicss.org ; projet sous licence MIT, marque protégée.",
+  "termsQuote": "MIT License",
+  "transformation": "none",
+  "sha256": "82116dc00fb35f0aac4cad4ec848cbfe51812cad70174b4f0a607715ba0baf0a",
+  "bytes": 2884,
+  "notes": "Logo officiel servi par windicss.org."
+}

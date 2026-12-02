@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-wordmark",
+  "brand": "Vuetify",
+  "origin": "official-site",
+  "page": "https://vuetifyjs.com/resources/brand-kit",
+  "pageTitle": "Brand Kit & Assets — Vuetify",
+  "file": "https://cdn.vuetifyjs.com/docs/images/brand-kit/v-text-logo-light.svg",
+  "fileLabel": "v-text-logo-light.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://vuetifyjs.com/resources/brand-kit",
+  "conditions": "Logos officiels du Vuetify Brand Kit ; fichiers fournis en SVG, sans modification.",
+  "termsQuote": "Explore the Vuetify Brand Kit, your source for official logos and branding assets.",
+  "transformation": "none",
+  "sha256": "7105ba5232d9fbb071dee8452d4d5c2d2c0479423cd28601d55f6c8316eb631d",
+  "bytes": 1924,
+  "notes": "Wordmark officiel, version claire."
+}

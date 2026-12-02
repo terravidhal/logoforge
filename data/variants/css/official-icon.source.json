@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "CSS",
+  "origin": "official-github",
+  "page": "https://github.com/CSS-Next/logo.css",
+  "pageTitle": "GitHub - CSS-Next/logo.css",
+  "file": "https://raw.githubusercontent.com/CSS-Next/logo.css/main/css.square.svg",
+  "fileLabel": "css.square.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://github.com/CSS-Next/logo.css/blob/main/LICENSE",
+  "conditions": "Logo CSS officiel du dépôt CSS-Next/logo.css, publié sous licence Creative Commons ; ne pas modifier le tracé.",
+  "termsQuote": "Creative Commons Legal Code",
+  "transformation": "none",
+  "sha256": "ea7cc17f53faeb133acabc578c3486eab6854f8d9eda189408686f831a632a14",
+  "bytes": 1890,
+  "notes": "Logo carré officiel du dépôt CSS-Next/logo.css."
+}

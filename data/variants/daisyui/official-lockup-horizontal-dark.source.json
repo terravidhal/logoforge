@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-dark",
+  "brand": "daisyUI",
+  "origin": "official-site",
+  "page": "https://daisyui.com/brand",
+  "pageTitle": "daisyUI Logo",
+  "file": "https://img.daisyui.com/images/daisyui/horizontal-dark.svg",
+  "fileLabel": "horizontal-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://daisyui.com/brand",
+  "conditions": "Logo officiel daisyUI ; ne pas modifier, déformer ni altérer le logo, ni suggérer une affiliation officielle.",
+  "termsQuote": "Please do not modify, distort, or alter the logo.",
+  "transformation": "none",
+  "sha256": "39e2b34bf0a9e0219bf52beecbd1b2bb1314601174cc6e86f447411c762da0c7",
+  "bytes": 14162,
+  "notes": "Lockup horizontal officiel, version sombre."
+}

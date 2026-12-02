@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Bulma",
+  "origin": "official-site",
+  "page": "https://bulma.io/brand",
+  "pageTitle": "Brand assets of Bulma | Bulma: Free, open source, and modern CSS framework based on Flexbox",
+  "file": "https://bulma.io/assets/brand/Bulma%20Logo.svg",
+  "fileLabel": "Bulma Logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://bulma.io/brand",
+  "conditions": "Logos officiels Bulma ; le code source est sous MIT et le contenu du site sous CC BY-NC-SA 4.0.",
+  "termsQuote": "Source code licensed MIT .",
+  "transformation": "none",
+  "sha256": "db14fba83272bb82dc26073b97e12f3953f9fa4ee103469f5fe295fcbfb643e9",
+  "bytes": 4207,
+  "notes": "Logo complet officiel Bulma."
+}

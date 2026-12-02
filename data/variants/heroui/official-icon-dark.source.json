@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-dark",
+  "brand": "HeroUI",
+  "origin": "official-github",
+  "page": "https://github.com/heroui-inc/heroui",
+  "pageTitle": "GitHub - heroui-inc/heroui",
+  "file": "https://raw.githubusercontent.com/heroui-inc/heroui/v3/apps/docs/public/icons/favicon-dark.svg",
+  "fileLabel": "apps/docs/public/icons/favicon-dark.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/heroui-inc/heroui/blob/v3/LICENSE",
+  "conditions": "Logo files published in the official HeroUI repository; repository is Apache-2.0 licensed and the mark remains a trademark.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "5ea52bc585568678aa5febdced95b1edfd70b3890e0dbcb1a2da99f3243ae073",
+  "bytes": 625,
+  "notes": "Icône officielle pour fonds sombres."
+}

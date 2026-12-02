@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-square",
+  "brand": "Vuetify",
+  "origin": "official-site",
+  "page": "https://vuetifyjs.com/resources/brand-kit",
+  "pageTitle": "Brand Kit & Assets — Vuetify",
+  "file": "https://cdn.vuetifyjs.com/docs/images/brand-kit/v-logo-circle.svg",
+  "fileLabel": "v-logo-circle.svg",
+  "retrieved": "2026-12-02",
+  "license": "MIT",
+  "licenseUrl": "https://vuetifyjs.com/resources/brand-kit",
+  "conditions": "Logos officiels du Vuetify Brand Kit ; fichiers fournis en SVG, sans modification.",
+  "termsQuote": "Explore the Vuetify Brand Kit, your source for official logos and branding assets.",
+  "transformation": "none",
+  "sha256": "62d316e14abd90cfe14060596743d33d97ea70e46428887cf78108f14d99f91b",
+  "bytes": 1122,
+  "notes": "Version circulaire officielle du Brand Kit."
+}

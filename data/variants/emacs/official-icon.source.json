@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Emacs",
+  "origin": "official-site",
+  "page": "https://www.gnu.org/software/emacs/",
+  "pageTitle": "GNU Emacs - GNU Project",
+  "file": "https://git.savannah.gnu.org/cgit/emacs.git/plain/etc/images/icons/hicolor/scalable/apps/emacs.svg",
+  "fileLabel": "etc/images/icons/hicolor/scalable/apps/emacs.svg",
+  "retrieved": "2026-12-02",
+  "license": "other",
+  "licenseUrl": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "conditions": "Icône officielle Emacs du dépôt GNU Emacs ; logiciel sous GPLv3+, la marque reste un trademark.",
+  "termsQuote": "GNU GENERAL PUBLIC LICENSE",
+  "transformation": "none",
+  "sha256": "25bc89b4b42b04a7ed92c1f100fa7d6b3f4d8839a92127b7a43a8d3f8cb767d3",
+  "bytes": 13359,
+  "notes": "Icône officielle Emacs du dépôt GNU Emacs."
+}

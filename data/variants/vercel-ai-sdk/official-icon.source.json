@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Vercel AI SDK",
+  "origin": "official-github",
+  "page": "https://github.com/vercel/ai",
+  "pageTitle": "GitHub - vercel/ai",
+  "file": "https://raw.githubusercontent.com/vercel/ai/main/apps/docs/app/icon.svg",
+  "fileLabel": "apps/docs/app/icon.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/vercel/ai/blob/main/LICENSE",
+  "conditions": "Logo file published in the official Vercel AI SDK repository; repository code is Apache-2.0 licensed and the mark remains a Vercel trademark.",
+  "termsQuote": "Copyright 2023 Vercel, Inc.",
+  "transformation": "none",
+  "sha256": "b59159268982987f60da7cfb09c2f1aab4254c7d480e519f3e4f6c365a0b11ab",
+  "bytes": 172,
+  "notes": "Icône officielle du dépôt Vercel AI SDK."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "sass",
+  "checked": [
+    {
+      "page": "https://sass-lang.com/styleguide/brand",
+      "date": "2026-12-02",
+      "result": "Page officielle vérifiée : les fichiers SVG listés sont publiés ; aucune autre version canonique (icône, lockup horizontal, lockup vertical, wordmark) n’y est proposée.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical"
+  ],
+  "conclusion": "Vérifié le 2026-12-02 : 1 fichier(s) officiel(s) ajouté(s) ; les versions canoniques absentes (official-icon, official-lockup-horizontal, official-lockup-vertical) ne sont pas publiées par la marque."
+}

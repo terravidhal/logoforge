@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Cartesia",
+  "origin": "official-site",
+  "page": "https://www.cartesia.ai/brand",
+  "pageTitle": "Brand Guidelines | Cartesia",
+  "file": "https://www.cartesia.ai/brand/primary-archie.svg",
+  "fileLabel": "primary-archie.svg",
+  "retrieved": "2026-12-02",
+  "license": "trademark",
+  "licenseUrl": "https://www.cartesia.ai/brand",
+  "conditions": "Logos officiels Cartesia ; ne pas déformer, recolorer ni combiner Archie avec d’autres graphiques sans autorisation écrite.",
+  "termsQuote": "Do not distort, recolor, or combine Archie with other graphics without written permission.",
+  "transformation": "none",
+  "sha256": "f77b7416c76a7d8836a4860c748dbb16cee303b07c7e0b0ce22b4da8c4be189b",
+  "bytes": 888,
+  "notes": "Symbole Archie officiel."
+}

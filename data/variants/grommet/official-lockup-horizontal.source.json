@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Grommet",
+  "origin": "official-github",
+  "page": "https://github.com/grommet/grommet",
+  "pageTitle": "GitHub - grommet/grommet",
+  "file": "https://raw.githubusercontent.com/grommet/grommet/master/storybook/public/grommet-logo.svg",
+  "fileLabel": "storybook/public/grommet-logo.svg",
+  "retrieved": "2026-12-02",
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/grommet/grommet/blob/master/LICENSE",
+  "conditions": "Logo file published in the official Grommet repository; repository is Apache-2.0 licensed and the mark remains a trademark.",
+  "termsQuote": "Apache License",
+  "transformation": "none",
+  "sha256": "378489ab93a2e3f0c16b3e4b43e12196282cdf348a273922db747956542a0da3",
+  "bytes": 3236,
+  "notes": "Logo officiel du dépôt Grommet."
+}
