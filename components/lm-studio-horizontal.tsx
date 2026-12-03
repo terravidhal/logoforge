@@ -45,11 +45,9 @@ const LmStudioHorizontalLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns
     fill: "#000",
     fillOpacity: 1
   }} /><defs><linearGradient id="lm-studio-official-lockup-horizontal-a-official-lockup-horizontal" x1={-109.896} x2={119.53} y1={114.713} y2={351.301} gradientUnits="userSpaceOnUse"><stop stopColor="#6e7ef3" style={{
-        stopColor: "#6e7ef3",
         stopColor: "color(display-p3 .4303 .4946 .9515)",
         stopOpacity: 1
       }} /><stop offset={1} stopColor="#4f13be" style={{
-        stopColor: "#4f13be",
         stopColor: "color(display-p3 .3079 .0763 .747)",
         stopOpacity: 1
       }} /></linearGradient></defs></svg>;

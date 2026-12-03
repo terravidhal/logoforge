@@ -12,11 +12,9 @@ const TurbopackHorizontalLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmln
     fill: "#000",
     fillOpacity: 1
   }} /><defs><linearGradient id="turbopack-official-lockup-horizontal-a-official-lockup-horizontal" x1={34.553} x2={3.586} y1={4.424} y2={35.181} gradientUnits="userSpaceOnUse"><stop stopColor="#0096ff" style={{
-        stopColor: "#0096ff",
         stopColor: "color(display-p3 0 .5864 1)",
         stopOpacity: 1
       }} /><stop offset={1} stopColor="#ff1e56" style={{
-        stopColor: "#ff1e56",
         stopColor: "color(display-p3 1 .1176 .3373)",
         stopOpacity: 1
       }} /></linearGradient></defs></svg>;

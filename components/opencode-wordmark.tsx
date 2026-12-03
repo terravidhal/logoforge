@@ -5,7 +5,7 @@
  */
 import type { SVGProps } from "react";
 
-const OpencodeWordmarkLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" aria-describedby={0} aria-label="OpenCode wordmark letters" aria-orientation="horizontal" preserveAspectRatio="xMinYMin meet" style={{
+const OpencodeWordmarkLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" aria-describedby="0" aria-label="OpenCode wordmark letters" aria-orientation="horizontal" preserveAspectRatio="xMinYMin meet" style={{
   "--wm-letter": "700ms",
   "--wm-stagger": "150ms",
   "--wm-hairline": 1,

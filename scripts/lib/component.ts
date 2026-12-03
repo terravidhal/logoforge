@@ -24,16 +24,68 @@ function suffixIds(svg: string, suffix: string) {
     .replace(/href="#([^"]+)"/g, `href="#$1${suffix}"`);
 }
 
+/**
+ * CSS declarations can repeat a property on purpose (`fill:#hex;fill:color(display-p3 …)`):
+ * valid CSS, but SVGR turns the style into one JS object and TypeScript rejects the
+ * duplicate key. Keep the last declaration (the modern one) and drop the earlier one.
+ */
+function dedupeDeclarations(css: string) {
+  const parts: string[] = [];
+  let current = "";
+  let depth = 0;
+  let quote = "";
+  for (const ch of css) {
+    if (quote) {
+      current += ch;
+      if (ch === quote) quote = "";
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+      current += ch;
+      continue;
+    }
+    if (ch === "(") depth += 1;
+    else if (ch === ")") depth = Math.max(0, depth - 1);
+    if (ch === ";" && depth === 0) {
+      parts.push(current);
+      current = "";
+      continue;
+    }
+    current += ch;
+  }
+  if (current.trim()) parts.push(current);
+
+  const byName = new Map<string, string>();
+  for (const part of parts) {
+    const colon = part.indexOf(":");
+    if (colon < 0) {
+      if (part.trim()) byName.set(`\u0000${byName.size}`, part);
+      continue;
+    }
+    byName.set(part.slice(0, colon).trim().toLowerCase(), part);
+  }
+  return [...byName.values()].join(";");
+}
+
 async function toJsx(svg: string, name: string) {
-  // Editor-only namespaces (Inkscape, Sodipodi, …) are not valid JSX: foreign
-  // attributes and elements would reach the component and TypeScript rejects
-  // them. Strip them before SVGR runs; the source file stays untouched.
+  // Editor-only namespaces (Inkscape, Sodipodi, …) and mirrored `svg:` elements are
+  // not valid JSX: foreign attributes and elements would reach the component and
+  // TypeScript rejects them. Normalise them before SVGR runs; the source file stays
+  // untouched. `writing-mode`/`image-rendering` values from SVG 1.1 are mapped to
+  // their CSS equivalents so React's prop types accept them.
   const clean = svg
     .replace(/<title>[\s\S]*?<\/title>/g, "")
     .replace(/<\/?(?:inkscape|sodipodi):[^>]*>/gi, "")
     .replace(/\s(?:inkscape|sodipodi):[\w-]+\s*=\s*"[^"]*"/g, "")
-    .replace(/\sxmlns:(?:inkscape|sodipodi)\s*=\s*"[^"]*"/g, "")
-    .replace(/-inkscape-[a-z-]+\s*:\s*[^;"]+;?/gi, "");
+    .replace(/\sxmlns:(?!xlink)[\w-]+\s*=\s*"[^"]*"/g, "")
+    .replace(/-inkscape-[a-z-]+\s*:\s*[^;"]+;?/gi, "")
+    .replace(/<(\/?)svg:/g, "<$1")
+    .replace(/writing-mode\s*:\s*tb-rl/gi, "writing-mode:vertical-rl")
+    .replace(/writing-mode\s*:\s*tb\b/gi, "writing-mode:vertical-rl")
+    .replace(/writing-mode\s*:\s*lr-tb/gi, "writing-mode:horizontal-tb")
+    .replace(/image-rendering\s*:\s*optimizeQuality/gi, "image-rendering:auto")
+    .replace(/style="([^"]*)"/g, (_, css: string) => `style="${dedupeDeclarations(css)}"`);
   const code = await transform(
     clean,
     {
@@ -47,7 +99,9 @@ async function toJsx(svg: string, name: string) {
     },
     { componentName: name },
   );
-  return code.trim();
+  // SVGR turns numeric-looking values into numbers. React expects a string for
+  // aria-describedby (unlike aria-posinset / aria-setsize, which are numeric).
+  return code.trim().replace(/aria-describedby=\{(\d+)\}/g, 'aria-describedby="$1"');
 }
 
 const SUFFIX: Record<keyof Files, string> = {

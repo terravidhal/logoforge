@@ -6,18 +6,15 @@
 import type { SVGProps } from "react";
 
 const SubstackIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" {...props}><g clipPath="url(#substack-official-icon-a-official-icon)"><rect width={64} height={64} fill="#ff6719" rx={14} style={{
-      fill: "#ff6719",
       fill: "color(display-p3 1 .4039 .098)",
       fillOpacity: 1
     }} /><path fill="url(#substack-official-icon-b-official-icon)" d="M0 0h64v64H0z" /><g fill="#fff" filter="url(#substack-official-icon-c-official-icon)"><path d="M15.93 12.25h32.14v5.15H15.93zm0 9.303h32.14v5.152H15.93zm0 9.304v22.044L32 42.27 48.07 52.9V30.857z" style={{
         fill: "#fff",
         fillOpacity: 1
       }} /></g></g><defs><linearGradient id="substack-official-icon-b-official-icon" x1={32} x2={32} y1={76.5} y2={0} gradientUnits="userSpaceOnUse"><stop stopColor="#ff561e" style={{
-        stopColor: "#ff561e",
         stopColor: "color(display-p3 1 .3382 .1176)",
         stopOpacity: 1
       }} /><stop offset={1} stopColor="#ff7014" style={{
-        stopColor: "#ff7014",
         stopColor: "color(display-p3 1 .4392 .0784)",
         stopOpacity: 1
       }} /></linearGradient><clipPath id="substack-official-icon-a-official-icon"><rect width={64} height={64} fill="#fff" rx={14} style={{

@@ -8,7 +8,7 @@ import type { SVGProps } from "react";
 const EditorconfigIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" xmlSpace="preserve" style={{
   shapeRendering: "geometricPrecision",
   textRendering: "geometricPrecision",
-  imageRendering: "optimizeQuality",
+  imageRendering: "auto",
   fillRule: "evenodd",
   clipRule: "evenodd"
 }} viewBox="0 0 3473 3473" {...props}><path d="M967 1895c46-30 84-105 61-158-63 27-60 89-61 158m712 172c50-16 98-72 71-130-39 27-64 64-71 130" style={{

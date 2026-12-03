@@ -42,11 +42,9 @@ const LmStudioIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http
     fill: "#fff",
     fillOpacity: 1
   }} /><defs><linearGradient id="lm-studio-official-icon-a-official-icon" x1={-219.792} x2={239.06} y1={229.426} y2={702.601} gradientUnits="userSpaceOnUse"><stop stopColor="#6e7ef3" style={{
-        stopColor: "#6e7ef3",
         stopColor: "color(display-p3 .4303 .4946 .9515)",
         stopOpacity: 1
       }} /><stop offset={1} stopColor="#4f13be" style={{
-        stopColor: "#4f13be",
         stopColor: "color(display-p3 .3079 .0763 .747)",
         stopOpacity: 1
       }} /></linearGradient></defs></svg>;

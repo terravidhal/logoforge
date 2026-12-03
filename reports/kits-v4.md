@@ -1966,3 +1966,328 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 
 Les nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n’a été modifié.
 
+
+
+---
+
+# Bilan final V4
+
+> Synthèse consolidée des 16 lots, au **2026-12-03**. Tous les comptages sont faits sur
+> disque dans `data/variants/` (fichiers `official-*.svg` réels ; le gabarit d'exemple
+> `_template/` est exclu) et recoupés avec `git diff --name-status 3fd9299 HEAD`. Aucun
+> chiffre n'est estimé.
+
+## Couverture
+
+| Indicateur | Valeur |
+|---|---:|
+| Logos traités dans le périmètre V4 (`docs/V4-LISTE.md`) | **912** |
+| Logos V4 avec au moins une version officielle | **682 / 912** |
+| Logos V4 sans aucune version officielle | **230 / 912** |
+| Base complète (`data/curation.json`) | **1032** |
+| Base complète avec au moins une version officielle | **778 / 1032** |
+| Base complète sans aucune version officielle | **254 / 1032** |
+| Fichiers officiels sur disque avant V4 (`3fd9299`) | **294** |
+| Fichiers officiels sur disque après V4 (`HEAD` + ce lot) | **1567** |
+| Fichiers officiels ajoutés par V4 | **+1273** |
+
+Répartition des versions canoniques déclarées dans `data/logos.json` (les colorways
+`-dark`, `-mono`, `-inverse`, `-canvas` ne sont pas comptés) : icône **554**, lockup
+horizontal **392**, lockup vertical **73**, wordmark **107**, icône carrée **10**.
+`git diff` ne montre **aucune suppression ni modification** de SVG existant : uniquement
+des ajouts de fichiers officiels.
+
+## Vérifications finales
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | `1032 logos · 4803 fichiers · 1032 composants · 0 exclu · 6 à revoir` |
+| `npm run check` (dans `logos-data/`) | **Vert** — `1032 logos, 4803 files — all checks passed` |
+| `npx tsc --noEmit` (dans `site/`) | **Vert** — aucune erreur |
+| `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
+| `npm run build` (dans `site/`) | **Vert** — compilation + TypeScript + `7312` pages statiques générées |
+
+Le build a révélé des erreurs de typage dans les composants React générés à partir de
+certains SVG officiels (balises miroir `svg:`, styles CSS dupliqués, propriétés SVG non
+modélisées par React comme `writing-mode`, `solid-color`, `shape-inside` ou les variables
+CSS). Elles ont été corrigées **dans le générateur de composants** (`scripts/lib/component.ts`)
+et par une déclaration de types locale (`types/react-css.d.ts`) ; **aucun SVG source n'a été
+modifié** et aucun code applicatif du site n'a été touché.
+
+## Les 230 logos du V4 sans aucune version officielle
+
+Chaque ligne correspond à un `data/variants/<slug>/absent.json` avec les pages officielles
+vérifiées, la date et le constat factuel. Aucun fichier n'a été inventé, vectorisé depuis une
+image ou recomposé.
+
+| # | Logo | Nom | Raison |
+|---:|---|---|---|
+| 1 | `jquery` | jQuery | aucun SVG de marque jQuery accessible sur les pages officielles ; rien n'est vectorisé ni recomposé. |
+| 2 | `ionic` | Ionic | Ionic ne publie pas de SVG de marque canonique (PNG sur la page Brand, lockup DOCS dans le dépôt) ; rien n'est recomposé. |
+| 3 | `jekyll` | Jekyll | aucun SVG officiel Jekyll publié ; réessayer lors d'une mise à jour du site. |
+| 4 | `sinatra` | Sinatra | aucun SVG officiel Sinatra publié. |
+| 5 | `xamarin` | Xamarin | aucun SVG officiel Xamarin trouvé ; marque historique arrêtée, réessayer si Microsoft republie un kit. |
+| 6 | `nativescript` | NativeScript | aucun SVG officiel NativeScript publié ; rien n'est recomposé. |
+| 7 | `capacitorjs` | Capacitor | aucun SVG officiel Capacitor publié. |
+| 8 | `qt` | Qt | aucun SVG de marque Qt publié ; le kit de marque est distribué sous conditions. |
+| 9 | `meteor` | Meteor | aucun SVG officiel Meteor publié. |
+| 10 | `backbone` | Backbone | aucun SVG officiel Backbone publié. |
+| 11 | `koa` | Koa | aucun SVG officiel Koa publié. |
+| 12 | `gin` | Gin | aucun SVG officiel Gin publié. |
+| 13 | `hanami` | Hanami | aucun SVG officiel Hanami publié. |
+| 14 | `hyperapp` | Hyperapp | aucun SVG officiel Hyperapp publié. |
+| 15 | `inferno` | Inferno | aucun SVG officiel Inferno publié. |
+| 16 | `sails` | Sails | Logo de marque servi uniquement en PNG (/images/logo_sails.png) ; aucun SVG. |
+| 17 | `shadcn-ui` | shadcn/ui | Aucun SVG de logo autonome ; les SVG inline sont des icônes d'interface (GitHub, chevrons, etc.). |
+| 18 | `microsoft-azure` | Microsoft Azure | Kit V25 d'icônes de service Azure ; pas de logo de marque Microsoft Azure. |
+| 19 | `cloudflare-pages` | Cloudflare Pages | La documentation Cloudflare Pages ne publie pas de logo produit Pages autonome ; seule l'identité corporate Cloudflare est utilisée. |
+| 20 | `cloudflare-workers` | Cloudflare Workers | La documentation Cloudflare Workers ne publie pas de logo produit Workers autonome ; seule l'identité corporate Cloudflare est utilisée. |
+| 21 | `linode` | Linode | Réponse HTTP 403 Forbidden ; aucun fichier officiel vérifiable. |
+| 22 | `vultr` | Vultr | Réponse 403 / challenge Cloudflare ; aucun fichier officiel vérifiable. |
+| 23 | `jsdelivr` | jsDelivr | SVG de marque servis avec width/height mais sans viewBox. |
+| 24 | `oracle` | Oracle | aucun SVG public ; le ZIP média ne contient qu'un PNG. |
+| 25 | `vmware` | VMware | guidelines publiques mais aucun fichier SVG téléchargeable publiquement. |
+| 26 | `namecheap` | Namecheap | pages de marque bloquées (403), aucun fichier officiel récupérable. |
+| 27 | `hostinger` | Hostinger | aucun SVG direct publié sur les pages officielles accessibles. |
+| 28 | `hostgator` | HostGator | site et page brand bloqués (403), aucun fichier officiel récupérable. |
+| 29 | `contabo` | Contabo | site bloqué (403), aucun fichier officiel récupérable. |
+| 30 | `o2switch` | o2switch | aucun logo de marque SVG publié sur le site officiel. |
+| 31 | `bash` | Bash | aucun logo de marque Bash SVG officiel. |
+| 32 | `nvm` | nvm | aucun logo de marque SVG officiel. |
+| 33 | `iterm2` | iTerm2 | aucun logo de marque SVG officiel. |
+| 34 | `codepen` | Codepen | pages officielles bloquées (403), aucun fichier récupérable. |
+| 35 | `jsfiddle` | JSFiddle | aucun logo de marque SVG officiel. |
+| 36 | `bruno` | Bruno | logo raster seulement, aucun SVG de marque. |
+| 37 | `apidog` | Apidog | aucun logo de marque SVG officiel accessible. |
+| 38 | `sonarcloud` | SonarCloud | SonarCloud est désormais présenté comme SonarQube Cloud et aucun logo SonarCloud spécifique n'est publié ; aucun assemblage Sonar + Cloud n'est fait. |
+| 39 | `coveralls` | Coveralls | aucun fichier logo Coveralls SVG publié ; aucun badge de couverture n'est utilisé comme logo. |
+| 40 | `ffmpeg` | FFmpeg | FFmpeg ne publie qu'un PNG ; aucune vectorisation n'est faite. |
+| 41 | `terminal` | Terminal | « Terminal » est un nom générique sans logo officiel ; le logo Windows Terminal n'est pas réattribué à cette marque. |
+| 42 | `c` | C | le langage C n'a pas de logo officiel publié en SVG ; aucun visuel communautaire n'est utilisé. |
+| 43 | `cpp` | C++ | le logo C++ officiel n'est disponible qu'en raster ; aucune vectorisation. |
+| 44 | `clojure` | Clojure | Clojure n'expose que des PNG ; aucune vectorisation. |
+| 45 | `lua` | Lua | aucun logo Lua SVG officiel n'est publié. |
+| 46 | `gleam` | Gleam | aucun logo Gleam SVG officiel n'est publié. |
+| 47 | `webassembly` | WebAssembly | aucun logo WebAssembly SVG officiel n'est publié. |
+| 48 | `markdown` | Markdown | aucun logo Markdown SVG officiel n'est publié. |
+| 49 | `json` | JSON | aucun logo JSON SVG officiel n'est publié. |
+| 50 | `yaml` | YAML | YAML n'expose pas de logo SVG officiel ; le favicon n'est pas utilisé comme logo. |
+| 51 | `elm` | elm | aucun logo Elm SVG officiel n'est publié. |
+| 52 | `cassandra` | Cassandra | aucun logo Apache Cassandra SVG correct n'est publié ; les fichiers « NoEqual » ne sont pas utilisés. |
+| 53 | `elasticsearch` | Elasticsearch | aucun fichier logo Elasticsearch officiel en SVG n'est publié sur les pages vérifiées ; le logo corporate Elastic ne remplace pas le logo produit. |
+| 54 | `memcached` | Memcached | aucun logo officiel SVG sur le site ni dans le dépôt ; rien n'est inventé. |
+| 55 | `snowflake` | snowflake | le domaine Snowflake bloque les requêtes (403) ; aucun fichier officiel n'a pu être obtenu, rien n'est inventé. |
+| 56 | `dbt` | dbt | pages brand 404 et dépôt officiel sans SVG ; aucun logo dbt officiel en SVG. |
+| 57 | `fauna` | Fauna | domaine inaccessible et dépôt officiel sans SVG ; aucun logo Fauna officiel en SVG. |
+| 58 | `rethinkdb` | RethinkDB | aucun logo officiel SVG sur le site ni dans le dépôt. |
+| 59 | `rocksdb` | RocksDB | aucun logo RocksDB isolé en SVG ; le découpage de la planche serait une recomposition, donc absent. |
+| 60 | `leveldb` | LevelDB | aucun logo officiel LevelDB en SVG dans le dépôt. |
+| 61 | `memgraph` | Memgraph | aucun logo Memgraph SVG sur le site ni dans la doc officielle ; PNG uniquement. |
+| 62 | `timescale` | Timescale | Timescale a été rebaptisé Tiger Data ; aucun SVG du logo Timescale n'est publié et le logo Tiger Data n'est pas réattribué. |
+| 63 | `keydb` | KeyDB | aucun logo officiel KeyDB en SVG. |
+| 64 | `couchdb` | CouchDB | aucun logo CouchDB en SVG sur le site ni dans le dépôt. |
+| 65 | `github-actions` | GitHub Actions | aucun logo GitHub Actions officiel en SVG dans le kit GitHub ni la documentation. |
+| 66 | `dependabot` | Dependabot | aucun SVG de logo Dependabot n'est publié dans les dépôts officiels ; le logo Dependabot n'existe qu'en PNG sur les pages produit. |
+| 67 | `renovatebot` | Renovate | Renovate ne publie pas de logo SVG ; la documentation officielle n'expose qu'un PNG. |
+| 68 | `pm2` | PM2 | PM2 ne publie pas de logo SVG officiel. |
+| 69 | `lighttpd` | lighttpd | lighttpd n'expose pas de logo SVG officiel. |
+| 70 | `webhooks` | Webhooks | Webhooks est un terme générique sans marque officielle ; aucun logo SVG officiel à ajouter. |
+| 71 | `websocket` | WebSocket | WebSocket est un protocole standard sans marque graphique officielle ; aucun logo SVG officiel à ajouter. |
+| 72 | `cisco` | Cisco | le Brand Center Cisco est inaccessible (HTTP 403) ; aucun logo n'est ajouté sans source vérifiée. |
+| 73 | `jruby` | JRuby | JRuby ne publie pas de logo SVG officiel. |
+| 74 | `browserify` | Browserify | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 75 | `cocoapods` | CocoaPods | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 76 | `composer` | Composer | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 77 | `poetry` | Poetry | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 78 | `jspm` | JSPM | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 79 | `snowpack` | Snowpack | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 80 | `puppeteer` | Puppeteer | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 81 | `chai` | Chai | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 82 | `appium` | Appium | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 83 | `nightwatch` | Nightwatch.js | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 84 | `codeception` | Codeception | La source officielle ne publie pas : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 85 | `testing-library` | Testing Library | Testing Library ne publie pas de logo SVG téléchargeable ; rien n'est vectorisé. |
+| 86 | `percy` | Percy | aucun SVG officiel Percy téléchargeable ; les SVG d'agrégateurs ne sont pas utilisés. |
+| 87 | `applitools` | Applitools | Applitools ne publie pas de SVG de marque téléchargeable sur son domaine ; aucun fichier inventé. |
+| 88 | `axios` | Axios | le seul SVG officiel Axios contient une image raster embarquée ; il n'est pas retenu et rien n'est vectorisé. |
+| 89 | `mobx` | MobX | MobX ne publie pas de logo SVG officiel ; aucun fichier n'est recomposé. |
+| 90 | `react-query` | React Query | aucun SVG du logo React Query spécifique ; le logo TanStack corporate n'est pas utilisé à sa place. |
+| 91 | `react-spring` | React Spring | React Spring ne publie pas de logo SVG officiel ; rien n'est vectorisé. |
+| 92 | `swr` | SWR | aucun SVG officiel SWR ; aucun fichier inventé. |
+| 93 | `zod` | Zod | le seul SVG officiel Zod contient des images raster embarquées ; il n'est pas retenu et rien n'est vectorisé. |
+| 94 | `momentjs` | Moment.js | Moment.js ne publie pas de logo SVG ; aucune vectorisation. |
+| 95 | `ramda` | Ramda | Ramda ne publie pas de logo SVG officiel ; aucun fichier recomposé. |
+| 96 | `immutable` | Immutable | Immutable ne publie pas de logo SVG ; aucun fichier vectorisé. |
+| 97 | `jotai` | Jotai | Jotai n'a pas de logo SVG ; l'emoji du favicon n'est pas utilisé comme logo. |
+| 98 | `mapbox` | Mapbox | aucun SVG Mapbox servi depuis mapbox.com ; le CDN Webflow tiers n'est pas retenu comme source officielle. |
+| 99 | `reactivex` | reactivex | ReactiveX ne publie pas de logo SVG officiel ; aucun fichier inventé. |
+| 100 | `splunk` | Splunk | pages officielles Splunk inaccessibles (403) ; aucun SVG n'est utilisé sans vérification. |
+| 101 | `dynatrace` | Dynatrace | les assets Dynatrace sont sur un portail tiers ; aucun fichier n'est retenu. |
+| 102 | `appdynamics` | AppDynamics | aucun SVG du logo AppDynamics publié ; le logo Splunk n'est pas réattribué. |
+| 103 | `rollbar` | Rollbar | Rollbar ne publie pas de logo SVG officiel ; rien n'est recomposé. |
+| 104 | `graylog` | Graylog | Aucun SVG unitaire officiel téléchargeable au 2026-12-02 : le logo n'existe qu'en morceaux inline sur graylog.org ; rien n'est recomposé. |
+| 105 | `instatus` | Instatus | Aucun SVG officiel exploitable au 2026-12-02 ; icon.svg dépend d'une image raster et n'est pas un vectoriel autonome. |
+| 106 | `lightstep` | Lightstep | Aucun fichier officiel vérifiable au 2026-12-02 ; Lightstep est désormais rattaché à ServiceNow et l'ancien site ne répond pas. |
+| 107 | `kaggle` | Kaggle | Aucun SVG officiel publié au 2026-12-02 ; Kaggle n'expose que des PNG. |
+| 108 | `google-colab` | Google Colab | Aucun SVG officiel du logo Google Colab publié au 2026-12-02. |
+| 109 | `codex` | Codex | Aucun logo Codex distinct publié au 2026-12-02 ; le logo OpenAI n'est pas réattribué à Codex. |
+| 110 | `midjourney` | Midjourney | Aucun SVG officiel accessible au 2026-12-02 (site protégé, réponse 403). |
+| 111 | `stability-ai` | Stability AI | Aucun logo corporate Stability AI en SVG officiel au 2026-12-02 ; les visuels produit ne sont pas réattribués à la marque. |
+| 112 | `kimi` | Kimi | Aucun SVG officiel du logo Kimi publié au 2026-12-02. |
+| 113 | `qwen` | Qwen | Aucun SVG officiel du logo Qwen publié au 2026-12-02. |
+| 114 | `minimax` | MiniMax | Aucun SVG officiel du logo MiniMax publié au 2026-12-02. |
+| 115 | `google-aistudio` | Google AI Studio | aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes. |
+| 116 | `keras` | Keras | aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes. |
+| 117 | `blueprint` | Blueprint | aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes. |
+| 118 | `foundation` | Foundation | aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes. |
+| 119 | `semantic-ui` | Semantic UI | aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes. |
+| 120 | `xcode` | Xcode | aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes. |
+| 121 | `atom` | Atom | aucun SVG officiel exploitable ; les quatre versions canoniques restent absentes. |
+| 122 | `microsoft-windows` | Microsoft Windows | Microsoft publie les règles de marque et des visuels raster/PDF, mais aucun SVG téléchargeable du logo Windows ; rien n'est vectorisé ni recomposé. |
+| 123 | `macos` | macos | Apple ne publie pas de logo macOS en SVG ; seuls des badges App Store sont disponibles. |
+| 124 | `pop-os` | Pop!_OS | Pop!_OS n'a pas de fichier logo SVG public sur ses pages officielles. |
+| 125 | `kde` | KDE | la page clipart officielle KDE ne fournit pas de SVG unitaire du logo KDE. |
+| 126 | `arduino` | Arduino | Arduino ne publie qu'une planche multi-logos en SVG, pas de fichiers unitaires. |
+| 127 | `raspberry-pi` | Raspberry Pi | les pages de marque Raspberry Pi sont inaccessibles (403) ; aucun SVG public vérifié. |
+| 128 | `intel` | Intel | la page trademark Intel renvoie 403 ; aucun SVG public vérifié. |
+| 129 | `qualcomm` | Qualcomm | Qualcomm ne publie pas de page brand accessible ni de SVG public. |
+| 130 | `steam-deck` | Steam Deck | aucun SVG vectoriel natif du logo Steam Deck ; l'EPS est une planche et le favicon est un tracé d'image. |
+| 131 | `lastpass` | LastPass | aucun SVG unitaire du logo LastPass n'est publié sur le site ou son press kit. |
+| 132 | `oauth` | OAuth | oauth.net ne fournit qu'un logo PNG, aucun SVG. |
+| 133 | `recaptcha` | reCAPTCHA | aucun SVG officiel du logo reCAPTCHA sur la page produit Google. |
+| 134 | `supertokens` | SuperTokens | SuperTokens ne publie pas de SVG de marque ; seul un PNG d'en-tête est disponible. |
+| 135 | `lucia` | Lucia | lucia-auth.com ne publie aucun asset de logo. |
+| 136 | `solana` | Solana | solana.com a répondu HTTP 429 aux requêtes, aucune page brand ni fichier n'a pu être vérifié ; rien n'est inventé. |
+| 137 | `binance` | Binance | le site Binance renvoie une page de challenge (HTTP 202) ; aucun fichier officiel n'a pu être récupéré. |
+| 138 | `coinbase` | Coinbase | coinbase.com a répondu HTTP 403 sur les pages testées ; aucun fichier officiel n'a pu être contrôlé. |
+| 139 | `dogecoin` | Dogecoin | le site et le dépôt officiels ne publient pas de logo SVG autonome ; aucun PNG n'a été vectorisé. |
+| 140 | `opensea` | OpenSea | aucune page officielle ne publie le logo OpenSea en SVG ; rien n'est recomposé. |
+| 141 | `ethers` | Ethers | ni le site ni le dépôt officiel ne publient de logo SVG exploitable. |
+| 142 | `truffle` | Truffle | le site archivé et le dépôt officiel ne publient pas de logo SVG autonome. |
+| 143 | `monday` | Monday | le kit presse officiel ne publie pas le logo corporate monday.com en SVG ; aucun PNG n'a été vectorisé. |
+| 144 | `miro` | Miro | aucune page officielle testée ne publie le logo Miro en SVG ; rien n'est recomposé. |
+| 145 | `googlemaps` | Google Maps | aucun SVG du logo Google Maps n'a été trouvé sur les pages officielles testées ; rien n'est recomposé. |
+| 146 | `make` | Make | make.com a répondu HTTP 403 sur les pages testées ; aucun fichier officiel n'a pu être contrôlé. |
+| 147 | `coda` | Coda | les pages brand/press Coda ne sont plus disponibles et le site ne publie plus le logo Coda en SVG. |
+| 148 | `pipedream` | Pipedream | Pipedream ne publie pas de SVG de logo vectoriel exploitable (le favicon officiel contient une image embarquée) ; rien n'est recomposé. |
+| 149 | `logseq` | Logseq | Logseq ne publie son logo qu'en PNG (site et dépôt officiels) ; le seul chemin SVG testé renvoie 403. Aucun fichier n'est inventé. |
+| 150 | `microsoft-onedrive` | Microsoft OneDrive | Microsoft ne publie pas le logo OneDrive en SVG accessible sur ses pages officielles ; aucun fichier n'est créé. |
+| 151 | `zoom` | Zoom | le media kit Zoom n'expose pas de SVG et le Brand Center est inaccessible (403) ; aucune version n'est ajoutée. |
+| 152 | `whatsapp` | WhatsApp | les pages officielles WhatsApp/Meta ne fournissent pas de SVG accessible ; les logos ne sont pas repris d'un site tiers. |
+| 153 | `skype` | Skype | Skype n'a plus de page officielle avec logo SVG ; aucun fichier n'est inventé. |
+| 154 | `microsoft-teams` | Microsoft Teams | Microsoft ne publie le logo Teams qu'en PNG/ICO sur ses pages officielles ; aucun SVG n'est ajouté. |
+| 155 | `messenger` | Messenger | Meta ne fournit pas de SVG accessible pour Messenger ; aucune version n'est ajoutée. |
+| 156 | `intercom` | Intercom | Intercom ne publie pas de fichier SVG de logo accessible sur son domaine ; rien n'est reconstruit. |
+| 157 | `drift` | Drift | Drift est redirigé vers Salesloft et son logo SVG n'est plus publié ; le logo Salesloft n'est pas réattribué. |
+| 158 | `sparkpost` | SparkPost | SparkPost a été absorbé par Bird et son logo SVG n'est plus publié ; le logo Bird n'est pas réattribué. |
+| 159 | `airtel` | airtel | Airtel ne publie son logo qu'en PNG sur ses pages officielles ; aucun SVG n'est créé. |
+| 160 | `orange` | orange | Orange ne publie pas de SVG de logo accessible sur son site ; aucun fichier n'est inventé. |
+| 161 | `invision` | Invision | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 162 | `zeplin` | Zeplin | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 163 | `zeroheight` | zeroheight | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 164 | `photopea` | Photopea | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 165 | `unsplash` | Unsplash | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 166 | `segment` | Segment | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 167 | `hotjar` | Hotjar | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 168 | `looker` | Looker | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 169 | `tableau` | Tableau | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 170 | `semrush` | Semrush | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 171 | `optimizely` | Optimizely | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 172 | `vwo` | VWO | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 173 | `fathom` | Fathom | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 174 | `drupal` | Drupal | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 175 | `ghost` | Ghost | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 176 | `contentful` | Contentful | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 177 | `tina` | Tina | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 178 | `medusa` | medusa | aucune version officielle SVG trouvée ; variantes canoniques absentes : official-icon, official-lockup-horizontal, official-lockup-vertical, official-wordmark. |
+| 179 | `opencart` | OpenCart | aucune version officielle SVG trouvée pour OpenCart ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 180 | `glide` | Glide | aucune version officielle SVG trouvée pour Glide ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 181 | `ebay` | eBay | aucune version officielle SVG trouvée pour eBay ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 182 | `uber` | Uber | aucune version officielle SVG trouvée pour Uber ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 183 | `klarna` | Klarna | aucune version officielle SVG trouvée pour Klarna ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 184 | `revolut` | Revolut | aucune version officielle SVG trouvée pour Revolut ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 185 | `alipay` | Alipay | aucune version officielle SVG trouvée pour Alipay ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 186 | `unionpay` | UnionPay | aucune version officielle SVG trouvée pour UnionPay ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 187 | `paystack` | Paystack | aucune version officielle SVG trouvée pour Paystack ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 188 | `flutterwave` | Flutterwave | aucune version officielle SVG trouvée pour Flutterwave ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 189 | `m-pesa` | M-Pesa | aucune version officielle SVG trouvée pour M-Pesa ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 190 | `braintree` | Braintree | aucune version officielle SVG trouvée pour Braintree ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 191 | `orange-money` | Orange Money | aucune version officielle SVG trouvée pour Orange Money ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 192 | `tiktok` | TikTok | aucune version officielle SVG trouvée pour TikTok ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 193 | `twitch` | Twitch | aucune version officielle SVG trouvée pour Twitch ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 194 | `medium` | Medium | aucune version officielle SVG trouvée pour Medium ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 195 | `threads` | Threads | aucune version officielle SVG trouvée pour Threads ; les pages officielles inspectées ne publient pas de fichier exploitable. |
+| 196 | `producthunt` | Product Hunt | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 197 | `patreon` | Patreon | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 198 | `ko-fi` | Ko-fi | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 199 | `buy-me-a-coffee` | Buy Me A Coffee | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 200 | `github-sponsors` | GitHub Sponsors | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 201 | `vk` | VK | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 202 | `peerlist` | Peerlist | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 203 | `bento` | Bento | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 204 | `trustpilot` | Trustpilot | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 205 | `soundcloud` | SoundCloud | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 206 | `tidal` | TIDAL | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 207 | `youtubemusic` | YouTube Music | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 208 | `obsstudio` | OBS Studio | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 209 | `sky` | Sky | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 210 | `leetcode` | LeetCode | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 211 | `codecademy` | Codecademy | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 212 | `udemy` | Udemy | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 213 | `khan-academy` | Khan Academy | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 214 | `w3schools` | W3Schools | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 215 | `mdn-web-docs` | MDN Web Docs | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 216 | `pluralsight` | Pluralsight | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 217 | `udacity` | Udacity | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 218 | `skillshare` | Skillshare | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 219 | `datacamp` | DataCamp | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 220 | `coding-dojo` | Coding Dojo | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 221 | `egghead` | egghead | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 222 | `scrimba` | Scrimba | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 223 | `platzi` | Platzi | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 224 | `google-classroom` | Google Classroom | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 225 | `duolingo` | Duolingo | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 226 | `safari` | Safari | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 227 | `vivaldi` | Vivaldi | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 228 | `arc` | Arc | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 229 | `webkit` | WebKit | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+| 230 | `curseforge` | CurseForge | les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé. |
+
+## Les 24 logos déjà traités (V2/V3) restés sans version officielle
+
+Hors périmètre strict du V4 (ils avaient déjà un dossier avant la roadmap), mais documentés
+de la même façon dans `data/variants/<slug>/absent.json`.
+
+| # | Logo | Nom | Raison |
+|---:|---|---|---|
+| 1 | `adobe` | Adobe | Aucun SVG du logo corporate Adobe ; absent. |
+| 2 | `apple` | Apple | Apple ne publie pas ses logos en SVG. |
+| 3 | `aws` | AWS | aucun SVG de la marque AWS accessible (logo fourni en PNG/EPS). |
+| 4 | `blender` | Blender | Aucun SVG unitaire (icône seule, lockup, wordmark) publié au 2026-11-24 ; absent pour éviter toute recomposition. |
+| 5 | `epicgames` | Epic Games | Aucun SVG officiel Epic Games accessible ; absent. |
+| 6 | `facebook` | Facebook | Aucun SVG officiel Facebook accessible au 2026-11-24. |
+| 7 | `google-gemini` | Google Gemini | Aucun SVG officiel Gemini accessible sans accès au Brand Resource Center au 2026-11-23. |
+| 8 | `ios` | iOS | Apple ne publie pas de logo iOS en SVG ; absent. |
+| 9 | `java` | Java | Aucun SVG officiel du logo Java publié au 2026-11-24 ; réessayer si Oracle publie un kit vectoriel. |
+| 10 | `javascript` | JavaScript | aucun kit officiel de logo JavaScript. |
+| 11 | `linkedin` | LinkedIn | LinkedIn ne publie pas ses logos en SVG dans ses archives officielles ; absent. |
+| 12 | `linux` | linux | Aucun logo Linux officiel en SVG publié au 2026-11-24. |
+| 13 | `meta` | Meta | aucun SVG Meta directement téléchargeable depuis la page brand. |
+| 14 | `mysql` | MySQL | aucun SVG officiel MySQL n'est publié sur la page de logos. |
+| 15 | `netflix` | Netflix | Aucun SVG téléchargeable publiquement au 2026-11-24. |
+| 16 | `roblox` | Roblox | Aucun SVG officiel Roblox publié sur le site ; absent. |
+| 17 | `steam` | Steam | Aucun SVG du logo Steam ; absent. |
+| 18 | `terraform` | Terraform | SVG Terraform non récupéré au 2026-11-24 (kit de marque non directement téléchargeable, page 429) ; réessayer lors d'un accès au kit HashiCorp. |
+| 19 | `twilio` | Twilio | Aucun SVG officiel Twilio téléchargeable publiquement ; absent. |
+| 20 | `unrealengine` | Unreal Engine | Aucun SVG officiel Unreal Engine accessible ; absent. |
+| 21 | `visa` | Visa | SVG non téléchargeable sans formulaire ; absent (aucun formulaire rempli). |
+| 22 | `webflow` | Webflow | Aucune page de kit officielle accessible ; absent. |
+| 23 | `x` | X | Aucun SVG officiel X accessible ; absent. |
+| 24 | `youtube` | YouTube | Aucun SVG officiel YouTube téléchargeable publiquement. |
+
+## Total
+
+**254 logos sur 1032** ne disposent d'aucune version officielle téléchargeable ; les 254
+`absent.json` correspondants totalisent les pages officielles vérifiées. Les 778 autres
+logos ont au moins une version officielle, toutes déclarées dans `data/logos.json` via
+`officialVariants` et servies par les pages et la recherche du site sans modification de code.

@@ -45,7 +45,7 @@ const TsnodeIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http:/
         fontVariantNumeric: "normal",
         fontFeatureSettings: "normal",
         textAlign: "start",
-        writingMode: "lr-tb",
+        writingMode: "horizontal-tb",
         textAnchor: "start",
         fill: "#fff",
         fillOpacity: 1,

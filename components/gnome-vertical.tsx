@@ -41,7 +41,7 @@ const GnomeVerticalLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="htt
         lineHeight: "125%",
         fontFamily: "&quot",
         textAlign: "start",
-        writingMode: "lr-tb",
+        writingMode: "horizontal-tb",
         textAnchor: "start",
         fill: "#241f31",
         fillOpacity: 1,

@@ -35,7 +35,7 @@ const RabbitmqHorizontalLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns
     textAlign: "start",
     letterSpacing: 0,
     wordSpacing: 0,
-    writingMode: "lr-tb",
+    writingMode: "horizontal-tb",
     textAnchor: "start",
     fill: "#b8b8b8",
     fillOpacity: 1,

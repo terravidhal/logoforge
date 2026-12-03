@@ -41,7 +41,7 @@ const GnomeHorizontalDarkLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmln
           lineHeight: "125%",
           fontFamily: "&quot",
           textAlign: "start",
-          writingMode: "lr-tb",
+          writingMode: "horizontal-tb",
           textAnchor: "start",
           fill: "#fff",
           fillOpacity: 1,

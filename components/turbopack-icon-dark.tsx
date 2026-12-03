@@ -9,11 +9,9 @@ const TurbopackIconDarkLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns=
     fill: "#fff",
     fillOpacity: 1
   }} /><path fill="url(#turbopack-official-icon-dark-a-official-icon-dark)" d="M19.15 85.1h28.49V100H12.77c-2.51 0-4.85-.73-6.82-1.98L18.88 85.1zM87.23 0C94.28 0 100 5.72 100 12.77v74.46c0 7.05-5.72 12.77-12.77 12.77H53.48V85.1h27.37c2.35 0 4.26-1.9 4.26-4.25v-61.7c0-2.35-1.9-4.26-4.26-4.26H51.06V0zM14.9 80.82 1.86 93.86A12.7 12.7 0 0 1 0 87.23V51.06h14.9z" /><defs><linearGradient id="turbopack-official-icon-dark-a-official-icon-dark" x1={54.917} x2={5.699} y1={7.031} y2={55.915} gradientUnits="userSpaceOnUse"><stop stopColor="#0096ff" style={{
-        stopColor: "#0096ff",
         stopColor: "color(display-p3 0 .5864 1)",
         stopOpacity: 1
       }} /><stop offset={1} stopColor="#ff1e56" style={{
-        stopColor: "#ff1e56",
         stopColor: "color(display-p3 1 .1176 .3373)",
         stopOpacity: 1
       }} /></linearGradient></defs></svg>;

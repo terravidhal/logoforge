@@ -13,7 +13,7 @@ const TomcatIconLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlSpace="pre
     fontStretch: "normal",
     textAlign: "start",
     lineHeight: "125%",
-    writingMode: "lr-tb",
+    writingMode: "horizontal-tb",
     textAnchor: "start",
     fill: "#000",
     fillOpacity: 1,
