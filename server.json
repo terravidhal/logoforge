@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.terravidhal/logoforge",
+  "title": "Logoforge: brand logos for developers",
+  "description": "Search 1,000+ brand logos and get clean SVG, React components and shadcn install commands.",
+  "version": "1.0.0",
+  "websiteUrl": "https://logoforge.terravidhal.me/docs/mcp",
+  "repository": {
+    "url": "https://github.com/terravidhal/logoforge",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://logoforge.terravidhal.me/mcp"
+    }
+  ]
+}
