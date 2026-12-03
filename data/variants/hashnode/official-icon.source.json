@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Hashnode",
+  "origin": "official-site",
+  "page": "https://hashnode.com/brand",
+  "pageTitle": "Brand | Hashnode",
+  "file": "https://hashnode.com/icon0.svg",
+  "fileLabel": "hashnode site icon (icon0.svg)",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://hashnode.com/brand",
+  "conditions": "Hashnode publishes its logos and wordmarks for use in articles, apps and integrations; the marks must not be altered.",
+  "termsQuote": "Download Hashnode logos, wordmarks, and brand colors, with guidelines for using the Hashnode brand in articles, apps, and integrations.",
+  "transformation": "none",
+  "sha256": "73a69115320bff4f9ec9a11a6a9894fc98974b434ea7b05c93fd0236ec257d6f",
+  "bytes": 484,
+  "notes": "Official Hashnode icon served as the site favicon on hashnode.com; white circular field and blue mark preserved."
+}

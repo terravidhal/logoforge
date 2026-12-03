@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "CodeSignal",
+  "origin": "official-site",
+  "page": "https://codesignal.com/brand/",
+  "pageTitle": "CodeSignal's Brand Guide | CodeSignal",
+  "file": "https://codesignal.com/wp-content/uploads/2025/09/codesignal-primary-logo.svg",
+  "fileLabel": "codesignal-primary-logo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://codesignal.com/brand/",
+  "conditions": "CodeSignal's brand guide publishes the logo, symbol and colour rules; use the files as supplied without altering them.",
+  "termsQuote": "Our brand identity reflects who we are today and where we are headed.",
+  "transformation": "none",
+  "sha256": "5976361c28ccf5d12e0ad101d6454e54695aa04d3c0de99156a199825f59545b",
+  "bytes": 12105,
+  "notes": "Official CodeSignal primary horizontal logo published on the brand guide."
+}

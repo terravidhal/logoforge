@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Y Combinator",
+  "origin": "official-site",
+  "page": "https://www.ycombinator.com/press",
+  "pageTitle": "Press | Y Combinator",
+  "file": "https://www.ycombinator.com/press",
+  "fileLabel": "inline Y Combinator mark (48×48) on the press page",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.ycombinator.com/press",
+  "conditions": "Y Combinator publishes its press mark on the official press page; use it without altering the mark.",
+  "termsQuote": "About Y Combinator YC helps founders launch, build, and scale the great technology companies of the next 100 years.",
+  "transformation": "symbol-extraction",
+  "sha256": "c08f9c41851d9e417580cd3ca9684d079148d041b1e50cc7a6d3cc343e080bc8",
+  "bytes": 413,
+  "notes": "Official 48×48 YC mark extracted from the inline data-URI SVG on the press page; path and colours unchanged."
+}

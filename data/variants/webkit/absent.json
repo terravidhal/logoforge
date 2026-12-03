@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "webkit",
+  "checked": [
+    {
+      "page": "https://webkit.org/",
+      "date": "2026-12-03",
+      "result": "Le site officiel affiche des icônes SVG inline mais ne publie aucun fichier SVG de logo téléchargeable.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-03 : les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé."
+}

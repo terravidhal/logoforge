@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal-canvas",
+  "brand": "Stack Overflow",
+  "origin": "official-site",
+  "page": "https://stackoverflow.design/brand/logo",
+  "pageTitle": "Logo - Stack Overflow Design System",
+  "file": "https://stackoverflow.design/docs/public/brand/logo/primary-lockup.svg",
+  "fileLabel": "primary-lockup.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://stackoverflow.design/brand/logo",
+  "conditions": "Stack Overflow's logo must follow the published clear space, proportions and placement; the mark must not be altered.",
+  "termsQuote": "Our logo is the core identifier of Stack Overflow and one of the most visible expressions of our brand.",
+  "transformation": "none",
+  "sha256": "45ac6aec5548d75a97657e343ba2b63ad968891c17fd33817e71df3d8778a1b9",
+  "bytes": 3722,
+  "notes": "Official horizontal lockup artwork published on the brand page on its orange canvas; the canvas is preserved."
+}

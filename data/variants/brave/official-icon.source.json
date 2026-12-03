@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Brave",
+  "origin": "official-site",
+  "page": "https://brave.com/",
+  "pageTitle": "The browser that puts you first | Brave",
+  "file": "https://brave.com/static-assets/images/brave-logo-sans-text.svg",
+  "fileLabel": "brave-logo-sans-text.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://brave.com/terms-of-use/",
+  "conditions": "Brave publishes its logo assets on brave.com; use the marks without altering them.",
+  "termsQuote": "The browser that puts you first | Brave",
+  "transformation": "none",
+  "sha256": "2530f80fdf2144b62f96953a81c6988c9c31a6cc7c9de72e069079485817cbe7",
+  "bytes": 4084,
+  "notes": "Official Brave lion mark served from brave.com/static-assets."
+}

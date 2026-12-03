@@ -1,0 +1,35 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "curseforge",
+  "checked": [
+    {
+      "page": "https://www.curseforge.com/",
+      "date": "2026-12-03",
+      "result": "Le site renvoie HTTP 403 (challenge Cloudflare) ; aucun SVG accessible.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    },
+    {
+      "page": "https://www.overwolf.com/brand-guidelines/",
+      "date": "2026-12-03",
+      "result": "Les guidelines Overwolf ne publient aucun logo SVG unitaire CurseForge.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-03 : les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé."
+}

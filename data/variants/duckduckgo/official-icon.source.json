@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "DuckDuckGo",
+  "origin": "official-site",
+  "page": "https://duckduckgo.com/press",
+  "pageTitle": "DuckDuckGo Press Page",
+  "file": "https://staticcdn.duckduckgo.com/press/DuckDuckGo-Brand-Logo.zip",
+  "fileLabel": "DuckDuckGo Logo- Dax Solo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://duckduckgo.com/press",
+  "conditions": "DuckDuckGo publishes its brand logo kit on its official press page; use the marks as supplied without altering them.",
+  "termsQuote": "DuckDuckGo is the independent online protection company for anyone who wants to take back control of their personal information.",
+  "transformation": "none",
+  "sha256": "50d570bf9364709d4f59185ee31099ecf08f93c326b9a049d31bc13049ede83c",
+  "bytes": 6051,
+  "notes": "Extracted from the official DuckDuckGo-Brand-Logo.zip linked on the press page."
+}

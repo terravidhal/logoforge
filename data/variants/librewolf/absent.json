@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "librewolf",
+  "checked": [
+    {
+      "page": "https://librewolf.net/",
+      "date": "2026-12-03",
+      "result": "Le site officiel publie l'icône ; aucun lockup ni wordmark SVG.",
+      "covers": [
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-03 : les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Codewars",
+  "origin": "official-site",
+  "page": "https://www.codewars.com/about",
+  "pageTitle": "About | Codewars",
+  "file": "https://www.codewars.com/packs/assets/codewars-red-black.48b960bd.svg",
+  "fileLabel": "codewars-red-black.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.codewars.com/about",
+  "conditions": "Codewars publishes its logo assets on its official About page; use the mark without altering it.",
+  "termsQuote": "About | Codewars",
+  "transformation": "none",
+  "sha256": "48b960bd796c5b1411fdfa7102e403e1a687af853669c16152e86804df71d1d0",
+  "bytes": 6598,
+  "notes": "Official Codewars horizontal lockup loaded by codewars.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Opera",
+  "origin": "official-site",
+  "page": "https://www.opera.com/",
+  "pageTitle": "Opera Web Browser | Faster, Safer, Smarter | Opera",
+  "file": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/images/favicon/opera/safari-pinned-tab.fff3923ab692.svg",
+  "fileLabel": "safari-pinned-tab.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.opera.com/terms",
+  "conditions": "Opera's names and logos are Opera trademarks; use the published marks without altering them.",
+  "termsQuote": "Opera Web Browser | Faster, Safer, Smarter | Opera",
+  "transformation": "none",
+  "sha256": "2a69e8486873dbda5d2945e82e9cac0e6da027d02f33ec24c6017bbab48bbe2f",
+  "bytes": 984,
+  "notes": "Official Opera O mark served from the opera.com CDN."
+}

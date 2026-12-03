@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "LibreWolf",
+  "origin": "official-site",
+  "page": "https://librewolf.net/",
+  "pageTitle": "LibreWolf",
+  "file": "https://librewolf.net/icon.svg",
+  "fileLabel": "icon.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://librewolf.net/",
+  "conditions": "LibreWolf publishes its icon on its official site; use the mark without altering it.",
+  "termsQuote": "LibreWolf LibreWolf About Installation Docs Release Notes",
+  "transformation": "none",
+  "sha256": "b85d68f1b5b47b9b2c3a3e6b5f5a0f887577e0eb6ee8387fb7b81f5f8e4017c4",
+  "bytes": 5916,
+  "notes": "Official LibreWolf site icon served from librewolf.net."
+}

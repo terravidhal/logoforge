@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Zen Browser",
+  "origin": "official-github",
+  "page": "https://github.com/zen-browser/branding-archive",
+  "pageTitle": "zen-browser/branding-archive",
+  "file": "https://raw.githubusercontent.com/zen-browser/branding-archive/main/Official/Word%20Marks/SVG/zen_logo_full_wordmark_color.svg",
+  "fileLabel": "Official/Word Marks/SVG/zen_logo_full_wordmark_color.svg",
+  "retrieved": "2026-12-03",
+  "license": "other",
+  "licenseUrl": "https://github.com/zen-browser/branding-archive",
+  "conditions": "The Zen Browser logo and icons are licensed CC BY-NC-SA 4.0 according to the archive README.",
+  "termsQuote": "The Zen logo's and icons are all licensed under CC BY-NC-SA 4.0",
+  "transformation": "none",
+  "sha256": "b5a6d51ff9562e3613a7cb5d39fd1efe2fabc391fa7098d4588958221d882b15",
+  "bytes": 10633,
+  "notes": "Official Zen horizontal wordmark from the brand's official GitHub branding archive."
+}

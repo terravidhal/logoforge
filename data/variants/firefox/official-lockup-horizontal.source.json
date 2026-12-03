@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Firefox",
+  "origin": "official-site",
+  "page": "https://www.firefox.com/",
+  "pageTitle": "Get Firefox for desktop and mobile — Firefox.com",
+  "file": "https://www.firefox.com/media/protocol/img/logos/firefox/browser/logo-word-hor.7ff44b5b4194.svg",
+  "fileLabel": "logo-word-hor.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+  "conditions": "Firefox logos are Mozilla trademarks; they may be used under the Mozilla Trademark Guidelines without altering the marks.",
+  "termsQuote": "Mozilla is an open source company . Because we make our code available to download and modify",
+  "transformation": "none",
+  "sha256": "05e87678bd927f3429b2e978e0a72cce2fefcbadc4459bf968260397d70741a4",
+  "bytes": 13786,
+  "notes": "Official Firefox horizontal wordmark served from firefox.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Open Collective",
+  "origin": "official-site",
+  "page": "https://opencollective.com/brand",
+  "pageTitle": "brand - Open Collective",
+  "file": "https://opencollective.com/static/images/opencollective-icon.svg",
+  "fileLabel": "opencollective-icon.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://opencollective.com/brand",
+  "conditions": "Open Collective publishes its logo and wordmark on its brand page; use the marks without altering them.",
+  "termsQuote": "brand - Open Collective",
+  "transformation": "none",
+  "sha256": "676d537e4406acad89cdd8054929db9bf067e2ad867856e3333f5c4cd635d95d",
+  "bytes": 826,
+  "notes": "Official icon served from opencollective.com/static/images."
+}

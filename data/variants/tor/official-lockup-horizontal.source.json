@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Tor",
+  "origin": "official-site",
+  "page": "https://styleguide.torproject.org/brand-assets/",
+  "pageTitle": "Brand Assets | Tor Styleguide",
+  "file": "https://styleguide.torproject.org/static/images/tor-logo/color.svg",
+  "fileLabel": "tor-logo/color.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://styleguide.torproject.org/brand-assets/",
+  "conditions": "The Tor Project publishes its brand assets on its official style guide; use them without altering the marks.",
+  "termsQuote": "The Tor Project brand assets are included here.",
+  "transformation": "none",
+  "sha256": "6131ca987563a395c9d035d3f0f9856de4f8508ea5a138d2e9322789a3238d65",
+  "bytes": 4887,
+  "notes": "Official Tor Project colour logo from the brand assets page."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "vimeo",
+  "checked": [
+    {
+      "page": "https://vimeo.com/",
+      "date": "2026-12-03",
+      "result": "Le site officiel sert le lockup Vimeo en SVG ; aucun fichier d'icône seule, de lockup vertical ou de wordmark seul.",
+      "covers": [
+        "official-icon",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-03 : les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé."
+}

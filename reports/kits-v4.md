@@ -1812,3 +1812,157 @@ Commandes exécutées depuis `site/` et `site/logos-data/` :
 | `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
 
 Les nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n’a été modifié.
+
+---
+
+## Lot 16 — #856–912 (Stack Overflow à CurseForge)
+
+> Date des vérifications : 2026-12-03. Périmètre : les **57 logos du Lot 16** de
+> [`docs/V4-LISTE.md`](../docs/V4-LISTE.md). Aucun `git push`, aucun déploiement, aucune
+> modification du code du site. La règle de provenance de la V2/V3 est inchangée : uniquement
+> un fichier publié par la marque, sur son domaine officiel ou son dépôt GitHub officiel ;
+> aucun site tiers, aucune vectorisation d'image, aucune recomposition icône + texte.
+
+### Bilan
+
+Chiffres dérivés de `data/logos.json` après `npm run logos:import` :
+
+| Indicateur | Avant | Après | Δ |
+|---|---:|---:|---:|
+| Logos du Lot 16 avec ≥ 1 fichier officiel | 0 / 57 | **22 / 57** | +22 |
+| Fichiers officiels ajoutés | 0 | **35** | +35 |
+| dont icône | 0 | 14 | +14 |
+| dont lockup horizontal | 0 | 16 | +16 |
+| dont lockup vertical | 0 | 1 | +1 |
+| dont wordmark | 0 | 2 | +2 |
+| dont extras (`-canvas`) | 0 | 2 | +2 |
+| Logos avec ≥ 1 version canonique | 0 / 57 | **21 / 57** | +21 |
+| Logos sans aucune version officielle | 57 | **35** | −35 |
+
+Les 57 logos du Lot 16 n’avaient aucun dossier `data/variants/<slug>/` au départ. Les fichiers
+proviennent des pages brand/press officielles (Stack Overflow, Hashnode, Substack, Open
+Collective, Y Combinator, Vimeo, daily.dev, Kick, Codewars, CodeSignal, Firefox, Brave, Opera,
+LibreWolf, Apple Music, Microsoft Edge, HackerRank, Coursera, edX, Tor), des kits ZIP officiels
+(DuckDuckGo, Coursera) et du dépôt GitHub officiel de Zen Browser.
+
+### Une ligne par logo
+
+Canoniques : **icon** = icône seule, **H** = lockup horizontal, **V** = lockup vertical,
+**WM** = wordmark seul. Les variantes de ton ou d’illustration (`-canvas`, `-dark`, `-mono`,
+`-inverse`) sont des extras et ne comptent pas comme canoniques manquantes. « Fichiers » compte
+tous les SVG ajoutés.
+
+| # | Logo | Nom | Fichiers | Versions présentes | Canoniques manquantes | Source |
+|---:|---|---|---:|---|---|---|
+| 856 | `stackoverflow` | Stack Overflow | 2 | icon-canvas, H-canvas | icon, H, V, WM | stackoverflow.design/brand/logo |
+| 857 | `producthunt` | Product Hunt | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 858 | `hashnode` | Hashnode | 1 | icon | H, V, WM | hashnode.com/brand |
+| 859 | `substack` | Substack | 1 | icon | H, V, WM | substack.com/brand |
+| 860 | `patreon` | Patreon | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 861 | `ko-fi` | Ko-fi | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 862 | `buy-me-a-coffee` | Buy Me A Coffee | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 863 | `opencollective` | opencollective | 3 | icon, H, WM | V | opencollective.com/brand |
+| 864 | `github-sponsors` | GitHub Sponsors | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 865 | `ycombinator` | ycombinator | 1 | icon | H, V, WM | ycombinator.com/press |
+| 866 | `vimeo` | Vimeo | 1 | H | icon, V, WM | vimeo.com |
+| 867 | `vk` | VK | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 868 | `dailydev` | daily.dev | 1 | H | icon, V, WM | daily.dev + Brand Assets |
+| 869 | `peerlist` | Peerlist | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 870 | `bento` | Bento | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 871 | `kick` | Kick | 2 | icon, H | V, WM | kick.com + static.kick.com |
+| 872 | `trustpilot` | Trustpilot | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 873 | `soundcloud` | SoundCloud | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 874 | `tidal` | TIDAL | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 875 | `applemusic` | Apple Music | 1 | icon | H, V, WM | music.apple.com |
+| 876 | `youtubemusic` | YouTube Music | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 877 | `obsstudio` | OBS Studio | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 878 | `sky` | Sky | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 879 | `leetcode` | LeetCode | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 880 | `hackerrank` | HackerRank | 1 | H | icon, V, WM | hackerrank.com/about-us |
+| 881 | `codewars` | Codewars | 2 | icon, H | V, WM | codewars.com/about |
+| 882 | `codecademy` | Codecademy | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 883 | `coursera` | Coursera | 1 | H | icon, V, WM | coursera.org/about/brand-guide + ZIP officiel |
+| 884 | `udemy` | Udemy | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 885 | `edx` | edX | 1 | H | icon, V, WM | edx.org/media-kit |
+| 886 | `khan-academy` | Khan Academy | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 887 | `w3schools` | W3Schools | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 888 | `mdn-web-docs` | MDN Web Docs | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 889 | `pluralsight` | Pluralsight | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 890 | `udacity` | Udacity | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 891 | `skillshare` | Skillshare | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 892 | `datacamp` | DataCamp | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 893 | `codesignal` | CodeSignal | 2 | icon, H | V, WM | codesignal.com/brand |
+| 894 | `coding-dojo` | Coding Dojo | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 895 | `egghead` | egghead | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 896 | `scrimba` | Scrimba | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 897 | `platzi` | Platzi | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 898 | `google-classroom` | Google Classroom | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 899 | `duolingo` | Duolingo | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 900 | `firefox` | Firefox | 2 | icon, H | V, WM | firefox.com |
+| 901 | `safari` | Safari | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 902 | `microsoft-edge` | Microsoft Edge | 1 | H | icon, V, WM | microsoft.com/edge |
+| 903 | `brave` | Brave | 2 | icon, H | V, WM | brave.com |
+| 904 | `opera` | Opera | 2 | icon, H | V, WM | opera.com |
+| 905 | `vivaldi` | Vivaldi | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 906 | `arc` | Arc | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 907 | `duckduckgo` | DuckDuckGo | 3 | icon, H, V | WM | duckduckgo.com/press + ZIP officiel |
+| 908 | `tor` | Tor | 1 | H | icon, V, WM | styleguide.torproject.org/brand-assets |
+| 909 | `librewolf` | LibreWolf | 1 | icon | H, V, WM | librewolf.net |
+| 910 | `webkit` | WebKit | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+| 911 | `zen-browser` | Zen Browser | 3 | icon, H, WM | V | github.com/zen-browser/branding-archive |
+| 912 | `curseforge` | CurseForge | 0 | — | icon, H, V, WM | pages officielles vérifiées (voir absent.json) |
+
+### Marques sans aucune version officielle
+
+| Logo | Raison |
+|---|---|
+| `producthunt` | Page brand en HTTP 403 (challenge Cloudflare) ; aucun SVG accessible. |
+| `patreon` | Page brand en HTTP 403 (challenge Cloudflare) ; aucun SVG accessible. |
+| `ko-fi` | Page brand accessible mais ZIP officiel `kofi_brandasset.zip` en HTTP 403 ; aucun SVG unitaire. |
+| `buy-me-a-coffee` | Page brand en HTTP 403 (challenge Cloudflare) ; aucun SVG accessible. |
+| `github-sponsors` | La page officielle n’expose pas de logo propre à GitHub Sponsors, seulement les marques GitHub. |
+| `peerlist` | Page brand en HTTP 403 (challenge Cloudflare) ; aucun SVG accessible. |
+| `bento` | Le domaine bento.me redirige vers linktr.ee ; aucune page brand ni SVG officiel. |
+| `trustpilot` | Brand Hub en HTTP 403 ; aucun SVG téléchargeable publiquement. |
+| `soundcloud` | Page brand en HTTP 404 ; la newsroom ne publie que des PNG. |
+| `tidal` | Page brand en HTTP 403 ; aucun SVG accessible. |
+| `youtubemusic` | Le portail brand YouTube exige une session ; aucun SVG unitaire public. |
+| `obsstudio` | Page brand en HTTP 404 et page media en HTTP 403 ; aucun SVG de logo. |
+| `sky` | Pages brand en HTTP 404 ; le favicon SVG contient une image raster embarquée. |
+| `leetcode` | Page brand en HTTP 403 (challenge Cloudflare). |
+| `codecademy` | Pages brand et press en HTTP 404. |
+| `udemy` | Pages brand et press en HTTP 403. |
+| `khan-academy` | Page brand guidelines protégée par un challenge client. |
+| `w3schools` | Page brand en HTTP 404. |
+| `mdn-web-docs` | Page brand en HTTP 404. |
+| `pluralsight` | Portail brand en HTTP 403 ; fichiers non téléchargeables sans session. |
+| `udacity` | Page brand en HTTP 404. |
+| `skillshare` | Page brand en HTTP 403 (challenge Cloudflare). |
+| `datacamp` | Page brand en HTTP 403 (challenge Cloudflare). |
+| `coding-dojo` | Page brand en HTTP 403. |
+| `egghead` | Page brand en HTTP 404. |
+| `scrimba` | Page brand en HTTP 404. |
+| `platzi` | L’URL brand redirige vers un cours ; aucune ressource de marque avec SVG. |
+| `google-classroom` | Page brand guidelines Google for Education en HTTP 404 ; aucun SVG unitaire. |
+| `duolingo` | Page brand JavaScript sans fichier SVG de logo exposé. |
+| `safari` | La page officielle Apple ne propose aucun SVG téléchargeable pour Safari. |
+| `vivaldi` | Le seul kit officiel (`vivaldi_press_kit_en-US.zip`) dépasse 50 Mo ; aucun SVG unitaire. |
+| `arc` | Page brand en HTTP 404 ; le site officiel ne publie plus que la marque The Browser Company. |
+| `webkit` | Le site officiel affiche des icônes inline mais aucun fichier SVG de logo téléchargeable. |
+| `curseforge` | Site en HTTP 403 ; les guidelines Overwolf ne publient aucun SVG unitaire CurseForge. |
+| `vk` | Le brandbook est une application JavaScript sans fichier SVG de logo exposé. |
+
+Ces marques restent `absent` : aucun fichier n’a été inventé, vectorisé depuis un PNG ou recomposé.
+
+### Vérifications du Lot 16
+
+Commandes exécutées depuis `site/` et `site/logos-data/` :
+
+| Commande | Résultat |
+|---|---|
+| `npm run logos:import` (dans `site/`) | `1032 logos · 4803 fichiers · 1032 composants · 0 exclu · 6 à revoir` |
+| `npm run check` (dans `logos-data/`) | **Vert** — `1032 logos, 4803 files — all checks passed` |
+| `npx vitest run` (dans `site/`) | **Vert** — `15 fichiers, 97 tests` |
+
+Les nouveaux SVG sont tous déclarés dans `data/logos.json` via `officialVariants` ; aucun code du site n’a été modifié.
+

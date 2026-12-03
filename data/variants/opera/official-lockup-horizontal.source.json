@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Opera",
+  "origin": "official-site",
+  "page": "https://www.opera.com/",
+  "pageTitle": "Opera Web Browser | Faster, Safer, Smarter | Opera",
+  "file": "https://cdn-production-opera-website.operacdn.com/staticfiles/assets/images/ds-icons/logo/opera-logo-text-flat-2026.module.c7a56b93b7e7.svg",
+  "fileLabel": "opera-logo-text-flat-2026.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.opera.com/terms",
+  "conditions": "Opera's names and logos are Opera trademarks; use the published marks without altering them.",
+  "termsQuote": "Opera Web Browser | Faster, Safer, Smarter | Opera",
+  "transformation": "none",
+  "sha256": "af95207bdd41febfa43b3f214618b6cb8e6d0c35f0bb27f0ee8c8eb45aab1c78",
+  "bytes": 3703,
+  "notes": "Official Opera logo lockup served from the opera.com CDN."
+}

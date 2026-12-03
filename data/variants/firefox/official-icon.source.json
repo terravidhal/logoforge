@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Firefox",
+  "origin": "official-site",
+  "page": "https://www.firefox.com/",
+  "pageTitle": "Get Firefox for desktop and mobile — Firefox.com",
+  "file": "https://www.firefox.com/media/protocol/img/logos/firefox/browser/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+  "conditions": "Firefox logos are Mozilla trademarks; they may be used under the Mozilla Trademark Guidelines without altering the marks.",
+  "termsQuote": "Mozilla is an open source company . Because we make our code available to download and modify",
+  "transformation": "none",
+  "sha256": "f3dd297ee9ef486e0563beea279318cedc69980cb808747197cd42a311a2ba50",
+  "bytes": 10572,
+  "notes": "Official Firefox browser icon served from firefox.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Codewars",
+  "origin": "official-site",
+  "page": "https://www.codewars.com/about",
+  "pageTitle": "About | Codewars",
+  "file": "https://www.codewars.com/packs/assets/logo.f607a0fb.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.codewars.com/about",
+  "conditions": "Codewars publishes its logo assets on its official About page; use the mark without altering it.",
+  "termsQuote": "About | Codewars",
+  "transformation": "none",
+  "sha256": "f607a0fb1dd39e1eff2103b6ef147946fcef9a26256084ce4722daf43063daa3",
+  "bytes": 12064,
+  "notes": "Official Codewars mark loaded by codewars.com."
+}

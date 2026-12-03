@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "stackoverflow",
+  "checked": [
+    {
+      "page": "https://stackoverflow.design/brand/logo",
+      "date": "2026-12-03",
+      "result": "La page brand publie le symbole et le lockup horizontal sur canvas orange, mais pas de versions canoniques détourées, ni de lockup vertical, ni de wordmark seul en SVG brut.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-03 : les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé."
+}

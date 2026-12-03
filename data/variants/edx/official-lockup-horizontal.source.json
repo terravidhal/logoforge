@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "edX",
+  "origin": "official-site",
+  "page": "https://www.edx.org/media-kit",
+  "pageTitle": "Media Kit | edX",
+  "file": "https://www.edx.org/trademark-logos/edx-logo-elm.svg",
+  "fileLabel": "edx-logo-elm.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.edx.org/media-kit",
+  "conditions": "edX publishes approved logo renditions and trademark rules on its media kit page.",
+  "termsQuote": "Access approved logo renditions and rules for using edX trademarks.",
+  "transformation": "none",
+  "sha256": "dfa141dbfdad273b0451ecc91543c0cba440716998cc08fbd2fdabef5b1dc6a4",
+  "bytes": 3198,
+  "notes": "Official edX logo published on the media kit page."
+}

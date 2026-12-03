@@ -1,0 +1,24 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "pluralsight",
+  "checked": [
+    {
+      "page": "https://brand-portal.pluralsight.com/brand-book/brand/logo-results/ps-brand-logos.html",
+      "date": "2026-12-03",
+      "result": "Le portail brand renvoie HTTP 403 (challenge Cloudflare) ; les fichiers listés ne sont pas téléchargeables sans session.",
+      "covers": [
+        "official-icon",
+        "official-lockup-horizontal",
+        "official-lockup-vertical",
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-icon",
+    "official-lockup-horizontal",
+    "official-lockup-vertical",
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-03 : les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé."
+}

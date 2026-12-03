@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Microsoft Edge",
+  "origin": "official-site",
+  "page": "https://www.microsoft.com/en-us/edge",
+  "pageTitle": "Get to Know Microsoft Edge",
+  "file": "https://edgestatic.azureedge.net/shared/cms/lrs1c69a1j/logos/07eb9d99a8d34fb1a15c61c3dd6d23c2.svg",
+  "fileLabel": "Microsoft Edge logo",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+  "conditions": "Microsoft product logos are Microsoft trademarks; follow the Microsoft trademark and brand guidelines and do not alter the mark.",
+  "termsQuote": "Microsoft Edge trademark guidelines",
+  "transformation": "none",
+  "sha256": "36db6059dde7cfc8d4dc0abc29d6826d7d2125b6e3ab3bf1b4969285c53c8790",
+  "bytes": 10282,
+  "notes": "Official Microsoft Edge lockup served from the Edge marketing CDN."
+}

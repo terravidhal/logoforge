@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Substack",
+  "origin": "official-site",
+  "page": "https://substack.com/brand",
+  "pageTitle": "Substack Brand Assets & Guidelines",
+  "file": "https://substackcdn.com/icons/substack/icon.svg",
+  "fileLabel": "Substack icon",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://substack.com/brand",
+  "conditions": "Substack asks that its logos are not altered in colour, proportions or font and are used with clear space.",
+  "termsQuote": "Anyone using Substack's assets should use only the logos found on this page and follow our guidelines.",
+  "transformation": "none",
+  "sha256": "c4734e05ba2b5ba9ca938a475f96ce4cea8a0f99e8350cb3cb0ff2eff3314181",
+  "bytes": 2127,
+  "notes": "Official Substack symbol with its orange rounded-square field, linked from the brand page. viewBox added from the published width/height; geometry untouched."
+}

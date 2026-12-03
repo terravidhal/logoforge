@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon-canvas",
+  "brand": "Stack Overflow",
+  "origin": "official-site",
+  "page": "https://stackoverflow.design/brand/logo",
+  "pageTitle": "Logo - Stack Overflow Design System",
+  "file": "https://stackoverflow.design/docs/public/brand/logo/symbol.svg",
+  "fileLabel": "symbol.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://stackoverflow.design/brand/logo",
+  "conditions": "Stack Overflow's logo must follow the published clear space, proportions and placement; the mark must not be altered.",
+  "termsQuote": "Our logo is the core identifier of Stack Overflow and one of the most visible expressions of our brand.",
+  "transformation": "none",
+  "sha256": "2cf9038393c5d188953a427675d39ec50780ef3f599a3f83a6ae6135cbb7b547",
+  "bytes": 925,
+  "notes": "Official symbol artwork published on the brand page on its orange canvas (#FF5E00); the canvas is preserved and nothing is recomposed."
+}

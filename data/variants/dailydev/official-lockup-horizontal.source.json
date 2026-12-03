@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "daily.dev",
+  "origin": "official-site",
+  "page": "https://daily.dev/",
+  "pageTitle": "daily.dev - Where developers discover what's next",
+  "file": "https://daily.dev/assets/brand/daily-dev-logo.svg",
+  "fileLabel": "daily-dev-logo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://daily.dev/",
+  "conditions": "daily.dev offers its logo as a direct SVG download from its Brand Assets menu; use it without altering the mark.",
+  "termsQuote": "Download Logo SVG PNG Copy SVG Brand Assets",
+  "transformation": "none",
+  "sha256": "eaa3ae7cd12bb5a062080e754ae3ef66dca62735b5ec970ba51bb8e585b83b66",
+  "bytes": 5174,
+  "notes": "Official daily.dev logo linked from the Brand Assets menu; dark-background version is daily-dev-logo-light.svg."
+}

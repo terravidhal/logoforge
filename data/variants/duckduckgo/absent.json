@@ -1,0 +1,18 @@
+{
+  "$schema": "../absent.schema.json",
+  "slug": "duckduckgo",
+  "checked": [
+    {
+      "page": "https://duckduckgo.com/press",
+      "date": "2026-12-03",
+      "result": "Le kit officiel contient l'icône, le lockup horizontal et le lockup vertical ; aucun wordmark seul.",
+      "covers": [
+        "official-wordmark"
+      ]
+    }
+  ],
+  "missing": [
+    "official-wordmark"
+  ],
+  "conclusion": "Vérifié le 2026-12-03 : les versions canoniques manquantes ne sont pas publiées comme fichiers SVG téléchargeables sur les pages officielles vérifiées ; aucun fichier n'a été vectorisé ni recomposé."
+}

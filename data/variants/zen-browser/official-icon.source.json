@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Zen Browser",
+  "origin": "official-github",
+  "page": "https://github.com/zen-browser/branding-archive",
+  "pageTitle": "zen-browser/branding-archive",
+  "file": "https://raw.githubusercontent.com/zen-browser/branding-archive/main/Official/SVG/Zen-Color-Coral.svg",
+  "fileLabel": "Official/SVG/Zen-Color-Coral.svg",
+  "retrieved": "2026-12-03",
+  "license": "other",
+  "licenseUrl": "https://github.com/zen-browser/branding-archive",
+  "conditions": "The Zen Browser logo and icons are licensed CC BY-NC-SA 4.0 according to the archive README.",
+  "termsQuote": "The Zen logo's and icons are all licensed under CC BY-NC-SA 4.0",
+  "transformation": "none",
+  "sha256": "e9547c50ca889a185b66b6095e275e5e910314eb04511df7d03f03d109a10fcd",
+  "bytes": 1738,
+  "notes": "Official Zen icon from the brand's official GitHub branding archive."
+}

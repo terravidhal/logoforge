@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Kick",
+  "origin": "official-site",
+  "page": "https://kick.com/",
+  "pageTitle": "Kick - Watch Live Streaming",
+  "file": "https://static.kick.com/kick-logo.svg",
+  "fileLabel": "kick-logo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://kick.com/terms-of-service",
+  "conditions": "The Kick name and logo are Kick trademarks; use the published mark without altering it.",
+  "termsQuote": "Kick - Watch Live Streaming",
+  "transformation": "none",
+  "sha256": "a5e80b05c77fb7355024f7790690d13f26277eb6d959de417deb94dc5d53a33a",
+  "bytes": 526,
+  "notes": "Official Kick wordmark served from static.kick.com."
+}

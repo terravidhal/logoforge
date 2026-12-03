@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Open Collective",
+  "origin": "official-site",
+  "page": "https://opencollective.com/brand",
+  "pageTitle": "brand - Open Collective",
+  "file": "https://opencollective.com/static/images/opencollectivelogo-footer-n.svg",
+  "fileLabel": "opencollectivelogo-footer-n.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://opencollective.com/brand",
+  "conditions": "Open Collective publishes its logo and wordmark on its brand page; use the marks without altering them.",
+  "termsQuote": "brand - Open Collective",
+  "transformation": "none",
+  "sha256": "285b2b2b019500b37d9b91fe2ed8ea62578b22eeafa05d73144797635e318edf",
+  "bytes": 8675,
+  "notes": "Official horizontal lockup served from opencollective.com/static/images."
+}

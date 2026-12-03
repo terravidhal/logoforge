@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Vimeo",
+  "origin": "official-site",
+  "page": "https://vimeo.com/",
+  "pageTitle": "Vimeo - All-in-One Video Platform",
+  "file": "https://f.vimeocdn.com/logo.svg",
+  "fileLabel": "logo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://vimeo.com/terms",
+  "conditions": "The Vimeo name and logo are Vimeo trademarks; use the published logo without altering it.",
+  "termsQuote": "Vimeo - All-in-One Video Platform",
+  "transformation": "none",
+  "sha256": "d34667a5f6123846d2754e75af0691f723ab26773508220ba2cec898cdd297a4",
+  "bytes": 4700,
+  "notes": "Official Vimeo lockup served from the brand's f.vimeocdn.com CDN and used on vimeo.com."
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "HackerRank",
+  "origin": "official-site",
+  "page": "https://www.hackerrank.com/about-us",
+  "pageTitle": "About Us - HackerRank",
+  "file": "https://hrcdn.net/fcore/assets/brand/logo-new-white-green-a5cb16e0ae.svg",
+  "fileLabel": "logo-new-white-green.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.hackerrank.com/about-us",
+  "conditions": "HackerRank publishes its brand logo on its official site; use the mark without altering it.",
+  "termsQuote": "About Us - HackerRank",
+  "transformation": "none",
+  "sha256": "ff31cc27c3f5b38c15b7b1d7b6b2a672968c17fb25e1d654abcf0378e0925688",
+  "bytes": 5134,
+  "notes": "Official HackerRank horizontal logo served from the HackerRank CDN."
+}

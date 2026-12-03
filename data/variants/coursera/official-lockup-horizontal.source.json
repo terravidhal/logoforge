@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Coursera",
+  "origin": "official-site",
+  "page": "https://www.coursera.org/about/brand-guide",
+  "pageTitle": "Coursera Brand Guide | Coursera",
+  "file": "https://assets.ctfassets.net/00atxywtfxvd/6nZAsyqYggH6x36fGQHUmi/b54ecf794fa1adcc58ee8ee46ae147d2/coursera-logos.zip",
+  "fileLabel": "coursera-logo-black-rgb.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.coursera.org/about/brand-guide",
+  "conditions": "Coursera's brand guide states its logos and symbol must not be altered, distorted or recoloured.",
+  "termsQuote": "These resources and guidelines are designed to help you apply Coursera's visual brand effectively and consistently.",
+  "transformation": "none",
+  "sha256": "95a424a01431c2911e06ff9835f1c3f617fdcc067300e40bc6d566717d46b057",
+  "bytes": 2343,
+  "notes": "Extracted from the official coursera-logos.zip linked on the brand guide."
+}

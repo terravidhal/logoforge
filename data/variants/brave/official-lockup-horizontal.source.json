@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "Brave",
+  "origin": "official-site",
+  "page": "https://brave.com/",
+  "pageTitle": "The browser that puts you first | Brave",
+  "file": "https://brave.com/static-assets/images/brave-logo.svg",
+  "fileLabel": "brave-logo.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://brave.com/terms-of-use/",
+  "conditions": "Brave publishes its logo assets on brave.com; use the marks without altering them.",
+  "termsQuote": "The browser that puts you first | Brave",
+  "transformation": "none",
+  "sha256": "f781ec306fbc06a1cec93c3425835ae38d4da3e0804dd457da847f89987b279b",
+  "bytes": 4164,
+  "notes": "Official Brave horizontal lockup served from brave.com/static-assets."
+}

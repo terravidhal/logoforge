@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-lockup-horizontal",
+  "brand": "DuckDuckGo",
+  "origin": "official-site",
+  "page": "https://duckduckgo.com/press",
+  "pageTitle": "DuckDuckGo Press Page",
+  "file": "https://staticcdn.duckduckgo.com/press/DuckDuckGo-Brand-Logo.zip",
+  "fileLabel": "DuckDuckGo Logo- Horizontal.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://duckduckgo.com/press",
+  "conditions": "DuckDuckGo publishes its brand logo kit on its official press page; use the marks as supplied without altering them.",
+  "termsQuote": "DuckDuckGo is the independent online protection company for anyone who wants to take back control of their personal information.",
+  "transformation": "none",
+  "sha256": "8b9019e90d1188eb9bd4c1d47251f5a0294538ee39ca2611f9f664a9e085b657",
+  "bytes": 10330,
+  "notes": "Extracted from the official DuckDuckGo-Brand-Logo.zip linked on the press page."
+}

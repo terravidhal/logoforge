@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "CodeSignal",
+  "origin": "official-site",
+  "page": "https://codesignal.com/brand/",
+  "pageTitle": "CodeSignal's Brand Guide | CodeSignal",
+  "file": "https://codesignal.com/wp-content/uploads/2025/09/codesignal-symbol-icon.svg",
+  "fileLabel": "codesignal-symbol-icon.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://codesignal.com/brand/",
+  "conditions": "CodeSignal's brand guide publishes the logo, symbol and colour rules; use the files as supplied without altering them.",
+  "termsQuote": "Our brand identity reflects who we are today and where we are headed.",
+  "transformation": "none",
+  "sha256": "ecb6679dee98c371e9993138ee105ab9dff697e9a4553e6a09ac8a6428d97cdb",
+  "bytes": 567,
+  "notes": "Official CodeSignal symbol published on the brand guide."
+}

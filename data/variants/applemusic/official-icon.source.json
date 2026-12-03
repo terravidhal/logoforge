@@ -1,0 +1,19 @@
+{
+  "$schema": "../source.schema.json",
+  "variant": "official-icon",
+  "brand": "Apple Music",
+  "origin": "official-site",
+  "page": "https://music.apple.com/",
+  "pageTitle": "Apple Music - Web Player",
+  "file": "https://music.apple.com/assets/favicon/favicon.svg",
+  "fileLabel": "favicon.svg",
+  "retrieved": "2026-12-03",
+  "license": "trademark",
+  "licenseUrl": "https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html",
+  "conditions": "Apple Music marks are Apple trademarks; use Apple's published artwork without altering it.",
+  "termsQuote": "Apple Music - Web Player",
+  "transformation": "none",
+  "sha256": "b6c462e14e66ee1a29165bc7b4b08a3b103e33e525dc16944046ec9703738e4b",
+  "bytes": 2099,
+  "notes": "Official Apple Music note icon served as the site icon on music.apple.com."
+}
