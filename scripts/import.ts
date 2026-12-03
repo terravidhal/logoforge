@@ -453,7 +453,10 @@ async function main() {
   const updated = readme
     .replace(/\[!\[Logos: [\d,]+\]\(https:\/\/img\.shields\.io\/badge\/logos-[\d,]+-black\)\]/, `[![Logos: ${n}](https://img.shields.io/badge/logos-${n}-black)]`)
     .replace(/^[\d,]+ clean SVG logos/m, `${nComma} clean SVG logos`)
-    .replace(/The gallery: [\d,]+ logos/, `The gallery: ${nComma} logos`);
+    .replace(/The gallery: [\d,]+ logos(, \d+ categories)?/, `The gallery: ${nComma} logos, ${categories.size} categories`)
+    .replace(/The gallery — [\d,]+ logos in \d+ categories/, `The gallery — ${nComma} logos in ${categories.size} categories`);
+  // The GitHub description and the skill README are kept in step by a daily job on the server
+  // (/usr/local/sbin/logoforge-compteurs.py), since they live outside this repository.
   if (updated !== readme) await writeFile(readmePath, updated);
 
   // Contact sheets, 60 logos per page (a single page gets too tall to review).

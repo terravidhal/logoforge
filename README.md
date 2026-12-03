@@ -55,7 +55,7 @@ npx shadcn@latest add @logoforge/stripe
 <div align="center">
   <br>
   <a href="https://logoforge.terravidhal.me"><img src=".github/assets/gallery.png" alt="The gallery: 1,032 logos, 30 categories, color or mono" width="900"></a>
-  <br><sub>The gallery — 1,029 logos in 30 categories (AI, frameworks, databases, cloud, payments, learning, gaming, African brands…), color or mono.</sub>
+  <br><sub>The gallery — 1,032 logos in 30 categories (AI, frameworks, databases, cloud, payments, learning, gaming, African brands…), color or mono.</sub>
 </div>
 
 ## Use it
@@ -159,6 +159,8 @@ Logoforge is free and stays free. If it saves you time, you can [support the pro
 No sponsors yet. Yours could be the first.
 
 ## Contributing
+
+The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md). Everyone whose issue or pull request is closed is listed on the [Contributors page](https://logoforge.terravidhal.me/contributors), with a badge for their profile.
 
 **Request a logo** — [open an issue](../../issues/new) with the brand name and a link to its official brand assets.
 
