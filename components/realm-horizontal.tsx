@@ -5,7 +5,7 @@
  */
 import type { SVGProps } from "react";
 
-const RealmHorizontalLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93.04 30.36" {...props}><g data-name="Layer 2"><g data-name="Layer 1"><g data-name="logo-ratio-&amp;amp;-clearance"><path d="M21.69 1.46A15.2 15.2 0 0 0 4.7 4.2C1.8 7 26.82 3.9 21.69 1.46" style={{
+const RealmHorizontalLogoArt = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93.04 30.36" {...props}><g data-name="Layer 2"><g data-name="Layer 1"><g data-name="logo-ratio-&amp;-clearance"><path d="M21.69 1.46A15.2 15.2 0 0 0 4.7 4.2C1.8 7 26.82 3.9 21.69 1.46" style={{
           fill: "#fcc397",
           fillRule: "evenodd"
         }} /><path d="M27 5.7s-1.2 1.7-5 2.18c-7.62 1-20.69 1.06-20.67 1A15.3 15.3 0 0 1 4.7 4.2a10.8 10.8 0 0 0 5.12.33c2.8-.53 5.28-2.13 8.05-2.79a12.6 12.6 0 0 1 3.82-.28A15.3 15.3 0 0 1 27 5.7" style={{
